@@ -1,13 +1,13 @@
 {
-  "updated_at": "29.11.2026 17:12 SEČ",
+  "updated_at": "29.11.2026 17:17 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.509,
-  "change_pct": 7.34,
+  "price": 3.507,
+  "change_pct": 7.28,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -7,
+  "score": -10,
   "plan": {
-    "entry": 3.509,
+    "entry": 3.507,
     "sl": 3.196,
     "tp1": 3.371,
     "tp2": 3.473,
@@ -18,8 +18,8 @@
     "ema20": 3.615,
     "ema50": 3.617,
     "ema200": 3.456,
-    "rsi": 28.8,
-    "macd": -0.0281,
+    "rsi": 28.5,
+    "macd": -0.0283,
     "atr": 0.042
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.509) je nad D1 EMA50 (3.093)."
+      "text": "Denní trend (D1) je býčí: cena (3.507) je nad D1 EMA50 (3.093)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (28.8)."
+      "text": "RSI (14) na H1 je neutrální (28.5)."
     },
     {
       "type": "bear",
@@ -106,12 +106,6 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Iran, Turkey Extend Natural Gas Deal - Rigzone",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdm1xcDRDemVocUpjZDd2MG1WN0NRendNVDh1bmVJQmpyTTdxRm9wbUVubk5yYThMYUZqejNsZkh5bTQyeE96Q2xtblVuS2pMSDAzT0RKeHNJb25rR1dsXzJuVlcwZ196V1J4OVlZMHNkZGxvbmVlcmlwSE9zNXppZTV1MXFZU0FTTjhZU1I3djBIQTE0NmZVZEJNTC1VZw?oc=5",
-      "date": "Fri, 27 Nov 2026 15:48:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "The Best Natural Gas Stocks to Buy and Hold Through 2040 - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkswOEp4ajNLVjNVUkNURThMZGFOWFV3TmNxRmNiY2JQcGRoMkJySTMwRGFrUGc3emR0TERXZFJrSXdwRnVsOWhPNWZFM1dfY0dVVUd3NUVPdHotTXhJZFljUHdGbVVTNWpZU2F6MngzdWNvNHZaRWVtaWxpdmR2ZlhKc3Faa2dCRjJnbWNFb0o5SWI3N2w2MHhqRFRoT0lh?oc=5",
       "date": "Sat, 28 Nov 2026 07:05:02 GMT",
@@ -128,6 +122,12 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUU1MSU9VLUFKUTVZbkVyM3pNUmJ0QXh3UlhDNEg0SVAwYU52MlU4Q0kyTFVRX0hQX1o1S2drcXBkTG5ocjU4MzRWODhxR3hpMlhUSWo3VExXOUZlLXliWEpnZE1OMk4taVlSSlVBWUlFWVo2cmRmcEtDOFNMOFdjOU9pWmZPMkNmRUFibTBwZkhlSUVIb29sLWFCVXNfM0wwVndhWHZJRGxLUQ?oc=5",
       "date": "Wed, 25 Nov 2026 19:59:00 GMT",
       "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Mild US Weather Drives Prices Lower - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM01jeVJYTDM5YkdlMzJJejBSV0NOeUhaVm9YUEhWcXhNWlZpVWJfc2Flbnp0NmRYcjl2bXd3VGM5dUlOSTJ4S2NqMy1UYkVUZkhvWDc1WWJxRWtMN3FBVWswNW9QZzdjbWUzZ213S0MyMVZPUnNuZWRnZjZfR1R6bDI4V243bHl2UjN4VVJHeFJ5cVh6ZzB4TkRibGRZd0dPMEhrYUlNV1RyTk9hSzI2Z2xiaw?oc=5",
+      "date": "Fri, 27 Nov 2026 14:03:07 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
