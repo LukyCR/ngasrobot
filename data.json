@@ -1,11 +1,11 @@
 {
-  "updated_at": "28.11.2026 01:15 SEČ",
+  "updated_at": "29.11.2026 17:12 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.509,
   "change_pct": 7.34,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -13,
+  "score": -7,
   "plan": {
     "entry": 3.509,
     "sl": 3.196,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.371) pro Long nebo S1 (3.196) pro Short."
   },
   "indicators": {
-    "ema20": 3.617,
-    "ema50": 3.618,
+    "ema20": 3.615,
+    "ema50": 3.617,
     "ema200": 3.456,
-    "rsi": 29.7,
-    "macd": -0.0271,
-    "atr": 0.041
+    "rsi": 28.8,
+    "macd": -0.0281,
+    "atr": 0.042
   },
   "levels": {
     "r2": 3.473,
@@ -58,7 +58,7 @@
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.617) < EMA50 (3.618)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.615) < EMA50 (3.617)."
     },
     {
       "type": "bull",
@@ -66,7 +66,7 @@
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (29.7)."
+      "text": "RSI (14) na H1 je neutrální (28.8)."
     },
     {
       "type": "bear",
@@ -82,52 +82,52 @@
   ],
   "news": [
     {
+      "title": "Henry Hub Natural Gas Futures Overview - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vQ0F3ZlFyWWRxT0thR1c3eS1iNExsSGltTmx4Y2VTVkpkZDNFcEJhR2FOMkRqUmtsSW9GZXk0MVVKWHFWUHJmZlZZYktWdzl1bVY4dlJ2U3ROUjR6dE9WZlpIOXdiTGpkOWljM0ZjR2tVR2JqQkxN?oc=5",
+      "date": "Fri, 27 Nov 2026 21:44:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Russian domestic natural gas price may complicate talks with China, analyst says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5",
       "date": "Fri, 27 Nov 2026 12:21:45 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "NOPEC Announces January 2027 Natural Gas Rates - City of Mentor, Ohio",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoU3h2QTB0LVQ5d2draG1OS0ZNcEowNm5wM3ZRQlZQOUNXT2ZCckZEMk03OVVCS3hPRWxqSW1MRWR6VzZmMFNod3hxZ0lCbmo1LXJqQV9oUVhOY0hvYkNtckZMSDM1TWtpTGRRa1RQS3JRZw?oc=5",
-      "date": "Fri, 27 Nov 2026 14:37:59 GMT",
+      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
+      "date": "Sun, 29 Nov 2026 14:52:58 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Supply Association Lobbies As Gas Reviews Change - Legis1",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PVkM4azMxVWRCM0Fad2Z0STNRS1JNQzZYVHhUSFpKXzZRMnVNY0x2TXRGV1pWX0tiWXBWZ1JQdDJHSkkxX09XOE5qNVFhX1JiMDIwVlZIa2VCSWVPMVAzeVJNXzdJeG1kck1GcVcyQmNEY0todGJ6U2lfbw?oc=5",
-      "date": "Fri, 27 Nov 2026 16:14:04 GMT",
+      "title": "How data centers are driving a US natural-gas boom - MIT Technology Review",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkd0cUJhM0U1VVU5S2FUbHVVbV9QdUZxTUlDX1RncmtNeEtpb1ZIR04yZHFhRHFNM0dwaXJMQ3FGRHJPVDJ1V2ZlXzFnLU1oUWtFTGs3MU5JZHBxeE1MVFVTaEVENm5DVzJxYnVTaV9zR1ZnY1dRQVBSdWtlaE5HSS1Ld3A1Wm5YT1HSAY8BQVVfeXFMUHl1VjVtUmtTQlhoYTdUc0lDdmVqa09vZFhJR2RoV3VwOXNLdDdwOE1Ickg3WnlvS2hEX0RyTTRwNy1aTzNicjFhVjBhbURLYU45d1AwM0I2WmtiX3BFUV9SV2ktMFp3dnZMcURkcGtNMkNxZnVwbFdGTWtwVjl2OEhGai03UjdUQmdXaVFNQWs?oc=5",
+      "date": "Wed, 25 Nov 2026 17:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Hedging Henry Hub and Waha Gas Indices Against WEM Power - Mexico Business News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHE1UHlZb25LLTVVbkktNlZKWHBIRE1SaXdMTFRHWjA3NktTM0xJVkExMzJnTUhjRXhMNlYxRFZhb1dHaXcxQS02TkM3d0FNdmJwY2NVZmIyMmVNcW8tdnNCWDdMVGh1ZkxzWVhGaUhCLVdVSGNSakxzRWx4MGdVeFJRNEU1OG1CWVlBLVdpN1dLRHBfa1dXXy1sTTM?oc=5",
-      "date": "Fri, 27 Nov 2026 21:27:19 GMT",
+      "title": "Iran, Turkey Extend Natural Gas Deal - Rigzone",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdm1xcDRDemVocUpjZDd2MG1WN0NRendNVDh1bmVJQmpyTTdxRm9wbUVubk5yYThMYUZqejNsZkh5bTQyeE96Q2xtblVuS2pMSDAzT0RKeHNJb25rR1dsXzJuVlcwZ196V1J4OVlZMHNkZGxvbmVlcmlwSE9zNXppZTV1MXFZU0FTTjhZU1I3djBIQTE0NmZVZEJNTC1VZw?oc=5",
+      "date": "Fri, 27 Nov 2026 15:48:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Breakout Holds as Momentum Builds - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSWlKMHhwUThkbXVWRkVHakgySjJuQmIxdHlLWE14RjVZZE92WXIzSHM4WVVubnV3OFpSb2JEOXppV1I5aUI0c3lmTUVMSlpJaTZlRVZFRHVaMWRMU21WXzgyVGJHSlZGNlRJQkN2SE9HRG1PTEktV08wNEtNLXd2MklPeE9FQm93aDhJeXdwcmRnNzhYclJNODVWX2xENmowX2ZqcEJnRWNjWVlTdzBPVQ?oc=5",
-      "date": "Fri, 27 Nov 2026 21:58:12 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "More than 1,000 new jobs could be headed to east Houston suburb - Chron",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlBqbzYtdGh4SlREYTA0b1RzTm9xa2cySDdBS3FmWHdmOWRPZ1p6aW5kcGVkVDR4WEkySjhFS2pSZ3lLUk5mbWFqeVdsRW01OXZna3FxT2FYQVFxR1NPSncxWWtHWlhyeWFuUDFFNVlNVndadG0zYjFvbUk1bXBKUjRWNmlFT2FWVHc?oc=5",
-      "date": "Fri, 27 Nov 2026 20:05:57 GMT",
+      "title": "The Best Natural Gas Stocks to Buy and Hold Through 2040 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkswOEp4ajNLVjNVUkNURThMZGFOWFV3TmNxRmNiY2JQcGRoMkJySTMwRGFrUGc3emR0TERXZFJrSXdwRnVsOWhPNWZFM1dfY0dVVUd3NUVPdHotTXhJZFljUHdGbVVTNWpZU2F6MngzdWNvNHZaRWVtaWxpdmR2ZlhKc3Faa2dCRjJnbWNFb0o5SWI3N2w2MHhqRFRoT0lh?oc=5",
+      "date": "Sat, 28 Nov 2026 07:05:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "New Big Boy in Middleburg Heights ransacked & left with natural gas leak - Cleveland.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUFYMVhvTTZVUWIwV1Ztdm5fRmR0UGQ0VUJQeHo1Wk15Q1F5eHdkVjNWMTEzRGthS1VXVHZjZGZsNVNobktjSFV6SlZNZlc2d0R0T2R0bTdibEJRRWRvZll2dHhHYm9qQ0lOQ3UyRmx6MWpsSE02YVJoRGdYRVkySjhuLUxXcktoZlR0ODAwTzhlWlFkNkc0c0pyMXdWaDNBcGZFbFlqamRtRGNjNk94RkdwRUFvejVrei1J?oc=5",
-      "date": "Fri, 27 Nov 2026 15:23:00 GMT",
+      "title": "Is Natural Gas Inexpensive? - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
+      "date": "Thu, 26 Nov 2026 15:00:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "FERC approves Sabine Pass LNG expansion, four other natural gas projects - BIC Magazine",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVlsdmFQcUxrMF93UGwtc1RPbGM2ekNRSGtYOU1MeGc3RVV6a3ZDMkluMjI4Q0tIYTIzQzFhTTlJZnBiU012cVlyMTZfWkhuc0MyY2xPZGVfRGRKWUptTmVZN1lyVUdQRFdLT3VndzBmUDFTSExjVjk3TmNEVjhlbnNFNmN1SHFUTldvM0tMNjNsWEFqMzg3TFltMlc3cDgtNzRLb0JWLVgzeVpyTDI3bk41bTZ3MGtQTkkwUg?oc=5",
-      "date": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Storage Draw Keeps January Natural Gas Futures Hunting for Higher Ground - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUU1MSU9VLUFKUTVZbkVyM3pNUmJ0QXh3UlhDNEg0SVAwYU52MlU4Q0kyTFVRX0hQX1o1S2drcXBkTG5ocjU4MzRWODhxR3hpMlhUSWo3VExXOUZlLXliWEpnZE1OMk4taVlSSlVBWUlFWVo2cmRmcEtDOFNMOFdjOU9pWmZPMkNmRUFibTBwZkhlSUVIb29sLWFCVXNfM0wwVndhWHZJRGxLUQ?oc=5",
+      "date": "Wed, 25 Nov 2026 19:59:00 GMT",
+      "sentiment": "BULLISH"
     }
   ]
 }
