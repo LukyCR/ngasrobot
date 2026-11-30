@@ -1,13 +1,13 @@
 {
-  "updated_at": "30.11.2026 21:38 SEČ",
+  "updated_at": "30.11.2026 22:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.393,
-  "change_pct": -2.81,
+  "price": 3.403,
+  "change_pct": -2.52,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -21,
   "plan": {
-    "entry": 3.393,
+    "entry": 3.403,
     "sl": 3.398,
     "tp1": 3.64,
     "tp2": 3.789,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.435,
-    "ema50": 3.502,
+    "ema20": 3.431,
+    "ema50": 3.498,
     "ema200": 3.449,
-    "rsi": 35.8,
-    "macd": -0.0433,
-    "atr": 0.035
+    "rsi": 38.6,
+    "macd": -0.0407,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.789,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.393) je nad D1 EMA50 (3.105)."
+      "text": "Denní trend (D1) je býčí: cena (3.403) je nad D1 EMA50 (3.106)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.435) < EMA50 (3.502)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.431) < EMA50 (3.498)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 35.8 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 38.6 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -98,15 +98,21 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Entergy's data center-driven natural gas buildout - Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWwzYzFNTUZnVHVpbnBqMnBEQU1SSDEtVk5UQ1pId1ppYU9LS0VGb1dRbnFra3o3eVQyRGlPalAwS2FyS3I3RmdqUDA4ZnlENzhUelpqRjdabDBMMTVTdE5PR0htVlBUSDJ3N2xEZl8zQlZsTTY0ZW9QVEUzdUhSUDRR?oc=5",
+      "date": "Mon, 30 Nov 2026 16:32:45 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "Natural Gas Storage Draw Expected to be Half the Five-Year Average - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzczUGpQSkJxZU9wQllhblFXZU9mNmpXYTc3RjRmVjhNVG9BNjViSHp1dUlhdGJyazh1WEVCbnJHaGg4bV9sMGVVaS13WUd0cGRqNUJiM1pDWVIxNTFGOWhwZi02ZDBwaHlvUTVsRlhGN3I3TjVTbkVBQjdLdFZWckJMWE55Q1JuMjFCR2VrNnh2RHZKeVVDcEFCNEVTMGhidWc?oc=5",
       "date": "Mon, 30 Nov 2026 17:14:55 GMT",
       "sentiment": "BULLISH"
     },
     {
-      "title": "How the bipartisan permitting bill could drive up natural gas exports - Grist",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2RYTDN0Q2EwYjlaVUJvTndDcEtxcVQyVDhjMXh1bGM2QUZ0akstS2FRTzFGUllNdDg4bXo2RWhWMkpTNzlDTjJ3TG1IWGFBVWxOMWptZnBIazBZV0R2a1BYUGdzTUVSNVJFVlBkeDY3bWFLUXVvcGZqTjROUFNEOFQtNDFMdjA1N29kNzQxbWVJUVM3OVVoblNsNA?oc=5",
-      "date": "Mon, 30 Nov 2026 04:35:55 GMT",
+      "title": "Natural gas price on Nov 30, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZzZSMlJTYm9IMU1hTnV4TmFhR0E1czBlSGMycE5kS1Q1T3p2N2U5Yi1rX3l0c2o2b09kRTVIbVBWR2dORy1kcUVncWhJanJkUVc2UkFRcTU5eTNBejhfOEFRalNQWEtUQUhQTzFMV1Fld1RrOW42dG1TWVlCNFhfRGR1YVVBdTRPMmtvWmNUVTZxbWJrSHRoeFppd1VoWENlYmFXcE1wcENaT1dQMnhGMEZiNk9hU1VCV1lEMnFqMDJKM01lQWdmYWhtT2tNbV9t?oc=5",
+      "date": "Mon, 30 Nov 2026 21:04:13 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -120,12 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeG5RRnhwbFpzZDBWcjZnUG5vYTBza3dQMmVoeDRKTlppOWVzdDRPVEY4ZFpMSGJiOUVnNklFaC1NV1FrcUhyMDdhVDdtZ3MtM1BhUTFDWnV2SzJLbHF4SldKV0FlMmVDZldQT2UzR0E0MGVaOFpNSG9yQjBNSXowWC1rWS1NbzZTbmlNdHRCLW53X0RaWWNiNU00THJRaXlCemM4WDY4clVoelQxcFp0UFQ3dVlBZkNjcnpCaGkzcmI1aDhReGF4YzRoR1Q3Mk52ZmluQjJSMmJ3Q1R0Sm1HVmdyRm5HYkRBeWc?oc=5",
       "date": "Mon, 30 Nov 2026 18:13:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Fact sheet: Entergy's data center-driven natural gas buildout - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0k1b2NsTVdVWmdzTVBvcjBFakR5cmpOQkxQbXFhYUVYS2tJci1WemNSSUpxNk1ndGJjMDh4ZFBHalB4dzJVbWhuQjFfRHRDRGhubnIta0kwU19la0xodkZvTldWRldMeldPRUk3Y1U3VzNPZFlySUU1Y3Q3Qkt3S3l6Q2pLMTI3UmlGQnVMSWc?oc=5",
-      "date": "Mon, 30 Nov 2026 14:57:57 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
