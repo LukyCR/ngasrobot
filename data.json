@@ -1,33 +1,33 @@
 {
-  "updated_at": "30.11.2026 04:32 SEČ",
+  "updated_at": "30.11.2026 06:02 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.444,
-  "change_pct": -1.35,
+  "price": 3.463,
+  "change_pct": 5.93,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -18,
+  "score": -10,
   "plan": {
-    "entry": 3.444,
-    "sl": 3.398,
-    "tp1": 3.64,
-    "tp2": 3.789,
+    "entry": 3.463,
+    "sl": 3.196,
+    "tp1": 3.371,
+    "tp2": 3.473,
     "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.371) pro Long nebo S1 (3.196) pro Short."
   },
   "indicators": {
-    "ema20": 3.543,
-    "ema50": 3.584,
+    "ema20": 3.536,
+    "ema50": 3.579,
     "ema200": 3.455,
-    "rsi": 28.5,
-    "macd": -0.0581,
-    "atr": 0.038
+    "rsi": 33.0,
+    "macd": -0.057,
+    "atr": 0.037
   },
   "levels": {
-    "r2": 3.789,
-    "r1": 3.64,
-    "pivot": 3.547,
-    "s1": 3.398,
-    "s2": 3.305
+    "r2": 3.473,
+    "r1": 3.371,
+    "pivot": 3.298,
+    "s1": 3.196,
+    "s2": 3.123
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.444) je nad D1 EMA50 (3.107)."
+      "text": "Denní trend (D1) je býčí: cena (3.463) je nad D1 EMA50 (3.093)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.543) < EMA50 (3.584)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.536) < EMA50 (3.579)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.455)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.455)."
-    },
-    {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (28.5)."
+      "text": "RSI (14) na H1 je 33.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -110,12 +110,6 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
-      "date": "Sun, 29 Nov 2026 14:56:16 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural gas markets tighten amid Gulf supply disruptions - World Bank Blogs",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdy1semt6WE51dGFpejcwZEVCdFBta3lLRGpxLXdXTDQ3VUZPT3h5RmMxX21iTG9XNzNmMnZEMU00THFEbDBscUliZGZQd2JlWVp6OXFMM0g5Z2diUVpGZ2FFN2tnTEx6bjV2dngxemlYcng2UkFfZXYwWjN0NU9jd0EwVUZBallnR3F5MEpCelk3WFlUUHRMYkxoS3c?oc=5",
       "date": "Tue, 24 Nov 2026 17:37:33 GMT",
@@ -125,6 +119,12 @@
       "title": "Is Natural Gas Inexpensive? - Barchart.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
       "date": "Thu, 26 Nov 2026 15:00:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
+      "date": "Sun, 29 Nov 2026 14:56:16 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
