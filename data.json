@@ -1,13 +1,13 @@
 {
-  "updated_at": "30.11.2026 12:50 SEČ",
+  "updated_at": "30.11.2026 13:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.447,
-  "change_pct": -1.26,
+  "price": 3.402,
+  "change_pct": -2.55,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -18,
+  "score": -21,
   "plan": {
-    "entry": 3.447,
+    "entry": 3.402,
     "sl": 3.398,
     "tp1": 3.64,
     "tp2": 3.789,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.492,
-    "ema50": 3.547,
+    "ema20": 3.484,
+    "ema50": 3.542,
     "ema200": 3.454,
-    "rsi": 34.4,
-    "macd": -0.0459,
-    "atr": 0.031
+    "rsi": 28.4,
+    "macd": -0.0474,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.789,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.447) je nad D1 EMA50 (3.107)."
+      "text": "Denní trend (D1) je býčí: cena (3.402) je nad D1 EMA50 (3.106)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.492) < EMA50 (3.547)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.484) < EMA50 (3.542)."
     },
     {
       "type": "bear",
       "text": "Cena je pod H1 EMA200 (3.454)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 34.4 – převládá prodejní tlak."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (28.4)."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -86,10 +86,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Futures Extend Decline as Traders Watch Weather Forecasts - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnRQUGE0Z0d6SFVJSjR1YUM3Ui1DVDRGRDlpT2VlSnpyM0VpQnF2MXJWQVN2Y1dZUlBoV25DMUhrTTR3MVRTYXJTT3FjMUpWVjBWS2NZTFRscWZJcERIMERPZFB3ZG9SLUd2N2VRWG9BeVNTWDdaaTdtNXZ5NjRqcEtiZUF0dElNS3Azdk95QkVPMy04VjlnYVJoVGxsSnFYUHJVeEc3a1FhQkNkT2JRX3BCaDZwaUlWWWxtYXlfUGp1S2c?oc=5",
-      "date": "Mon, 30 Nov 2026 07:42:31 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: Mild Weather and Rising Supply Keep Futures Under Pressure - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3daMkFXOXdIeUE4TmV5OFhVbm9xVjZiRjBTeDV5alNSNDFnQTZRYm5TWXpnV3lPMi1wS1MxdlZ6eHNDdEpiSFUtaTBvLVlKMTdkOTc5eXFfMGczaGg1QTNVVTNDX1ZFR2N4azZXOHV5M1FxOTJwaEhldWJ3ZUdGb3VsSVM4Ung5a2tJS3I3VHVDWlVPaHAxUHFyNi1NUThMS2o5WUJYaXVjMFlUa3drdHZOdmxUNm0zWFNkbGRHY0NXam5G?oc=5",
+      "date": "Mon, 30 Nov 2026 12:32:47 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Russian domestic natural gas price may complicate talks with China, analyst says - Reuters",
