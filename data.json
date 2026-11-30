@@ -1,33 +1,33 @@
 {
-  "updated_at": "29.11.2026 17:17 SEČ",
+  "updated_at": "30.11.2026 01:42 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.507,
-  "change_pct": 7.28,
+  "price": 3.428,
+  "change_pct": -1.8,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -10,
+  "score": -25,
   "plan": {
-    "entry": 3.507,
-    "sl": 3.196,
-    "tp1": 3.371,
-    "tp2": 3.473,
+    "entry": 3.428,
+    "sl": 3.398,
+    "tp1": 3.64,
+    "tp2": 3.789,
     "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.371) pro Long nebo S1 (3.196) pro Short."
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.615,
-    "ema50": 3.617,
-    "ema200": 3.456,
-    "rsi": 28.5,
-    "macd": -0.0283,
-    "atr": 0.042
+    "ema20": 3.581,
+    "ema50": 3.603,
+    "ema200": 3.455,
+    "rsi": 22.0,
+    "macd": -0.0473,
+    "atr": 0.043
   },
   "levels": {
-    "r2": 3.473,
-    "r1": 3.371,
-    "pivot": 3.298,
-    "s1": 3.196,
-    "s2": 3.123
+    "r2": 3.789,
+    "r1": 3.64,
+    "pivot": 3.547,
+    "s1": 3.398,
+    "s2": 3.305
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.507) je nad D1 EMA50 (3.093)."
+      "text": "Denní trend (D1) je býčí: cena (3.428) je nad D1 EMA50 (3.107)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.615) < EMA50 (3.617)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.581) < EMA50 (3.603)."
+    },
+    {
+      "type": "bear",
+      "text": "Cena je pod H1 EMA200 (3.455)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.456)."
-    },
-    {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (28.5)."
+      "text": "RSI (14) je přeprodané (22.0) – šance na odraz nahoru."
     },
     {
       "type": "bear",
@@ -77,14 +77,12 @@
       "text": "Zásoby EIA: +80 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Trh je o víkendu zavřený – zobrazují se poslední páteční data."
-  ],
+  "warnings": [],
   "news": [
     {
-      "title": "Henry Hub Natural Gas Futures Overview - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vQ0F3ZlFyWWRxT0thR1c3eS1iNExsSGltTmx4Y2VTVkpkZDNFcEJhR2FOMkRqUmtsSW9GZXk0MVVKWHFWUHJmZlZZYktWdzl1bVY4dlJ2U3ROUjR6dE9WZlpIOXdiTGpkOWljM0ZjR2tVR2JqQkxN?oc=5",
-      "date": "Fri, 27 Nov 2026 21:44:45 GMT",
+      "title": "Nation’s rig count steady and revealing how the decline natural gas exploration - Oklahoma Energy Today",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDUzVnBoVmNUcDJscU5SWEN1WXBIWGlUSXMyWUMwMmR2d1ZzREc2ZjFaajNBMlJTaHRWbzJfRnBwbHE1Yk1ubzNLb25vTW9fSEpSRmZud0d0aDk5TWdOZG9MLW1hN04taDlCa05CWXZobmUtNEEwMF8wbWxKdDY2TzZxRE1vdjZhRU5fMjBGaXpxMlB6RnVDZWJRWlF0NFh0bHhqV2p5VFkzanQ0cUFtcVJB?oc=5",
+      "date": "Sun, 29 Nov 2026 17:45:44 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -94,15 +92,27 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
-      "date": "Sun, 29 Nov 2026 14:52:58 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "How data centers are driving a US natural-gas boom - MIT Technology Review",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkd0cUJhM0U1VVU5S2FUbHVVbV9QdUZxTUlDX1RncmtNeEtpb1ZIR04yZHFhRHFNM0dwaXJMQ3FGRHJPVDJ1V2ZlXzFnLU1oUWtFTGs3MU5JZHBxeE1MVFVTaEVENm5DVzJxYnVTaV9zR1ZnY1dRQVBSdWtlaE5HSS1Ld3A1Wm5YT1HSAY8BQVVfeXFMUHl1VjVtUmtTQlhoYTdUc0lDdmVqa09vZFhJR2RoV3VwOXNLdDdwOE1Ickg3WnlvS2hEX0RyTTRwNy1aTzNicjFhVjBhbURLYU45d1AwM0I2WmtiX3BFUV9SV2ktMFp3dnZMcURkcGtNMkNxZnVwbFdGTWtwVjl2OEhGai03UjdUQmdXaVFNQWs?oc=5",
       "date": "Wed, 25 Nov 2026 17:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "NOPEC Announces January 2027 Natural Gas Rates - City of Mentor, Ohio",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoU3h2QTB0LVQ5d2draG1OS0ZNcEowNm5wM3ZRQlZQOUNXT2ZCckZEMk03OVVCS3hPRWxqSW1MRWR6VzZmMFNod3hxZ0lCbmo1LXJqQV9oUVhOY0hvYkNtckZMSDM1TWtpTGRRa1RQS3JRZw?oc=5",
+      "date": "Fri, 27 Nov 2026 14:37:59 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
+      "date": "Sun, 29 Nov 2026 14:56:16 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Iran, Turkey Extend Natural Gas Deal - Rigzone",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdm1xcDRDemVocUpjZDd2MG1WN0NRendNVDh1bmVJQmpyTTdxRm9wbUVubk5yYThMYUZqejNsZkh5bTQyeE96Q2xtblVuS2pMSDAzT0RKeHNJb25rR1dsXzJuVlcwZ196V1J4OVlZMHNkZGxvbmVlcmlwSE9zNXppZTV1MXFZU0FTTjhZU1I3djBIQTE0NmZVZEJNTC1VZw?oc=5",
+      "date": "Fri, 27 Nov 2026 15:48:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -112,21 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Is Natural Gas Inexpensive? - Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 15:00:02 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Storage Draw Keeps January Natural Gas Futures Hunting for Higher Ground - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUU1MSU9VLUFKUTVZbkVyM3pNUmJ0QXh3UlhDNEg0SVAwYU52MlU4Q0kyTFVRX0hQX1o1S2drcXBkTG5ocjU4MzRWODhxR3hpMlhUSWo3VExXOUZlLXliWEpnZE1OMk4taVlSSlVBWUlFWVo2cmRmcEtDOFNMOFdjOU9pWmZPMkNmRUFibTBwZkhlSUVIb29sLWFCVXNfM0wwVndhWHZJRGxLUQ?oc=5",
-      "date": "Wed, 25 Nov 2026 19:59:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Mild US Weather Drives Prices Lower - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM01jeVJYTDM5YkdlMzJJejBSV0NOeUhaVm9YUEhWcXhNWlZpVWJfc2Flbnp0NmRYcjl2bXd3VGM5dUlOSTJ4S2NqMy1UYkVUZkhvWDc1WWJxRWtMN3FBVWswNW9QZzdjbWUzZ213S0MyMVZPUnNuZWRnZjZfR1R6bDI4V243bHl2UjN4VVJHeFJ5cVh6ZzB4TkRibGRZd0dPMEhrYUlNV1RyTk9hSzI2Z2xiaw?oc=5",
-      "date": "Fri, 27 Nov 2026 14:03:07 GMT",
+      "title": "US Natural Gas Futures Drop 5% as Warmer Weather Outlook Curbs Heating Demand - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkdXbm80VDFfMVNMM3I1Ym5QeHFMUmI4aWU3SWlHVVhDZ2pJdkZBVnZGQVZ1SzlxXzdIYWFWT18tMlFOZUdWOWd6dmFFVWcwX25RZ1dUckRGamdkcndwYWJXSXFyb3V2VUhBdW5ZWE9VRU9rN0lWSm1BekxPemxBMXM5bi1PV2RqRDFhRVJsLWFFTG9FUmF0V1hyY0syeUp6b2t6VUlqT0Y3R0k?oc=5",
+      "date": "Fri, 27 Nov 2026 21:31:27 GMT",
       "sentiment": "BEARISH"
     }
   ]
