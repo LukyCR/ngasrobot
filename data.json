@@ -1,26 +1,26 @@
 {
-  "updated_at": "30.11.2026 16:52 SEČ",
+  "updated_at": "30.11.2026 17:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.415,
-  "change_pct": -2.18,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "price": 3.38,
+  "change_pct": -3.18,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -39,
   "plan": {
-    "entry": 3.415,
-    "sl": 3.398,
-    "tp1": 3.64,
-    "tp2": 3.789,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
+    "entry": 3.38,
+    "sl": 3.44,
+    "tp1": 3.3,
+    "tp2": 3.24,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.456)."
   },
   "indicators": {
-    "ema20": 3.464,
-    "ema50": 3.526,
-    "ema200": 3.453,
-    "rsi": 36.5,
-    "macd": -0.0462,
-    "atr": 0.037
+    "ema20": 3.456,
+    "ema50": 3.521,
+    "ema200": 3.452,
+    "rsi": 32.2,
+    "macd": -0.0473,
+    "atr": 0.04
   },
   "levels": {
     "r2": 3.789,
@@ -54,39 +54,31 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.415) je nad D1 EMA50 (3.106)."
+      "text": "Denní trend (D1) je býčí: cena (3.380) je nad D1 EMA50 (3.105)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.464) < EMA50 (3.526)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.456) < EMA50 (3.521)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.453)."
+      "text": "Cena je pod H1 EMA200 (3.452)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 36.5 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 32.2 – převládá prodejní tlak."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +80 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
-    {
-      "title": "Henry Hub Natural Gas Futures Overview - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vQ0F3ZlFyWWRxT0thR1c3eS1iNExsSGltTmx4Y2VTVkpkZDNFcEJhR2FOMkRqUmtsSW9GZXk0MVVKWHFWUHJmZlZZYktWdzl1bVY4dlJ2U3ROUjR6dE9WZlpIOXdiTGpkOWljM0ZjR2tVR2JqQkxN?oc=5",
-      "date": "Fri, 27 Nov 2026 21:44:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
     {
       "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook - WSJ",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3lSOENtXzdTc0RxSzdqdDNMRk42dHVSM19XekFTLWVmNlpaSm1rMC1HdG5QaEJSdDFlcjRFSHZzSkNPbF9KUUFINjY0TGtJc0NQSDN2RGZERnp4S1IzRjNGYzBwcF9va2JQWWpDU0toaVBpQ3BTcGhoMU1NMGtkSUV3ZjU2TjM1aHdfWmtYWkx5VjlYNkg3MS1aWUdROEQyd01GM3hQYnRST2JqVjNHRGRJQQ?oc=5",
@@ -100,7 +92,7 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
+      "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
       "date": "Mon, 30 Nov 2026 14:41:01 GMT",
       "sentiment": "BEARISH"
@@ -124,9 +116,15 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "Russian domestic natural gas price may complicate talks with China, analyst says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5",
-      "date": "Fri, 27 Nov 2026 12:21:45 GMT",
+      "title": "How Natural Gas Consumption Outgrew Oil and Copper since 1965 - Visual Capitalist",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN21KUVljUV9VZW1pZlVEcGl5NVJVM2laU0NuMU90Yld2TEdOYjlpSGpGX21iZ3FRdlNpRGtnN1g3ZlhoSWVQSzJPcnROem1iX09UeHlVRUl2dTlhMHcwWkVGaXhOQXlURS1CNV9CcVNaWkdTM1J0ck9Qc0JOSXM3aEZFb3cwYUlWdzNiUUdZX3lmMFN6dTE4Vkl4WXRjeTdOUW5UTTVB?oc=5",
+      "date": "Mon, 30 Nov 2026 16:24:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xT0JTZGloU2Y2ZkstdFdiRU5rWG50eGNtRVhHMEYzc052QkhkSXlEaWh5eXFMNTZKYnV0TGVMUWV3UEVlUFlidWZHTmVsZHdjbEJyMkhmQWJyY2xfMjZxcU42Q3JubHZ20gFuQVVfeXFMT1pyOEc1NWJQd2UtRERkeTJiaFNSMFFBclhoSzgwMFozY3FTZGxUd19jVkZRM3liTU1Jb0xZTVRKTUxXRkxuSE9kdUh0Vjl6c3pDOEpSV0ROQUtLdERUX3dibURndFl5MlJ2TzNmYnc?oc=5",
+      "date": "Mon, 30 Nov 2026 12:06:39 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
