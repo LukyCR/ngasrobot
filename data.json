@@ -1,26 +1,26 @@
 {
-  "updated_at": "30.11.2026 09:31 SEČ",
+  "updated_at": "30.11.2026 11:06 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.454,
-  "change_pct": -1.06,
+  "price": 3.452,
+  "change_pct": -1.12,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -30,
   "plan": {
-    "entry": 3.454,
-    "sl": 3.504,
+    "entry": 3.452,
+    "sl": 3.501,
     "tp1": 3.387,
-    "tp2": 3.337,
+    "tp2": 3.338,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.506)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.500)."
   },
   "indicators": {
-    "ema20": 3.506,
-    "ema50": 3.559,
+    "ema20": 3.5,
+    "ema50": 3.555,
     "ema200": 3.454,
-    "rsi": 34.4,
-    "macd": -0.0531,
-    "atr": 0.033
+    "rsi": 34.0,
+    "macd": -0.0513,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.789,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.454) je nad D1 EMA50 (3.108)."
+      "text": "Denní trend (D1) je býčí: cena (3.452) je nad D1 EMA50 (3.107)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.506) < EMA50 (3.559)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.500) < EMA50 (3.555)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 34.4 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 34.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,9 +80,21 @@
   "warnings": [],
   "news": [
     {
+      "title": "How the bipartisan permitting bill could drive up natural gas exports - Grist",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2RYTDN0Q2EwYjlaVUJvTndDcEtxcVQyVDhjMXh1bGM2QUZ0akstS2FRTzFGUllNdDg4bXo2RWhWMkpTNzlDTjJ3TG1IWGFBVWxOMWptZnBIazBZV0R2a1BYUGdzTUVSNVJFVlBkeDY3bWFLUXVvcGZqTjROUFNEOFQtNDFMdjA1N29kNzQxbWVJUVM3OVVoblNsNA?oc=5",
+      "date": "Mon, 30 Nov 2026 04:35:55 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas News: Futures Extend Decline as Traders Watch Weather Forecasts - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnRQUGE0Z0d6SFVJSjR1YUM3Ui1DVDRGRDlpT2VlSnpyM0VpQnF2MXJWQVN2Y1dZUlBoV25DMUhrTTR3MVRTYXJTT3FjMUpWVjBWS2NZTFRscWZJcERIMERPZFB3ZG9SLUd2N2VRWG9BeVNTWDdaaTdtNXZ5NjRqcEtiZUF0dElNS3Azdk95QkVPMy04VjlnYVJoVGxsSnFYUHJVeEc3a1FhQkNkT2JRX3BCaDZwaUlWWWxtYXlfUGp1S2c?oc=5",
       "date": "Mon, 30 Nov 2026 07:42:31 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Ameren shares holiday safety tips for lights and heating - Columbia Daily Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEdXYmNPaXR0YWVQbHBMX1RCRW9NS1pUOXF2eXZVU1JsOW1kT09sNFo5eGx3UjdMbnJOOG84Tkg0MXVWSmh1WTZqYlZWX21TQ1lVTzBSU2RsYTRaTUNaQmRTTi0zdUJRMjdEYjh1VGZQTHBidGNGU3FwQWpXMVJHdVFHMTNUc0wzcXdBOGExRXU2S0xEcHlCTXVDUVBjOVVYY2psQjdYUGttSlV5aDJ0ZnpsYThqOW1vN0RkakthRExreV9pbmdoTg?oc=5",
+      "date": "Mon, 30 Nov 2026 09:47:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,27 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Is Natural Gas Inexpensive? - Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 15:00:02 GMT",
+      "title": "NOPEC Announces January 2027 Natural Gas Rates - City of Mentor, Ohio",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoU3h2QTB0LVQ5d2draG1OS0ZNcEowNm5wM3ZRQlZQOUNXT2ZCckZEMk03OVVCS3hPRWxqSW1MRWR6VzZmMFNod3hxZ0lCbmo1LXJqQV9oUVhOY0hvYkNtckZMSDM1TWtpTGRRa1RQS3JRZw?oc=5",
+      "date": "Fri, 27 Nov 2026 14:37:59 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Storage Draw Keeps January Natural Gas Futures Hunting for Higher Ground - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUU1MSU9VLUFKUTVZbkVyM3pNUmJ0QXh3UlhDNEg0SVAwYU52MlU4Q0kyTFVRX0hQX1o1S2drcXBkTG5ocjU4MzRWODhxR3hpMlhUSWo3VExXOUZlLXliWEpnZE1OMk4taVlSSlVBWUlFWVo2cmRmcEtDOFNMOFdjOU9pWmZPMkNmRUFibTBwZkhlSUVIb29sLWFCVXNfM0wwVndhWHZJRGxLUQ?oc=5",
-      "date": "Wed, 25 Nov 2026 19:59:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "U.S. natural gas inventories end injection season above normal levels - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URUhxajBZb3FkR2Q0ZENJM1JaVHNvc0RzMFNaVzJCcmh5QVVTTFFQNS1wLVFjYmdHVTNteEpSNF9PbEd3U1MyemZVYi1RZWRDRXY0SThZOXRwb1AydzBBaWtCbw?oc=5",
-      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
-      "date": "Sun, 29 Nov 2026 14:56:16 GMT",
+      "title": "Is Natural Gas Inexpensive? - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
+      "date": "Thu, 26 Nov 2026 15:00:02 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
