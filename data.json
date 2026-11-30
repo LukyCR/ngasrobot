@@ -1,26 +1,26 @@
 {
-  "updated_at": "30.11.2026 18:54 SEČ",
+  "updated_at": "30.11.2026 19:52 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.4,
-  "change_pct": -2.61,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "price": 3.384,
+  "change_pct": -3.07,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -39,
   "plan": {
-    "entry": 3.4,
-    "sl": 3.398,
-    "tp1": 3.64,
-    "tp2": 3.789,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
+    "entry": 3.384,
+    "sl": 3.441,
+    "tp1": 3.308,
+    "tp2": 3.252,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.445)."
   },
   "indicators": {
-    "ema20": 3.452,
-    "ema50": 3.517,
+    "ema20": 3.445,
+    "ema50": 3.511,
     "ema200": 3.451,
-    "rsi": 35.1,
-    "macd": -0.0451,
-    "atr": 0.039
+    "rsi": 32.5,
+    "macd": -0.0453,
+    "atr": 0.038
   },
   "levels": {
     "r2": 3.789,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.400) je nad D1 EMA50 (3.105)."
+      "text": "Denní trend (D1) je býčí: cena (3.384) je nad D1 EMA50 (3.105)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.452) < EMA50 (3.517)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.445) < EMA50 (3.511)."
     },
     {
       "type": "bear",
@@ -66,11 +66,11 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 35.1 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 32.5 – převládá prodejní tlak."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -110,15 +110,9 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural Gas Prices Slide Toward $3.30 as Warm Weather Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjF5Y0haRVdGMm1pVEpka255WUI2TG1fbnRrdjY0d2RFVV92Q1dycXQtRXFId25TTm1VdGxQcmVVaU9heXRadFRGcE5MVVp3LUVkUXVPMHF4dnQ1Mnd6TXN4blViaFBKUklTQ3dYMEZzRnVCbWNZNGpDZlR2X0ZwLTFxTHVSdEtiNlhZZktpeVFLcmpVY3BJd1Yzc1BIMDVMbXlsRFJWSHkycC1WQkE?oc=5",
-      "date": "Mon, 30 Nov 2026 13:18:58 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "How Natural Gas Consumption Outgrew Oil and Copper since 1965 - Visual Capitalist",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN21KUVljUV9VZW1pZlVEcGl5NVJVM2laU0NuMU90Yld2TEdOYjlpSGpGX21iZ3FRdlNpRGtnN1g3ZlhoSWVQSzJPcnROem1iX09UeHlVRUl2dTlhMHcwWkVGaXhOQXlURS1CNV9CcVNaWkdTM1J0ck9Qc0JOSXM3aEZFb3cwYUlWdzNiUUdZX3lmMFN6dTE4Vkl4WXRjeTdOUW5UTTVB?oc=5",
-      "date": "Mon, 30 Nov 2026 16:24:00 GMT",
+      "title": "Your UGI natural gas bill is about to change − here are the details - LancasterOnline",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeG5RRnhwbFpzZDBWcjZnUG5vYTBza3dQMmVoeDRKTlppOWVzdDRPVEY4ZFpMSGJiOUVnNklFaC1NV1FrcUhyMDdhVDdtZ3MtM1BhUTFDWnV2SzJLbHF4SldKV0FlMmVDZldQT2UzR0E0MGVaOFpNSG9yQjBNSXowWC1rWS1NbzZTbmlNdHRCLW53X0RaWWNiNU00THJRaXlCemM4WDY4clVoelQxcFp0UFQ3dVlBZkNjcnpCaGkzcmI1aDhReGF4YzRoR1Q3Mk52ZmluQjJSMmJ3Q1R0Sm1HVmdyRm5HYkRBeWc?oc=5",
+      "date": "Mon, 30 Nov 2026 18:13:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -126,6 +120,12 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUY5RjItTlFSeGM1RFNuZWJnMGtKU3JjMldXNVRrV2VSeUU0LUVqUU50ZUVYRmJldXUza1NQMEpXQkFPdnVtTXc3eEVuRV9XakxHY0tVSEMxNlFIRE5UcDZtVU44d1BYUS1QMktxdVlOczhrUjl5YTFzTlBCaGhGaUZhajA1XzhRY0F4UWFNRXZhTDlMUWxlVF90bUdna2NwUFViM0NlYmExdlk4?oc=5",
       "date": "Mon, 30 Nov 2026 17:45:17 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Prices Slide Toward $3.30 as Warm Weather Looms - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjF5Y0haRVdGMm1pVEpka255WUI2TG1fbnRrdjY0d2RFVV92Q1dycXQtRXFId25TTm1VdGxQcmVVaU9heXRadFRGcE5MVVp3LUVkUXVPMHF4dnQ1Mnd6TXN4blViaFBKUklTQ3dYMEZzRnVCbWNZNGpDZlR2X0ZwLTFxTHVSdEtiNlhZZktpeVFLcmpVY3BJd1Yzc1BIMDVMbXlsRFJWSHkycC1WQkE?oc=5",
+      "date": "Mon, 30 Nov 2026 13:18:58 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
