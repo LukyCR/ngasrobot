@@ -1,13 +1,13 @@
 {
-  "updated_at": "30.11.2026 01:42 SEČ",
+  "updated_at": "30.11.2026 03:13 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.428,
-  "change_pct": -1.8,
+  "price": 3.429,
+  "change_pct": -1.78,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -25,
+  "score": -10,
   "plan": {
-    "entry": 3.428,
+    "entry": 3.429,
     "sl": 3.398,
     "tp1": 3.64,
     "tp2": 3.789,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.581,
-    "ema50": 3.603,
+    "ema20": 3.552,
+    "ema50": 3.589,
     "ema200": 3.455,
-    "rsi": 22.0,
-    "macd": -0.0473,
-    "atr": 0.043
+    "rsi": 25.0,
+    "macd": -0.0579,
+    "atr": 0.04
   },
   "levels": {
     "r2": 3.789,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.428) je nad D1 EMA50 (3.107)."
+      "text": "Denní trend (D1) je býčí: cena (3.429) je nad D1 EMA50 (3.107)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.581) < EMA50 (3.603)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.552) < EMA50 (3.589)."
     },
     {
       "type": "bear",
@@ -66,11 +66,11 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (22.0) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (25.0) – šance na odraz nahoru."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -104,28 +104,28 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
-      "date": "Sun, 29 Nov 2026 14:56:16 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Iran, Turkey Extend Natural Gas Deal - Rigzone",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdm1xcDRDemVocUpjZDd2MG1WN0NRendNVDh1bmVJQmpyTTdxRm9wbUVubk5yYThMYUZqejNsZkh5bTQyeE96Q2xtblVuS2pMSDAzT0RKeHNJb25rR1dsXzJuVlcwZ196V1J4OVlZMHNkZGxvbmVlcmlwSE9zNXppZTV1MXFZU0FTTjhZU1I3djBIQTE0NmZVZEJNTC1VZw?oc=5",
       "date": "Fri, 27 Nov 2026 15:48:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "The Best Natural Gas Stocks to Buy and Hold Through 2040 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkswOEp4ajNLVjNVUkNURThMZGFOWFV3TmNxRmNiY2JQcGRoMkJySTMwRGFrUGc3emR0TERXZFJrSXdwRnVsOWhPNWZFM1dfY0dVVUd3NUVPdHotTXhJZFljUHdGbVVTNWpZU2F6MngzdWNvNHZaRWVtaWxpdmR2ZlhKc3Faa2dCRjJnbWNFb0o5SWI3N2w2MHhqRFRoT0lh?oc=5",
-      "date": "Sat, 28 Nov 2026 07:05:02 GMT",
+      "title": "Iraq Opens 600 Mmscf/d Natural Gas Pipeline in Baghdad - Egypt Oil & Gas",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEhhLWtUUjhndUxFeWlPbFJKMnZSWkhMeXFNbU5lR0xCVDg2VDdocTFkSDRnZ0JsU0c1d1NVN3NSZFlZajc2MnpBa2ZrbGJWUmM5VW4yZjRIMnpzVkh3SnNha1ZiSzJHSS1wTXlTU1ZvaXNVeGk0RG8xdkQ0Mi1lUjRyQUhEZEhhbTJVa1NB?oc=5",
+      "date": "Sun, 29 Nov 2026 14:56:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Natural Gas Futures Drop 5% as Warmer Weather Outlook Curbs Heating Demand - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkdXbm80VDFfMVNMM3I1Ym5QeHFMUmI4aWU3SWlHVVhDZ2pJdkZBVnZGQVZ1SzlxXzdIYWFWT18tMlFOZUdWOWd6dmFFVWcwX25RZ1dUckRGamdkcndwYWJXSXFyb3V2VUhBdW5ZWE9VRU9rN0lWSm1BekxPemxBMXM5bi1PV2RqRDFhRVJsLWFFTG9FUmF0V1hyY0syeUp6b2t6VUlqT0Y3R0k?oc=5",
-      "date": "Fri, 27 Nov 2026 21:31:27 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural gas markets tighten amid Gulf supply disruptions - World Bank Blogs",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdy1semt6WE51dGFpejcwZEVCdFBta3lLRGpxLXdXTDQ3VUZPT3h5RmMxX21iTG9XNzNmMnZEMU00THFEbDBscUliZGZQd2JlWVp6OXFMM0g5Z2diUVpGZ2FFN2tnTEx6bjV2dngxemlYcng2UkFfZXYwWjN0NU9jd0EwVUZBallnR3F5MEpCelk3WFlUUHRMYkxoS3c?oc=5",
+      "date": "Tue, 24 Nov 2026 17:37:33 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Is Natural Gas Inexpensive? - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
+      "date": "Thu, 26 Nov 2026 15:00:02 GMT",
+      "sentiment": "NEUTRAL"
     }
   ]
 }
