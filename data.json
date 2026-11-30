@@ -1,26 +1,26 @@
 {
-  "updated_at": "30.11.2026 11:06 SEČ",
+  "updated_at": "30.11.2026 12:50 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.452,
-  "change_pct": -1.12,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -30,
+  "price": 3.447,
+  "change_pct": -1.26,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -18,
   "plan": {
-    "entry": 3.452,
-    "sl": 3.501,
-    "tp1": 3.387,
-    "tp2": 3.338,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.500)."
+    "entry": 3.447,
+    "sl": 3.398,
+    "tp1": 3.64,
+    "tp2": 3.789,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.5,
-    "ema50": 3.555,
+    "ema20": 3.492,
+    "ema50": 3.547,
     "ema200": 3.454,
-    "rsi": 34.0,
-    "macd": -0.0513,
-    "atr": 0.032
+    "rsi": 34.4,
+    "macd": -0.0459,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.789,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.452) je nad D1 EMA50 (3.107)."
+      "text": "Denní trend (D1) je býčí: cena (3.447) je nad D1 EMA50 (3.107)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.500) < EMA50 (3.555)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.492) < EMA50 (3.547)."
     },
     {
       "type": "bear",
@@ -66,11 +66,11 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 34.0 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 34.4 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -92,15 +92,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Ameren shares holiday safety tips for lights and heating - Columbia Daily Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEdXYmNPaXR0YWVQbHBMX1RCRW9NS1pUOXF2eXZVU1JsOW1kT09sNFo5eGx3UjdMbnJOOG84Tkg0MXVWSmh1WTZqYlZWX21TQ1lVTzBSU2RsYTRaTUNaQmRTTi0zdUJRMjdEYjh1VGZQTHBidGNGU3FwQWpXMVJHdVFHMTNUc0wzcXdBOGExRXU2S0xEcHlCTXVDUVBjOVVYY2psQjdYUGttSlV5aDJ0ZnpsYThqOW1vN0RkakthRExreV9pbmdoTg?oc=5",
-      "date": "Mon, 30 Nov 2026 09:47:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Russian domestic natural gas price may complicate talks with China, analyst says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5",
       "date": "Fri, 27 Nov 2026 12:21:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Ameren shares holiday safety tips for lights and heating - Columbia Daily Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEdXYmNPaXR0YWVQbHBMX1RCRW9NS1pUOXF2eXZVU1JsOW1kT09sNFo5eGx3UjdMbnJOOG84Tkg0MXVWSmh1WTZqYlZWX21TQ1lVTzBSU2RsYTRaTUNaQmRTTi0zdUJRMjdEYjh1VGZQTHBidGNGU3FwQWpXMVJHdVFHMTNUc0wzcXdBOGExRXU2S0xEcHlCTXVDUVBjOVVYY2psQjdYUGttSlV5aDJ0ZnpsYThqOW1vN0RkakthRExreV9pbmdoTg?oc=5",
+      "date": "Mon, 30 Nov 2026 09:47:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Is Natural Gas Inexpensive? - Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUxWS1ZWUFpERFlSSXlGRHJjRXR5Y1ZOUmJWT3BVbTdRYUZxdWpYRlFNTW92U2dMRWlfYTUxZk9FT1ZVME1aQk44UGN5OTVzWndBc1ZxUlNFcGNySUM2em05ZVloakFvUlJXOUljc0xWeHFMYnd5NEs4N2ItOEN0UXpTbkNTUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 15:00:02 GMT",
+      "title": "Iran, Turkey Extend Natural Gas Deal - Rigzone",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdm1xcDRDemVocUpjZDd2MG1WN0NRendNVDh1bmVJQmpyTTdxRm9wbUVubk5yYThMYUZqejNsZkh5bTQyeE96Q2xtblVuS2pMSDAzT0RKeHNJb25rR1dsXzJuVlcwZ196V1J4OVlZMHNkZGxvbmVlcmlwSE9zNXppZTV1MXFZU0FTTjhZU1I3djBIQTE0NmZVZEJNTC1VZw?oc=5",
+      "date": "Fri, 27 Nov 2026 15:48:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
