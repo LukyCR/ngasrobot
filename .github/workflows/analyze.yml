@@ -3,7 +3,7 @@ name: NGAS Online Robot
 on:
   schedule:
     # Spouští se každých 30 minut v pracovní dny (Po–Pá)
-    - cron: '*/30 * * * 1-5'
+    - cron: '*/60 * * * 1-5'
   workflow_dispatch: # Umožní ruční spuštění tlačítkem kdykoliv
 
 permissions:
