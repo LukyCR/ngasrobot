@@ -1,13 +1,13 @@
 {
-  "updated_at": "30.11.2026 20:57 SEČ",
+  "updated_at": "30.11.2026 21:38 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.384,
-  "change_pct": -3.07,
+  "price": 3.393,
+  "change_pct": -2.81,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -21,
   "plan": {
-    "entry": 3.384,
+    "entry": 3.393,
     "sl": 3.398,
     "tp1": 3.64,
     "tp2": 3.789,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.439,
-    "ema50": 3.506,
-    "ema200": 3.45,
-    "rsi": 33.3,
-    "macd": -0.045,
-    "atr": 0.037
+    "ema20": 3.435,
+    "ema50": 3.502,
+    "ema200": 3.449,
+    "rsi": 35.8,
+    "macd": -0.0433,
+    "atr": 0.035
   },
   "levels": {
     "r2": 3.789,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.384) je nad D1 EMA50 (3.105)."
+      "text": "Denní trend (D1) je býčí: cena (3.393) je nad D1 EMA50 (3.105)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.439) < EMA50 (3.506)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.435) < EMA50 (3.502)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.450)."
+      "text": "Cena je pod H1 EMA200 (3.449)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 33.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 35.8 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -86,15 +86,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Storage Draw Expected to be Half the Five-Year Average - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzczUGpQSkJxZU9wQllhblFXZU9mNmpXYTc3RjRmVjhNVG9BNjViSHp1dUlhdGJyazh1WEVCbnJHaGg4bV9sMGVVaS13WUd0cGRqNUJiM1pDWVIxNTFGOWhwZi02ZDBwaHlvUTVsRlhGN3I3TjVTbkVBQjdLdFZWckJMWE55Q1JuMjFCR2VrNnh2RHZKeVVDcEFCNEVTMGhidWc?oc=5",
-      "date": "Mon, 30 Nov 2026 17:14:55 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
-      "date": "Mon, 30 Nov 2026 14:41:01 GMT",
+      "date": "Mon, 30 Nov 2026 19:49:58 GMT",
       "sentiment": "BEARISH"
     },
     {
@@ -104,16 +98,22 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Storage Draw Expected to be Half the Five-Year Average - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzczUGpQSkJxZU9wQllhblFXZU9mNmpXYTc3RjRmVjhNVG9BNjViSHp1dUlhdGJyazh1WEVCbnJHaGg4bV9sMGVVaS13WUd0cGRqNUJiM1pDWVIxNTFGOWhwZi02ZDBwaHlvUTVsRlhGN3I3TjVTbkVBQjdLdFZWckJMWE55Q1JuMjFCR2VrNnh2RHZKeVVDcEFCNEVTMGhidWc?oc=5",
+      "date": "Mon, 30 Nov 2026 17:14:55 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "How the bipartisan permitting bill could drive up natural gas exports - Grist",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2RYTDN0Q2EwYjlaVUJvTndDcEtxcVQyVDhjMXh1bGM2QUZ0akstS2FRTzFGUllNdDg4bXo2RWhWMkpTNzlDTjJ3TG1IWGFBVWxOMWptZnBIazBZV0R2a1BYUGdzTUVSNVJFVlBkeDY3bWFLUXVvcGZqTjROUFNEOFQtNDFMdjA1N29kNzQxbWVJUVM3OVVoblNsNA?oc=5",
       "date": "Mon, 30 Nov 2026 04:35:55 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Fact sheet: Entergy's data center-driven natural gas buildout - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0k1b2NsTVdVWmdzTVBvcjBFakR5cmpOQkxQbXFhYUVYS2tJci1WemNSSUpxNk1ndGJjMDh4ZFBHalB4dzJVbWhuQjFfRHRDRGhubnIta0kwU19la0xodkZvTldWRldMeldPRUk3Y1U3VzNPZFlySUU1Y3Q3Qkt3S3l6Q2pLMTI3UmlGQnVMSWc?oc=5",
-      "date": "Mon, 30 Nov 2026 14:57:57 GMT",
-      "sentiment": "BEARISH"
+      "title": "UGI announces natural gas rate reduction; PPL electric rate increasing - Scranton Times-Tribune",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0wwMW1VNTQ1Mm0xQTRrQ0RTSEY1dnVUSWwtdmdITzRwTVA4VFo2SW9xUmN6UTZwMGtVT2gzbUFndjVDMkxFc3BjQ3N6UmpYQkxmQmlNd0RJejBlUUEya3NJZFRsQWRDTzJ6MUZ3c0g0SWZyWHJRemtQS1g0ekFFRnBqQXQ3Q0Q2MXZGa2R5TnliRFVCZlJDa2I0Nl9EVEowQWo5cUpGUmRVQUFvbWNWNVZWc0Y?oc=5",
+      "date": "Mon, 30 Nov 2026 20:06:02 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Your UGI natural gas bill is about to change − here are the details - LancasterOnline",
@@ -122,10 +122,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "UGI customers to see 1.7% decrease in natural gas costs, company says - Reading Eagle",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUY5RjItTlFSeGM1RFNuZWJnMGtKU3JjMldXNVRrV2VSeUU0LUVqUU50ZUVYRmJldXUza1NQMEpXQkFPdnVtTXc3eEVuRV9XakxHY0tVSEMxNlFIRE5UcDZtVU44d1BYUS1QMktxdVlOczhrUjl5YTFzTlBCaGhGaUZhajA1XzhRY0F4UWFNRXZhTDlMUWxlVF90bUdna2NwUFViM0NlYmExdlk4?oc=5",
-      "date": "Mon, 30 Nov 2026 17:45:17 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Fact sheet: Entergy's data center-driven natural gas buildout - Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0k1b2NsTVdVWmdzTVBvcjBFakR5cmpOQkxQbXFhYUVYS2tJci1WemNSSUpxNk1ndGJjMDh4ZFBHalB4dzJVbWhuQjFfRHRDRGhubnIta0kwU19la0xodkZvTldWRldMeldPRUk3Y1U3VzNPZFlySUU1Y3Q3Qkt3S3l6Q2pLMTI3UmlGQnVMSWc?oc=5",
+      "date": "Mon, 30 Nov 2026 14:57:57 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
