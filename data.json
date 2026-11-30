@@ -1,26 +1,26 @@
 {
-  "updated_at": "30.11.2026 17:51 SEČ",
+  "updated_at": "30.11.2026 18:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.38,
-  "change_pct": -3.18,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -39,
+  "price": 3.4,
+  "change_pct": -2.61,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -27,
   "plan": {
-    "entry": 3.38,
-    "sl": 3.44,
-    "tp1": 3.3,
-    "tp2": 3.24,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.456)."
+    "entry": 3.4,
+    "sl": 3.398,
+    "tp1": 3.64,
+    "tp2": 3.789,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.456,
-    "ema50": 3.521,
-    "ema200": 3.452,
-    "rsi": 32.2,
-    "macd": -0.0473,
-    "atr": 0.04
+    "ema20": 3.452,
+    "ema50": 3.517,
+    "ema200": 3.451,
+    "rsi": 35.1,
+    "macd": -0.0451,
+    "atr": 0.039
   },
   "levels": {
     "r2": 3.789,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.380) je nad D1 EMA50 (3.105)."
+      "text": "Denní trend (D1) je býčí: cena (3.400) je nad D1 EMA50 (3.105)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.456) < EMA50 (3.521)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.452) < EMA50 (3.517)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.452)."
+      "text": "Cena je pod H1 EMA200 (3.451)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 32.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 35.1 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -82,7 +82,7 @@
     {
       "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook - WSJ",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3lSOENtXzdTc0RxSzdqdDNMRk42dHVSM19XekFTLWVmNlpaSm1rMC1HdG5QaEJSdDFlcjRFSHZzSkNPbF9KUUFINjY0TGtJc0NQSDN2RGZERnp4S1IzRjNGYzBwcF9va2JQWWpDU0toaVBpQ3BTcGhoMU1NMGtkSUV3ZjU2TjM1aHdfWmtYWkx5VjlYNkg3MS1aWUdROEQyd01GM3hQYnRST2JqVjNHRGRJQQ?oc=5",
-      "date": "Mon, 30 Nov 2026 14:19:32 GMT",
+      "date": "Mon, 30 Nov 2026 14:18:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xT0JTZGloU2Y2ZkstdFdiRU5rWG50eGNtRVhHMEYzc052QkhkSXlEaWh5eXFMNTZKYnV0TGVMUWV3UEVlUFlidWZHTmVsZHdjbEJyMkhmQWJyY2xfMjZxcU42Q3JubHZ20gFuQVVfeXFMT1pyOEc1NWJQd2UtRERkeTJiaFNSMFFBclhoSzgwMFozY3FTZGxUd19jVkZRM3liTU1Jb0xZTVRKTUxXRkxuSE9kdUh0Vjl6c3pDOEpSV0ROQUtLdERUX3dibURndFl5MlJ2TzNmYnc?oc=5",
-      "date": "Mon, 30 Nov 2026 12:06:39 GMT",
+      "title": "UGI customers to see 1.7% decrease in natural gas costs, company says - Reading Eagle",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUY5RjItTlFSeGM1RFNuZWJnMGtKU3JjMldXNVRrV2VSeUU0LUVqUU50ZUVYRmJldXUza1NQMEpXQkFPdnVtTXc3eEVuRV9XakxHY0tVSEMxNlFIRE5UcDZtVU44d1BYUS1QMktxdVlOczhrUjl5YTFzTlBCaGhGaUZhajA1XzhRY0F4UWFNRXZhTDlMUWxlVF90bUdna2NwUFViM0NlYmExdlk4?oc=5",
+      "date": "Mon, 30 Nov 2026 17:45:17 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
