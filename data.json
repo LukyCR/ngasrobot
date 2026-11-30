@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.11.2026 23:57 SEČ",
+  "updated_at": "01.12.2026 00:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.408,
   "change_pct": -2.38,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.432,
-    "ema50": 3.498,
+    "ema20": 3.43,
+    "ema50": 3.494,
     "ema200": 3.449,
     "rsi": 39.9,
-    "macd": -0.0403,
-    "atr": 0.035
+    "macd": -0.0374,
+    "atr": 0.033
   },
   "levels": {
     "r2": 3.789,
@@ -58,7 +58,7 @@
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.432) < EMA50 (3.498)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.430) < EMA50 (3.494)."
     },
     {
       "type": "bear",
@@ -80,12 +80,6 @@
   "warnings": [],
   "news": [
     {
-      "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3lSOENtXzdTc0RxSzdqdDNMRk42dHVSM19XekFTLWVmNlpaSm1rMC1HdG5QaEJSdDFlcjRFSHZzSkNPbF9KUUFINjY0TGtJc0NQSDN2RGZERnp4S1IzRjNGYzBwcF9va2JQWWpDU0toaVBpQ3BTcGhoMU1NMGtkSUV3ZjU2TjM1aHdfWmtYWkx5VjlYNkg3MS1aWUdROEQyd01GM3hQYnRST2JqVjNHRGRJQQ?oc=5",
-      "date": "Mon, 30 Nov 2026 14:18:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
       "date": "Mon, 30 Nov 2026 19:49:58 GMT",
@@ -100,7 +94,7 @@
     {
       "title": "Natural Gas Storage Draw Expected to be Half the Five-Year Average - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzczUGpQSkJxZU9wQllhblFXZU9mNmpXYTc3RjRmVjhNVG9BNjViSHp1dUlhdGJyazh1WEVCbnJHaGg4bV9sMGVVaS13WUd0cGRqNUJiM1pDWVIxNTFGOWhwZi02ZDBwaHlvUTVsRlhGN3I3TjVTbkVBQjdLdFZWckJMWE55Q1JuMjFCR2VrNnh2RHZKeVVDcEFCNEVTMGhidWc?oc=5",
-      "date": "Mon, 30 Nov 2026 17:14:55 GMT",
+      "date": "Mon, 30 Nov 2026 17:14:00 GMT",
       "sentiment": "BULLISH"
     },
     {
@@ -119,6 +113,12 @@
       "title": "UGI announces natural gas rate reduction; PPL electric rate increasing - Scranton Times-Tribune",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0wwMW1VNTQ1Mm0xQTRrQ0RTSEY1dnVUSWwtdmdITzRwTVA4VFo2SW9xUmN6UTZwMGtVT2gzbUFndjVDMkxFc3BjQ3N6UmpYQkxmQmlNd0RJejBlUUEya3NJZFRsQWRDTzJ6MUZ3c0g0SWZyWHJRemtQS1g0ekFFRnBqQXQ3Q0Q2MXZGa2R5TnliRFVCZlJDa2I0Nl9EVEowQWo5cUpGUmRVQUFvbWNWNVZWc0Y?oc=5",
       "date": "Mon, 30 Nov 2026 20:06:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Potential Rifle natural gas plant eyed for Xcel Energy solicitation - Post Independent",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejFlcDJfdi1sVVlwa005c085VjE2TFBGQ3pzXzMwLXhXbU1FeVp1clRESzVMNDFvdDI3dzRIdkE2Vll6cGprOUFsU2NmMXQtcEpUMWhJWnA0ODZzVzUwX0VPQnJLOTBHTmZ4SWM4R2wxYWxkQjh4ajhSNUQ2V0hMVmRvajFXZWdRN3BYQ0I4OFRaX3drbExGbXM0YTRTdTJydnB5MzZ0QWM?oc=5",
+      "date": "Mon, 30 Nov 2026 22:08:51 GMT",
       "sentiment": "NEUTRAL"
     },
     {
