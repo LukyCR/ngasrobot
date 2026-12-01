@@ -1,13 +1,13 @@
 {
-  "updated_at": "01.12.2026 12:10 SEČ",
+  "updated_at": "01.12.2026 14:49 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.429,
-  "change_pct": 1.36,
+  "price": 3.52,
+  "change_pct": 4.05,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -9,
+  "score": 26,
   "plan": {
-    "entry": 3.429,
+    "entry": 3.52,
     "sl": 3.332,
     "tp1": 3.452,
     "tp2": 3.522,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.452) pro Long nebo S1 (3.332) pro Short."
   },
   "indicators": {
-    "ema20": 3.426,
-    "ema50": 3.467,
-    "ema200": 3.445,
-    "rsi": 48.1,
-    "macd": -0.0082,
-    "atr": 0.023
+    "ema20": 3.439,
+    "ema50": 3.469,
+    "ema200": 3.446,
+    "rsi": 70.6,
+    "macd": 0.0033,
+    "atr": 0.03
   },
   "levels": {
     "r2": 3.522,
@@ -54,36 +54,56 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.429) je nad D1 EMA50 (3.118)."
+      "text": "Denní trend (D1) je býčí: cena (3.520) je nad D1 EMA50 (3.121)."
     },
     {
       "type": "neutral",
       "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
-      "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.445)."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.446)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (48.1)."
+      "text": "RSI (14) na H1 je neutrální (70.6)."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +80 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
-      "title": "December 2, 2026: Natural gas price on Dec 2, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbm9YcmJla2NBMjdHX1RpUUpmUkFLc2dVZEZFUTFLUXZSblRNNGF1TkJjbG5TVUdqWE03cG5xTnR1OHpGN3NCNDVSTDhtX1BvLU9DTGVVdzZuaFc0emoyS1ZKQnJfT3R3bnFDNDZYLXhtZE1ZYjAxaE1BZHlBb1EtQWNqeGZpdjhWeEF4RDl0bUo5NThPQUhLUUhJRVFDMmIyc2p6dDVFVVl2WlZFMlA3TXdlVlpWNENhOW90VC1ROWR2SWM?oc=5",
-      "date": "Tue, 01 Dec 2026 10:14:11 GMT",
+      "title": "Natural gas price on Dec 31, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnMwN1B6aFRqNTVIQ3BsRXE3Y2lVeG55QU9oNlZ5Qmt3NzhEVnJWMHJYanJOcENHSEhzc1RlRzJMMDN6MDFYQmNDb0ZZRlF0aE5fMU9IUTZWNDAtd0ctVTJUQUVNOXdqS0ZyQWp6ejh0TkhzSW5VUXM2SkliS3UxbVJxc29EQl9ob2dxNlJudl9iaHZtNFhwTVFlZWo1YW0tSjBiVUh3cjhubm1oZzhjX29XdzdWZmppMzBSOVFhX0hzZUtm?oc=5",
+      "date": "Tue, 01 Dec 2026 11:12:37 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "UGI natural gas rates decrease starting today - WGAL",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QlNEQUMzWllKYXJzSlVybnU4NS1uWlFBekNMNmF3RWJIeWx0ZDhTeWJMc2MzZTJiWHJWb1ZWaHVFeG5ydmh6cktxdjNwUWZVWnZ3bWdBTVhGSW5jQlZXak9yTzZmZGVlRUVtMENoZ0VmR2tFNUc1N0dSUTRDbTQ?oc=5",
+      "date": "Tue, 01 Dec 2026 11:17:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Profit Takers Boosting Natural Gas Futures Amid Elusive Heating Demand - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmN1RFY3eWJBWENhVDZMNEh2R1ZoZjQ2VHJVcGtFcVhldTV0aXNKVDhHU253TEdBSHZPSHVhY0YzT0dBZHBrekRrbEYxTFVUTVZRc2lMZ29BdmlFM3RVS2FFTVdSYTNfU0YzaFZ5bTVVanRGTGdrUi12VVU1VjhSTHhwb2FHQmdmNjBOazIwdGtTN1h3dFFmVDhHaFAyTklMeWdSaXhER1JlQllF?oc=5",
+      "date": "Tue, 01 Dec 2026 13:41:53 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural Gas News: Futures Bounce After Sell-Off, but Warm Forecasts Limit Gains - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWd4T0JoNDF2VTZNa2psMEJUaWpsd210a3ZHclo0ZWF4NTVnQ1lyUXViTE91RkkyQW5IbVVfWXdpUTdsbVhTQVlEbGZsQjFvbG0wX1I4andEYk9XZEs2SThCMmUwRjk0MEp5R19qMXpOQ1hrLTVySjJBc0c3Nk80cE1EX0xaUVBFOWZHSHhiaV94bmZKWFMxQVlHbFpHSFVWZUxYb1l4ZDVTekxBNTVlVWh0TnVpc3pDOVF5T1FEXzhYUTVoaFgw?oc=5",
+      "date": "Tue, 01 Dec 2026 12:38:01 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Natural Gas futures fall 3% to $3.38 as heating demand drops. - CME Group",
@@ -92,39 +112,21 @@
       "sentiment": "BEARISH"
     },
     {
+      "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGJ6QW45c2lkSkIzVlJreHp3dFdkUGdJakkzU2VlX3A2OFIyLWRBLVhnQlRIYWdRakk0M2VBRzBSY1d4MDA2ZVdaZWVzQWZFbTltYVRidjAyM2hfTDJiS3lrdWlQLVM4dmJRQnlMSkh2Wkk5RkJVV1ZkcEdfVVVyeXhNdDVFMFZOcmJZMw?oc=5",
+      "date": "Tue, 01 Dec 2026 12:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
       "date": "Mon, 30 Nov 2026 20:39:37 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Same Old Song And Dance – Permitting, Politics Help Keep New Natural Gas Pipes Out of the Northeast - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzcwZ1JmZV9zdUhUVGlMV2c2NFM1U3d5bHMteDlLdWJrWE91VFNNelh1bzVJbE1DR3luYlQzYWRRbTdsd250bUI3NTkxYUtOUF94UXhBS1VhaFAyOGZoTUlpMFNRMUpYQU9ZTm5fYW9LekExWTBuQjBHOXgwSndSTnBRWFVWTk1ySUtrTGw2WFhqRzQtLUNuLXZlOUktRnItd3FHNGl5cw?oc=5",
-      "date": "Tue, 01 Dec 2026 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Weak Weather, Strong Supply Sink Natural Gas Futures - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1Z1azFwaUpTdGZGMXc2aWZEVlNxb1A3X2ZOXzJ4cUg0M2wxUG9SZV84cERnbzFSVGozWXZ1RDRITTFaVmQ2ZlgzV3haOEluLWR1eUlwYWpMdXBMYUVjRzhEN2ppeWRtTjFhTExnaVhGVHJaX0YzMFBGd1ZGcDdMUXphbTZuYnZqWHUxUkZ3?oc=5",
-      "date": "Mon, 30 Nov 2026 20:08:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Kevin O'Leary Warns US Is 'Running Out of Power,' Predicts Natural Gas Boom in 2027: 'One of the Best Sec - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVU40R0NvZkoxSE4wR0FZYkEyc2hRbVlKZ3N5NVFmbVhaZ0FuaEFrSkpkZUZSSFZLTjRxdlB0RjhKN0lhaHgyZ1lnWGNad0lVaDBVX1dGNUZOR0lxVTU2QXZ6TGFFU1lOSWQxSFg2NVJLVi1ZNHliTnlSeFhpanVWT0hKYmtEdmhlV0RnTG01bUo1QUxDSWY3Y0JPZEF4TGk1Rzc3WjZVYlFrUkxCSGloTjhtdW5POVdLUl9YNkFFdGZFeklPdmRWMF95YlNwdXI5?oc=5",
-      "date": "Tue, 01 Dec 2026 10:00:41 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
       "date": "Mon, 30 Nov 2026 19:49:58 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Entergy's data center-driven natural gas buildout - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWwzYzFNTUZnVHVpbnBqMnBEQU1SSDEtVk5UQ1pId1ppYU9LS0VGb1dRbnFra3o3eVQyRGlPalAwS2FyS3I3RmdqUDA4ZnlENzhUelpqRjdabDBMMTVTdE5PR0htVlBUSDJ3N2xEZl8zQlZsTTY0ZW9QVEUzdUhSUDRR?oc=5",
-      "date": "Mon, 30 Nov 2026 16:32:45 GMT",
       "sentiment": "BEARISH"
     }
   ]
