@@ -1,13 +1,13 @@
 {
-  "updated_at": "01.12.2026 14:49 SEČ",
+  "updated_at": "01.12.2026 16:58 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.52,
-  "change_pct": 4.05,
+  "price": 3.579,
+  "change_pct": 5.79,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 26,
+  "score": 21,
   "plan": {
-    "entry": 3.52,
+    "entry": 3.579,
     "sl": 3.332,
     "tp1": 3.452,
     "tp2": 3.522,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.452) pro Long nebo S1 (3.332) pro Short."
   },
   "indicators": {
-    "ema20": 3.439,
-    "ema50": 3.469,
-    "ema200": 3.446,
-    "rsi": 70.6,
-    "macd": 0.0033,
-    "atr": 0.03
+    "ema20": 3.462,
+    "ema50": 3.476,
+    "ema200": 3.449,
+    "rsi": 77.8,
+    "macd": 0.0202,
+    "atr": 0.033
   },
   "levels": {
     "r2": 3.522,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.520) je nad D1 EMA50 (3.121)."
+      "text": "Denní trend (D1) je býčí: cena (3.579) je nad D1 EMA50 (3.123)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.446)."
+      "text": "Cena se drží nad H1 EMA200 (3.449)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (70.6)."
+      "type": "bear",
+      "text": "RSI (14) je překoupené (77.8) – riziko korekce."
     },
     {
       "type": "bull",
@@ -82,10 +82,22 @@
   ],
   "news": [
     {
+      "title": "Profit Takers Boosting Natural Gas Futures Amid Elusive Heating Demand - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWRzQ1RqYXhZZU5NTTVkOW5GN3dCSDR3bncxbmRGbVItY0ZnYllnV1dFazZsLTdSSlFnLWNvTk5HdlVkLWxFaXlYTTVoLWxQVzVkejhCMGJySTJVUkdDV1N3eDZPYjQwSnJLSUk1Z3piMjhycnlZbmpqMklGUWpSQnZYaDZCVkt6UVhQd2lpYldjbW9Ma2ZPYXNFN3o4YmUtYVotZkZQcw?oc=5",
+      "date": "Tue, 01 Dec 2026 13:41:53 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural gas price on Dec 31, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnMwN1B6aFRqNTVIQ3BsRXE3Y2lVeG55QU9oNlZ5Qmt3NzhEVnJWMHJYanJOcENHSEhzc1RlRzJMMDN6MDFYQmNDb0ZZRlF0aE5fMU9IUTZWNDAtd0ctVTJUQUVNOXdqS0ZyQWp6ejh0TkhzSW5VUXM2SkliS3UxbVJxc29EQl9ob2dxNlJudl9iaHZtNFhwTVFlZWo1YW0tSjBiVUh3cjhubm1oZzhjX29XdzdWZmppMzBSOVFhX0hzZUtm?oc=5",
       "date": "Tue, 01 Dec 2026 11:12:37 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas News: Futures Bounce After Sell-Off, but Warm Forecasts Limit Gains - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWd4T0JoNDF2VTZNa2psMEJUaWpsd210a3ZHclo0ZWF4NTVnQ1lyUXViTE91RkkyQW5IbVVfWXdpUTdsbVhTQVlEbGZsQjFvbG0wX1I4andEYk9XZEs2SThCMmUwRjk0MEp5R19qMXpOQ1hrLTVySjJBc0c3Nk80cE1EX0xaUVBFOWZHSHhiaV94bmZKWFMxQVlHbFpHSFVWZUxYb1l4ZDVTekxBNTVlVWh0TnVpc3pDOVF5T1FEXzhYUTVoaFgw?oc=5",
+      "date": "Tue, 01 Dec 2026 12:39:25 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "UGI natural gas rates decrease starting today - WGAL",
@@ -94,16 +106,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Profit Takers Boosting Natural Gas Futures Amid Elusive Heating Demand - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmN1RFY3eWJBWENhVDZMNEh2R1ZoZjQ2VHJVcGtFcVhldTV0aXNKVDhHU253TEdBSHZPSHVhY0YzT0dBZHBrekRrbEYxTFVUTVZRc2lMZ29BdmlFM3RVS2FFTVdSYTNfU0YzaFZ5bTVVanRGTGdrUi12VVU1VjhSTHhwb2FHQmdmNjBOazIwdGtTN1h3dFFmVDhHaFAyTklMeWdSaXhER1JlQllF?oc=5",
-      "date": "Tue, 01 Dec 2026 13:41:53 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas News: Futures Bounce After Sell-Off, but Warm Forecasts Limit Gains - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWd4T0JoNDF2VTZNa2psMEJUaWpsd210a3ZHclo0ZWF4NTVnQ1lyUXViTE91RkkyQW5IbVVfWXdpUTdsbVhTQVlEbGZsQjFvbG0wX1I4andEYk9XZEs2SThCMmUwRjk0MEp5R19qMXpOQ1hrLTVySjJBc0c3Nk80cE1EX0xaUVBFOWZHSHhiaV94bmZKWFMxQVlHbFpHSFVWZUxYb1l4ZDVTekxBNTVlVWh0TnVpc3pDOVF5T1FEXzhYUTVoaFgw?oc=5",
-      "date": "Tue, 01 Dec 2026 12:38:01 GMT",
-      "sentiment": "BEARISH"
+      "title": "Voters back natural gas opt-out plan - ScripType Publishing",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OOTRPWVR2Tm1oQ1d6SG9YOHlaXy0wYkh5SG1TS0k2d09uYXluVHh4WG5MRGpvczM4WUJ3bUNSNDRQY25OS0pEbWhLdkJUbTRGd2ZyVDAxX29nWVJiWC1rRjUzVWpuV3lOckZxVnIxT1ZfSHdRVnJsaFFzb096MlU?oc=5",
+      "date": "Tue, 01 Dec 2026 13:20:00 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas futures fall 3% to $3.38 as heating demand drops. - CME Group",
@@ -118,16 +124,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
-      "date": "Mon, 30 Nov 2026 20:39:37 GMT",
+      "title": "Utah’s largest gas utility is ending a program to offset emissions. Here’s why climate experts are not worried. - The Salt Lake Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzhuelA5R3hUMkdVaFd5Q21FY19TdjZzbndxalRINWJ2bWZoaXhjRVJfMnVmci1DR0cyQldIY3cybktMT2wwd1Jkc29JdWV4V28tZjhmMTZxZzJIQnBtZU83TERlV1ZteWVwcFRtenA1RkZ0UkRKUFljdUpGLXV6T1RReHo4ZGFtWEE?oc=5",
+      "date": "Tue, 01 Dec 2026 13:00:50 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
-      "date": "Mon, 30 Nov 2026 19:49:58 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
