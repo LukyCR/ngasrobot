@@ -1,13 +1,13 @@
 {
-  "updated_at": "01.12.2026 18:49 SEČ",
+  "updated_at": "01.12.2026 20:42 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.528,
-  "change_pct": 4.29,
+  "price": 3.495,
+  "change_pct": 3.31,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 29,
+  "score": 26,
   "plan": {
-    "entry": 3.528,
+    "entry": 3.495,
     "sl": 3.332,
     "tp1": 3.452,
     "tp2": 3.522,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.452) pro Long nebo S1 (3.332) pro Short."
   },
   "indicators": {
-    "ema20": 3.477,
+    "ema20": 3.479,
     "ema50": 3.482,
     "ema200": 3.451,
-    "rsi": 61.6,
-    "macd": 0.0264,
-    "atr": 0.034
+    "rsi": 54.5,
+    "macd": 0.0214,
+    "atr": 0.037
   },
   "levels": {
     "r2": 3.522,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.528) je nad D1 EMA50 (3.121)."
+      "text": "Denní trend (D1) je býčí: cena (3.495) je nad D1 EMA50 (3.120)."
     },
     {
       "type": "neutral",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 61.6 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 54.5 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,10 +80,16 @@
   "warnings": [],
   "news": [
     {
-      "title": "Profit Takers Boosting Natural Gas Futures Amid Elusive Heating Demand - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWRzQ1RqYXhZZU5NTTVkOW5GN3dCSDR3bncxbmRGbVItY0ZnYllnV1dFazZsLTdSSlFnLWNvTk5HdlVkLWxFaXlYTTVoLWxQVzVkejhCMGJySTJVUkdDV1N3eDZPYjQwSnJLSUk1Z3piMjhycnlZbmpqMklGUWpSQnZYaDZCVkt6UVhQd2lpYldjbW9Ma2ZPYXNFN3o4YmUtYVotZkZQcw?oc=5",
-      "date": "Tue, 01 Dec 2026 13:41:53 GMT",
-      "sentiment": "BULLISH"
+      "title": "Natural Gas Rally Defies December Warm-Up - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3Z6ZmV5N2E2bERZMHd1YkVOSUNJNjN2NUNBTGUtUEFfc3UySnNuWkIxMU14Nl9WUXBCZ0I0emxNcjVfem5OZzh6WWRJVU5rQ2RkMnN4bzFhWkd3bUZWWmtHbVhuZ2FaUjBnTnpqalowUWdMdnEzajlEUGtqSW1Iaw?oc=5",
+      "date": "Tue, 01 Dec 2026 17:20:44 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGJ6QW45c2lkSkIzVlJreHp3dFdkUGdJakkzU2VlX3A2OFIyLWRBLVhnQlRIYWdRakk0M2VBRzBSY1d4MDA2ZVdaZWVzQWZFbTltYVRidjAyM2hfTDJiS3lrdWlQLVM4dmJRQnlMSkh2Wkk5RkJVV1ZkcEdfVVVyeXhNdDVFMFZOcmJZMw?oc=5",
+      "date": "Tue, 01 Dec 2026 12:00:00 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural gas price on Dec 31, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
@@ -116,15 +122,9 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGJ6QW45c2lkSkIzVlJreHp3dFdkUGdJakkzU2VlX3A2OFIyLWRBLVhnQlRIYWdRakk0M2VBRzBSY1d4MDA2ZVdaZWVzQWZFbTltYVRidjAyM2hfTDJiS3lrdWlQLVM4dmJRQnlMSkh2Wkk5RkJVV1ZkcEdfVVVyeXhNdDVFMFZOcmJZMw?oc=5",
-      "date": "Tue, 01 Dec 2026 12:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Utah’s largest gas utility is ending a program to offset emissions. Here’s why climate experts are not worried. - The Salt Lake Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNck1lTk81VGl0WnA2UU9xdlo0M2xQaGhtNjl0NHlOaVA1bmhLZHU0bzRSaWtxUkU3azVYbUdGNWplMTlXR1VldXg2bWozZC1TOTJINU9BV3VKdmxLajBveHVCR1NsWWhudGNjajhQUUl1MkxGaEU4UWowb21JcGVnSE94di05QXl2?oc=5",
-      "date": "Tue, 01 Dec 2026 13:02:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzhuelA5R3hUMkdVaFd5Q21FY19TdjZzbndxalRINWJ2bWZoaXhjRVJfMnVmci1DR0cyQldIY3cybktMT2wwd1Jkc29JdWV4V28tZjhmMTZxZzJIQnBtZU83TERlV1ZteWVwcFRtenA1RkZ0UkRKUFljdUpGLXV6T1RReHo4ZGFtWEE?oc=5",
+      "date": "Tue, 01 Dec 2026 13:00:50 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
