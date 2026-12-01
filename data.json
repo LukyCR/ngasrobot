@@ -1,11 +1,11 @@
 {
-  "updated_at": "01.12.2026 00:51 SEČ",
+  "updated_at": "01.12.2026 02:04 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.408,
   "change_pct": -2.38,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -21,
+  "score": -24,
   "plan": {
     "entry": 3.408,
     "sl": 3.398,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
   },
   "indicators": {
-    "ema20": 3.43,
-    "ema50": 3.494,
-    "ema200": 3.449,
-    "rsi": 39.9,
-    "macd": -0.0374,
-    "atr": 0.033
+    "ema20": 3.427,
+    "ema50": 3.491,
+    "ema200": 3.448,
+    "rsi": 40.0,
+    "macd": -0.0348,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.789,
@@ -58,15 +58,15 @@
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.430) < EMA50 (3.494)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.427) < EMA50 (3.491)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.449)."
+      "text": "Cena je pod H1 EMA200 (3.448)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 39.9 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 40.0 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -98,16 +98,22 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Natural gas price on Nov 30, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZzZSMlJTYm9IMU1hTnV4TmFhR0E1czBlSGMycE5kS1Q1T3p2N2U5Yi1rX3l0c2o2b09kRTVIbVBWR2dORy1kcUVncWhJanJkUVc2UkFRcTU5eTNBejhfOEFRalNQWEtUQUhQTzFMV1Fld1RrOW42dG1TWVlCNFhfRGR1YVVBdTRPMmtvWmNUVTZxbWJrSHRoeFppd1VoWENlYmFXcE1wcENaT1dQMnhGMEZiNk9hU1VCV1lEMnFqMDJKM01lQWdmYWhtT2tNbV9t?oc=5",
+      "date": "Mon, 30 Nov 2026 21:04:13 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Entergy's data center-driven natural gas buildout - Institute for Energy Economics and Financial Analysis (IEEFA)",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYWwzYzFNTUZnVHVpbnBqMnBEQU1SSDEtVk5UQ1pId1ppYU9LS0VGb1dRbnFra3o3eVQyRGlPalAwS2FyS3I3RmdqUDA4ZnlENzhUelpqRjdabDBMMTVTdE5PR0htVlBUSDJ3N2xEZl8zQlZsTTY0ZW9QVEUzdUhSUDRR?oc=5",
       "date": "Mon, 30 Nov 2026 16:32:45 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural gas price on Nov 30, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZzZSMlJTYm9IMU1hTnV4TmFhR0E1czBlSGMycE5kS1Q1T3p2N2U5Yi1rX3l0c2o2b09kRTVIbVBWR2dORy1kcUVncWhJanJkUVc2UkFRcTU5eTNBejhfOEFRalNQWEtUQUhQTzFMV1Fld1RrOW42dG1TWVlCNFhfRGR1YVVBdTRPMmtvWmNUVTZxbWJrSHRoeFppd1VoWENlYmFXcE1wcENaT1dQMnhGMEZiNk9hU1VCV1lEMnFqMDJKM01lQWdmYWhtT2tNbV9t?oc=5",
-      "date": "Mon, 30 Nov 2026 21:04:13 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Mild Weather Kept US Natural Gas Prices Under Pressure - Finimize",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnZBbTZfNko1bHZnM2hDd1docUFsRy1VeGRIUW5BV01XRGc4M0s2eUoyUkFQdGJBV0xjeE53OXVPWjZYOXNYVEZSbzNwbUxYUG9mREJGUE5rSmtnTkVIYmNfYm9yVHNTaE1vUlU4WFRfX1U5QVp3dk9WQ3NZWW1Rc05tT0ZLejB5RTVB?oc=5",
+      "date": "Mon, 30 Nov 2026 20:44:10 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "UGI announces natural gas rate reduction; PPL electric rate increasing - Scranton Times-Tribune",
@@ -119,12 +125,6 @@
       "title": "Potential Rifle natural gas plant eyed for Xcel Energy solicitation - Post Independent",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejFlcDJfdi1sVVlwa005c085VjE2TFBGQ3pzXzMwLXhXbU1FeVp1clRESzVMNDFvdDI3dzRIdkE2Vll6cGprOUFsU2NmMXQtcEpUMWhJWnA0ODZzVzUwX0VPQnJLOTBHTmZ4SWM4R2wxYWxkQjh4ajhSNUQ2V0hMVmRvajFXZWdRN3BYQ0I4OFRaX3drbExGbXM0YTRTdTJydnB5MzZ0QWM?oc=5",
       "date": "Mon, 30 Nov 2026 22:08:51 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Your UGI natural gas bill is about to change − here are the details - LancasterOnline",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeG5RRnhwbFpzZDBWcjZnUG5vYTBza3dQMmVoeDRKTlppOWVzdDRPVEY4ZFpMSGJiOUVnNklFaC1NV1FrcUhyMDdhVDdtZ3MtM1BhUTFDWnV2SzJLbHF4SldKV0FlMmVDZldQT2UzR0E0MGVaOFpNSG9yQjBNSXowWC1rWS1NbzZTbmlNdHRCLW53X0RaWWNiNU00THJRaXlCemM4WDY4clVoelQxcFp0UFQ3dVlBZkNjcnpCaGkzcmI1aDhReGF4YzRoR1Q3Mk52ZmluQjJSMmJ3Q1R0Sm1HVmdyRm5HYkRBeWc?oc=5",
-      "date": "Mon, 30 Nov 2026 18:13:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
