@@ -1,13 +1,13 @@
 {
-  "updated_at": "01.12.2026 06:59 SEČ",
+  "updated_at": "01.12.2026 09:21 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.426,
-  "change_pct": 1.27,
+  "price": 3.443,
+  "change_pct": 1.77,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -6,
+  "score": 15,
   "plan": {
-    "entry": 3.426,
+    "entry": 3.443,
     "sl": 3.332,
     "tp1": 3.452,
     "tp2": 3.522,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.452) pro Long nebo S1 (3.332) pro Short."
   },
   "indicators": {
-    "ema20": 3.421,
-    "ema50": 3.478,
-    "ema200": 3.447,
-    "rsi": 47.1,
-    "macd": -0.0252,
-    "atr": 0.029
+    "ema20": 3.423,
+    "ema50": 3.471,
+    "ema200": 3.446,
+    "rsi": 52.9,
+    "macd": -0.0136,
+    "atr": 0.025
   },
   "levels": {
     "r2": 3.522,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.426) je nad D1 EMA50 (3.117)."
+      "text": "Denní trend (D1) je býčí: cena (3.443) je nad D1 EMA50 (3.118)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.447)."
+      "text": "Cena je pod H1 EMA200 (3.446)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 47.1 – převládá prodejní tlak."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 52.9 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -80,21 +80,33 @@
   "warnings": [],
   "news": [
     {
+      "title": "Natural Gas futures fall 3% to $3.38 as heating demand drops. - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeG1TdEF0VTZ6dDdoVmNhR0J5N1RIYmo2V245OXJIQ1BSM1lnby1idVZROFlHNHNOWDNORjBhQXJWd0FCbUZhOENjRjMzVkxTbEdBdktmY3ZPeFg0NTAxWkdUTnh6dFFUaTRUdUN0TjZCMXlxSG1lZ3JJUzhEM0ZQblZmdlo2cWZjbk5jUThqdzBTX0ZFa2dYeGNYSEQwWmpYYVA0a2V2Q2ZNbXctSWc?oc=5",
+      "date": "Tue, 01 Dec 2026 00:10:19 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
+      "date": "Mon, 30 Nov 2026 20:39:37 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
       "date": "Mon, 30 Nov 2026 19:49:58 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Weak Weather, Strong Supply Sink Natural Gas Futures - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1Z1azFwaUpTdGZGMXc2aWZEVlNxb1A3X2ZOXzJ4cUg0M2wxUG9SZV84cERnbzFSVGozWXZ1RDRITTFaVmQ2ZlgzV3haOEluLWR1eUlwYWpMdXBMYUVjRzhEN2ppeWRtTjFhTExnaVhGVHJaX0YzMFBGd1ZGcDdMUXphbTZuYnZqWHUxUkZ3?oc=5",
-      "date": "Mon, 30 Nov 2026 20:08:00 GMT",
+      "title": "Same Old Song And Dance – Permitting, Politics Help Keep New Natural Gas Pipes Out of the Northeast - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzcwZ1JmZV9zdUhUVGlMV2c2NFM1U3d5bHMteDlLdWJrWE91VFNNelh1bzVJbE1DR3luYlQzYWRRbTdsd250bUI3NTkxYUtOUF94UXhBS1VhaFAyOGZoTUlpMFNRMUpYQU9ZTm5fYW9LekExWTBuQjBHOXgwSndSTnBRWFVWTk1ySUtrTGw2WFhqRzQtLUNuLXZlOUktRnItd3FHNGl5cw?oc=5",
+      "date": "Tue, 01 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
-      "date": "Mon, 30 Nov 2026 20:39:37 GMT",
+      "title": "Weak Weather, Strong Supply Sink Natural Gas Futures - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1Z1azFwaUpTdGZGMXc2aWZEVlNxb1A3X2ZOXzJ4cUg0M2wxUG9SZV84cERnbzFSVGozWXZ1RDRITTFaVmQ2ZlgzV3haOEluLWR1eUlwYWpMdXBMYUVjRzhEN2ppeWRtTjFhTExnaVhGVHJaX0YzMFBGd1ZGcDdMUXphbTZuYnZqWHUxUkZ3?oc=5",
+      "date": "Mon, 30 Nov 2026 20:08:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Same Old Song And Dance – Permitting, Politics Help Keep New Natural Gas Pipes Out of the Northeast - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzcwZ1JmZV9zdUhUVGlMV2c2NFM1U3d5bHMteDlLdWJrWE91VFNNelh1bzVJbE1DR3luYlQzYWRRbTdsd250bUI3NTkxYUtOUF94UXhBS1VhaFAyOGZoTUlpMFNRMUpYQU9ZTm5fYW9LekExWTBuQjBHOXgwSndSTnBRWFVWTk1ySUtrTGw2WFhqRzQtLUNuLXZlOUktRnItd3FHNGl5cw?oc=5",
-      "date": "Tue, 01 Dec 2026 02:04:34 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Price Forecast: Key Support Levels Could Decide Next Move - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0dmdXhycTRScW9DNGlzTGtZRjNuMGtxOURpTXgwRDJZLVIwbDRoa2RVVEl2U0dFR0JZaEh1YV93RGZleVMzTURVNERGNFF0TGhiYVk3dkZNYWNZMHd1UjNubzFxNGxqTFdzNTVHemNoemtQZ3BfdzFEMU0xSUYyYldXeEF0V1gxSF94bGpwVzM4amcwZlcyZ2lJcFdsN19CYjZ1Z1ltYU4wellnQ25DaWFJQzZHUDZKVElJ?oc=5",
       "date": "Tue, 01 Dec 2026 05:29:54 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "UGI announces natural gas rate reduction; PPL electric rate increasing - Scranton Times-Tribune",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0wwMW1VNTQ1Mm0xQTRrQ0RTSEY1dnVUSWwtdmdITzRwTVA4VFo2SW9xUmN6UTZwMGtVT2gzbUFndjVDMkxFc3BjQ3N6UmpYQkxmQmlNd0RJejBlUUEya3NJZFRsQWRDTzJ6MUZ3c0g0SWZyWHJRemtQS1g0ekFFRnBqQXQ3Q0Q2MXZGa2R5TnliRFVCZlJDa2I0Nl9EVEowQWo5cUpGUmRVQUFvbWNWNVZWc0Y?oc=5",
-      "date": "Mon, 30 Nov 2026 20:06:02 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
