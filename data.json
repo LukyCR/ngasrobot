@@ -1,25 +1,25 @@
 {
-  "updated_at": "01.12.2026 22:47 SEČ",
+  "updated_at": "02.12.2026 00:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.52,
-  "change_pct": 4.05,
+  "price": 3.513,
+  "change_pct": 3.84,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 53,
   "plan": {
-    "entry": 3.52,
-    "sl": 3.469,
-    "tp1": 3.588,
-    "tp2": 3.64,
+    "entry": 3.513,
+    "sl": 3.462,
+    "tp1": 3.581,
+    "tp2": 3.631,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.486)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.488)."
   },
   "indicators": {
-    "ema20": 3.486,
-    "ema50": 3.485,
+    "ema20": 3.488,
+    "ema50": 3.486,
     "ema200": 3.453,
-    "rsi": 58.8,
-    "macd": 0.0215,
+    "rsi": 57.3,
+    "macd": 0.0202,
     "atr": 0.034
   },
   "levels": {
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.520) je nad D1 EMA50 (3.121)."
+      "text": "Denní trend (D1) je býčí: cena (3.513) je nad D1 EMA50 (3.121)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.486) > EMA50 (3.485)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.488) > EMA50 (3.486)."
     },
     {
       "type": "bull",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 58.8 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 57.3 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -92,15 +92,27 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Natural Gas Price Forecast: Breakout Targets $4.62 as Momentum Builds - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFVUX2QzYnFEX28zYzFjTWVXa2tJZUtNREdqcy12LTVNR2ZPY1prelpuTkIyUDdmWER0UkxUTFJUdUVEMHBzaHdsaUZWeVlINnNVUi1uNnREcnhhekJBV1JXc1YtQ216WFZOYVFGcGYxaXBVZXdlanFJZ3VMaElVcDJyeEkzOG9VVER4TW51ZXBMWGFwYW9wNGE3TGJ6NGFlWTlENkZUV2JkN2ZJa2Nhak1kWGpka1dIa1E?oc=5",
+      "date": "Tue, 01 Dec 2026 21:59:05 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGJ6QW45c2lkSkIzVlJreHp3dFdkUGdJakkzU2VlX3A2OFIyLWRBLVhnQlRIYWdRakk0M2VBRzBSY1d4MDA2ZVdaZWVzQWZFbTltYVRidjAyM2hfTDJiS3lrdWlQLVM4dmJRQnlMSkh2Wkk5RkJVV1ZkcEdfVVVyeXhNdDVFMFZOcmJZMw?oc=5",
       "date": "Tue, 01 Dec 2026 12:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "OGJ survey reveals an increase in global oil and gas reserves - Oil & Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2VMczRDVEoyV25FQkpOOHNSdmVUMHBOMjFuNGR1bkdOSlhja3lVaC1sMkFiVk9FNWFRSnMxaVpKSW00RVhiQXdjY0p1Z0JmVUFmQ2RBQUhrVWxLck9hRGV3ZFdzRUxZWnk4dDRxQVpKVjY0cmJyMUhEUzhnZFAzSWszY3NLQkFNV0h1Q1o1allNdzBsa2F0bkVPVFRmbHFlNmpfeGhkdS1VUktwbHpGNmlUQjliNkJiT1o1ZE8zODV5dFVhbV9pZG5RZ3BCUQ?oc=5",
-      "date": "Tue, 01 Dec 2026 19:56:33 GMT",
+      "title": "MPSC approves Spire’s sale of Mississippi natural gas business to Delta Utilities - WDAM-TV",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1hwQnZJY0hxX2Y5M1E0WnF5c3V4ekNDQUtteFB4VVJ2VU9KUXhBeDVDclVNeGRzaTJkaGRuZFBXLUpIcklGSXVSYnh5dTVOX2F4aE1IYUxMbzNIOUs1ckhleGZtRDZYaWZsNzFIU3lqSUtrYnpfZkl2ZGx6aU9nT2pZS0Z5V3htbE5keHExOFIzZVNWdlNESE5YcXRrbTBORlYxMUtPTHotNVE?oc=5",
+      "date": "Tue, 01 Dec 2026 23:18:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "El Paso Natural Gas Co. Declares Force Majeure at Lincoln Station - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGVWTklYSjR0cXpoTWZveXFSSnk3Ny1vbENTRXR4T0xteTFTY3FIOC11OERwaVdLdU5HT2tLZk5keWRubUJlTGJyMTNsVlo3cU5NOU1NMnlrc19nWlJYUkFnUUFfaDdpTVZNQXZwbjFEdzA2bldJWHc5OVROU3ZFUDU3NFdkd0tCUERVb0hzOW5lalE5Q0hsZ0k3cVpBY09CZ3lOM3pYNjlUaEw2NW5NZU9oRGFQN1BkNlhRWk1PMjY1QzNMc2NvalZhdzBFUUk?oc=5",
+      "date": "Tue, 01 Dec 2026 21:58:57 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -112,20 +124,8 @@
     {
       "title": "UGI natural gas rates decrease starting today - WGAL",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QlNEQUMzWllKYXJzSlVybnU4NS1uWlFBekNMNmF3RWJIeWx0ZDhTeWJMc2MzZTJiWHJWb1ZWaHVFeG5ydmh6cktxdjNwUWZVWnZ3bWdBTVhGSW5jQlZXak9yTzZmZGVlRUVtMENoZ0VmR2tFNUc1N0dSUTRDbTQ?oc=5",
-      "date": "Tue, 01 Dec 2026 11:22:23 GMT",
+      "date": "Tue, 01 Dec 2026 11:17:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Voters back natural gas opt-out plan - ScripType Publishing",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OOTRPWVR2Tm1oQ1d6SG9YOHlaXy0wYkh5SG1TS0k2d09uYXluVHh4WG5MRGpvczM4WUJ3bUNSNDRQY25OS0pEbWhLdkJUbTRGd2ZyVDAxX29nWVJiWC1rRjUzVWpuV3lOckZxVnIxT1ZfSHdRVnJsaFFzb096MlU?oc=5",
-      "date": "Tue, 01 Dec 2026 13:20:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: Futures Bounce After Sell-Off, but Warm Forecasts Limit Gains - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWd4T0JoNDF2VTZNa2psMEJUaWpsd210a3ZHclo0ZWF4NTVnQ1lyUXViTE91RkkyQW5IbVVfWXdpUTdsbVhTQVlEbGZsQjFvbG0wX1I4andEYk9XZEs2SThCMmUwRjk0MEp5R19qMXpOQ1hrLTVySjJBc0c3Nk80cE1EX0xaUVBFOWZHSHhiaV94bmZKWFMxQVlHbFpHSFVWZUxYb1l4ZDVTekxBNTVlVWh0TnVpc3pDOVF5T1FEXzhYUTVoaFgw?oc=5",
-      "date": "Tue, 01 Dec 2026 12:39:25 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
