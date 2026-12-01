@@ -1,33 +1,33 @@
 {
-  "updated_at": "01.12.2026 04:45 SEČ",
+  "updated_at": "01.12.2026 06:59 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.404,
-  "change_pct": -2.49,
+  "price": 3.426,
+  "change_pct": 1.27,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "score": -6,
   "plan": {
-    "entry": 3.404,
-    "sl": 3.398,
-    "tp1": 3.64,
-    "tp2": 3.789,
+    "entry": 3.426,
+    "sl": 3.332,
+    "tp1": 3.452,
+    "tp2": 3.522,
     "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.640) pro Long nebo S1 (3.398) pro Short."
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.452) pro Long nebo S1 (3.332) pro Short."
   },
   "indicators": {
-    "ema20": 3.42,
-    "ema50": 3.481,
+    "ema20": 3.421,
+    "ema50": 3.478,
     "ema200": 3.447,
-    "rsi": 40.3,
-    "macd": -0.029,
+    "rsi": 47.1,
+    "macd": -0.0252,
     "atr": 0.029
   },
   "levels": {
-    "r2": 3.789,
-    "r1": 3.64,
-    "pivot": 3.547,
-    "s1": 3.398,
-    "s2": 3.305
+    "r2": 3.522,
+    "r1": 3.452,
+    "pivot": 3.402,
+    "s1": 3.332,
+    "s2": 3.282
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.404) je nad D1 EMA50 (3.106)."
+      "text": "Denní trend (D1) je býčí: cena (3.426) je nad D1 EMA50 (3.117)."
     },
     {
-      "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.420) < EMA50 (3.481)."
+      "type": "neutral",
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 40.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 47.1 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -80,12 +80,6 @@
   "warnings": [],
   "news": [
     {
-      "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
-      "date": "Mon, 30 Nov 2026 20:39:37 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "US Natural Gas Drop on Warmer Forecasts in Midwest, Northeast - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFkzUFh0aUo4bGMyMVM5NTJ1UlE1WkRWY1hpOFI4amVyRE9OSHdhOHJhUDRTX0R2czFUUnhOdnRWZnJGVDY0azBJdnlaLUVvMHU4WnBnOTItUXZtcHIwYmRqd3ViN0VsTXk0bFhjZlJTa0pIekg4T3c5cWlvZDFJeHZiUDBodzBHdWgzM3B0SHpiWk54V2htNTBpY1gwbnZucHVPZXFmNnNJMjZpZUJaaA?oc=5",
       "date": "Mon, 30 Nov 2026 19:49:58 GMT",
@@ -95,6 +89,12 @@
       "title": "Weak Weather, Strong Supply Sink Natural Gas Futures - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1Z1azFwaUpTdGZGMXc2aWZEVlNxb1A3X2ZOXzJ4cUg0M2wxUG9SZV84cERnbzFSVGozWXZ1RDRITTFaVmQ2ZlgzV3haOEluLWR1eUlwYWpMdXBMYUVjRzhEN2ppeWRtTjFhTExnaVhGVHJaX0YzMFBGd1ZGcDdMUXphbTZuYnZqWHUxUkZ3?oc=5",
       "date": "Mon, 30 Nov 2026 20:08:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
+      "date": "Mon, 30 Nov 2026 20:39:37 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,16 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Price Forecast: Key Support Levels Could Decide Next Move - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM0dmdXhycTRScW9DNGlzTGtZRjNuMGtxOURpTXgwRDJZLVIwbDRoa2RVVEl2U0dFR0JZaEh1YV93RGZleVMzTURVNERGNFF0TGhiYVk3dkZNYWNZMHd1UjNubzFxNGxqTFdzNTVHemNoemtQZ3BfdzFEMU0xSUYyYldXeEF0V1gxSF94bGpwVzM4amcwZlcyZ2lJcFdsN19CYjZ1Z1ltYU4wellnQ25DaWFJQzZHUDZKVElJ?oc=5",
+      "date": "Tue, 01 Dec 2026 05:29:54 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "UGI announces natural gas rate reduction; PPL electric rate increasing - Scranton Times-Tribune",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0wwMW1VNTQ1Mm0xQTRrQ0RTSEY1dnVUSWwtdmdITzRwTVA4VFo2SW9xUmN6UTZwMGtVT2gzbUFndjVDMkxFc3BjQ3N6UmpYQkxmQmlNd0RJejBlUUEya3NJZFRsQWRDTzJ6MUZ3c0g0SWZyWHJRemtQS1g0ekFFRnBqQXQ3Q0Q2MXZGa2R5TnliRFVCZlJDa2I0Nl9EVEowQWo5cUpGUmRVQUFvbWNWNVZWc0Y?oc=5",
       "date": "Mon, 30 Nov 2026 20:06:02 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Mild Weather Kept US Natural Gas Prices Under Pressure - Finimize",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnZBbTZfNko1bHZnM2hDd1docUFsRy1VeGRIUW5BV01XRGc4M0s2eUoyUkFQdGJBV0xjeE53OXVPWjZYOXNYVEZSbzNwbUxYUG9mREJGUE5rSmtnTkVIYmNfYm9yVHNTaE1vUlU4WFRfX1U5QVp3dk9WQ3NZWW1Rc05tT0ZLejB5RTVB?oc=5",
-      "date": "Mon, 30 Nov 2026 20:44:10 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
