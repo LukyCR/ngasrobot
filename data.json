@@ -1,26 +1,26 @@
 {
-  "updated_at": "01.12.2026 20:42 SEČ",
+  "updated_at": "01.12.2026 22:47 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.495,
-  "change_pct": 3.31,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 26,
+  "price": 3.52,
+  "change_pct": 4.05,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 53,
   "plan": {
-    "entry": 3.495,
-    "sl": 3.332,
-    "tp1": 3.452,
-    "tp2": 3.522,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.452) pro Long nebo S1 (3.332) pro Short."
+    "entry": 3.52,
+    "sl": 3.469,
+    "tp1": 3.588,
+    "tp2": 3.64,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.486)."
   },
   "indicators": {
-    "ema20": 3.479,
-    "ema50": 3.482,
-    "ema200": 3.451,
-    "rsi": 54.5,
-    "macd": 0.0214,
-    "atr": 0.037
+    "ema20": 3.486,
+    "ema50": 3.485,
+    "ema200": 3.453,
+    "rsi": 58.8,
+    "macd": 0.0215,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.522,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.495) je nad D1 EMA50 (3.120)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.520) je nad D1 EMA50 (3.121)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.451)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.486) > EMA50 (3.485)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 54.5 – zdravé nákupní momentum."
+      "text": "Cena se drží nad H1 EMA200 (3.453)."
+    },
+    {
+      "type": "bull",
+      "text": "RSI (14) na H1 je 58.8 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,15 +80,27 @@
   "warnings": [],
   "news": [
     {
-      "title": "Natural Gas Rally Defies December Warm-Up - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3Z6ZmV5N2E2bERZMHd1YkVOSUNJNjN2NUNBTGUtUEFfc3UySnNuWkIxMU14Nl9WUXBCZ0I0emxNcjVfem5OZzh6WWRJVU5rQ2RkMnN4bzFhWkd3bUZWWmtHbVhuZ2FaUjBnTnpqalowUWdMdnEzajlEUGtqSW1Iaw?oc=5",
-      "date": "Tue, 01 Dec 2026 17:20:44 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "‘Siege’ on Natural Gas Futures Relents, Paves Way for Relief Rally - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkE0OHZNazB5M3M2WDRab19FVXZNUEZRMkQwdDJxT2N3RDJHckhOdWczWURuYTlQdjVHVlJablBjWElELUQyX0pMdmp2LVl5R2ptMUxUT0ZHS0tWeVJPZkFmazV3S0pDd1pGdW02SVZLR0dNS0pmXzd2MWd4SXlNam1MeWV1T0RIRGF2ZWNfaXJKZXE0akhFUlVVa3Jqdw?oc=5",
+      "date": "Tue, 01 Dec 2026 20:02:32 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural gas futures rally: weather shift or short squeeze? - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYi1FV3gzdWpJeDlKSXhzaW54ZWtSLW1WalVydnRrdGszZHc4UzQ3b1czclpUeTdscXB0RUo1eW9qR2IyRUFRWFZja2xuUld6VW1pYXNmSjRLR0xHN3BJTDY3ZExQS0t6T2d1b0twRF9vTVA2dUNiUEl0ZnBDa2FDYTA3MGJfYjUxdk1SWWxzUURqbG9QVWpEQy1OU0VtUGpuRzhvZ1JveE1VSEJtSDBRNHliMkQxY1pl?oc=5",
+      "date": "Tue, 01 Dec 2026 20:12:57 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGJ6QW45c2lkSkIzVlJreHp3dFdkUGdJakkzU2VlX3A2OFIyLWRBLVhnQlRIYWdRakk0M2VBRzBSY1d4MDA2ZVdaZWVzQWZFbTltYVRidjAyM2hfTDJiS3lrdWlQLVM4dmJRQnlMSkh2Wkk5RkJVV1ZkcEdfVVVyeXhNdDVFMFZOcmJZMw?oc=5",
       "date": "Tue, 01 Dec 2026 12:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "OGJ survey reveals an increase in global oil and gas reserves - Oil & Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2VMczRDVEoyV25FQkpOOHNSdmVUMHBOMjFuNGR1bkdOSlhja3lVaC1sMkFiVk9FNWFRSnMxaVpKSW00RVhiQXdjY0p1Z0JmVUFmQ2RBQUhrVWxLck9hRGV3ZFdzRUxZWnk4dDRxQVpKVjY0cmJyMUhEUzhnZFAzSWszY3NLQkFNV0h1Q1o1allNdzBsa2F0bkVPVFRmbHFlNmpfeGhkdS1VUktwbHpGNmlUQjliNkJiT1o1ZE8zODV5dFVhbV9pZG5RZ3BCUQ?oc=5",
+      "date": "Tue, 01 Dec 2026 19:56:33 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,28 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Warmer Weather Threatens the Rally - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2Vfc2hqMUgwc2VybjJwTnEzRkc1b0U4SEhoWmhPbC1SSVZTVkFzZmR4NEpIa1k4SFZ3ajVnYmZ1Z1UyUmk5VTBoRHZTRF9RSHlrcW02RXRRTVVjcmFjZlp0SV9Hb0xyajA0TzVZX3FGenM3Y0VHWTNSNzVVZDVTM081YkpoS1JjSEpXOHNyQzBVVE1ZZEFzdHZPeGU1MU51ZjFTZzZyYk1BV1IwMFlKNzNn?oc=5",
-      "date": "Tue, 01 Dec 2026 14:38:10 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "Voters back natural gas opt-out plan - ScripType Publishing",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OOTRPWVR2Tm1oQ1d6SG9YOHlaXy0wYkh5SG1TS0k2d09uYXluVHh4WG5MRGpvczM4WUJ3bUNSNDRQY25OS0pEbWhLdkJUbTRGd2ZyVDAxX29nWVJiWC1rRjUzVWpuV3lOckZxVnIxT1ZfSHdRVnJsaFFzb096MlU?oc=5",
       "date": "Tue, 01 Dec 2026 13:20:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas futures fall 3% to $3.38 as heating demand drops. - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeG1TdEF0VTZ6dDdoVmNhR0J5N1RIYmo2V245OXJIQ1BSM1lnby1idVZROFlHNHNOWDNORjBhQXJWd0FCbUZhOENjRjMzVkxTbEdBdktmY3ZPeFg0NTAxWkdUTnh6dFFUaTRUdUN0TjZCMXlxSG1lZ3JJUzhEM0ZQblZmdlo2cWZjbk5jUThqdzBTX0ZFa2dYeGNYSEQwWmpYYVA0a2V2Q2ZNbXctSWc?oc=5",
-      "date": "Tue, 01 Dec 2026 00:10:19 GMT",
+      "title": "Natural Gas News: Futures Bounce After Sell-Off, but Warm Forecasts Limit Gains - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWd4T0JoNDF2VTZNa2psMEJUaWpsd210a3ZHclo0ZWF4NTVnQ1lyUXViTE91RkkyQW5IbVVfWXdpUTdsbVhTQVlEbGZsQjFvbG0wX1I4andEYk9XZEs2SThCMmUwRjk0MEp5R19qMXpOQ1hrLTVySjJBc0c3Nk80cE1EX0xaUVBFOWZHSHhiaV94bmZKWFMxQVlHbFpHSFVWZUxYb1l4ZDVTekxBNTVlVWh0TnVpc3pDOVF5T1FEXzhYUTVoaFgw?oc=5",
+      "date": "Tue, 01 Dec 2026 12:39:25 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "Utah’s largest gas utility is ending a program to offset emissions. Here’s why climate experts are not worried. - The Salt Lake Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzhuelA5R3hUMkdVaFd5Q21FY19TdjZzbndxalRINWJ2bWZoaXhjRVJfMnVmci1DR0cyQldIY3cybktMT2wwd1Jkc29JdWV4V28tZjhmMTZxZzJIQnBtZU83TERlV1ZteWVwcFRtenA1RkZ0UkRKUFljdUpGLXV6T1RReHo4ZGFtWEE?oc=5",
-      "date": "Tue, 01 Dec 2026 13:00:50 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
