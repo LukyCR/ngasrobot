@@ -1,26 +1,26 @@
 {
-  "updated_at": "02.12.2026 08:02 SEČ",
+  "updated_at": "02.12.2026 11:19 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.516,
-  "change_pct": 0.89,
+  "price": 3.532,
+  "change_pct": 1.35,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 41,
   "plan": {
-    "entry": 3.516,
-    "sl": 3.475,
-    "tp1": 3.57,
-    "tp2": 3.611,
+    "entry": 3.532,
+    "sl": 3.492,
+    "tp1": 3.585,
+    "tp2": 3.625,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.507)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.514)."
   },
   "indicators": {
-    "ema20": 3.507,
-    "ema50": 3.496,
-    "ema200": 3.458,
-    "rsi": 55.0,
-    "macd": 0.0175,
-    "atr": 0.027
+    "ema20": 3.514,
+    "ema50": 3.501,
+    "ema200": 3.461,
+    "rsi": 57.0,
+    "macd": 0.0157,
+    "atr": 0.026
   },
   "levels": {
     "r2": 3.689,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.516) je nad D1 EMA50 (3.135)."
+      "text": "Denní trend (D1) je býčí: cena (3.532) je nad D1 EMA50 (3.136)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.507) > EMA50 (3.496)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.514) > EMA50 (3.501)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.458)."
+      "text": "Cena se drží nad H1 EMA200 (3.461)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 55.0 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 57.0 – zdravé nákupní momentum."
     },
     {
       "type": "bear",
@@ -82,20 +82,14 @@
     {
       "title": "Bottoms Up – How We Turn a Data Center’s Megawatts into Natural Gas Demand - RBN Energy",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUFzQ1QwN25zdmhOOGNETlAzbU80V0xPSXVERFl5ZzVXajlPaXZrYUUyTU1lYkFpNkVSZkhZZFFoVktKeUhDeFdBRjhTNUtpQXIwd0R1RlNEOHEzeThqbDVxeklFOERUQkpkN1NKeEd3Zk85OGpPVHAwNUNxRjB3SmNTSUh1QUw0VXFDU1RnQUZxeWhLRmF3?oc=5",
-      "date": "Wed, 02 Dec 2026 02:04:37 GMT",
+      "date": "Wed, 02 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Price Forecast: Breakout Targets $4.62 as Momentum Builds - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFVUX2QzYnFEX28zYzFjTWVXa2tJZUtNREdqcy12LTVNR2ZPY1prelpuTkIyUDdmWER0UkxUTFJUdUVEMHBzaHdsaUZWeVlINnNVUi1uNnREcnhhekJBV1JXc1YtQ216WFZOYVFGcGYxaXBVZXdlanFJZ3VMaElVcDJyeEkzOG9VVER4TW51ZXBMWGFwYW9wNGE3TGJ6NGFlWTlENkZUV2JkN2ZJa2Nhak1kWGpka1dIa1E?oc=5",
-      "date": "Wed, 02 Dec 2026 04:33:03 GMT",
+      "date": "Wed, 02 Dec 2026 05:43:00 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "MPSC approves Spire’s sale of Mississippi natural gas business to Delta Utilities - WDAM-TV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1hwQnZJY0hxX2Y5M1E0WnF5c3V4ekNDQUtteFB4VVJ2VU9KUXhBeDVDclVNeGRzaTJkaGRuZFBXLUpIcklGSXVSYnh5dTVOX2F4aE1IYUxMbzNIOUs1ckhleGZtRDZYaWZsNzFIU3lqSUtrYnpfZkl2ZGx6aU9nT2pZS0Z5V3htbE5keHExOFIzZVNWdlNESE5YcXRrbTBORlYxMUtPTHotNVE?oc=5",
-      "date": "Tue, 01 Dec 2026 23:18:00 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "‘Siege’ on Natural Gas Futures Relents, Paves Way for Relief Rally - Natural Gas Intelligence",
@@ -104,28 +98,34 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "MPSC approves Spire’s sale of Mississippi natural gas business to Delta Utilities - WDAM-TV",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1hwQnZJY0hxX2Y5M1E0WnF5c3V4ekNDQUtteFB4VVJ2VU9KUXhBeDVDclVNeGRzaTJkaGRuZFBXLUpIcklGSXVSYnh5dTVOX2F4aE1IYUxMbzNIOUs1ckhleGZtRDZYaWZsNzFIU3lqSUtrYnpfZkl2ZGx6aU9nT2pZS0Z5V3htbE5keHExOFIzZVNWdlNESE5YcXRrbTBORlYxMUtPTHotNVE?oc=5",
+      "date": "Tue, 01 Dec 2026 23:18:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "U.S. Natural Gas Supplies Look Ample Ahead of Winter - Industrial Info Resources",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlpoeEpDdWlDUEd3d3UtREtkUTFEc1dXV2RFWWEtTzNLYjY1RnFoOGVraWNtVldjMmdFVENoZFBXNHZkOFVzcXhhVHRHUlpTV1ExQm51akRVTGdxYnhhRFdCM2pQVG4taGxnMGFRRUtsZWc1YXZxQzkwZVViNGRvZDMzSm1FaldyYUhWQXpCYWFlSHltako5VFhkeVdCdGltS3htaw?oc=5",
+      "date": "Wed, 02 Dec 2026 08:06:49 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "California Sues Pilot as US Natural Gas Prices Rise - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZU1jZ3lBYUo4NDJfUlZGdXFPeExZVDg0TlBVR19feFYtbVFkM01xb193V3E5eVhDcGNjWVpoYjRhYlljc2dkb1FkMFhpUFNLUU9JeEQzY3hvYktmakxxenl3NGpRMEl3cFE?oc=5",
+      "date": "Wed, 02 Dec 2026 08:58:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Letter to the editor: Natural gas is good for Penn Township - Pittsburgh Post-Gazette",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTFfcW9iTlRhWkYxci1PREJacC1hR1NJcWhhMEFfN0EtUjZHY1ZXakNNOHVqbEFYa3UxVFdaTnFDaTR2TFU5cGNtcENvM3NPekpQTlc5Q1lLai0wLVAyblhiVzE3UFNpaHllLWNBczdCckZ1Ql9uUWhhX01ON2hwQkNWMnhtMUllYnNwSG9ndk1oSW8?oc=5",
+      "date": "Wed, 02 Dec 2026 09:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas futures rally: weather shift or short squeeze? - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYi1FV3gzdWpJeDlKSXhzaW54ZWtSLW1WalVydnRrdGszZHc4UzQ3b1czclpUeTdscXB0RUo1eW9qR2IyRUFRWFZja2xuUld6VW1pYXNmSjRLR0xHN3BJTDY3ZExQS0t6T2d1b0twRF9vTVA2dUNiUEl0ZnBDa2FDYTA3MGJfYjUxdk1SWWxzUURqbG9QVWpEQy1OU0VtUGpuRzhvZ1JveE1VSEJtSDBRNHliMkQxY1pl?oc=5",
       "date": "Tue, 01 Dec 2026 20:12:57 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWGJ6QW45c2lkSkIzVlJreHp3dFdkUGdJakkzU2VlX3A2OFIyLWRBLVhnQlRIYWdRakk0M2VBRzBSY1d4MDA2ZVdaZWVzQWZFbTltYVRidjAyM2hfTDJiS3lrdWlQLVM4dmJRQnlMSkh2Wkk5RkJVV1ZkcEdfVVVyeXhNdDVFMFZOcmJZMw?oc=5",
-      "date": "Tue, 01 Dec 2026 12:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Proposed natural gas pipeline would cross Jackson, DeKalb counties - Jackson County Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazNVWHQtWEhMYU9YZ2ttSmJ2Y0QzVWJUUjczeWdfQmpsenhZdTNKX0Y2SzZ3U1FxUi1DakJmRUZ2YUNoOW43UHFHVXJUcll3dzNjVDZhaThiX3BwRUpaYVZkRU1fSVp3T2FnVE11MnJfblVSczRUU1JySlhMRFhXUWZLYw?oc=5",
-      "date": "Wed, 02 Dec 2026 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "New York: Above-Average Natural Gas Prices, Very High Electricity Prices - Empire Center for Public Policy",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGRiMFFkXzdQNjNkMGhCS0hibWZHc0VqZ2h4YlBLYXdhYUlhQUpwYXJFXzlzV3JFNVJOOV94YTA4Rkxlb01Obk1zbTk5MnJJcm5TRENkNDQ5bG9vZS1JNlpKc0c0anowSGxzcFRvZVdEWE51ajN3NFp4cnMzOG82VnprWE5qbGlWWXFxYTFUODdfZGMxOFM0cW5ERFB5RGRaeUZzSmJMeXQwMUtKVWJ4TVozVQ?oc=5",
-      "date": "Mon, 30 Nov 2026 20:39:37 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
