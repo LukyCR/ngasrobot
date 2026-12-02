@@ -1,26 +1,26 @@
 {
-  "updated_at": "02.12.2026 02:30 SEČ",
+  "updated_at": "02.12.2026 05:03 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.526,
-  "change_pct": 4.23,
+  "price": 3.524,
+  "change_pct": 4.17,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 53,
   "plan": {
-    "entry": 3.526,
+    "entry": 3.524,
     "sl": 3.48,
-    "tp1": 3.587,
-    "tp2": 3.634,
+    "tp1": 3.582,
+    "tp2": 3.626,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.495)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.503)."
   },
   "indicators": {
-    "ema20": 3.495,
-    "ema50": 3.489,
-    "ema200": 3.455,
-    "rsi": 59.7,
-    "macd": 0.0209,
-    "atr": 0.031
+    "ema20": 3.503,
+    "ema50": 3.493,
+    "ema200": 3.456,
+    "rsi": 57.5,
+    "macd": 0.0214,
+    "atr": 0.029
   },
   "levels": {
     "r2": 3.522,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.526) je nad D1 EMA50 (3.121)."
+      "text": "Denní trend (D1) je býčí: cena (3.524) je nad D1 EMA50 (3.121)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.495) > EMA50 (3.489)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.503) > EMA50 (3.493)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.455)."
+      "text": "Cena se drží nad H1 EMA200 (3.456)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 59.7 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 57.5 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -86,16 +86,22 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Natural gas futures rally: weather shift or short squeeze? - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYi1FV3gzdWpJeDlKSXhzaW54ZWtSLW1WalVydnRrdGszZHc4UzQ3b1czclpUeTdscXB0RUo1eW9qR2IyRUFRWFZja2xuUld6VW1pYXNmSjRLR0xHN3BJTDY3ZExQS0t6T2d1b0twRF9vTVA2dUNiUEl0ZnBDa2FDYTA3MGJfYjUxdk1SWWxzUURqbG9QVWpEQy1OU0VtUGpuRzhvZ1JveE1VSEJtSDBRNHliMkQxY1pl?oc=5",
-      "date": "Tue, 01 Dec 2026 20:12:57 GMT",
-      "sentiment": "BULLISH"
+      "title": "Bottoms Up – How We Turn a Data Center’s Megawatts into Natural Gas Demand - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUFzQ1QwN25zdmhOOGNETlAzbU80V0xPSXVERFl5ZzVXajlPaXZrYUUyTU1lYkFpNkVSZkhZZFFoVktKeUhDeFdBRjhTNUtpQXIwd0R1RlNEOHEzeThqbDVxeklFOERUQkpkN1NKeEd3Zk85OGpPVHAwNUNxRjB3SmNTSUh1QUw0VXFDU1RnQUZxeWhLRmF3?oc=5",
+      "date": "Wed, 02 Dec 2026 02:04:37 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Price Forecast: Breakout Targets $4.62 as Momentum Builds - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFVUX2QzYnFEX28zYzFjTWVXa2tJZUtNREdqcy12LTVNR2ZPY1prelpuTkIyUDdmWER0UkxUTFJUdUVEMHBzaHdsaUZWeVlINnNVUi1uNnREcnhhekJBV1JXc1YtQ216WFZOYVFGcGYxaXBVZXdlanFJZ3VMaElVcDJyeEkzOG9VVER4TW51ZXBMWGFwYW9wNGE3TGJ6NGFlWTlENkZUV2JkN2ZJa2Nhak1kWGpka1dIa1E?oc=5",
-      "date": "Tue, 01 Dec 2026 21:59:05 GMT",
+      "date": "Wed, 02 Dec 2026 03:49:27 GMT",
       "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural gas futures rally: weather shift or short squeeze? - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYi1FV3gzdWpJeDlKSXhzaW54ZWtSLW1WalVydnRrdGszZHc4UzQ3b1czclpUeTdscXB0RUo1eW9qR2IyRUFRWFZja2xuUld6VW1pYXNmSjRLR0xHN3BJTDY3ZExQS0t6T2d1b0twRF9vTVA2dUNiUEl0ZnBDa2FDYTA3MGJfYjUxdk1SWWxzUURqbG9QVWpEQy1OU0VtUGpuRzhvZ1JveE1VSEJtSDBRNHliMkQxY1pl?oc=5",
+      "date": "Tue, 01 Dec 2026 20:12:57 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "Rethinking Natural Gas: Efficiency Before Transition - Mexico Business News",
@@ -119,12 +125,6 @@
       "title": "Natural gas price on Dec 31, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnMwN1B6aFRqNTVIQ3BsRXE3Y2lVeG55QU9oNlZ5Qmt3NzhEVnJWMHJYanJOcENHSEhzc1RlRzJMMDN6MDFYQmNDb0ZZRlF0aE5fMU9IUTZWNDAtd0ctVTJUQUVNOXdqS0ZyQWp6ejh0TkhzSW5VUXM2SkliS3UxbVJxc29EQl9ob2dxNlJudl9iaHZtNFhwTVFlZWo1YW0tSjBiVUh3cjhubm1oZzhjX29XdzdWZmppMzBSOVFhX0hzZUtm?oc=5",
       "date": "Tue, 01 Dec 2026 11:12:37 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "UGI natural gas rates decrease starting today - WGAL",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QlNEQUMzWllKYXJzSlVybnU4NS1uWlFBekNMNmF3RWJIeWx0ZDhTeWJMc2MzZTJiWHJWb1ZWaHVFeG5ydmh6cktxdjNwUWZVWnZ3bWdBTVhGSW5jQlZXak9yTzZmZGVlRUVtMENoZ0VmR2tFNUc1N0dSUTRDbTQ?oc=5",
-      "date": "Tue, 01 Dec 2026 11:17:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
