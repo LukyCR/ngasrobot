@@ -1,13 +1,13 @@
 {
-  "updated_at": "02.12.2026 13:54 SEČ",
+  "updated_at": "02.12.2026 16:08 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.489,
-  "change_pct": 0.11,
+  "price": 3.502,
+  "change_pct": 0.49,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -4,
+  "score": 17,
   "plan": {
-    "entry": 3.489,
+    "entry": 3.502,
     "sl": 3.387,
     "tp1": 3.587,
     "tp2": 3.689,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.587) pro Long nebo S1 (3.387) pro Short."
   },
   "indicators": {
-    "ema20": 3.511,
-    "ema50": 3.5,
+    "ema20": 3.507,
+    "ema50": 3.499,
     "ema200": 3.462,
-    "rsi": 45.6,
-    "macd": 0.0099,
-    "atr": 0.029
+    "rsi": 49.7,
+    "macd": 0.0048,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.689,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.489) je nad D1 EMA50 (3.134)."
+      "text": "Denní trend (D1) je býčí: cena (3.502) je nad D1 EMA50 (3.135)."
     },
     {
       "type": "neutral",
@@ -65,19 +65,21 @@
       "text": "Cena se drží nad H1 EMA200 (3.462)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 45.6 – převládá prodejní tlak."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (49.7)."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +80 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "December 3, 2026: Natural gas price on Dec 3, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
@@ -92,16 +94,28 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Arizona Utilities Anchor Transwestern’s Permian Natural Gas Expansion - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaW9lVE5KOWxzcE9oRzBicHJiZzVSbUZ3WkVfWkNNUnVhU3J6NlF3RmJ0WGFDZkNyZTg3S3R1NDN4ZTJ1bzlxRnYybHJmenV0Y1B5dW1FWXBJUVEyOVRiWURqZDk4UUZsd1FMQjZBcWEyc3lNQ0dWVVRBbXBfRi11cF9teUpnU2hTN2lrM0taZDlmQnpXX3NIcnZ1bTZvMl82aUhaZw?oc=5",
+      "date": "Wed, 02 Dec 2026 13:55:27 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Warm Weather Tests Key Support at $3.40 - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkVEUVU4UGVpcGc2TWpYM3pXaEZxNXZIbm9FUjFlVHdFYzhiV0Frc2xkUnBDUGNVYks2UTJjRVh2TzZiQkw5QjBJeUx5blhFN2REZWxfcDBKeU50a0ZxNkgtSXdiTGxOQTN2d010eEJ5T0VMNGlCemNqc3hVRDBsU05rVkt5OFRFRXhqeFo0MG1tVVAyTHR4NWxCQjBKa095Rk4yVDVzcFZaNndfSEw4ZDFyWnNnQnM?oc=5",
+      "date": "Wed, 02 Dec 2026 13:24:55 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn - Data Center Dynamics",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFN5TGdoR0FHMHJxTjRxeERSWWxSVWFHeXoxZnBwMWsyYTFVVUNYdEZockI3UFhsc2NYRVQxNUM1cHB2V1hxcXNzUEZWNFFMdHFGRlYzbk83M1BuVkdOdjdTMHNKSWxQZ3RsZjUzUGxKRkMtZE5JM1FJM1BhN2JNdF9MV3NpbFpsUWZaSlFxbVVJclhrcy1BV1g1a21EWWVBSlpIQzAxazN6OFE?oc=5",
       "date": "Wed, 02 Dec 2026 12:25:07 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Breakout Targets $4.62 as Momentum Builds - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFVUX2QzYnFEX28zYzFjTWVXa2tJZUtNREdqcy12LTVNR2ZPY1prelpuTkIyUDdmWER0UkxUTFJUdUVEMHBzaHdsaUZWeVlINnNVUi1uNnREcnhhekJBV1JXc1YtQ216WFZOYVFGcGYxaXBVZXdlanFJZ3VMaElVcDJyeEkzOG9VVER4TW51ZXBMWGFwYW9wNGE3TGJ6NGFlWTlENkZUV2JkN2ZJa2Nhak1kWGpka1dIa1E?oc=5",
-      "date": "Wed, 02 Dec 2026 05:43:00 GMT",
-      "sentiment": "BEARISH"
+      "title": "Utah’s coal country OKs plans for more data centers and a massive natural gas plant - The Salt Lake Tribune",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNW12dDkzX05scGdwcW5HMGxDTjVIZ1JHRnpYS29LZWpLdnlqd285TmZwSS04NVBHZ0ZCNFVRa2hkTmNZbnNXZ3B5TV9Pd09vNjByTl82TzY0WjIwSTZQYVNMS1A2M2QzbDFkejhIRG1DSUF5R0ZWM2JwUF9faEJ0cnI5YVQ5U2Z4TXQwa0pkTQ?oc=5",
+      "date": "Wed, 02 Dec 2026 13:08:38 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "MPSC approves Spire’s sale of Mississippi natural gas business to Delta Utilities - WDAM-TV",
@@ -110,21 +124,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "‘Siege’ on Natural Gas Futures Relents, Paves Way for Relief Rally - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkE0OHZNazB5M3M2WDRab19FVXZNUEZRMkQwdDJxT2N3RDJHckhOdWczWURuYTlQdjVHVlJablBjWElELUQyX0pMdmp2LVl5R2ptMUxUT0ZHS0tWeVJPZkFmazV3S0pDd1pGdW02SVZLR0dNS0pmXzd2MWd4SXlNam1MeWV1T0RIRGF2ZWNfaXJKZXE0akhFUlVVa3Jqdw?oc=5",
-      "date": "Tue, 01 Dec 2026 20:02:32 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "Superior mayor discusses how city and allies blocked power plant - Milwaukee Journal Sentinel",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc28wQV9rRlc1YndMTl9lREp4ejFNTVFJQ0ZYY0ZIQVpuT3VMOWU0MjhZaENVM05paWZsVnlTWnluZjhHbnYyVWNSSWdvT3FvZXU0eXhqV3JSc084RURtMkFmZFFRTHplWHh2S1F4cS10em1mcGNhcURyeE1OdFBtRXJIaGhZR2dNcmZqc1ZQUTlvMGZQVG9Tem5EVVoxT2tFa2hUeUdsWS1JR1N5bFQ2eTVFbHdGNG1ZcGYwTnRlanFneDFVRXBTVU5MaTBEUQ?oc=5",
       "date": "Wed, 02 Dec 2026 11:03:15 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "U.S. Natural Gas Supplies Look Ample Ahead of Winter - Industrial Info Resources",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlpoeEpDdWlDUEd3d3UtREtkUTFEc1dXV2RFWWEtTzNLYjY1RnFoOGVraWNtVldjMmdFVENoZFBXNHZkOFVzcXhhVHRHUlpTV1ExQm51akRVTGdxYnhhRFdCM2pQVG4taGxnMGFRRUtsZWc1YXZxQzkwZVViNGRvZDMzSm1FaldyYUhWQXpCYWFlSHltako5VFhkeVdCdGltS3htaw?oc=5",
-      "date": "Wed, 02 Dec 2026 08:06:49 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
