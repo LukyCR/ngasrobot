@@ -1,26 +1,26 @@
 {
-  "updated_at": "02.12.2026 20:43 SEČ",
+  "updated_at": "02.12.2026 22:48 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.546,
-  "change_pct": 1.75,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 56,
+  "price": 3.52,
+  "change_pct": 1.0,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 23,
   "plan": {
-    "entry": 3.546,
-    "sl": 3.478,
-    "tp1": 3.637,
-    "tp2": 3.704,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.516)."
+    "entry": 3.52,
+    "sl": 3.387,
+    "tp1": 3.587,
+    "tp2": 3.689,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.587) pro Long nebo S1 (3.387) pro Short."
   },
   "indicators": {
-    "ema20": 3.516,
-    "ema50": 3.504,
-    "ema200": 3.465,
-    "rsi": 56.1,
-    "macd": 0.0094,
-    "atr": 0.045
+    "ema20": 3.515,
+    "ema50": 3.505,
+    "ema200": 3.466,
+    "rsi": 51.7,
+    "macd": 0.0069,
+    "atr": 0.043
   },
   "levels": {
     "r2": 3.689,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.546) je nad D1 EMA50 (3.136)."
+      "text": "Denní trend (D1) je býčí: cena (3.520) je nad D1 EMA50 (3.135)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.516) > EMA50 (3.504)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.515) > EMA50 (3.505)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.465)."
+      "text": "Cena se drží nad H1 EMA200 (3.466)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 56.1 – zdravé nákupní momentum."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (51.7)."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -86,15 +86,27 @@
       "sentiment": "BEARISH"
     },
     {
+      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
+      "date": "Wed, 02 Dec 2026 21:29:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Piedmont Natural Gas cuts rates for sixth time this year - WSOC TV",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0paMVhxYmxkb1V5T1JBaExDcUJFLXlUemc3NW1NSFppMURWcGI5d2l1cWc4UUtpd3padDJaMzVKdDRxckUtUVRTQjJ3Z24yR2JDYXU0RzNwdExuc2Z2S0t4U2ttamxmU2xhVWxwMVlQdThyd0xJck9kbmxmR3p5ZmJFSjktMzFzWFBib1ZROWlNVVRQd0lZXy16Z1NTR1RsMlZBalBHWmdpT1BQano3Y21WRUTSAcgBQVVfeXFMT1A4b3YtbVFRQ3E1Q0tpYW5uZUdiUlhzWHBoR2VTYWJHejctaDdzNDB5ZXJqOGVMdXVrcTJ0UmNZcllSa2E4aHItazhNczA2cnhyb3V6VGZBTms2bl9RQ0N1RmtUSUVGczBuWEFtSXlGUkhWRWZBWC1OVndaeTF1V2RYUDVrREc2WElNNm45bEZHbFEtcjlIUDZneXJhZXRtWklQZEFrdHB1S0M5M08xQ01sZzZzcG1QTndfYllrTGw0VXVwZTdSLWc?oc=5",
+      "date": "Wed, 02 Dec 2026 20:43:46 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn - Data Center Dynamics",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFN5TGdoR0FHMHJxTjRxeERSWWxSVWFHeXoxZnBwMWsyYTFVVUNYdEZockI3UFhsc2NYRVQxNUM1cHB2V1hxcXNzUEZWNFFMdHFGRlYzbk83M1BuVkdOdjdTMHNKSWxQZ3RsZjUzUGxKRkMtZE5JM1FJM1BhN2JNdF9MV3NpbFpsUWZaSlFxbVVJclhrcy1BV1g1a21EWWVBSlpIQzAxazN6OFE?oc=5",
       "date": "Wed, 02 Dec 2026 12:25:07 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Bottoms Up – How We Turn a Data Center’s Megawatts into Natural Gas Demand - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUFzQ1QwN25zdmhOOGNETlAzbU80V0xPSXVERFl5ZzVXajlPaXZrYUUyTU1lYkFpNkVSZkhZZFFoVktKeUhDeFdBRjhTNUtpQXIwd0R1RlNEOHEzeThqbDVxeklFOERUQkpkN1NKeEd3Zk85OGpPVHAwNUNxRjB3SmNTSUh1QUw0VXFDU1RnQUZxeWhLRmF3?oc=5",
-      "date": "Wed, 02 Dec 2026 06:00:00 GMT",
+      "title": "Excavation damage likely sparked pipeline fire seen for miles in West Alabama - AL.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXdHS3JUb2lBcER3cDFPNl91aHpkVTlPSU1HTTdpRjRzSlJUVXVJS2x0UVpaVnNxdjRQaVZlUzM4Rm4tUGZENjdtTGR1SGw3aUJNQ3RFU2kzTnl0ZHg0V3U4TlFPUWNRQ3pYUzJqcV9jU3BFc294b2cxQS05SXpkX1VOWk40b2FmX21VWkZ0aGdSdk9VMlZtMUhSY0F6enRBbnBrdS1PVkFTWlF0SHFET1ktRknSAcgBQVVfeXFMTTd2Z2ZiSDVxbkUxM1ZnQlFGY3dvenlwZEhpVTVjMTNmdkY4OGpnbHBYWUJaOHVXNWhRc3RPcVFmRVZUTDFPMzB1ZThBYXFFODZ6YlZWT2cwZnFYUktqYnZvYmEtUlI5RFBQZW5Zb1dwWmRLNGVtSVhBM194eHJOSGVwZjVLckRpUGJab2ZYRXhFYjAzbWZ3S21ERzVvQktfQldCeGdrOWZyWHMyeThGQVFsNEVwVDEtWWRzcENXOS1RSFg4SVJoYXE?oc=5",
+      "date": "Wed, 02 Dec 2026 21:31:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,27 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "U.S. Natural Gas Supplies Look Ample Ahead of Winter - Industrial Info Resources",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlpoeEpDdWlDUEd3d3UtREtkUTFEc1dXV2RFWWEtTzNLYjY1RnFoOGVraWNtVldjMmdFVENoZFBXNHZkOFVzcXhhVHRHUlpTV1ExQm51akRVTGdxYnhhRFdCM2pQVG4taGxnMGFRRUtsZWc1YXZxQzkwZVViNGRvZDMzSm1FaldyYUhWQXpCYWFlSHltako5VFhkeVdCdGltS3htaw?oc=5",
-      "date": "Wed, 02 Dec 2026 13:25:47 GMT",
+      "title": "Bottoms Up – How We Turn a Data Center’s Megawatts into Natural Gas Demand - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUFzQ1QwN25zdmhOOGNETlAzbU80V0xPSXVERFl5ZzVXajlPaXZrYUUyTU1lYkFpNkVSZkhZZFFoVktKeUhDeFdBRjhTNUtpQXIwd0R1RlNEOHEzeThqbDVxeklFOERUQkpkN1NKeEd3Zk85OGpPVHAwNUNxRjB3SmNTSUh1QUw0VXFDU1RnQUZxeWhLRmF3?oc=5",
+      "date": "Wed, 02 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Utah’s coal country OKs plans for more data centers and a massive natural gas plant - The Salt Lake Tribune",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNW12dDkzX05scGdwcW5HMGxDTjVIZ1JHRnpYS29LZWpLdnlqd285TmZwSS04NVBHZ0ZCNFVRa2hkTmNZbnNXZ3B5TV9Pd09vNjByTl82TzY0WjIwSTZQYVNMS1A2M2QzbDFkejhIRG1DSUF5R0ZWM2JwUF9faEJ0cnI5YVQ5U2Z4TXQwa0pkTQ?oc=5",
       "date": "Wed, 02 Dec 2026 13:08:38 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Warm Weather Tests Key Support at $3.40 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkVEUVU4UGVpcGc2TWpYM3pXaEZxNXZIbm9FUjFlVHdFYzhiV0Frc2xkUnBDUGNVYks2UTJjRVh2TzZiQkw5QjBJeUx5blhFN2REZWxfcDBKeU50a0ZxNkgtSXdiTGxOQTN2d010eEJ5T0VMNGlCemNqc3hVRDBsU05rVkt5OFRFRXhqeFo0MG1tVVAyTHR4NWxCQjBKa095Rk4yVDVzcFZaNndfSEw4ZDFyWnNnQnM?oc=5",
-      "date": "Wed, 02 Dec 2026 13:24:55 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Superior mayor discusses how city and allies blocked power plant - Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc28wQV9rRlc1YndMTl9lREp4ejFNTVFJQ0ZYY0ZIQVpuT3VMOWU0MjhZaENVM05paWZsVnlTWnluZjhHbnYyVWNSSWdvT3FvZXU0eXhqV3JSc084RURtMkFmZFFRTHplWHh2S1F4cS10em1mcGNhcURyeE1OdFBtRXJIaGhZR2dNcmZqc1ZQUTlvMGZQVG9Tem5EVVoxT2tFa2hUeUdsWS1JR1N5bFQ2eTVFbHdGNG1ZcGYwTnRlanFneDFVRXBTVU5MaTBEUQ?oc=5",
-      "date": "Wed, 02 Dec 2026 11:03:15 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
