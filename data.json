@@ -1,13 +1,13 @@
 {
-  "updated_at": "02.12.2026 22:48 SEČ",
+  "updated_at": "03.12.2026 00:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.52,
-  "change_pct": 1.0,
+  "price": 3.516,
+  "change_pct": 0.89,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 23,
   "plan": {
-    "entry": 3.52,
+    "entry": 3.516,
     "sl": 3.387,
     "tp1": 3.587,
     "tp2": 3.689,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.587) pro Long nebo S1 (3.387) pro Short."
   },
   "indicators": {
-    "ema20": 3.515,
+    "ema20": 3.514,
     "ema50": 3.505,
-    "ema200": 3.466,
-    "rsi": 51.7,
-    "macd": 0.0069,
-    "atr": 0.043
+    "ema200": 3.467,
+    "rsi": 51.0,
+    "macd": 0.0057,
+    "atr": 0.041
   },
   "levels": {
     "r2": 3.689,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.520) je nad D1 EMA50 (3.135)."
+      "text": "Denní trend (D1) je býčí: cena (3.516) je nad D1 EMA50 (3.135)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.515) > EMA50 (3.505)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.514) > EMA50 (3.505)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.466)."
+      "text": "Cena se drží nad H1 EMA200 (3.467)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (51.7)."
+      "text": "RSI (14) na H1 je neutrální (51.0)."
     },
     {
       "type": "bear",
@@ -80,15 +80,9 @@
   "warnings": [],
   "news": [
     {
-      "title": "Mild Weather Fails to Curb Algonquin Natural Gas Baseload Premiums - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1NLTHZaR1ljQnFrc0EwWHFJZklidzZGZlBtMXR1LW40V0xTZWR5TG9pblgxZHRiWVk0RE9xUzVrT3FDYURfSGpQeks1Y2tTNnhDSUhPWEdJSkpmbWpfZmRxdHpwMEhfZ2M5RFBRWERubXRBbHVacl93dDMtUHkya1BSelAySUxIQ3NuM1NnN3RKZTFXSVoydEYtNFpZMjZVU0E?oc=5",
-      "date": "Wed, 02 Dec 2026 15:57:06 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
-      "date": "Wed, 02 Dec 2026 21:29:45 GMT",
+      "date": "Wed, 02 Dec 2026 21:34:12 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,15 +92,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn - Data Center Dynamics",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFN5TGdoR0FHMHJxTjRxeERSWWxSVWFHeXoxZnBwMWsyYTFVVUNYdEZockI3UFhsc2NYRVQxNUM1cHB2V1hxcXNzUEZWNFFMdHFGRlYzbk83M1BuVkdOdjdTMHNKSWxQZ3RsZjUzUGxKRkMtZE5JM1FJM1BhN2JNdF9MV3NpbFpsUWZaSlFxbVVJclhrcy1BV1g1a21EWWVBSlpIQzAxazN6OFE?oc=5",
-      "date": "Wed, 02 Dec 2026 12:25:07 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Mild Weather Fails to Curb Algonquin Natural Gas Baseload Premiums - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1NLTHZaR1ljQnFrc0EwWHFJZklidzZGZlBtMXR1LW40V0xTZWR5TG9pblgxZHRiWVk0RE9xUzVrT3FDYURfSGpQeks1Y2tTNnhDSUhPWEdJSkpmbWpfZmRxdHpwMEhfZ2M5RFBRWERubXRBbHVacl93dDMtUHkya1BSelAySUxIQ3NuM1NnN3RKZTFXSVoydEYtNFpZMjZVU0E?oc=5",
+      "date": "Wed, 02 Dec 2026 15:57:06 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Excavation damage likely sparked pipeline fire seen for miles in West Alabama - AL.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXdHS3JUb2lBcER3cDFPNl91aHpkVTlPSU1HTTdpRjRzSlJUVXVJS2x0UVpaVnNxdjRQaVZlUzM4Rm4tUGZENjdtTGR1SGw3aUJNQ3RFU2kzTnl0ZHg0V3U4TlFPUWNRQ3pYUzJqcV9jU3BFc294b2cxQS05SXpkX1VOWk40b2FmX21VWkZ0aGdSdk9VMlZtMUhSY0F6enRBbnBrdS1PVkFTWlF0SHFET1ktRknSAcgBQVVfeXFMTTd2Z2ZiSDVxbkUxM1ZnQlFGY3dvenlwZEhpVTVjMTNmdkY4OGpnbHBYWUJaOHVXNWhRc3RPcVFmRVZUTDFPMzB1ZThBYXFFODZ6YlZWT2cwZnFYUktqYnZvYmEtUlI5RFBQZW5Zb1dwWmRLNGVtSVhBM194eHJOSGVwZjVLckRpUGJab2ZYRXhFYjAzbWZ3S21ERzVvQktfQldCeGdrOWZyWHMyeThGQVFsNEVwVDEtWWRzcENXOS1RSFg4SVJoYXE?oc=5",
       "date": "Wed, 02 Dec 2026 21:31:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn - Data Center Dynamics",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFN5TGdoR0FHMHJxTjRxeERSWWxSVWFHeXoxZnBwMWsyYTFVVUNYdEZockI3UFhsc2NYRVQxNUM1cHB2V1hxcXNzUEZWNFFMdHFGRlYzbk83M1BuVkdOdjdTMHNKSWxQZ3RsZjUzUGxKRkMtZE5JM1FJM1BhN2JNdF9MV3NpbFpsUWZaSlFxbVVJclhrcy1BV1g1a21EWWVBSlpIQzAxazN6OFE?oc=5",
+      "date": "Wed, 02 Dec 2026 12:25:07 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Bottoms Up – How We Turn a Data Center’s Megawatts into Natural Gas Demand - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUFzQ1QwN25zdmhOOGNETlAzbU80V0xPSXVERFl5ZzVXajlPaXZrYUUyTU1lYkFpNkVSZkhZZFFoVktKeUhDeFdBRjhTNUtpQXIwd0R1RlNEOHEzeThqbDVxeklFOERUQkpkN1NKeEd3Zk85OGpPVHAwNUNxRjB3SmNTSUh1QUw0VXFDU1RnQUZxeWhLRmF3?oc=5",
-      "date": "Wed, 02 Dec 2026 06:00:00 GMT",
+      "title": "Permian natural gas to power major West Texas AI development - Oil & Gas 360",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUptNVdrMV9MTjMtVTdTaUkteElsMDAwVmJvbk1haVZKajF3SE53Zy1Ubl9BdUFjSHpBUTZnSFpvZ1Rpd1Nhc3ZaMWFIckljbVJVVlhsdTdiY3dhbFoxUWdlX3k0QTFzRElLSnZvd1VNUE81WGdOdDRwR3hUaWJCbFJPbGFSUml3T2xWc2F1OU5xM19M?oc=5",
+      "date": "Wed, 02 Dec 2026 22:45:46 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Utah’s coal country OKs plans for more data centers and a massive natural gas plant - The Salt Lake Tribune",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNW12dDkzX05scGdwcW5HMGxDTjVIZ1JHRnpYS29LZWpLdnlqd285TmZwSS04NVBHZ0ZCNFVRa2hkTmNZbnNXZ3B5TV9Pd09vNjByTl82TzY0WjIwSTZQYVNMS1A2M2QzbDFkejhIRG1DSUF5R0ZWM2JwUF9faEJ0cnI5YVQ5U2Z4TXQwa0pkTQ?oc=5",
-      "date": "Wed, 02 Dec 2026 13:08:38 GMT",
+      "title": "Bottoms Up – How We Turn a Data Center’s Megawatts into Natural Gas Demand - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUFzQ1QwN25zdmhOOGNETlAzbU80V0xPSXVERFl5ZzVXajlPaXZrYUUyTU1lYkFpNkVSZkhZZFFoVktKeUhDeFdBRjhTNUtpQXIwd0R1RlNEOHEzeThqbDVxeklFOERUQkpkN1NKeEd3Zk85OGpPVHAwNUNxRjB3SmNTSUh1QUw0VXFDU1RnQUZxeWhLRmF3?oc=5",
+      "date": "Wed, 02 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
