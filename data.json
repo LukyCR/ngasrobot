@@ -1,33 +1,33 @@
 {
-  "updated_at": "03.12.2026 05:25 SEČ",
+  "updated_at": "03.12.2026 08:15 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.495,
-  "change_pct": 0.29,
+  "price": 3.49,
+  "change_pct": -1.75,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -7,
   "plan": {
-    "entry": 3.495,
-    "sl": 3.387,
-    "tp1": 3.587,
-    "tp2": 3.689,
+    "entry": 3.49,
+    "sl": 3.46,
+    "tp1": 3.643,
+    "tp2": 3.735,
     "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.587) pro Long nebo S1 (3.387) pro Short."
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.643) pro Long nebo S1 (3.460) pro Short."
   },
   "indicators": {
-    "ema20": 3.509,
+    "ema20": 3.507,
     "ema50": 3.504,
-    "ema200": 3.468,
-    "rsi": 47.1,
-    "macd": -0.0003,
-    "atr": 0.032
+    "ema200": 3.469,
+    "rsi": 45.9,
+    "macd": -0.002,
+    "atr": 0.031
   },
   "levels": {
-    "r2": 3.689,
-    "r1": 3.587,
-    "pivot": 3.489,
-    "s1": 3.387,
-    "s2": 3.289
+    "r2": 3.735,
+    "r1": 3.643,
+    "pivot": 3.552,
+    "s1": 3.46,
+    "s2": 3.369
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.495) je nad D1 EMA50 (3.134)."
+      "text": "Denní trend (D1) je býčí: cena (3.490) je nad D1 EMA50 (3.151)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.468)."
+      "text": "Cena se drží nad H1 EMA200 (3.469)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 47.1 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 45.9 – převládá prodejní tlak."
     },
     {
       "type": "bear",
@@ -80,15 +80,21 @@
   "warnings": [],
   "news": [
     {
-      "title": "UNG Trailed Natural Gas Prices by $154,470 on $300,000. Futures Rolls Are a Big Reason Why - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGdLUHFQUl9hUjFOZEdCUGhnZmU0SWFRanBsZ2dNWXhVTmpqQ0VsaUdsSlhBYVhEb3ZVTFVZRk5KRE54OUhtUGw1dGpNY1RheGRNTlVDRWx2R3BtOWVLVGo0Yk1aaWZXWW1ONld4VXlZVUdobHdJVlhtUmRZMVVqMVZkMHFsVjVRWFA1a0p5Y2VfUmNZZkZkLTBYOHlzcDJsSy1CMDVKN2l1bkxmS2dHcUhzZzNiN19ZajFDTW5qZDE5clQ2Sm0zaktObnFTdw?oc=5",
-      "date": "Thu, 03 Dec 2026 00:03:00 GMT",
+      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
+      "date": "Thu, 03 Dec 2026 05:26:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
-      "date": "Thu, 03 Dec 2026 03:29:46 GMT",
+      "title": "Piedmont Natural Gas lowers North Carolina rates for sixth time in 2026 - Duke Energy | News Center",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnJzZUl3NUU0VU5FeFZFdE9rWm1GUUVtcTJ3aFlTWExpWWE3ZUdMMnRtUm5uZE9FUFNEQjhmVG1WYVREeXlidjZaME96T21HaG8zWEduRUFfQW8teG4xY191d0hTMENGTmV4VjFxQXFINFNzc2RvbDNWMkdWem11VnozX3BGYkJ4NFVJNmZkbVE5SG53bkhuZHBVNWVFUEV5T2xuTG5pdFVxamhCVHc?oc=5",
+      "date": "Wed, 02 Dec 2026 15:39:23 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "UNG Trailed Natural Gas Prices by $154,470 on $300,000. Futures Rolls Are a Big Reason Why - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGdLUHFQUl9hUjFOZEdCUGhnZmU0SWFRanBsZ2dNWXhVTmpqQ0VsaUdsSlhBYVhEb3ZVTFVZRk5KRE54OUhtUGw1dGpNY1RheGRNTlVDRWx2R3BtOWVLVGo0Yk1aaWZXWW1ONld4VXlZVUdobHdJVlhtUmRZMVVqMVZkMHFsVjVRWFA1a0p5Y2VfUmNZZkZkLTBYOHlzcDJsSy1CMDVKN2l1bkxmS2dHcUhzZzNiN19ZajFDTW5qZDE5clQ2Sm0zaktObnFTdw?oc=5",
+      "date": "Thu, 03 Dec 2026 00:03:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -96,6 +102,12 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxhTmdDb0VwVy1qR1pVNGlCS2FySDhTVzFDSWhmNVdHSWNHZUs4V0lBUFZVRF92ZHZpci1SUmcwVVBwNTI0eEczZnVtT240UXNuRl9IRmFsWjBzWks5RV9vTzlFbjV2TnhXT09TQWNuSm1vR2E4QUlhcmh3RVVoTVRZOW1jR3pvcTR6VFJ1VmJhSURuOUgxSmt3LXV4Y2RaQVdheGY3SnNlUGExQ3FFTHFwR29ZRkZsMVE?oc=5",
       "date": "Thu, 03 Dec 2026 00:33:00 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Mild Weather Fails to Curb Algonquin Natural Gas Baseload Premiums - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1NLTHZaR1ljQnFrc0EwWHFJZklidzZGZlBtMXR1LW40V0xTZWR5TG9pblgxZHRiWVk0RE9xUzVrT3FDYURfSGpQeks1Y2tTNnhDSUhPWEdJSkpmbWpfZmRxdHpwMEhfZ2M5RFBRWERubXRBbHVacl93dDMtUHkya1BSelAySUxIQ3NuM1NnN3RKZTFXSVoydEYtNFpZMjZVU0E?oc=5",
+      "date": "Wed, 02 Dec 2026 15:57:06 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Permian natural gas to power major West Texas AI development - Oil & Gas 360",
@@ -110,21 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Mild Weather Fails to Curb Algonquin Natural Gas Baseload Premiums - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1NLTHZaR1ljQnFrc0EwWHFJZklidzZGZlBtMXR1LW40V0xTZWR5TG9pblgxZHRiWVk0RE9xUzVrT3FDYURfSGpQeks1Y2tTNnhDSUhPWEdJSkpmbWpfZmRxdHpwMEhfZ2M5RFBRWERubXRBbHVacl93dDMtUHkya1BSelAySUxIQ3NuM1NnN3RKZTFXSVoydEYtNFpZMjZVU0E?oc=5",
-      "date": "Wed, 02 Dec 2026 15:57:06 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "Piedmont Natural Gas cuts rates for sixth time this year - WSOC TV",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0paMVhxYmxkb1V5T1JBaExDcUJFLXlUemc3NW1NSFppMURWcGI5d2l1cWc4UUtpd3padDJaMzVKdDRxckUtUVRTQjJ3Z24yR2JDYXU0RzNwdExuc2Z2S0t4U2ttamxmU2xhVWxwMVlQdThyd0xJck9kbmxmR3p5ZmJFSjktMzFzWFBib1ZROWlNVVRQd0lZXy16Z1NTR1RsMlZBalBHWmdpT1BQano3Y21WRUTSAcgBQVVfeXFMT1A4b3YtbVFRQ3E1Q0tpYW5uZUdiUlhzWHBoR2VTYWJHejctaDdzNDB5ZXJqOGVMdXVrcTJ0UmNZcllSa2E4aHItazhNczA2cnhyb3V6VGZBTms2bl9RQ0N1RmtUSUVGczBuWEFtSXlGUkhWRWZBWC1OVndaeTF1V2RYUDVrREc2WElNNm45bEZHbFEtcjlIUDZneXJhZXRtWklQZEFrdHB1S0M5M08xQ01sZzZzcG1QTndfYllrTGw0VXVwZTdSLWc?oc=5",
       "date": "Wed, 02 Dec 2026 20:43:46 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn - Data Center Dynamics",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFN5TGdoR0FHMHJxTjRxeERSWWxSVWFHeXoxZnBwMWsyYTFVVUNYdEZockI3UFhsc2NYRVQxNUM1cHB2V1hxcXNzUEZWNFFMdHFGRlYzbk83M1BuVkdOdjdTMHNKSWxQZ3RsZjUzUGxKRkMtZE5JM1FJM1BhN2JNdF9MV3NpbFpsUWZaSlFxbVVJclhrcy1BV1g1a21EWWVBSlpIQzAxazN6OFE?oc=5",
-      "date": "Wed, 02 Dec 2026 12:25:07 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
