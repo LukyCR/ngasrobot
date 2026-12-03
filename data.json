@@ -1,26 +1,26 @@
 {
-  "updated_at": "03.12.2026 19:47 SEČ",
+  "updated_at": "03.12.2026 21:55 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.671,
-  "change_pct": 3.35,
+  "price": 3.693,
+  "change_pct": 3.97,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 39,
+  "score": 50,
   "plan": {
-    "entry": 3.671,
-    "sl": 3.605,
-    "tp1": 3.759,
-    "tp2": 3.825,
+    "entry": 3.693,
+    "sl": 3.626,
+    "tp1": 3.783,
+    "tp2": 3.85,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.543)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.569)."
   },
   "indicators": {
-    "ema20": 3.543,
-    "ema50": 3.52,
-    "ema200": 3.477,
-    "rsi": 72.2,
-    "macd": 0.028,
-    "atr": 0.044
+    "ema20": 3.569,
+    "ema50": 3.533,
+    "ema200": 3.481,
+    "rsi": 71.0,
+    "macd": 0.0412,
+    "atr": 0.045
   },
   "levels": {
     "r2": 3.735,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.671) je nad D1 EMA50 (3.158)."
+      "text": "Denní trend (D1) je býčí: cena (3.693) je nad D1 EMA50 (3.158)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.543) > EMA50 (3.520)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.569) > EMA50 (3.533)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.477)."
+      "text": "Cena se drží nad H1 EMA200 (3.481)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) je překoupené (72.2) – riziko korekce."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (71.0)."
     },
     {
       "type": "bull",
@@ -82,13 +82,19 @@
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
-      "date": "Thu, 03 Dec 2026 15:58:59 GMT",
+      "date": "Thu, 03 Dec 2026 16:00:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Permitting overhaul hastens natural gas boom - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:54:58 GMT",
+      "date": "Thu, 03 Dec 2026 10:17:18 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Gulf Coast Industrial Natural Gas Demand Gains Steam, Global Rivals Feel the Heat - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVhlYkk5ZkttUklMZENISTJKclpPTWxIaXNtbklISHg5dk92Wkl4VnJIWklxR1c2Y3hBNWVXLUp0ZG5POWZLaEJ4S0I5YnRjT2ZVdF8zSkIyWkNsWXFBdi1ucnlmVkQ0RjN4dVdYaE9QN09GWnE1WDV2c1RnZDhTUkJSZ09XX3BXSjdTZkVBZ1lPaTFGZzdjZGVsWDhaTGc0dk12MFBfWE5hZ3hjc3BJRXAzTzA?oc=5",
+      "date": "Thu, 03 Dec 2026 19:42:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,9 +110,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Seesawing Natural Gas Futures Weaken Ahead of Weekly Inventory Data - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdhSmVla09PVktvaUd5WklhU3lNZC1zdTNBMllnZVI4bHRLUDZ0MHYtWkIyTGx5enlDX3paQ0szVHlwY1JDMkFhYVJuaEo4NlBzRzBveE9URFJ5VzZsMHJ6QkJpbHVyNkdNUndXbHJXbDRXQVh6cF9Jam0zTk41c2tmTjJEU1NDeVdkdFN0M3FIV1ppMWk2UlYtQlpMVk54X3dFVA?oc=5",
-      "date": "Thu, 03 Dec 2026 13:39:00 GMT",
+      "title": "Security Alert: Natural Gas Leak near Colegio San Roberto in San Pedro Garza Garcia, Nuevo Leon - December 3, 2026 - U.S. Embassy & Consulates in Mexico (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9XYmRKdU9PbWtBV0VnbXdodUFCcG9HTThXSW5RYk4tSkdBcWpEMDBsa3BvdWI0YmN4aXp4c3B2UV9jNC1XMzNsVkdyUFNkTXU3aGdmYmVDSkdEenZISzlKT1Q3SDVGWmtJeVhqTGt0ZHlSVDhfNFdFbWp2MFhCVGZsN0R3WEpHTFRQNmhfWVVTdE54VVNUYVB3dl81bno2WUp6b0dSOF9YSXdwR2hIREREMlF6b3RQdWU2cEMza3NqWi1GTWdhT2s3Q1Q3UmZF?oc=5",
+      "date": "Thu, 03 Dec 2026 20:24:50 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Warm Forecast Gives Sellers an Edge Ahead of EIA Report - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb2drSTlNZXZEd1U3V2V0SnRJa0RWS3EzT00zMDEzUm9uN3BXcnZaUTI1SEJDN284bnB5bkVWamNBLWVKU1JTMS1ueWF1Q0Y4Wk1mX2VUSi1CakFCLU41SGJPcV9BR1FiQnEzZ2dtUTVteDFBOFc0ZERkQTVySk5tUjNUWkRrUHNxRjA1dkNqZXNmeWRpd2I4UzY5NU1IcEh2d0IwVE1pZHYxWVVTTEhRbHBvWE45NG94UkppS2RCMHo?oc=5",
-      "date": "Thu, 03 Dec 2026 14:13:12 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "U.S. natural gas inventory net change of -24 Bcf for week ended November 27 – EIA - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWFRFbFBELU55TDMwUTdRa0Vad0g5a2U4aGRod21DVEtWdk1YdFN4NGNfM2VKQ2h5Wml3bE9SV0tfaFFPV0ttbnlaNWEzOUE5QWx4ZnZZSTFkOEx5eDFCWFpSd01FU0ZZZ09pTS04N1VHQXNYeG9sdXhkUi00XzE3RTNqUE4waF85aHIwaUtmU19aSmQyUWFWZFZPdzZwMGlfOFItd216Y0ozdXFUSllnUEV4UlpqQ194X1FqeTJRUWJfSUs3Q0RDd1RXaS00NVJHTjFIR01VMA?oc=5",
-      "date": "Thu, 03 Dec 2026 15:30:41 GMT",
+      "title": "US Natural Gas Pipeline Exports to Mexico Rebound Above 6 Bcf/d - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb1B0b1V3OVJwRDBkaGQyOEExOVhzV3RkNkRHLUFua2xvOUR4WEt0U3RWcFlXejQ5Z1VRakV3azhnbkd5R3hPRHhxYXpDZ1hjMmxDR3FjZU50aUx5dFBCQlVyYm1ISncwX01mejhUUEZTM0QyeVRLSE5SUGxtaG1NUzJGOTlvOUtUVkpYNEY5SDFWNnY2Ry1sZnhjLVg?oc=5",
+      "date": "Thu, 03 Dec 2026 19:12:03 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
