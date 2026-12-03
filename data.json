@@ -1,26 +1,26 @@
 {
-  "updated_at": "03.12.2026 21:55 SEČ",
+  "updated_at": "03.12.2026 23:30 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.693,
-  "change_pct": 3.97,
+  "price": 3.683,
+  "change_pct": 3.69,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "score": 41,
   "plan": {
-    "entry": 3.693,
-    "sl": 3.626,
-    "tp1": 3.783,
-    "tp2": 3.85,
+    "entry": 3.683,
+    "sl": 3.618,
+    "tp1": 3.77,
+    "tp2": 3.835,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.569)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.579)."
   },
   "indicators": {
-    "ema20": 3.569,
-    "ema50": 3.533,
-    "ema200": 3.481,
-    "rsi": 71.0,
-    "macd": 0.0412,
-    "atr": 0.045
+    "ema20": 3.579,
+    "ema50": 3.538,
+    "ema200": 3.483,
+    "rsi": 70.2,
+    "macd": 0.044,
+    "atr": 0.043
   },
   "levels": {
     "r2": 3.735,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.693) je nad D1 EMA50 (3.158)."
+      "text": "Denní trend (D1) je býčí: cena (3.683) je nad D1 EMA50 (3.158)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.569) > EMA50 (3.533)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.579) > EMA50 (3.538)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.481)."
+      "text": "Cena se drží nad H1 EMA200 (3.483)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (71.0)."
+      "text": "RSI (14) na H1 je neutrální (70.2)."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -88,7 +88,13 @@
     {
       "title": "Permitting overhaul hastens natural gas boom - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:17:18 GMT",
+      "date": "Thu, 03 Dec 2026 10:18:21 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdrMGo3Q19sRHExQTFzbjNxNFhGNllLM0d0WkowUl9YMFZJOVY1N256cDJGSDk1dk9oZUVxT1NFZHFnMHdZQjJ1YVctbW8zUmkxXzJHUENVbjlieUdsbjM4Qnp1WFpMY3pEWjdNQkZwWVJ0NFhOd2s3TUpnbERQa1ZfaS1xZ1FZQ1dGMWJhUWRyQVI0ZUZkbDRpUHpSYWlfb2htSTFQejZUXzJCZVJEZw?oc=5",
+      "date": "Thu, 03 Dec 2026 14:03:55 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,10 +104,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdrMGo3Q19sRHExQTFzbjNxNFhGNllLM0d0WkowUl9YMFZJOVY1N256cDJGSDk1dk9oZUVxT1NFZHFnMHdZQjJ1YVctbW8zUmkxXzJHUENVbjlieUdsbjM4Qnp1WFpMY3pEWjdNQkZwWVJ0NFhOd2s3TUpnbERQa1ZfaS1xZ1FZQ1dGMWJhUWRyQVI0ZUZkbDRpUHpSYWlfb2htSTFQejZUXzJCZVJEZw?oc=5",
-      "date": "Thu, 03 Dec 2026 14:03:55 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Forecast: Winter Cold Raises Short Squeeze Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM29ONHRKQk1Sc2p6Njduc0pjd29lZzlkVVM1VDk0SXJBZmRIS185RTRKaDFvN1ZWakJTYWdWckxJRk5weXppMjJDOWtwUEc4dklFOTVTNGVtN0xlaWduSEVEN05GSGt0N00tQXdNYWZmajFVam54ZGxuNzgya1N0QS1SNV80VEVNT2ZNemtvR3NLR1dHaTRWSjM3SDZ0dEIwNWVvbjdtUC1vd2JpM3c?oc=5",
+      "date": "Thu, 03 Dec 2026 21:10:18 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "Calumet County group holds talk on groundwater over natural gas power plant concerns - WCAX",
@@ -110,21 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Security Alert: Natural Gas Leak near Colegio San Roberto in San Pedro Garza Garcia, Nuevo Leon - December 3, 2026 - U.S. Embassy & Consulates in Mexico (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9XYmRKdU9PbWtBV0VnbXdodUFCcG9HTThXSW5RYk4tSkdBcWpEMDBsa3BvdWI0YmN4aXp4c3B2UV9jNC1XMzNsVkdyUFNkTXU3aGdmYmVDSkdEenZISzlKT1Q3SDVGWmtJeVhqTGt0ZHlSVDhfNFdFbWp2MFhCVGZsN0R3WEpHTFRQNmhfWVVTdE54VVNUYVB3dl81bno2WUp6b0dSOF9YSXdwR2hIREREMlF6b3RQdWU2cEMza3NqWi1GTWdhT2s3Q1Q3UmZF?oc=5",
-      "date": "Thu, 03 Dec 2026 20:24:50 GMT",
+      "title": "Peoples Natural Gas customers will have higher rates in 2027 - Pittsburgh Post-Gazette",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdS1SSEVtdXhMMTRDdE52NW96M1JiVE1wTmhwR3U1UnNpclZ2U2V2WUxubnh4bHZoN0p2TkVBVGJXVFJfdXJyazU0d1pNLXM5UXo2d0ZNcVVEa1U3cjZYVU9HRWlmZFJvTjdwZDI2MTJoTU1oWDBMYkpLeGFpa2Jjb2RfSnhjYnIzWDVvUzRoVk1qOUFwNUMzc1UxVHZIUTRReU5qZWhoUlNkUQ?oc=5",
+      "date": "Thu, 03 Dec 2026 22:10:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Piedmont Natural Gas Cuts South Carolina Rates, Saves Customers $42 Annually - ChemAnalyst",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVcwTG9WUWYyc2VMaWFsZE50cFhhOXZCTXN1VDdEREdGeFQ3LU8zSUdhbHRJUnVTLUtFdS0tT1REeE01aGRuVVhsdlVYWHFVMXR6THZBNi1jdXhlZWxMNDdzck9wUTk0SUk2T0s5blBlcUxURjJoNmdhaXN5OUlrS2tpY1JQenJGV2ZWdXNueDVXVnpScExSYUFERDF6eTZxMEpvZ2tmeGFFdnFGQldlQw?oc=5",
-      "date": "Thu, 03 Dec 2026 14:03:21 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US Natural Gas Pipeline Exports to Mexico Rebound Above 6 Bcf/d - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb1B0b1V3OVJwRDBkaGQyOEExOVhzV3RkNkRHLUFua2xvOUR4WEt0U3RWcFlXejQ5Z1VRakV3azhnbkd5R3hPRHhxYXpDZ1hjMmxDR3FjZU50aUx5dFBCQlVyYm1ISncwX01mejhUUEZTM0QyeVRLSE5SUGxtaG1NUzJGOTlvOUtUVkpYNEY5SDFWNnY2Ry1sZnhjLVg?oc=5",
-      "date": "Thu, 03 Dec 2026 19:12:03 GMT",
+      "title": "MPSC approves sale of Spire’s Mississippi Natural Gas Business to Delta Utilities - Vicksburg Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM01MMVYtZWtGNFhBc2VpSXFCLS1zN1ZxTzFZZE9RNmJvbW90SFRLajRleW5kSk85SV93THl4R1hwTjBmU1doYTcyMWhRdkQ2c25nazVtS2lDTFV0OUZaRzhucENkUHpjVy1hcTMzdHBNTWowNXFhNThSYnYtWHUtLWgzSXR5bjFwUkplYWNkQVpzOGhuLXRnWGhQb0ZaV0dpc2ttWTRWSzUwRWM?oc=5",
+      "date": "Thu, 03 Dec 2026 20:55:04 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
