@@ -1,26 +1,26 @@
 {
-  "updated_at": "03.12.2026 17:19 SEČ",
+  "updated_at": "03.12.2026 19:47 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.554,
-  "change_pct": 0.06,
+  "price": 3.671,
+  "change_pct": 3.35,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 59,
+  "score": 39,
   "plan": {
-    "entry": 3.554,
-    "sl": 3.496,
-    "tp1": 3.631,
-    "tp2": 3.689,
+    "entry": 3.671,
+    "sl": 3.605,
+    "tp1": 3.759,
+    "tp2": 3.825,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.513)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.543)."
   },
   "indicators": {
-    "ema20": 3.513,
-    "ema50": 3.507,
-    "ema200": 3.473,
-    "rsi": 58.9,
-    "macd": 0.0069,
-    "atr": 0.039
+    "ema20": 3.543,
+    "ema50": 3.52,
+    "ema200": 3.477,
+    "rsi": 72.2,
+    "macd": 0.028,
+    "atr": 0.044
   },
   "levels": {
     "r2": 3.735,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.554) je nad D1 EMA50 (3.153)."
+      "text": "Denní trend (D1) je býčí: cena (3.671) je nad D1 EMA50 (3.158)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.513) > EMA50 (3.507)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.543) > EMA50 (3.520)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.473)."
+      "text": "Cena se drží nad H1 EMA200 (3.477)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 58.9 – zdravé nákupní momentum."
+      "type": "bear",
+      "text": "RSI (14) je překoupené (72.2) – riziko korekce."
     },
     {
       "type": "bull",
@@ -77,9 +77,7 @@
       "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
-  ],
+  "warnings": [],
   "news": [
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
@@ -90,11 +88,11 @@
     {
       "title": "Permitting overhaul hastens natural gas boom - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:18:21 GMT",
+      "date": "Thu, 03 Dec 2026 10:54:58 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg.com",
+      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdrMGo3Q19sRHExQTFzbjNxNFhGNllLM0d0WkowUl9YMFZJOVY1N256cDJGSDk1dk9oZUVxT1NFZHFnMHdZQjJ1YVctbW8zUmkxXzJHUENVbjlieUdsbjM4Qnp1WFpMY3pEWjdNQkZwWVJ0NFhOd2s3TUpnbERQa1ZfaS1xZ1FZQ1dGMWJhUWRyQVI0ZUZkbDRpUHpSYWlfb2htSTFQejZUXzJCZVJEZw?oc=5",
       "date": "Thu, 03 Dec 2026 14:03:55 GMT",
       "sentiment": "NEUTRAL"
@@ -106,7 +104,7 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "See-sawing Natural Gas Futures Weaken Ahead of Weekly Inventory Data - Natural Gas Intelligence",
+      "title": "Seesawing Natural Gas Futures Weaken Ahead of Weekly Inventory Data - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdhSmVla09PVktvaUd5WklhU3lNZC1zdTNBMllnZVI4bHRLUDZ0MHYtWkIyTGx5enlDX3paQ0szVHlwY1JDMkFhYVJuaEo4NlBzRzBveE9URFJ5VzZsMHJ6QkJpbHVyNkdNUndXbHJXbDRXQVh6cF9Jam0zTk41c2tmTjJEU1NDeVdkdFN0M3FIV1ppMWk2UlYtQlpMVk54X3dFVA?oc=5",
       "date": "Thu, 03 Dec 2026 13:39:00 GMT",
       "sentiment": "NEUTRAL"
