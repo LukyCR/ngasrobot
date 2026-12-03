@@ -1,13 +1,13 @@
 {
-  "updated_at": "03.12.2026 02:51 SEČ",
+  "updated_at": "03.12.2026 05:25 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.514,
-  "change_pct": 0.83,
+  "price": 3.495,
+  "change_pct": 0.29,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 5,
+  "score": -7,
   "plan": {
-    "entry": 3.514,
+    "entry": 3.495,
     "sl": 3.387,
     "tp1": 3.587,
     "tp2": 3.689,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.587) pro Long nebo S1 (3.387) pro Short."
   },
   "indicators": {
-    "ema20": 3.514,
-    "ema50": 3.506,
+    "ema20": 3.509,
+    "ema50": 3.504,
     "ema200": 3.468,
-    "rsi": 50.5,
-    "macd": 0.0048,
-    "atr": 0.037
+    "rsi": 47.1,
+    "macd": -0.0003,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.689,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.514) je nad D1 EMA50 (3.135)."
+      "text": "Denní trend (D1) je býčí: cena (3.495) je nad D1 EMA50 (3.134)."
     },
     {
       "type": "neutral",
@@ -65,8 +65,8 @@
       "text": "Cena se drží nad H1 EMA200 (3.468)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.5)."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 47.1 – převládá prodejní tlak."
     },
     {
       "type": "bear",
@@ -80,15 +80,21 @@
   "warnings": [],
   "news": [
     {
-      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
-      "date": "Thu, 03 Dec 2026 01:23:32 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "UNG Trailed Natural Gas Prices by $154,470 on $300,000. Futures Rolls Are a Big Reason Why - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGdLUHFQUl9hUjFOZEdCUGhnZmU0SWFRanBsZ2dNWXhVTmpqQ0VsaUdsSlhBYVhEb3ZVTFVZRk5KRE54OUhtUGw1dGpNY1RheGRNTlVDRWx2R3BtOWVLVGo0Yk1aaWZXWW1ONld4VXlZVUdobHdJVlhtUmRZMVVqMVZkMHFsVjVRWFA1a0p5Y2VfUmNZZkZkLTBYOHlzcDJsSy1CMDVKN2l1bkxmS2dHcUhzZzNiN19ZajFDTW5qZDE5clQ2Sm0zaktObnFTdw?oc=5",
       "date": "Thu, 03 Dec 2026 00:03:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
+      "date": "Thu, 03 Dec 2026 03:29:46 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Proposed natural gas pipeline raises concerns among Northeast Alabama property owners - WAFF",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxhTmdDb0VwVy1qR1pVNGlCS2FySDhTVzFDSWhmNVdHSWNHZUs4V0lBUFZVRF92ZHZpci1SUmcwVVBwNTI0eEczZnVtT240UXNuRl9IRmFsWjBzWks5RV9vTzlFbjV2TnhXT09TQWNuSm1vR2E4QUlhcmh3RVVoTVRZOW1jR3pvcTR6VFJ1VmJhSURuOUgxSmt3LXV4Y2RaQVdheGY3SnNlUGExQ3FFTHFwR29ZRkZsMVE?oc=5",
+      "date": "Thu, 03 Dec 2026 00:33:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,21 +110,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Piedmont Natural Gas cuts rates for sixth time this year - WSOC TV",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0paMVhxYmxkb1V5T1JBaExDcUJFLXlUemc3NW1NSFppMURWcGI5d2l1cWc4UUtpd3padDJaMzVKdDRxckUtUVRTQjJ3Z24yR2JDYXU0RzNwdExuc2Z2S0t4U2ttamxmU2xhVWxwMVlQdThyd0xJck9kbmxmR3p5ZmJFSjktMzFzWFBib1ZROWlNVVRQd0lZXy16Z1NTR1RsMlZBalBHWmdpT1BQano3Y21WRUTSAcgBQVVfeXFMT1A4b3YtbVFRQ3E1Q0tpYW5uZUdiUlhzWHBoR2VTYWJHejctaDdzNDB5ZXJqOGVMdXVrcTJ0UmNZcllSa2E4aHItazhNczA2cnhyb3V6VGZBTms2bl9RQ0N1RmtUSUVGczBuWEFtSXlGUkhWRWZBWC1OVndaeTF1V2RYUDVrREc2WElNNm45bEZHbFEtcjlIUDZneXJhZXRtWklQZEFrdHB1S0M5M08xQ01sZzZzcG1QTndfYllrTGw0VXVwZTdSLWc?oc=5",
-      "date": "Wed, 02 Dec 2026 20:43:46 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Mild Weather Fails to Curb Algonquin Natural Gas Baseload Premiums - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1NLTHZaR1ljQnFrc0EwWHFJZklidzZGZlBtMXR1LW40V0xTZWR5TG9pblgxZHRiWVk0RE9xUzVrT3FDYURfSGpQeks1Y2tTNnhDSUhPWEdJSkpmbWpfZmRxdHpwMEhfZ2M5RFBRWERubXRBbHVacl93dDMtUHkya1BSelAySUxIQ3NuM1NnN3RKZTFXSVoydEYtNFpZMjZVU0E?oc=5",
       "date": "Wed, 02 Dec 2026 15:57:06 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Proposed natural gas pipeline raises concerns among Northeast Alabama property owners - WAFF",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxhTmdDb0VwVy1qR1pVNGlCS2FySDhTVzFDSWhmNVdHSWNHZUs4V0lBUFZVRF92ZHZpci1SUmcwVVBwNTI0eEczZnVtT240UXNuRl9IRmFsWjBzWks5RV9vTzlFbjV2TnhXT09TQWNuSm1vR2E4QUlhcmh3RVVoTVRZOW1jR3pvcTR6VFJ1VmJhSURuOUgxSmt3LXV4Y2RaQVdheGY3SnNlUGExQ3FFTHFwR29ZRkZsMVE?oc=5",
-      "date": "Thu, 03 Dec 2026 00:33:00 GMT",
+      "title": "Piedmont Natural Gas cuts rates for sixth time this year - WSOC TV",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0paMVhxYmxkb1V5T1JBaExDcUJFLXlUemc3NW1NSFppMURWcGI5d2l1cWc4UUtpd3padDJaMzVKdDRxckUtUVRTQjJ3Z24yR2JDYXU0RzNwdExuc2Z2S0t4U2ttamxmU2xhVWxwMVlQdThyd0xJck9kbmxmR3p5ZmJFSjktMzFzWFBib1ZROWlNVVRQd0lZXy16Z1NTR1RsMlZBalBHWmdpT1BQano3Y21WRUTSAcgBQVVfeXFMT1A4b3YtbVFRQ3E1Q0tpYW5uZUdiUlhzWHBoR2VTYWJHejctaDdzNDB5ZXJqOGVMdXVrcTJ0UmNZcllSa2E4aHItazhNczA2cnhyb3V6VGZBTms2bl9RQ0N1RmtUSUVGczBuWEFtSXlGUkhWRWZBWC1OVndaeTF1V2RYUDVrREc2WElNNm45bEZHbFEtcjlIUDZneXJhZXRtWklQZEFrdHB1S0M5M08xQ01sZzZzcG1QTndfYllrTGw0VXVwZTdSLWc?oc=5",
+      "date": "Wed, 02 Dec 2026 20:43:46 GMT",
       "sentiment": "NEUTRAL"
     },
     {
