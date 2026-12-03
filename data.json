@@ -1,26 +1,26 @@
 {
-  "updated_at": "03.12.2026 14:10 SEČ",
+  "updated_at": "03.12.2026 17:19 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.514,
-  "change_pct": -1.07,
+  "price": 3.554,
+  "change_pct": 0.06,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 62,
+  "score": 59,
   "plan": {
-    "entry": 3.514,
-    "sl": 3.467,
-    "tp1": 3.576,
-    "tp2": 3.623,
+    "entry": 3.554,
+    "sl": 3.496,
+    "tp1": 3.631,
+    "tp2": 3.689,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.503)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.513)."
   },
   "indicators": {
-    "ema20": 3.503,
-    "ema50": 3.502,
-    "ema200": 3.471,
-    "rsi": 52.6,
-    "macd": -0.0017,
-    "atr": 0.031
+    "ema20": 3.513,
+    "ema50": 3.507,
+    "ema200": 3.473,
+    "rsi": 58.9,
+    "macd": 0.0069,
+    "atr": 0.039
   },
   "levels": {
     "r2": 3.735,
@@ -41,32 +41,32 @@
   },
   "eia": {
     "available": true,
-    "report_date": "November 20, 2026",
-    "total_bcf": 3858,
+    "report_date": "November 27, 2026",
+    "total_bcf": 3834,
     "weekly_change_text": "-24 Bcf (čerpání)",
     "weekly_change_bcf": -24,
-    "vs_5y_text": "+80 Bcf nad 5Y průměrem (Přebytek)",
-    "vs_ly_text": "-79 Bcf oproti loňsku",
+    "vs_5y_text": "+96 Bcf nad 5Y průměrem (Přebytek)",
+    "vs_ly_text": "-91 Bcf oproti loňsku",
     "bias": "BEARISH",
     "score_impact": -8,
-    "summary": "Zásoby k November 20, 2026: 3858 Bcf | Týdenní změna: -24 Bcf (čerpání) | +80 Bcf nad 5Y průměrem (Přebytek)."
+    "summary": "Zásoby k November 27, 2026: 3834 Bcf | Týdenní změna: -24 Bcf (čerpání) | +96 Bcf nad 5Y průměrem (Přebytek)."
   },
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.514) je nad D1 EMA50 (3.151)."
+      "text": "Denní trend (D1) je býčí: cena (3.554) je nad D1 EMA50 (3.153)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.503) > EMA50 (3.502)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.513) > EMA50 (3.507)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.471)."
+      "text": "Cena se drží nad H1 EMA200 (3.473)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 52.6 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 58.9 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -74,60 +74,59 @@
     },
     {
       "type": "bear",
-      "text": "Zásoby EIA: +80 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
+      "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
   "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw).",
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
   ],
   "news": [
     {
+      "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
+      "date": "Thu, 03 Dec 2026 15:58:59 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Permitting overhaul hastens natural gas boom - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:17:18 GMT",
+      "date": "Thu, 03 Dec 2026 10:18:21 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "\"We're Running Out Of Power.\" Kevin O'Leary Calls Natural Gas \"One Of The Best Sectors To Invest In For The Next Three Years.\" Here Are The Stocks To Buy If He's Right - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRjBzTGY4cWhYQ3dDQ2xBSTBnNkFKM3FSZmptX2JyU1hCR2lUaXdnakhHem8xMDg4TUVXNWZhc3hTV3ZlOGNYM2ZBLXJOSGY0c1hEYlNzbVRNb1AzVUJyTzZTQ05nWU5CeWIwU2lOdWktaGZuNFlKbXVTOFdqVng3dGRyVkI3dXdaUmFJY1lKamFjb0pTZUh0d0VHLVlnWTFxZ0p2U0VFRmdRcWxzajRyZWhoUnhhM21BX3kwclFiVWcxTm9maWNRXzZINElWRE9HR1VhUnJuRzVWTkVxWGI5ZWI1TG9ncmVYb2FCNGdoVUt5SVgxM09FZ2swOUlEVzV0dkZLakZEdUtwYW82OUVnWFhIc05NRjZhSUNzQUI2dUEyQ1h5VTJvLVVn?oc=5",
-      "date": "Thu, 03 Dec 2026 10:27:00 GMT",
+      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdrMGo3Q19sRHExQTFzbjNxNFhGNllLM0d0WkowUl9YMFZJOVY1N256cDJGSDk1dk9oZUVxT1NFZHFnMHdZQjJ1YVctbW8zUmkxXzJHUENVbjlieUdsbjM4Qnp1WFpMY3pEWjdNQkZwWVJ0NFhOd2s3TUpnbERQa1ZfaS1xZ1FZQ1dGMWJhUWRyQVI0ZUZkbDRpUHpSYWlfb2htSTFQejZUXzJCZVJEZw?oc=5",
+      "date": "Thu, 03 Dec 2026 14:03:55 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
-      "date": "Thu, 03 Dec 2026 05:26:00 GMT",
+      "title": "Calumet County group holds talk on groundwater over natural gas power plant concerns - WCAX",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcndOTEV5SHZJNnRPSlJMbUJOajVTSC1RQ3dkVWtzaTh2RkhGX2g3QzNTQXE3bEJ4SW5xajRkN3M5aEpKdTZURlAyWkhBRmwzOGlTWjdOcUxRZ3o2NTZKclFYMkhBNWhJRlp5UVlqX2k0X3dpRHFnS2R4Q1FheDNVa1hIV3gtQURFc0E5aFFzcnIyRXdlcWYxME5WVWl1cWE2anBfdGFMS2kwUWhnNnI1blpTS0V1OXFqWkFXdQ?oc=5",
+      "date": "Thu, 03 Dec 2026 13:27:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Piedmont Natural Gas lowers rates for sixth time in 2026 - WCNC",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUm9zVFVOV2VGYjZlNlczdnY4U2ZLRzgyalJ2V1BMRlRvSk1XeHExa1M0QWVFMS1wVXNTTE1MbWF5dGdBZU94a3pORGVEdHh1eG8xakpxRF92QURqT2NXOVg4SnFsWnplSjVXSjllcV9IcW1KeDBjY1I3cGROb3Qzc0w2ckptZW9qRzA1WXdXYXBFbDZ4Wm9QRi05X3N5YTVUVEtxRUkwRXdid0NKRnFyZ3plbDRWYVFCQXZMWjN6eUdfWGdObjNUVjR4cw?oc=5",
-      "date": "Thu, 03 Dec 2026 11:49:00 GMT",
+      "title": "See-sawing Natural Gas Futures Weaken Ahead of Weekly Inventory Data - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdhSmVla09PVktvaUd5WklhU3lNZC1zdTNBMllnZVI4bHRLUDZ0MHYtWkIyTGx5enlDX3paQ0szVHlwY1JDMkFhYVJuaEo4NlBzRzBveE9URFJ5VzZsMHJ6QkJpbHVyNkdNUndXbHJXbDRXQVh6cF9Jam0zTk41c2tmTjJEU1NDeVdkdFN0M3FIV1ppMWk2UlYtQlpMVk54X3dFVA?oc=5",
+      "date": "Thu, 03 Dec 2026 13:39:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVl1dnpmQ3kwWUFyXzAwNmwzYmtPTDFBM0RxX29obWhMS25VMmlvOWRpRWtGRUI1aXpzbDJ4LUN4WHQxNm94ZEZhbGIzY3pkcFk0c3ZYaXBRak1RR2lLd2VMdW93SmIxX0pjQTVlLVhrUnZHcXBCS0JiQ2F2bnpFUjNlaEtIU3N0ZHBtVFJvQi1rUmMyTlVaa0dHTzR5aUg1TUxWOXhrYmoyUVZMMzF4UnJzNUFMRGZCSU9BRjM2ZEFSVnlsNGc?oc=5",
-      "date": "Thu, 03 Dec 2026 12:23:28 GMT",
+      "title": "Piedmont Natural Gas Cuts South Carolina Rates, Saves Customers $42 Annually - ChemAnalyst",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVcwTG9WUWYyc2VMaWFsZE50cFhhOXZCTXN1VDdEREdGeFQ3LU8zSUdhbHRJUnVTLUtFdS0tT1REeE01aGRuVVhsdlVYWHFVMXR6THZBNi1jdXhlZWxMNDdzck9wUTk0SUk2T0s5blBlcUxURjJoNmdhaXN5OUlrS2tpY1JQenJGV2ZWdXNueDVXVnpScExSYUFERDF6eTZxMEpvZ2tmeGFFdnFGQldlQw?oc=5",
+      "date": "Thu, 03 Dec 2026 14:03:21 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Piedmont Natural Gas lowers North Carolina rates for sixth time in 2026 - Duke Energy | News Center",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnJzZUl3NUU0VU5FeFZFdE9rWm1GUUVtcTJ3aFlTWExpWWE3ZUdMMnRtUm5uZE9FUFNEQjhmVG1WYVREeXlidjZaME96T21HaG8zWEduRUFfQW8teG4xY191d0hTMENGTmV4VjFxQXFINFNzc2RvbDNWMkdWem11VnozX3BGYkJ4NFVJNmZkbVE5SG53bkhuZHBVNWVFUEV5T2xuTG5pdFVxamhCVHc?oc=5",
-      "date": "Wed, 02 Dec 2026 15:39:23 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: Warm Forecast Gives Sellers an Edge Ahead of EIA Report - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb2drSTlNZXZEd1U3V2V0SnRJa0RWS3EzT00zMDEzUm9uN3BXcnZaUTI1SEJDN284bnB5bkVWamNBLWVKU1JTMS1ueWF1Q0Y4Wk1mX2VUSi1CakFCLU41SGJPcV9BR1FiQnEzZ2dtUTVteDFBOFc0ZERkQTVySk5tUjNUWkRrUHNxRjA1dkNqZXNmeWRpd2I4UzY5NU1IcEh2d0IwVE1pZHYxWVVTTEhRbHBvWE45NG94UkppS2RCMHo?oc=5",
+      "date": "Thu, 03 Dec 2026 14:13:12 GMT",
+      "sentiment": "BEARISH"
     },
     {
-      "title": "Russian domestic natural gas price may complicate talks with China, analyst says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5",
-      "date": "Fri, 27 Nov 2026 12:21:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Proposed natural gas pipeline raises concerns among Northeast Alabama property owners - WAFF",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxhTmdDb0VwVy1qR1pVNGlCS2FySDhTVzFDSWhmNVdHSWNHZUs4V0lBUFZVRF92ZHZpci1SUmcwVVBwNTI0eEczZnVtT240UXNuRl9IRmFsWjBzWks5RV9vTzlFbjV2TnhXT09TQWNuSm1vR2E4QUlhcmh3RVVoTVRZOW1jR3pvcTR6VFJ1VmJhSURuOUgxSmt3LXV4Y2RaQVdheGY3SnNlUGExQ3FFTHFwR29ZRkZsMVHSAc4BQVVfeXFMTVJfdUJ3ZU1GZXFCSjhvN3RDRlV0aHdiNHp2VkU2azR5emJmQWpIa2JVZDN6WWJCLUZJR19KRVAyYW5lRFRNaWt5Rm51TEZyRDNQQXhDVTI0LVZwRnF4d0ZpbEFYazBzamRqdzNUYUs1QjduTUVYN2hsbEhsUEh1Nm1vbG1QNXphM18tN2pVaWV0UW13UEtzM212TkFYSWxGTUFWSVhYYjBjVnpvS3RVN3cybGhsYlhIMVYtSW5oS2xPLTdFRE5MTFprOVl2U0E?oc=5",
-      "date": "Thu, 03 Dec 2026 00:33:00 GMT",
+      "title": "U.S. natural gas inventory net change of -24 Bcf for week ended November 27 – EIA - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWFRFbFBELU55TDMwUTdRa0Vad0g5a2U4aGRod21DVEtWdk1YdFN4NGNfM2VKQ2h5Wml3bE9SV0tfaFFPV0ttbnlaNWEzOUE5QWx4ZnZZSTFkOEx5eDFCWFpSd01FU0ZZZ09pTS04N1VHQXNYeG9sdXhkUi00XzE3RTNqUE4waF85aHIwaUtmU19aSmQyUWFWZFZPdzZwMGlfOFItd216Y0ozdXFUSllnUEV4UlpqQ194X1FqeTJRUWJfSUs3Q0RDd1RXaS00NVJHTjFIR01VMA?oc=5",
+      "date": "Thu, 03 Dec 2026 15:30:41 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
