@@ -1,26 +1,26 @@
 {
-  "updated_at": "03.12.2026 11:31 SEČ",
+  "updated_at": "03.12.2026 14:10 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.511,
-  "change_pct": -1.15,
+  "price": 3.514,
+  "change_pct": -1.07,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "score": 62,
   "plan": {
-    "entry": 3.511,
-    "sl": 3.471,
-    "tp1": 3.564,
-    "tp2": 3.604,
+    "entry": 3.514,
+    "sl": 3.467,
+    "tp1": 3.576,
+    "tp2": 3.623,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.504)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.503)."
   },
   "indicators": {
-    "ema20": 3.504,
-    "ema50": 3.503,
-    "ema200": 3.47,
-    "rsi": 52.1,
-    "macd": -0.0022,
-    "atr": 0.026
+    "ema20": 3.503,
+    "ema50": 3.502,
+    "ema200": 3.471,
+    "rsi": 52.6,
+    "macd": -0.0017,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.735,
@@ -54,47 +54,38 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.511) je nad D1 EMA50 (3.151)."
+      "text": "Denní trend (D1) je býčí: cena (3.514) je nad D1 EMA50 (3.151)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.504) > EMA50 (3.503)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.503) > EMA50 (3.502)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.470)."
+      "text": "Cena se drží nad H1 EMA200 (3.471)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 52.1 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 52.6 – zdravé nákupní momentum."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +80 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw).",
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Permitting overhaul hastens natural gas boom - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
       "date": "Thu, 03 Dec 2026 10:17:18 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
-      "date": "Thu, 03 Dec 2026 05:26:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Piedmont Natural Gas lowers North Carolina rates for sixth time in 2026 - Duke Energy | News Center",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnJzZUl3NUU0VU5FeFZFdE9rWm1GUUVtcTJ3aFlTWExpWWE3ZUdMMnRtUm5uZE9FUFNEQjhmVG1WYVREeXlidjZaME96T21HaG8zWEduRUFfQW8teG4xY191d0hTMENGTmV4VjFxQXFINFNzc2RvbDNWMkdWem11VnozX3BGYkJ4NFVJNmZkbVE5SG53bkhuZHBVNWVFUEV5T2xuTG5pdFVxamhCVHc?oc=5",
-      "date": "Wed, 02 Dec 2026 15:39:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,26 +95,38 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas News: Choppy Weather Forecasts Put EIA Report in Control - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmNWNThpNk9XNWhJOWxZdTBCcmpjSFFkck9DYVBJVzVaRkI5cFh2QVhXLWY2WjlVYzFkZ1NQdzZRQTNaeXVwRUs1QTZuMjZjd3EzMEh1bmRXSUo4cHFDQXd2a0xpWFlzalFXU0N0SEdaTVN2OUw2SllsUE5EV0dobGFVbWEtamxuMlRrSlhjeE9CMGRjbm9tTUxaa25BbmlBV2s1VUhRYnoxRjloRzZpRXNRVWQtQ1BZclE?oc=5",
+      "date": "Thu, 03 Dec 2026 05:26:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Piedmont Natural Gas lowers rates for sixth time in 2026 - WCNC",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUm9zVFVOV2VGYjZlNlczdnY4U2ZLRzgyalJ2V1BMRlRvSk1XeHExa1M0QWVFMS1wVXNTTE1MbWF5dGdBZU94a3pORGVEdHh1eG8xakpxRF92QURqT2NXOVg4SnFsWnplSjVXSjllcV9IcW1KeDBjY1I3cGROb3Qzc0w2ckptZW9qRzA1WXdXYXBFbDZ4Wm9QRi05X3N5YTVUVEtxRUkwRXdid0NKRnFyZ3plbDRWYVFCQXZMWjN6eUdfWGdObjNUVjR4cw?oc=5",
+      "date": "Thu, 03 Dec 2026 11:49:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVl1dnpmQ3kwWUFyXzAwNmwzYmtPTDFBM0RxX29obWhMS25VMmlvOWRpRWtGRUI1aXpzbDJ4LUN4WHQxNm94ZEZhbGIzY3pkcFk0c3ZYaXBRak1RR2lLd2VMdW93SmIxX0pjQTVlLVhrUnZHcXBCS0JiQ2F2bnpFUjNlaEtIU3N0ZHBtVFJvQi1rUmMyTlVaa0dHTzR5aUg1TUxWOXhrYmoyUVZMMzF4UnJzNUFMRGZCSU9BRjM2ZEFSVnlsNGc?oc=5",
+      "date": "Thu, 03 Dec 2026 12:23:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Piedmont Natural Gas lowers North Carolina rates for sixth time in 2026 - Duke Energy | News Center",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnJzZUl3NUU0VU5FeFZFdE9rWm1GUUVtcTJ3aFlTWExpWWE3ZUdMMnRtUm5uZE9FUFNEQjhmVG1WYVREeXlidjZaME96T21HaG8zWEduRUFfQW8teG4xY191d0hTMENGTmV4VjFxQXFINFNzc2RvbDNWMkdWem11VnozX3BGYkJ4NFVJNmZkbVE5SG53bkhuZHBVNWVFUEV5T2xuTG5pdFVxamhCVHc?oc=5",
+      "date": "Wed, 02 Dec 2026 15:39:23 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Russian domestic natural gas price may complicate talks with China, analyst says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5",
       "date": "Fri, 27 Nov 2026 12:21:45 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Permian natural gas to power major West Texas AI development - Oil & Gas 360",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUptNVdrMV9MTjMtVTdTaUkteElsMDAwVmJvbk1haVZKajF3SE53Zy1Ubl9BdUFjSHpBUTZnSFpvZ1Rpd1Nhc3ZaMWFIckljbVJVVlhsdTdiY3dhbFoxUWdlX3k0QTFzRElLSnZvd1VNUE81WGdOdDRwR3hUaWJCbFJPbGFSUml3T2xWc2F1OU5xM19M?oc=5",
-      "date": "Wed, 02 Dec 2026 22:45:46 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Calumet County group hosts groundwater talk amid proposed natural gas power plant - WBAY",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2hJaEk2cThtQUZyYjNPWEhGVWhwZW51emVERU9wa2h4ZXpDcHhNbjlPQTVxQmV6RG5EbnQ3M3dMSDdLbXZyT2QycktRellhMWxFS2t5ZUZxVTJaOTMxN1YxYmloSU1iQ0VnN19HaXZpd0d1R1phbWZwOTR1R0VrdXF6Z09ROWtRX1lPeG8wTXdhM3JVX2o3WHpfd2tfNWNlUjRwQ1RkbndJMGx1M3Z4c1hGRDbSAcgBQVVfeXFMTUlFSVNnclB4Yi02cDBEM19BTG9CZTdlV3Exek8xWGxleVl5bUxmdkhZOVp4bUhQNXhUR3FIZzU1MlN3M1JGbVNTNVVnbzFhYU5kZlRSRG5pVFhjVmhQY29mcEV0TkltWmdFRjd1ZTd1M21Dd09yUzVfRUJVc25lZlpOOW82NUZhS2ZmeEFYUFFxZVhtbnpTQjdxVDNtSWIzYzhYN253dDk0WXVjc25QQnpuQWZIamVvMUgwMG56bTgtQUVsRDFTRjE?oc=5",
-      "date": "Wed, 02 Dec 2026 22:04:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Proposed natural gas pipeline raises concerns among Northeast Alabama property owners - WAFF",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxhTmdDb0VwVy1qR1pVNGlCS2FySDhTVzFDSWhmNVdHSWNHZUs4V0lBUFZVRF92ZHZpci1SUmcwVVBwNTI0eEczZnVtT240UXNuRl9IRmFsWjBzWks5RV9vTzlFbjV2TnhXT09TQWNuSm1vR2E4QUlhcmh3RVVoTVRZOW1jR3pvcTR6VFJ1VmJhSURuOUgxSmt3LXV4Y2RaQVdheGY3SnNlUGExQ3FFTHFwR29ZRkZsMVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUxhTmdDb0VwVy1qR1pVNGlCS2FySDhTVzFDSWhmNVdHSWNHZUs4V0lBUFZVRF92ZHZpci1SUmcwVVBwNTI0eEczZnVtT240UXNuRl9IRmFsWjBzWks5RV9vTzlFbjV2TnhXT09TQWNuSm1vR2E4QUlhcmh3RVVoTVRZOW1jR3pvcTR6VFJ1VmJhSURuOUgxSmt3LXV4Y2RaQVdheGY3SnNlUGExQ3FFTHFwR29ZRkZsMVHSAc4BQVVfeXFMTVJfdUJ3ZU1GZXFCSjhvN3RDRlV0aHdiNHp2VkU2azR5emJmQWpIa2JVZDN6WWJCLUZJR19KRVAyYW5lRFRNaWt5Rm51TEZyRDNQQXhDVTI0LVZwRnF4d0ZpbEFYazBzamRqdzNUYUs1QjduTUVYN2hsbEhsUEh1Nm1vbG1QNXphM18tN2pVaWV0UW13UEtzM212TkFYSWxGTUFWSVhYYjBjVnpvS3RVN3cybGhsYlhIMVYtSW5oS2xPLTdFRE5MTFprOVl2U0E?oc=5",
       "date": "Thu, 03 Dec 2026 00:33:00 GMT",
       "sentiment": "NEUTRAL"
     }
