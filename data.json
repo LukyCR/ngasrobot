@@ -1,13 +1,13 @@
 {
-  "updated_at": "04.12.2026 21:45 SEČ",
+  "updated_at": "04.12.2026 22:41 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.559,
-  "change_pct": -2.73,
+  "price": 3.555,
+  "change_pct": -2.84,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 8,
   "plan": {
-    "entry": 3.559,
+    "entry": 3.555,
     "sl": 3.506,
     "tp1": 3.757,
     "tp2": 3.855,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.757) pro Long nebo S1 (3.506) pro Short."
   },
   "indicators": {
-    "ema20": 3.612,
-    "ema50": 3.593,
-    "ema200": 3.514,
-    "rsi": 37.3,
-    "macd": -0.0097,
-    "atr": 0.037
+    "ema20": 3.606,
+    "ema50": 3.592,
+    "ema200": 3.515,
+    "rsi": 36.5,
+    "macd": -0.0125,
+    "atr": 0.035
   },
   "levels": {
     "r2": 3.855,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.559) je nad D1 EMA50 (3.173)."
+      "text": "Denní trend (D1) je býčí: cena (3.555) je nad D1 EMA50 (3.173)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.514)."
+      "text": "Cena se drží nad H1 EMA200 (3.515)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 37.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 36.5 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -82,6 +82,18 @@
   ],
   "news": [
     {
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Fri, 04 Dec 2026 06:53:59 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Futures Rally Fades as Natural Gas Traders Sharpen Focus on Fundamentals - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQajlSdjg5Q0xZcXpsbDZsVHRKVDNwMng4eTJVT25DUHFwd3BDTXhkQ25BYldoRmNMQURNWmtPOFBSeHFYU1RxRW5nb28xbG5mWTFkcjhfc3hGejlJd2xvaE4tVld5b0QzTXNfTmZCZGowSE1hMi15MnBCWUtaQzl2eTdvX3kyT3Q2NUo2dFNsYmRwTGdHTnhjdHFvZEtvX0RHVVNRYmNKYWhrUQ?oc=5",
+      "date": "Fri, 04 Dec 2026 19:57:42 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Winter could be opportunity for U.S. natural gas suppliers, says Tortoise's Rob Thummel - CNBC",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjJSRjBxdkVNTlpzMWFLYkRnX2xwUW1URFpjVnVaNm1XdWRVaHc5eXpRaXVfTEFoQXN2YVhncmJyTDBFcTlXN3gxSDJxU2dfY1ZxUTd6WjlsMlNpb0ptd3d4cFd6WGNvM3ZWdlVUUjFEVU0zZWxZMUdqVk5fOVpHYjlOVHVZOTZJWFViNDIyb2VDNlJYS01iUEJjblNfdEphTFptV08xb2ozMGxYQkRGRzU4anpuR09UV3RRWXBjQ2dhUm9M?oc=5",
       "date": "Fri, 04 Dec 2026 20:05:49 GMT",
@@ -92,18 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IUFdIN19KWnlCR2l1OGJBSFRPUnQzbUhQSTduZUEzSVBhTzV4NkRXYTFVZ2FyazV2bERib2xGWlBKY3MxQ05WQmE0OHFsNi10Z1JCYkNOSHVvVDhHOTdGa1JtMGdNbVFYMVNuLWdRN3VDRjRDRE16aw?oc=5",
       "date": "Fri, 04 Dec 2026 18:51:45 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Pennsylvania Natural Gas Production Dips Again, but Supply Surge Looms - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOU9uWGFja1F1QzJ1U2t1SktjTUFTTHVtbUc2V21pTlRWWEVHUVZfXzNseG5TdjNSUTVvU2dzYlJIRWRLbUdaak15VnA3cjVnZ2dPWFluTnNTVEdiOW1TVXRvS2pRWTFwb3RyNW8yUVFKd1EzNjU2VXRwdzM2UzNCX0pBeUwxN1NDSFNVeEpnZWwwbElzQ25JdjFzRUVpb0llSFRsV3Nn?oc=5",
-      "date": "Fri, 04 Dec 2026 13:41:44 GMT",
-      "sentiment": "BULLISH"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
