@@ -1,26 +1,26 @@
 {
-  "updated_at": "04.12.2026 10:56 SEČ",
+  "updated_at": "04.12.2026 11:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.665,
-  "change_pct": 0.16,
+  "price": 3.655,
+  "change_pct": -0.11,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 47,
   "plan": {
-    "entry": 3.665,
-    "sl": 3.618,
-    "tp1": 3.727,
-    "tp2": 3.774,
+    "entry": 3.655,
+    "sl": 3.609,
+    "tp1": 3.716,
+    "tp2": 3.761,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.644)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.645)."
   },
   "indicators": {
-    "ema20": 3.644,
-    "ema50": 3.589,
-    "ema200": 3.504,
-    "rsi": 59.3,
-    "macd": 0.0337,
-    "atr": 0.031
+    "ema20": 3.645,
+    "ema50": 3.591,
+    "ema200": 3.505,
+    "rsi": 56.7,
+    "macd": 0.0304,
+    "atr": 0.03
   },
   "levels": {
     "r2": 3.855,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.665) je nad D1 EMA50 (3.177)."
+      "text": "Denní trend (D1) je býčí: cena (3.655) je nad D1 EMA50 (3.177)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.644) > EMA50 (3.589)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.645) > EMA50 (3.591)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.504)."
+      "text": "Cena se drží nad H1 EMA200 (3.505)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 59.3 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 56.7 – zdravé nákupní momentum."
     },
     {
       "type": "bear",
@@ -116,9 +116,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Peoples Natural Gas customers will have higher rates in 2027 - Pittsburgh Post-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdS1SSEVtdXhMMTRDdE52NW96M1JiVE1wTmhwR3U1UnNpclZ2U2V2WUxubnh4bHZoN0p2TkVBVGJXVFJfdXJyazU0d1pNLXM5UXo2d0ZNcVVEa1U3cjZYVU9HRWlmZFJvTjdwZDI2MTJoTU1oWDBMYkpLeGFpa2Jjb2RfSnhjYnIzWDVvUzRoVk1qOUFwNUMzc1UxVHZIUTRReU5qZWhoUlNkUQ?oc=5",
-      "date": "Thu, 03 Dec 2026 22:10:00 GMT",
+      "title": "Healthcare, natural gas pipeline and housing discussed at ESVA Chamber's Eggs and Issues - Shore Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbDl0NzNkclk4cVZ5TnJnQ2xwWjN6aUNBM21VYm9mSEptS2pYT3FCc0NWOF9jZTRXRVVpaktid18wd0hSak54cGE1MHRaVHZUWmhQUkEwQThKaHdFVGdaVWVDOU1JcGNrM2phUWthQTBRb2FfT0pCOWtHS0RObTN1RjFTSUgxM0xNUjZRd3dtQjA0RjQyXzlTSWxxVDdJQ2VSVUp6NWFOMWpwZ3VGeUl6Q2JsajRPS29zVGFQeURkaTR3QQ?oc=5",
+      "date": "Fri, 04 Dec 2026 10:35:10 GMT",
       "sentiment": "NEUTRAL"
     },
     {
