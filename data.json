@@ -1,26 +1,26 @@
 {
-  "updated_at": "04.12.2026 09:26 SEČ",
+  "updated_at": "04.12.2026 10:56 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.663,
-  "change_pct": 0.11,
+  "price": 3.665,
+  "change_pct": 0.16,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 47,
   "plan": {
-    "entry": 3.663,
-    "sl": 3.612,
-    "tp1": 3.731,
-    "tp2": 3.782,
+    "entry": 3.665,
+    "sl": 3.618,
+    "tp1": 3.727,
+    "tp2": 3.774,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.638)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.644)."
   },
   "indicators": {
-    "ema20": 3.638,
-    "ema50": 3.582,
-    "ema200": 3.5,
-    "rsi": 59.2,
-    "macd": 0.0387,
-    "atr": 0.034
+    "ema20": 3.644,
+    "ema50": 3.589,
+    "ema200": 3.504,
+    "rsi": 59.3,
+    "macd": 0.0337,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.855,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.663) je nad D1 EMA50 (3.177)."
+      "text": "Denní trend (D1) je býčí: cena (3.665) je nad D1 EMA50 (3.177)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.638) > EMA50 (3.582)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.644) > EMA50 (3.589)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.500)."
+      "text": "Cena se drží nad H1 EMA200 (3.504)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 59.2 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 59.3 – zdravé nákupní momentum."
     },
     {
       "type": "bear",
@@ -106,7 +106,7 @@
     {
       "title": "Natural Gas Forecast: Winter Cold Raises Short Squeeze Risk - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM29ONHRKQk1Sc2p6Njduc0pjd29lZzlkVVM1VDk0SXJBZmRIS185RTRKaDFvN1ZWakJTYWdWckxJRk5weXppMjJDOWtwUEc4dklFOTVTNGVtN0xlaWduSEVEN05GSGt0N00tQXdNYWZmajFVam54ZGxuNzgya1N0QS1SNV80VEVNT2ZNemtvR3NLR1dHaTRWSjM3SDZ0dEIwNWVvbjdtUC1vd2JpM3c?oc=5",
-      "date": "Fri, 04 Dec 2026 02:58:56 GMT",
+      "date": "Fri, 04 Dec 2026 04:56:00 GMT",
       "sentiment": "BULLISH"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Mississippi Public Service Commission approves sale of Spire’s Mississippi Natural Gas Business to Delta Utilities - Picayune Item",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUQxc09ZdXd4dmVpNTg2OTdUcXlRUWpkS0t0UXJtVm9KMU1iVFVRS0hVQThzMmhZVWUwU0kyM2M4RDU1ZkZIeEQ3ZzRxUGZUb3BSMzEzLVFnQnJZQjN5NkNwWlNQeUlkT1pfUUl6bm1xdmRkSXM2UDNyUjlXajRLbXNZQ1Q5UnQzQXpvX1lYeC1xRHJISURZV0MwUVBvMEg3VlkxZ2tqTVBwVXk0R0Z6azlfVWdpTVk4c2dsQzNKblZLMjlBWlIwajdVeTFpenlaNWxQMU9sSnRORzU3TXdaNw?oc=5",
-      "date": "Fri, 04 Dec 2026 02:01:19 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Peoples Natural Gas customers will have higher rates in 2027 - Pittsburgh Post-Gazette",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdS1SSEVtdXhMMTRDdE52NW96M1JiVE1wTmhwR3U1UnNpclZ2U2V2WUxubnh4bHZoN0p2TkVBVGJXVFJfdXJyazU0d1pNLXM5UXo2d0ZNcVVEa1U3cjZYVU9HRWlmZFJvTjdwZDI2MTJoTU1oWDBMYkpLeGFpa2Jjb2RfSnhjYnIzWDVvUzRoVk1qOUFwNUMzc1UxVHZIUTRReU5qZWhoUlNkUQ?oc=5",
       "date": "Thu, 03 Dec 2026 22:10:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Mississippi Public Service Commission approves sale of Spire’s Mississippi Natural Gas Business to Delta Utilities - Picayune Item",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUQxc09ZdXd4dmVpNTg2OTdUcXlRUWpkS0t0UXJtVm9KMU1iVFVRS0hVQThzMmhZVWUwU0kyM2M4RDU1ZkZIeEQ3ZzRxUGZUb3BSMzEzLVFnQnJZQjN5NkNwWlNQeUlkT1pfUUl6bm1xdmRkSXM2UDNyUjlXajRLbXNZQ1Q5UnQzQXpvX1lYeC1xRHJISURZV0MwUVBvMEg3VlkxZ2tqTVBwVXk0R0Z6azlfVWdpTVk4c2dsQzNKblZLMjlBWlIwajdVeTFpenlaNWxQMU9sSnRORzU3TXdaNw?oc=5",
+      "date": "Fri, 04 Dec 2026 02:01:19 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
