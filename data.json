@@ -1,13 +1,13 @@
 {
-  "updated_at": "04.12.2026 13:59 SEČ",
+  "updated_at": "04.12.2026 15:14 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.619,
-  "change_pct": -1.09,
+  "price": 3.606,
+  "change_pct": -1.45,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 5,
+  "score": -7,
   "plan": {
-    "entry": 3.619,
+    "entry": 3.606,
     "sl": 3.506,
     "tp1": 3.757,
     "tp2": 3.855,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.757) pro Long nebo S1 (3.506) pro Short."
   },
   "indicators": {
-    "ema20": 3.644,
-    "ema50": 3.595,
-    "ema200": 3.508,
-    "rsi": 47.2,
-    "macd": 0.0224,
-    "atr": 0.032
+    "ema20": 3.638,
+    "ema50": 3.596,
+    "ema200": 3.51,
+    "rsi": 44.3,
+    "macd": 0.0136,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.855,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.619) je nad D1 EMA50 (3.175)."
+      "text": "Denní trend (D1) je býčí: cena (3.606) je nad D1 EMA50 (3.175)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.508)."
+      "text": "Cena se drží nad H1 EMA200 (3.510)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 47.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 44.3 – převládá prodejní tlak."
     },
     {
       "type": "bear",
@@ -77,7 +77,9 @@
       "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
@@ -92,33 +94,33 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Bearish Weather Maps Weighing on Natural Gas Market Ahead of Weekend - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3ptY2JUczdfV3pPR1Rxd1VlYy1HOTM5bTQ4S2x5eE1wY0ZRZXhwc0FtMm9DWUxxMEVtZlZ0RjVRUFpOTVRfaHFIaFVwMXFncUgxVnNqT3UycGM2c0N0M3ZHQlNVdG1wcEFFb1RhOUJtOUpJZGJjT0pzMGwwNHBTbnZFVEtIVksxMXgzdllPU1RlVTlGM0docnBUM2NRRTlNVEpCNTd3eWZyQQ?oc=5",
+      "date": "Fri, 04 Dec 2026 13:41:09 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas Weekly Forecast: Faces $3.70 Resistance as US Storage Surplus Narrows - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSXFfWWhYODJpam1iTUZvX0FlMFExVlZxZnNLdVZVTkxMeUg2QVBMSkdBdmpTWnBuTHR4TmE0cDhsbXNET3hyMVc3WF9oWTg1R1lSaVpvZ0FYSXRMSzVrV3F2N3kzbWxhd0IxTjhnaW1WNWpUWEhIc3duWUkzRkNMRDVTTUlMMWl1U3h6UE4xOW1LZXpxdm5tSnJGeU9sOUF2UFJWb2diMlNlaEUxdGNlQzZiNWJieG1XTDgzNkpyWlVnd1NxRDNBS2Fn?oc=5",
+      "date": "Fri, 04 Dec 2026 14:01:25 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "[Analysis] Repurposing Natural Gas Pipelines for Hydrogen: Is the Business Case Finally Adding Up? - Pipeline Technology Journal",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVVJS19VU1M0NDY0TkJaUkF6TGx3bUJ4TmN0ejcyUDBiYXROalR3RUhDQjdQZkRQWHNMcGVmUmNOM0ZBamFoN1RlT1dRSEZyaUc5LUh5OXVUQkstb2FKR1FPUWQwYTdtNFQ1eVJQeTdoeDN0dDVFZ3FENWVtckhibWJYS1NiUzBjd1JVdGNTdVFMdVFfZm1fZDV3ci04T0h4XzNDcDQ4UkRIN1V0bkFETUM2bDA2MTVmbUE?oc=5",
+      "date": "Fri, 04 Dec 2026 13:42:48 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Proposed natural gas pipeline draws concerns in northeast Alabama - rocketcitynow.com",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTnJTUEJzVDQySUZvMEdTaVJxZElpSVpvcEFVcWlPVmhCVVQ1N0pod3NHd2M0MEw5SGkyRXhPbDJPdFJyV3RPU3c1ODlRTmR1OTFKaVpMYWw3ZHpYdl9JaTNGU3lhMXZubkY2ZWxGbXlKZDkzQzRFa1RCWWRmcUU2V1NDR2pWd3J3SWxveFU5M1NrcWY0bEYwdzFheE5wblBGSVpBRy1oRXQ2eVV6OG55eVNTNkNJRDJvSDIzR2N3WWNrMXdHeEkyeG96bGlHOTdnYkR3cUxkM3pqSnNXUFJPb3o0Wlc0aUVJMnE0?oc=5",
       "date": "Fri, 04 Dec 2026 05:04:54 GMT",
       "sentiment": "BULLISH"
     },
     {
-      "title": "Physical Natural Gas Prices Extend Slump as Heating Demand Proves Elusive - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDN2XzB0amp6T3BZbjVlR0dtNHlIU2ItbVhnZExjS2pfV2ZCT2V4YU52Ynh4d191bEhmVWt2SFFXVXZiYndnUVF2MlBjaEowOW50XzVQSzdCSFVLajNteWljUm5mUWw4NG9SM0Jqa1RWWDV4czFVY3RWNHdmTF9TWGdMTWY0QkxhM2xTX3lua1RYejc1bTJnQ3lZQWdteElUYzVHZ1BuSnlBZUE?oc=5",
-      "date": "Thu, 03 Dec 2026 22:33:50 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas Forecast: Winter Cold Raises Short Squeeze Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM29ONHRKQk1Sc2p6Njduc0pjd29lZzlkVVM1VDk0SXJBZmRIS185RTRKaDFvN1ZWakJTYWdWckxJRk5weXppMjJDOWtwUEc4dklFOTVTNGVtN0xlaWduSEVEN05GSGt0N00tQXdNYWZmajFVam54ZGxuNzgya1N0QS1SNV80VEVNT2ZNemtvR3NLR1dHaTRWSjM3SDZ0dEIwNWVvbjdtUC1vd2JpM3c?oc=5",
-      "date": "Fri, 04 Dec 2026 04:56:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas Market Indicators – December 3, 2026 - American Gas Association",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTW1ocFotRm55Q0kwTmxPRm53Q0RNamd1aHBRVW1Oa1RwSzFoT1A4amFZNDlhb002TVFGMFpsU0k1Zm03RVpRZnFaVF9yR283SHFsTWtQaUVfczhjZEd4RFhUMGZTZmtvWlFNaC1XekcxOG8xRFRkWTFzOGJ5UnZiZm1CNHVVUHRETEFZSl85dDEtSEpHWXU1SDR6VkNlQnRR?oc=5",
-      "date": "Thu, 03 Dec 2026 18:07:50 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:17:18 GMT",
+      "title": "US Power Generation Hits Record High, Fueled by Natural Gas and Renewables - Small Business Trends",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzZWTThHNjhCS0lMUHFvV1BlNDBJenR5d2l4TEdyWml4eXhBLVZMaEprcDhLdVdmSGd0VjVGRWhmUFBKOUZiRm42UjJnZmp1TjFfUzlEQWhkcllHQmU3SFFYeF83aDZiZHJKWHl1ZE9BSXBIQldwT09xZVp6b2NXN1dPNnR3MndVdWdmRC0yRjNVT0t4bzZCbVVneGNsWnUwZlRR?oc=5",
+      "date": "Fri, 04 Dec 2026 13:27:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
