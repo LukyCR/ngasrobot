@@ -1,13 +1,13 @@
 {
-  "updated_at": "04.12.2026 20:58 SEČ",
+  "updated_at": "04.12.2026 21:45 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.573,
-  "change_pct": -2.35,
+  "price": 3.559,
+  "change_pct": -2.73,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 5,
+  "score": 8,
   "plan": {
-    "entry": 3.573,
+    "entry": 3.559,
     "sl": 3.506,
     "tp1": 3.757,
     "tp2": 3.855,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.757) pro Long nebo S1 (3.506) pro Short."
   },
   "indicators": {
-    "ema20": 3.618,
-    "ema50": 3.595,
+    "ema20": 3.612,
+    "ema50": 3.593,
     "ema200": 3.514,
-    "rsi": 39.6,
-    "macd": -0.0053,
-    "atr": 0.039
+    "rsi": 37.3,
+    "macd": -0.0097,
+    "atr": 0.037
   },
   "levels": {
     "r2": 3.855,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.573) je nad D1 EMA50 (3.173)."
+      "text": "Denní trend (D1) je býčí: cena (3.559) je nad D1 EMA50 (3.173)."
     },
     {
       "type": "neutral",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 39.6 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 37.3 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -82,15 +82,21 @@
   ],
   "news": [
     {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
+      "title": "Winter could be opportunity for U.S. natural gas suppliers, says Tortoise's Rob Thummel - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjJSRjBxdkVNTlpzMWFLYkRnX2xwUW1URFpjVnVaNm1XdWRVaHc5eXpRaXVfTEFoQXN2YVhncmJyTDBFcTlXN3gxSDJxU2dfY1ZxUTd6WjlsMlNpb0ptd3d4cFd6WGNvM3ZWdlVUUjFEVU0zZWxZMUdqVk5fOVpHYjlOVHVZOTZJWFViNDIyb2VDNlJYS01iUEJjblNfdEphTFptV08xb2ozMGxYQkRGRzU4anpuR09UV3RRWXBjQ2dhUm9M?oc=5",
+      "date": "Fri, 04 Dec 2026 20:05:49 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Supply Association Lobbies $280,000 In-House - Legis1",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IUFdIN19KWnlCR2l1OGJBSFRPUnQzbUhQSTduZUEzSVBhTzV4NkRXYTFVZ2FyazV2bERib2xGWlBKY3MxQ05WQmE0OHFsNi10Z1JCYkNOSHVvVDhHOTdGa1JtMGdNbVFYMVNuLWdRN3VDRjRDRE16aw?oc=5",
       "date": "Fri, 04 Dec 2026 18:51:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -118,16 +124,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "[Analysis] Repurposing Natural Gas Pipelines for Hydrogen: Is the Business Case Finally Adding Up? - Pipeline Technology Journal",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVVJS19VU1M0NDY0TkJaUkF6TGx3bUJ4TmN0ejcyUDBiYXROalR3RUhDQjdQZkRQWHNMcGVmUmNOM0ZBamFoN1RlT1dRSEZyaUc5LUh5OXVUQkstb2FKR1FPUWQwYTdtNFQ1eVJQeTdoeDN0dDVFZ3FENWVtckhibWJYS1NiUzBjd1JVdGNTdVFMdVFfZm1fZDV3ci04T0h4XzNDcDQ4UkRIN1V0bkFETUM2bDA2MTVmbUE?oc=5",
-      "date": "Fri, 04 Dec 2026 13:42:48 GMT",
+      "title": "Natural gas line break closes Nexton Parkway and interstate ramps past Summerville - Post and Courier",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzFobDlwRGdaXzQyM01DaHZuMnUtZmpnSHc3dlBFRU9MbFhrQ2dPVGJtZ1o1NS1yVWpURncybWhHbHZrbnJfMjhEdnJmNlpnMzJQbGk3bWE2cDhWM1llcTFJMEV6Mk01YXNfTnVZVmZLLWlCNVZUSDdGOXJYLVJ5LXNMZXBuOG9JUndvYmNmY09JQWZTc2lKWGZiOGx4dFdHU2pWWWdJS2l2SnpZTWFNa1B4Ymt0UlI4MGJreXVqNXJIVlg1bGxyN3Q0M0lZRG9oVVFrY3ZCT2s?oc=5",
+      "date": "Fri, 04 Dec 2026 20:20:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Weekly Forecast: Faces $3.70 Resistance as US Storage Surplus Narrows - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSXFfWWhYODJpam1iTUZvX0FlMFExVlZxZnNLdVZVTkxMeUg2QVBMSkdBdmpTWnBuTHR4TmE0cDhsbXNET3hyMVc3WF9oWTg1R1lSaVpvZ0FYSXRMSzVrV3F2N3kzbWxhd0IxTjhnaW1WNWpUWEhIc3duWUkzRkNMRDVTTUlMMWl1U3h6UE4xOW1LZXpxdm5tSnJGeU9sOUF2UFJWb2diMlNlaEUxdGNlQzZiNWJieG1XTDgzNkpyWlVnd1NxRDNBS2Fn?oc=5",
-      "date": "Fri, 04 Dec 2026 14:01:25 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
