@@ -1,13 +1,13 @@
 {
-  "updated_at": "04.12.2026 17:48 SEČ",
+  "updated_at": "04.12.2026 18:50 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.599,
-  "change_pct": -1.64,
+  "price": 3.595,
+  "change_pct": -1.75,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -7,
+  "score": 5,
   "plan": {
-    "entry": 3.599,
+    "entry": 3.595,
     "sl": 3.506,
     "tp1": 3.757,
     "tp2": 3.855,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.757) pro Long nebo S1 (3.506) pro Short."
   },
   "indicators": {
-    "ema20": 3.632,
-    "ema50": 3.597,
-    "ema200": 3.512,
-    "rsi": 44.6,
-    "macd": 0.0055,
-    "atr": 0.04
+    "ema20": 3.627,
+    "ema50": 3.596,
+    "ema200": 3.513,
+    "rsi": 43.8,
+    "macd": 0.0014,
+    "atr": 0.039
   },
   "levels": {
     "r2": 3.855,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.599) je nad D1 EMA50 (3.174)."
+      "text": "Denní trend (D1) je býčí: cena (3.595) je nad D1 EMA50 (3.174)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.512)."
+      "text": "Cena se drží nad H1 EMA200 (3.513)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 44.6 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 43.8 – převládá prodejní tlak."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
