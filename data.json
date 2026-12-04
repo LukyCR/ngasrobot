@@ -1,26 +1,26 @@
 {
-  "updated_at": "04.12.2026 05:10 SEČ",
+  "updated_at": "04.12.2026 06:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.706,
-  "change_pct": 1.28,
+  "price": 3.672,
+  "change_pct": 0.36,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 38,
+  "score": 59,
   "plan": {
-    "entry": 3.706,
-    "sl": 3.655,
-    "tp1": 3.774,
-    "tp2": 3.825,
+    "entry": 3.672,
+    "sl": 3.617,
+    "tp1": 3.745,
+    "tp2": 3.8,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.635)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.632)."
   },
   "indicators": {
-    "ema20": 3.635,
-    "ema50": 3.573,
+    "ema20": 3.632,
+    "ema50": 3.572,
     "ema200": 3.496,
-    "rsi": 70.3,
-    "macd": 0.0527,
-    "atr": 0.034
+    "rsi": 61.7,
+    "macd": 0.05,
+    "atr": 0.036
   },
   "levels": {
     "r2": 3.855,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.706) je nad D1 EMA50 (3.179)."
+      "text": "Denní trend (D1) je býčí: cena (3.672) je nad D1 EMA50 (3.177)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.635) > EMA50 (3.573)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.632) > EMA50 (3.572)."
     },
     {
       "type": "bull",
       "text": "Cena se drží nad H1 EMA200 (3.496)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (70.3)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 61.7 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,9 +80,51 @@
   "warnings": [],
   "news": [
     {
-      "title": "Nepodařilo se načíst zprávy: HTTP Error 503: Service Unavailable",
-      "link": "#",
-      "date": "",
+      "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
+      "date": "Thu, 03 Dec 2026 16:00:41 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "New England burned less natural gas in September, partly due to offshore wind - Concord Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXc2SzJ1UmxHVXE0a1d0d0M2QWxXeTlSRFpRbzR3ODczaGNzd2RmNHV0bGNON1lKbEpLeHBpQ2dyUGJiRi1DNjM3V05FX0VHbVhXbFJWNUpnT3RJS0hEd1hOX1VCdUJGOW5SQlgyNG5hNS00azRkOXNNcFFJUTR5cFhMbm5rczhGSEJuVVFMUkhGRjlXUjl1cjJlYXk5WHdBdEI3eDZSRVU3ajZrUURDNGRkWE9GaFVTaU5z?oc=5",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Physical Natural Gas Prices Extend Slump as Heating Demand Proves Elusive - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDN2XzB0amp6T3BZbjVlR0dtNHlIU2ItbVhnZExjS2pfV2ZCT2V4YU52Ynh4d191bEhmVWt2SFFXVXZiYndnUVF2MlBjaEowOW50XzVQSzdCSFVLajNteWljUm5mUWw4NG9SM0Jqa1RWWDV4czFVY3RWNHdmTF9TWGdMTWY0QkxhM2xTX3lua1RYejc1bTJnQ3lZQWdteElUYzVHZ1BuSnlBZUE?oc=5",
+      "date": "Thu, 03 Dec 2026 22:33:50 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural Gas Forecast: Winter Cold Raises Short Squeeze Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM29ONHRKQk1Sc2p6Njduc0pjd29lZzlkVVM1VDk0SXJBZmRIS185RTRKaDFvN1ZWakJTYWdWckxJRk5weXppMjJDOWtwUEc4dklFOTVTNGVtN0xlaWduSEVEN05GSGt0N00tQXdNYWZmajFVam54ZGxuNzgya1N0QS1SNV80VEVNT2ZNemtvR3NLR1dHaTRWSjM3SDZ0dEIwNWVvbjdtUC1vd2JpM3c?oc=5",
+      "date": "Fri, 04 Dec 2026 03:58:04 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Thu, 03 Dec 2026 10:18:21 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Proposed natural gas pipeline draws concerns in northeast Alabama - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTnJTUEJzVDQySUZvMEdTaVJxZElpSVpvcEFVcWlPVmhCVVQ1N0pod3NHd2M0MEw5SGkyRXhPbDJPdFJyV3RPU3c1ODlRTmR1OTFKaVpMYWw3ZHpYdl9JaTNGU3lhMXZubkY2ZWxGbXlKZDkzQzRFa1RCWWRmcUU2V1NDR2pWd3J3SWxveFU5M1NrcWY0bEYwdzFheE5wblBGSVpBRy1oRXQ2eVV6OG55eVNTNkNJRDJvSDIzR2N3WWNrMXdHeEkyeG96bGlHOTdnYkR3cUxkM3pqSnNXUFJPb3o0Wlc0aUVJMnE0?oc=5",
+      "date": "Fri, 04 Dec 2026 05:04:46 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Mississippi Public Service Commission approves sale of Spire’s Mississippi Natural Gas Business to Delta Utilities - Picayune Item",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUQxc09ZdXd4dmVpNTg2OTdUcXlRUWpkS0t0UXJtVm9KMU1iVFVRS0hVQThzMmhZVWUwU0kyM2M4RDU1ZkZIeEQ3ZzRxUGZUb3BSMzEzLVFnQnJZQjN5NkNwWlNQeUlkT1pfUUl6bm1xdmRkSXM2UDNyUjlXajRLbXNZQ1Q5UnQzQXpvX1lYeC1xRHJISURZV0MwUVBvMEg3VlkxZ2tqTVBwVXk0R0Z6azlfVWdpTVk4c2dsQzNKblZLMjlBWlIwajdVeTFpenlaNWxQMU9sSnRORzU3TXdaNw?oc=5",
+      "date": "Fri, 04 Dec 2026 02:01:19 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Peoples Natural Gas customers will have higher rates in 2027 - Pittsburgh Post-Gazette",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdS1SSEVtdXhMMTRDdE52NW96M1JiVE1wTmhwR3U1UnNpclZ2U2V2WUxubnh4bHZoN0p2TkVBVGJXVFJfdXJyazU0d1pNLXM5UXo2d0ZNcVVEa1U3cjZYVU9HRWlmZFJvTjdwZDI2MTJoTU1oWDBMYkpLeGFpa2Jjb2RfSnhjYnIzWDVvUzRoVk1qOUFwNUMzc1UxVHZIUTRReU5qZWhoUlNkUQ?oc=5",
+      "date": "Thu, 03 Dec 2026 22:10:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
