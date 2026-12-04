@@ -1,26 +1,26 @@
 {
-  "updated_at": "04.12.2026 01:40 SEČ",
+  "updated_at": "04.12.2026 03:57 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.691,
-  "change_pct": 3.91,
+  "price": 3.703,
+  "change_pct": 4.25,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 41,
+  "score": 44,
   "plan": {
-    "entry": 3.691,
-    "sl": 3.632,
-    "tp1": 3.77,
-    "tp2": 3.829,
+    "entry": 3.703,
+    "sl": 3.647,
+    "tp1": 3.778,
+    "tp2": 3.834,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.599)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.619)."
   },
   "indicators": {
-    "ema20": 3.599,
-    "ema50": 3.55,
-    "ema200": 3.487,
-    "rsi": 71.0,
-    "macd": 0.0493,
-    "atr": 0.039
+    "ema20": 3.619,
+    "ema50": 3.562,
+    "ema200": 3.492,
+    "rsi": 70.3,
+    "macd": 0.0531,
+    "atr": 0.038
   },
   "levels": {
     "r2": 3.735,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.691) je nad D1 EMA50 (3.158)."
+      "text": "Denní trend (D1) je býčí: cena (3.703) je nad D1 EMA50 (3.159)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.599) > EMA50 (3.550)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.619) > EMA50 (3.562)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.487)."
+      "text": "Cena se drží nad H1 EMA200 (3.492)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (71.0)."
+      "text": "RSI (14) na H1 je neutrální (70.3)."
     },
     {
       "type": "neutral",
@@ -86,34 +86,34 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:18:21 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Gulf Coast Industrial Natural Gas Demand Gains Steam, Global Rivals Feel the Heat - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVhlYkk5ZkttUklMZENISTJKclpPTWxIaXNtbklISHg5dk92Wkl4VnJIWklxR1c2Y3hBNWVXLUp0ZG5POWZLaEJ4S0I5YnRjT2ZVdF8zSkIyWkNsWXFBdi1ucnlmVkQ0RjN4dVdYaE9QN09GWnE1WDV2c1RnZDhTUkJSZ09XX3BXSjdTZkVBZ1lPaTFGZzdjZGVsWDhaTGc0dk12MFBfWE5hZ3hjc3BJRXAzTzA?oc=5",
-      "date": "Thu, 03 Dec 2026 19:42:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "New England burned less natural gas in September, partly due to offshore wind - Concord Monitor",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXc2SzJ1UmxHVXE0a1d0d0M2QWxXeTlSRFpRbzR3ODczaGNzd2RmNHV0bGNON1lKbEpLeHBpQ2dyUGJiRi1DNjM3V05FX0VHbVhXbFJWNUpnT3RJS0hEd1hOX1VCdUJGOW5SQlgyNG5hNS00azRkOXNNcFFJUTR5cFhMbm5rczhGSEJuVVFMUkhGRjlXUjl1cjJlYXk5WHdBdEI3eDZSRVU3ajZrUURDNGRkWE9GaFVTaU5z?oc=5",
       "date": "Fri, 04 Dec 2026 00:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdrMGo3Q19sRHExQTFzbjNxNFhGNllLM0d0WkowUl9YMFZJOVY1N256cDJGSDk1dk9oZUVxT1NFZHFnMHdZQjJ1YVctbW8zUmkxXzJHUENVbjlieUdsbjM4Qnp1WFpMY3pEWjdNQkZwWVJ0NFhOd2s3TUpnbERQa1ZfaS1xZ1FZQ1dGMWJhUWRyQVI0ZUZkbDRpUHpSYWlfb2htSTFQejZUXzJCZVJEZw?oc=5",
-      "date": "Thu, 03 Dec 2026 14:03:55 GMT",
+      "title": "Physical Natural Gas Prices Extend Slump as Heating Demand Proves Elusive - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDN2XzB0amp6T3BZbjVlR0dtNHlIU2ItbVhnZExjS2pfV2ZCT2V4YU52Ynh4d191bEhmVWt2SFFXVXZiYndnUVF2MlBjaEowOW50XzVQSzdCSFVLajNteWljUm5mUWw4NG9SM0Jqa1RWWDV4czFVY3RWNHdmTF9TWGdMTWY0QkxhM2xTX3lua1RYejc1bTJnQ3lZQWdteElUYzVHZ1BuSnlBZUE?oc=5",
+      "date": "Thu, 03 Dec 2026 22:33:50 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Thu, 03 Dec 2026 10:40:06 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Forecast: Winter Cold Raises Short Squeeze Risk - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM29ONHRKQk1Sc2p6Njduc0pjd29lZzlkVVM1VDk0SXJBZmRIS185RTRKaDFvN1ZWakJTYWdWckxJRk5weXppMjJDOWtwUEc4dklFOTVTNGVtN0xlaWduSEVEN05GSGt0N00tQXdNYWZmajFVam54ZGxuNzgya1N0QS1SNV80VEVNT2ZNemtvR3NLR1dHaTRWSjM3SDZ0dEIwNWVvbjdtUC1vd2JpM3c?oc=5",
-      "date": "Thu, 03 Dec 2026 21:10:18 GMT",
+      "date": "Fri, 04 Dec 2026 00:56:45 GMT",
       "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural Gas Prices Are So High That Even Sellers Are Worried - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdrMGo3Q19sRHExQTFzbjNxNFhGNllLM0d0WkowUl9YMFZJOVY1N256cDJGSDk1dk9oZUVxT1NFZHFnMHdZQjJ1YVctbW8zUmkxXzJHUENVbjlieUdsbjM4Qnp1WFpMY3pEWjdNQkZwWVJ0NFhOd2s3TUpnbERQa1ZfaS1xZ1FZQ1dGMWJhUWRyQVI0ZUZkbDRpUHpSYWlfb2htSTFQejZUXzJCZVJEZw?oc=5",
+      "date": "Thu, 03 Dec 2026 14:03:55 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Calumet County group holds talk on groundwater over natural gas power plant concerns - WCAX",
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Peoples Natural Gas customers will have higher rates in 2027 - Pittsburgh Post-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdS1SSEVtdXhMMTRDdE52NW96M1JiVE1wTmhwR3U1UnNpclZ2U2V2WUxubnh4bHZoN0p2TkVBVGJXVFJfdXJyazU0d1pNLXM5UXo2d0ZNcVVEa1U3cjZYVU9HRWlmZFJvTjdwZDI2MTJoTU1oWDBMYkpLeGFpa2Jjb2RfSnhjYnIzWDVvUzRoVk1qOUFwNUMzc1UxVHZIUTRReU5qZWhoUlNkUQ?oc=5",
-      "date": "Thu, 03 Dec 2026 22:10:00 GMT",
+      "title": "Mississippi Public Service Commission approves sale of Spire’s Mississippi Natural Gas Business to Delta Utilities - Picayune Item",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUQxc09ZdXd4dmVpNTg2OTdUcXlRUWpkS0t0UXJtVm9KMU1iVFVRS0hVQThzMmhZVWUwU0kyM2M4RDU1ZkZIeEQ3ZzRxUGZUb3BSMzEzLVFnQnJZQjN5NkNwWlNQeUlkT1pfUUl6bm1xdmRkSXM2UDNyUjlXajRLbXNZQ1Q5UnQzQXpvX1lYeC1xRHJISURZV0MwUVBvMEg3VlkxZ2tqTVBwVXk0R0Z6azlfVWdpTVk4c2dsQzNKblZLMjlBWlIwajdVeTFpenlaNWxQMU9sSnRORzU3TXdaNw?oc=5",
+      "date": "Fri, 04 Dec 2026 02:01:19 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
