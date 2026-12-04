@@ -1,5 +1,5 @@
 {
-  "updated_at": "04.12.2026 23:44 SEČ",
+  "updated_at": "05.12.2026 00:45 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.553,
   "change_pct": -2.9,
@@ -78,14 +78,20 @@
     }
   ],
   "warnings": [
-    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+    "Trh je o víkendu zavřený – zobrazují se poslední páteční data."
   ],
   "news": [
     {
-      "title": "Futures Rally Fades as Natural Gas Traders Sharpen Focus on Fundamentals - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQajlSdjg5Q0xZcXpsbDZsVHRKVDNwMng4eTJVT25DUHFwd3BDTXhkQ25BYldoRmNMQURNWmtPOFBSeHFYU1RxRW5nb28xbG5mWTFkcjhfc3hGejlJd2xvaE4tVld5b0QzTXNfTmZCZGowSE1hMi15MnBCWUtaQzl2eTdvX3kyT3Q2NUo2dFNsYmRwTGdHTnhjdHFvZEtvX0RHVVNRYmNKYWhrUQ?oc=5",
-      "date": "Fri, 04 Dec 2026 19:57:42 GMT",
-      "sentiment": "BULLISH"
+      "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
+      "date": "Fri, 04 Dec 2026 22:27:30 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Spot Price Slump Endures as Old Man Winter Takes a Back Seat - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUZyZ1NWSmFRdjJ0OGRZM1d0RW9QcjE1RzN4Wlg1VUZRWm55bkVmZGVBLUt3cUJRNXlqb3BFd0JJUEhYZXl0WlVPOEU1ZkVkUGxzRmRGQzdHcGdYMTRGSVZDMk9qdWNrY2paUHJxc3V4U3Bhb0QyNGtOQlUwVkI1aVEtSDhCSDZJUjZsNTdleXQwalkzMjY5b01TX04zem94dDN2dTdxcmlkUQ?oc=5",
+      "date": "Fri, 04 Dec 2026 22:11:51 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Winter could be opportunity for U.S. natural gas suppliers, says Tortoise's Rob Thummel - CNBC",
@@ -100,15 +106,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
-      "date": "Fri, 04 Dec 2026 22:27:30 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
+      "title": "CenterPoint Energy’s natural gas rate increase proposal to be reviewed after MPUC acceptance - KTTC",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG1yMF8xcmpKREFrZEdxUmpMa21xMzR2bkxJdzhNZ2lpbEdwdXM1ZTVYd1RWTHVBMWpHWWUzdVBmNjhRVkxHR28wNjVDQnVzckg2bTM1WUJmUVA0b3d2cjNYVGd2bWhiMnFPZ29EVjJHQWpCSHdFTjA2c2F6Q2lvb1ZDSGFSdUZwR1ZobGlhVEpkYTJDV3ZWbzFjLTdfWU5oOVViQmtBRjluelFDYkJVSEFKUkYxcW5kYjk00gHPAUFVX3lxTE5mMjdYOUtxeVY4RWgydkx2OFVBXzVBdTBKWXpyakRERndoNHV6T1JnYWxlMUk5SWxGd2ZTWlpvOEJjRTBKeExwaEVMSkE4Ylk3M0N4aWFpLTlMX29RdXRkSU41eWNfbHktempOWm5IWXk0ZzZSZ2QyUmtZX1NaUmhOeHI4TUFZcE0tR0lScUE2aU9WQTZxa2o1YzA2dUo4cjR5M3BiYlh2TkVMVGRGekIzSVd0d1I4Q0lzSjlkQ3pQeU4tcjdNSFNSdTFZdV9ncw?oc=5",
+      "date": "Fri, 04 Dec 2026 22:35:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -120,14 +120,14 @@
     {
       "title": "Natural Gas Price Forecast: Historical Rallies Point to Further Upside - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONm9hSVhKZXlnNDZlemxWNVRETUdhNFZwTGgyVXBINXhUY1F0TWd1OXNlR1FUY29IM295YVFzWHNkaGkyZ1A1b0IzcnZKTGJoZ2pLUUtXYkF6bmdkUVB0OWhzUEotSDB3bzFsV0lKdkhzbHh2UHBoYTdLd244aHdmdlV4ZGJQakFlQlNrUFlHVVU3WURmYTk3SDY2Q0ZjakljV1NBN3k3NFNYUEZzR0daczhwQ2tNNmJ6UzZxYw?oc=5",
-      "date": "Fri, 04 Dec 2026 21:59:53 GMT",
+      "date": "Fri, 04 Dec 2026 21:59:43 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US natural gas futures fall on mild weather forecast - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlNTcnpXN251LUh1WjNRRjV6el8yVnAydnE1ZXRuNUZId3AycXpHb2REU3I1TVpXejl1RGpSQ0JRNURtdzZzXzBpUnNWRV96RmFLbWh4dExRN2RvR1g2c0ExR0FuZWx4N1lDZE1YZGN1bEU0NzhEMUNZTWVQR1c2Nm1qWnJDcUlsNjYtaWN1bGN6YjRDZkdOZkdnYU84NEE5bTZockJuU1lhMEdycWdvcGFNbw?oc=5",
-      "date": "Fri, 04 Dec 2026 15:48:09 GMT",
-      "sentiment": "BEARISH"
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
+      "sentiment": "NEUTRAL"
     }
   ]
 }
