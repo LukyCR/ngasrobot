@@ -1,13 +1,13 @@
 {
-  "updated_at": "04.12.2026 15:14 SEČ",
+  "updated_at": "04.12.2026 16:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.606,
-  "change_pct": -1.45,
+  "price": 3.614,
+  "change_pct": -1.23,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -7,
+  "score": -1,
   "plan": {
-    "entry": 3.606,
+    "entry": 3.614,
     "sl": 3.506,
     "tp1": 3.757,
     "tp2": 3.855,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.757) pro Long nebo S1 (3.506) pro Short."
   },
   "indicators": {
-    "ema20": 3.638,
-    "ema50": 3.596,
-    "ema200": 3.51,
-    "rsi": 44.3,
-    "macd": 0.0136,
-    "atr": 0.034
+    "ema20": 3.639,
+    "ema50": 3.598,
+    "ema200": 3.511,
+    "rsi": 46.1,
+    "macd": 0.0122,
+    "atr": 0.036
   },
   "levels": {
     "r2": 3.855,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.606) je nad D1 EMA50 (3.175)."
+      "text": "Denní trend (D1) je býčí: cena (3.614) je nad D1 EMA50 (3.175)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.510)."
+      "text": "Cena se drží nad H1 EMA200 (3.511)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 44.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 46.1 – převládá prodejní tlak."
     },
     {
       "type": "bear",
@@ -82,6 +82,18 @@
   ],
   "news": [
     {
+      "title": "U.S. Natural Gas Futures Give Back Some Gains - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVElfd3JPTVQyajNtQ0pxYmlUcEROZS0tWjlVSC1nRWNNZktRZ1RweUw2ZXBXcUlOUzVtWFlZVGZBd2hNTFdvUk1JUDliM0JDRGFWTzgtbC1xZDI1LXVIZHFMT3VPZUd3WGlNcUdFQXBiY0xhY0FkX3ZfVk40WTZkaDA3ZWUwbjRtS09PUzNueFh5Y1gxUkR0TUJxS2gyTVdyTmNZ?oc=5",
+      "date": "Fri, 04 Dec 2026 14:48:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Pennsylvania Natural Gas Production Dips Again, but Supply Surge Looms - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOU9uWGFja1F1QzJ1U2t1SktjTUFTTHVtbUc2V21pTlRWWEVHUVZfXzNseG5TdjNSUTVvU2dzYlJIRWRLbUdaak15VnA3cjVnZ2dPWFluTnNTVEdiOW1TVXRvS2pRWTFwb3RyNW8yUVFKd1EzNjU2VXRwdzM2UzNCX0pBeUwxN1NDSFNVeEpnZWwwbElzQ25JdjFzRUVpb0llSFRsV3Nn?oc=5",
+      "date": "Fri, 04 Dec 2026 13:41:44 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
       "date": "Thu, 03 Dec 2026 16:00:41 GMT",
@@ -92,12 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXc2SzJ1UmxHVXE0a1d0d0M2QWxXeTlSRFpRbzR3ODczaGNzd2RmNHV0bGNON1lKbEpLeHBpQ2dyUGJiRi1DNjM3V05FX0VHbVhXbFJWNUpnT3RJS0hEd1hOX1VCdUJGOW5SQlgyNG5hNS00azRkOXNNcFFJUTR5cFhMbm5rczhGSEJuVVFMUkhGRjlXUjl1cjJlYXk5WHdBdEI3eDZSRVU3ajZrUURDNGRkWE9GaFVTaU5z?oc=5",
       "date": "Fri, 04 Dec 2026 00:00:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Bearish Weather Maps Weighing on Natural Gas Market Ahead of Weekend - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3ptY2JUczdfV3pPR1Rxd1VlYy1HOTM5bTQ4S2x5eE1wY0ZRZXhwc0FtMm9DWUxxMEVtZlZ0RjVRUFpOTVRfaHFIaFVwMXFncUgxVnNqT3UycGM2c0N0M3ZHQlNVdG1wcEFFb1RhOUJtOUpJZGJjT0pzMGwwNHBTbnZFVEtIVksxMXgzdllPU1RlVTlGM0docnBUM2NRRTlNVEpCNTd3eWZyQQ?oc=5",
-      "date": "Fri, 04 Dec 2026 13:41:09 GMT",
-      "sentiment": "BEARISH"
     },
     {
       "title": "Natural Gas Weekly Forecast: Faces $3.70 Resistance as US Storage Surplus Narrows - FXEmpire",
@@ -121,12 +127,6 @@
       "title": "US Power Generation Hits Record High, Fueled by Natural Gas and Renewables - Small Business Trends",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzZWTThHNjhCS0lMUHFvV1BlNDBJenR5d2l4TEdyWml4eXhBLVZMaEprcDhLdVdmSGd0VjVGRWhmUFBKOUZiRm42UjJnZmp1TjFfUzlEQWhkcllHQmU3SFFYeF83aDZiZHJKWHl1ZE9BSXBIQldwT09xZVp6b2NXN1dPNnR3MndVdWdmRC0yRjNVT0t4bzZCbVVneGNsWnUwZlRR?oc=5",
       "date": "Fri, 04 Dec 2026 13:27:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Healthcare, natural gas pipeline and housing discussed at ESVA Chamber's Eggs and Issues - Shore Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbDl0NzNkclk4cVZ5TnJnQ2xwWjN6aUNBM21VYm9mSEptS2pYT3FCc0NWOF9jZTRXRVVpaktid18wd0hSak54cGE1MHRaVHZUWmhQUkEwQThKaHdFVGdaVWVDOU1JcGNrM2phUWthQTBRb2FfT0pCOWtHS0RObTN1RjFTSUgxM0xNUjZRd3dtQjA0RjQyXzlTSWxxVDdJQ2VSVUp6NWFOMWpwZ3VGeUl6Q2JsajRPS29zVGFQeURkaTR3QQ?oc=5",
-      "date": "Fri, 04 Dec 2026 10:35:10 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
