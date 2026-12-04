@@ -1,13 +1,13 @@
 {
-  "updated_at": "04.12.2026 22:41 SEČ",
+  "updated_at": "04.12.2026 23:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.555,
-  "change_pct": -2.84,
+  "price": 3.553,
+  "change_pct": -2.9,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 8,
   "plan": {
-    "entry": 3.555,
+    "entry": 3.553,
     "sl": 3.506,
     "tp1": 3.757,
     "tp2": 3.855,
@@ -18,9 +18,9 @@
     "ema20": 3.606,
     "ema50": 3.592,
     "ema200": 3.515,
-    "rsi": 36.5,
-    "macd": -0.0125,
-    "atr": 0.035
+    "rsi": 36.0,
+    "macd": -0.0127,
+    "atr": 0.036
   },
   "levels": {
     "r2": 3.855,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.555) je nad D1 EMA50 (3.173)."
+      "text": "Denní trend (D1) je býčí: cena (3.553) je nad D1 EMA50 (3.173)."
     },
     {
       "type": "neutral",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 36.5 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 36.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -81,12 +81,6 @@
     "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
   ],
   "news": [
-    {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Fri, 04 Dec 2026 06:53:59 GMT",
-      "sentiment": "NEUTRAL"
-    },
     {
       "title": "Futures Rally Fades as Natural Gas Traders Sharpen Focus on Fundamentals - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQajlSdjg5Q0xZcXpsbDZsVHRKVDNwMng4eTJVT25DUHFwd3BDTXhkQ25BYldoRmNMQURNWmtPOFBSeHFYU1RxRW5nb28xbG5mWTFkcjhfc3hGejlJd2xvaE4tVld5b0QzTXNfTmZCZGowSE1hMi15MnBCWUtaQzl2eTdvX3kyT3Q2NUo2dFNsYmRwTGdHTnhjdHFvZEtvX0RHVVNRYmNKYWhrUQ?oc=5",
@@ -106,9 +100,27 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
+      "date": "Fri, 04 Dec 2026 22:27:30 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
       "date": "Thu, 03 Dec 2026 16:00:41 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Historical Rallies Point to Further Upside - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONm9hSVhKZXlnNDZlemxWNVRETUdhNFZwTGgyVXBINXhUY1F0TWd1OXNlR1FUY29IM295YVFzWHNkaGkyZ1A1b0IzcnZKTGJoZ2pLUUtXYkF6bmdkUVB0OWhzUEotSDB3bzFsV0lKdkhzbHh2UHBoYTdLd244aHdmdlV4ZGJQakFlQlNrUFlHVVU3WURmYTk3SDY2Q0ZjakljV1NBN3k3NFNYUEZzR0daczhwQ2tNNmJ6UzZxYw?oc=5",
+      "date": "Fri, 04 Dec 2026 21:59:53 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,18 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlNTcnpXN251LUh1WjNRRjV6el8yVnAydnE1ZXRuNUZId3AycXpHb2REU3I1TVpXejl1RGpSQ0JRNURtdzZzXzBpUnNWRV96RmFLbWh4dExRN2RvR1g2c0ExR0FuZWx4N1lDZE1YZGN1bEU0NzhEMUNZTWVQR1c2Nm1qWnJDcUlsNjYtaWN1bGN6YjRDZkdOZkdnYU84NEE5bTZockJuU1lhMEdycWdvcGFNbw?oc=5",
       "date": "Fri, 04 Dec 2026 15:48:09 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "US Power Generation Hits Record High, Fueled by Natural Gas and Renewables - Small Business Trends",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzZWTThHNjhCS0lMUHFvV1BlNDBJenR5d2l4TEdyWml4eXhBLVZMaEprcDhLdVdmSGd0VjVGRWhmUFBKOUZiRm42UjJnZmp1TjFfUzlEQWhkcllHQmU3SFFYeF83aDZiZHJKWHl1ZE9BSXBIQldwT09xZVp6b2NXN1dPNnR3MndVdWdmRC0yRjNVT0t4bzZCbVVneGNsWnUwZlRR?oc=5",
-      "date": "Fri, 04 Dec 2026 13:27:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas line break closes Nexton Parkway and interstate ramps past Summerville - Post and Courier",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzFobDlwRGdaXzQyM01DaHZuMnUtZmpnSHc3dlBFRU9MbFhrQ2dPVGJtZ1o1NS1yVWpURncybWhHbHZrbnJfMjhEdnJmNlpnMzJQbGk3bWE2cDhWM1llcTFJMEV6Mk01YXNfTnVZVmZLLWlCNVZUSDdGOXJYLVJ5LXNMZXBuOG9JUndvYmNmY09JQWZTc2lKWGZiOGx4dFdHU2pWWWdJS2l2SnpZTWFNa1B4Ymt0UlI4MGJreXVqNXJIVlg1bGxyN3Q0M0lZRG9oVVFrY3ZCT2s?oc=5",
-      "date": "Fri, 04 Dec 2026 20:20:00 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
