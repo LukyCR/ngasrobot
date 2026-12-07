@@ -1,33 +1,33 @@
 {
-  "updated_at": "07.12.2026 06:04 SEČ",
+  "updated_at": "07.12.2026 08:10 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.535,
-  "change_pct": -3.39,
+  "price": 3.539,
+  "change_pct": -1.26,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -10,
   "plan": {
-    "entry": 3.535,
-    "sl": 3.506,
-    "tp1": 3.757,
-    "tp2": 3.855,
+    "entry": 3.539,
+    "sl": 3.515,
+    "tp1": 3.689,
+    "tp2": 3.795,
     "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.757) pro Long nebo S1 (3.506) pro Short."
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
   },
   "indicators": {
-    "ema20": 3.569,
+    "ema20": 3.57,
     "ema50": 3.577,
     "ema200": 3.515,
-    "rsi": 39.9,
-    "macd": -0.0263,
-    "atr": 0.033
+    "rsi": 40.9,
+    "macd": -0.0258,
+    "atr": 0.034
   },
   "levels": {
-    "r2": 3.855,
-    "r1": 3.757,
-    "pivot": 3.604,
-    "s1": 3.506,
-    "s2": 3.353
+    "r2": 3.795,
+    "r1": 3.689,
+    "pivot": 3.621,
+    "s1": 3.515,
+    "s2": 3.447
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.535) je nad D1 EMA50 (3.174)."
+      "text": "Denní trend (D1) je býčí: cena (3.539) je nad D1 EMA50 (3.188)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.569) < EMA50 (3.577)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.570) < EMA50 (3.577)."
     },
     {
       "type": "bull",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 39.9 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 40.9 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,15 +80,21 @@
   "warnings": [],
   "news": [
     {
+      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
+      "date": "Sun, 06 Dec 2026 13:34:35 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
       "date": "Thu, 03 Dec 2026 16:00:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
-      "date": "Sun, 06 Dec 2026 22:04:00 GMT",
+      "title": "Natural Gas and Oil Forecast: Brent Clears $92.50 as Saudi Trims Asia Prices by Just $1 - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU2hieExVczVRaGNMUE9vZVVpUmYtal9idDVGd201UmlRblJfSVBnV3hycElzWTRZSkhJei1yUi1tUl9lZkUyY2FCS09QSzd3MHNEcGZCWkFidFVNRkFydlE0M0ZDVjVJQ2lpRFBuYmpKbzhmcXFReHdwOWFTNlNndEZsVVVfRWJ1YUcwOUNuZEJOMUVINUdneWsyR3kxcE5JOEoyVkI2czlpalVfVW03dENUd3dCemZJSXZQcWROX3g4LWI2cDEtY1QyZW1YaHQ0?oc=5",
+      "date": "Mon, 07 Dec 2026 05:33:27 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,33 +104,27 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
+      "date": "Sun, 06 Dec 2026 22:04:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "India's ONGC appoints Sunil Kumar as chairman - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnVJcm9lbnZ2Ql83QTB3M1cyMHBaMzZlUWtqb2hBeFVwMG5aN20wajRfem9lWEpTZnNncS1yZ191LTR3S3czTkhwS3lBQmFTcDhySzM2UElQUjlPZlJiYlpmTnpMWHBkc0Z0SzlNMWFUekwwdU9IWmNiSjVUajdtdWRZTTlBdDNCOFdrSldlc2FNRm1hMzhMMQ?oc=5",
+      "date": "Mon, 07 Dec 2026 05:32:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Is Ruining The US Environment - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEhHRE9mU2kwZERKNXQ0R1JtZUhTTm1NSHpXNmI3Ykc3eS1DZzhvZ2NIZFZKNF94SkkxTS1KZEs3MjNzOElYTU1fLUxzOVFmOVNXZ21GTHFXWWdPb0VMY0M2Y1FLRXJYTGtIeWFvMURMOC1kcGRDQ0kyUFFRNjJPWHl5VGNudjg0bmhN?oc=5",
       "date": "Sun, 06 Dec 2026 15:22:59 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
-      "date": "Sat, 05 Dec 2026 17:40:31 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
       "date": "Fri, 04 Dec 2026 22:27:30 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Israel seeking international energy giants to invest in natural gas, energy minister says - JNS",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFVXVERyVXh4blNGSGFKaTNPZmlzUHl6TzM4czFxdURUNDFkUXdJanJHaEd5SVJ5Sk9qb245Sk9OLXlxZHZ3YlI3TlRmdVZxZWU2bUE5bkFyTkg4SkFndTU1UUp5WWprcWE4RVA5T0FNcHFKajRGdVhrdjliU1dQRklEVzFUUjBudk5YR3VTeVFaUUJRZVVMV2xUanc3aU9NYlV0ZkFYNVAyX25xeGdnWTlURk1ZNVNHX3VKcUxWVjRxeW8?oc=5",
-      "date": "Sun, 06 Dec 2026 19:03:46 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Piedmont Natural Gas lowers North Carolina rates for sixth time in 2026 - Duke Energy | News Center",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnJzZUl3NUU0VU5FeFZFdE9rWm1GUUVtcTJ3aFlTWExpWWE3ZUdMMnRtUm5uZE9FUFNEQjhmVG1WYVREeXlidjZaME96T21HaG8zWEduRUFfQW8teG4xY191d0hTMENGTmV4VjFxQXFINFNzc2RvbDNWMkdWem11VnozX3BGYkJ4NFVJNmZkbVE5SG53bkhuZHBVNWVFUEV5T2xuTG5pdFVxamhCVHc?oc=5",
-      "date": "Wed, 02 Dec 2026 15:39:23 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
