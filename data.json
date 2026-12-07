@@ -1,26 +1,26 @@
 {
-  "updated_at": "07.12.2026 15:19 SEČ",
+  "updated_at": "07.12.2026 16:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.486,
-  "change_pct": -2.73,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -30,
+  "price": 3.513,
+  "change_pct": -1.98,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -27,
   "plan": {
-    "entry": 3.486,
-    "sl": 3.533,
-    "tp1": 3.424,
-    "tp2": 3.377,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.525)."
+    "entry": 3.513,
+    "sl": 3.515,
+    "tp1": 3.689,
+    "tp2": 3.795,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
   },
   "indicators": {
-    "ema20": 3.525,
-    "ema50": 3.552,
+    "ema20": 3.524,
+    "ema50": 3.551,
     "ema200": 3.514,
-    "rsi": 35.5,
-    "macd": -0.0281,
-    "atr": 0.031
+    "rsi": 43.3,
+    "macd": -0.0251,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.486) je nad D1 EMA50 (3.186)."
+      "text": "Denní trend (D1) je býčí: cena (3.513) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.525) < EMA50 (3.552)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.524) < EMA50 (3.551)."
     },
     {
       "type": "bear",
@@ -66,11 +66,11 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 35.5 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 43.3 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -94,6 +94,24 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "2.8%: US natural gas futures slide on milder December outlook, near-record output - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkRzUXlJV09Qa2NhQXJyb2RTSXVxSkpEczd1em85MS16NVFJX2cxOU9IWHBheFN2UWpTUjU5YzdjeGFaaFl2bENpMm9iaEJIZGkybTU2b2Y3QmoxbWwxS1JmNkV5eERGQjF0cmk2QnF4Zi1FOTFTVUhoTHdSWjkxWGI4WHFCVTNyUy1mU0N4RENIRXZ3cURJX1QzVTVkb2dUVC0tUm9jT0pkV1BpZDRtLUVKSWV2X3RyOXc?oc=5",
+      "date": "Mon, 07 Dec 2026 15:08:35 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Mixed US Weather Limits Upside Potential - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3dtVTNuMzZVQUt6R0ppRDBlRjVfeHcya1kwS1VrdGUyT1pERnhaTTBYWDRUQ3hUZXR3MFVuREtYaU81OFplUHRpVkdmTExabEd1RHI2b2NXS3FOR0xLQkFaSTl4cTdaVzNoVUl6eGdDWW1HWnhVNFExTC1veWdvdC1lNWw1SXo0ZlpNcl90NVZQMzR1TmpoblhYbHhxVHBsb1Brb29KQi12RFBBWEJQR21rZmp4SlV5SHc?oc=5",
+      "date": "Mon, 07 Dec 2026 14:35:21 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Holds Ground Amid Mild Start to Winter: 3 Stocks to Watch - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVVrSkdudVdZTE9tZ1p5bjJWNTZtYWhiOFdWOTRZOEJyaHhVZE51a0ZUXzAyd3FOX3F0T0l2UzRFX2o2VE1sa1hQY21EU0xGSHl0QmFMSjdzUXUxSXhyUjdIQUNKRG9ObHVvZF9ycUZHOU5LcVdkcHZfMVUzQ2ZFQ05Ec1o?oc=5",
+      "date": "Mon, 07 Dec 2026 13:22:00 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "Carbon County residents grapple with another 3-GW natural gas power proposal - Utah News Dispatch",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yT2QxZ1VXWVNWVEZXdFdaMlludTZybGN3NTN1UXFpeWk2aWktcnY2aXJ4dnFwSS1WVl95MWdiMmZ4V0tZb2JJUXBpVWRKUF9GN1BBNWRSLThEVldZcUFWQ3hzNWpSVUtFYXN1UUVNVGNyX29IckR6RjlCVEJNTlpEdWhmTHpTbFdfbVdMZFdiNzNnNDFPNzhSbnZmVUhNenc?oc=5",
       "date": "Mon, 07 Dec 2026 12:06:59 GMT",
@@ -106,27 +124,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWt6WUx1TW42Q29KX1VSTmJ1TXVxS0RGNTVNQzlud0ZoakU3NEp1VjhORElLYU4xU3RSeWFtOWNRNm1MQm5MN0JUNHFtaUVZSkYwaUVBQlhPSFBvZXlselRZRXR1S0tiWFhnQXRGMnVFRzVnS0VTUVVtNFJOVTIyeVFTY1dlRHF1dUtQZno5MmdTU3JHUkdsWFNWRzU?oc=5",
-      "date": "Mon, 07 Dec 2026 09:21:22 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies? - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlNMkdEWEMzQUF0cWFZYlM1Z3ItNFF0ZFU2S1NOMWlPMzdtMExnVHRPTnNBbDdMSkxOdmJtRWdtN1B0UFNsUGxBc2NLVElUNE5ObmhSeGVCUTYzRW5IM195N3EycFlCZjgwYWw5bFVrcENqTS01dEtJY28wOXBFOFBPbFd2WWI1VVppenM2dE1nekQyOUdJRjF5WTNSMktoejRidzhiTnRXOEgwYkdHNHJxVUd2ZXprQ3p6MjhB?oc=5",
-      "date": "Mon, 07 Dec 2026 07:31:06 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
       "date": "Thu, 03 Dec 2026 16:00:41 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmV1dnRrb1hneEFXWGpRWElzcVNnTkhUZ0hoVnJkS2R5NjloLTI1N2pnbGVoU29jZ0pCRjRiQ3pyYmlNVHl3RHBpd19OSEF4N1hZOTBqR3lNR1I0ZDVSYzh2cFFPMXBUdXp3dURyNnh4TEs3eVZfOUQ2dXNxUFRxTWdMMDNpekxPNTFERGdtN0VPTWt0MUFrcFllTXhCMW1laVhkRXdTZVY0SXBUcklnaDdhY3RsanFBZ2c?oc=5",
-      "date": "Mon, 07 Dec 2026 11:02:10 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
