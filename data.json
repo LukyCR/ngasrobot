@@ -1,26 +1,26 @@
 {
-  "updated_at": "07.12.2026 17:52 SEČ",
+  "updated_at": "07.12.2026 18:53 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.506,
-  "change_pct": -2.18,
+  "price": 3.487,
+  "change_pct": -2.71,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -30,
+  "score": -45,
   "plan": {
-    "entry": 3.506,
-    "sl": 3.554,
-    "tp1": 3.442,
-    "tp2": 3.394,
+    "entry": 3.487,
+    "sl": 3.534,
+    "tp1": 3.424,
+    "tp2": 3.377,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.522)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.518)."
   },
   "indicators": {
-    "ema20": 3.522,
-    "ema50": 3.549,
-    "ema200": 3.514,
-    "rsi": 41.2,
-    "macd": -0.0243,
-    "atr": 0.032
+    "ema20": 3.518,
+    "ema50": 3.546,
+    "ema200": 3.513,
+    "rsi": 35.8,
+    "macd": -0.0245,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.795,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.506) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.487) je nad D1 EMA50 (3.186)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.522) < EMA50 (3.549)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.518) < EMA50 (3.546)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.514)."
+      "text": "Cena je pod H1 EMA200 (3.513)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 41.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 35.8 – převládá prodejní tlak."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -86,9 +86,27 @@
       "sentiment": "BEARISH"
     },
     {
+      "title": "More Natural Gas Storage Needed to Fortify System, US Study Says - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzFMbG1lOTlJZlRQNy1GdC10dVVvVENPSDVXMDFJd0c2cXJ5cFRyckUzYi1RYkJvWEN6UEh0YnNWbkZvVEF5MUh4ekhpRWJFdjBELWhGbzFvQ0I1TDExVExJOVk2dG5mSXpadjFPbDE2MXFLTVZuM0h2cGtYelJIaVA4Q3NIRkRJT2lDSHFTNFNzb01adXhKQXRkYk9naVBrenhWN1NiNkVqUktUaTlNSDNmSks?oc=5",
+      "date": "Mon, 07 Dec 2026 17:10:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Winter Warmth Trips Up Natural Gas Futures; Cash Prices Regain Traction - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWJ3U01OUDcyQ2htc3ZuZ0Y5ZG1TRThDNDJibzNMNG9rT2JVdDdldDJkQzJUNk5abXRiRklsRmI4b0R6VlR2TjVoS3JhSXU5a2VlNEs5U2o0RnZxZ1BteTVaRkZxQ2gtWjlvczVFS1VhYkZxc1hONTFpNFNZVDVBR2hyUGNEVkpuZW9DblBSVTBRVTZKN3VESm9INVBwNUY5WVotZVp4dw?oc=5",
+      "date": "Mon, 07 Dec 2026 17:20:58 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "2.8%: US natural gas futures slide on milder December outlook, near-record output - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkRzUXlJV09Qa2NhQXJyb2RTSXVxSkpEczd1em85MS16NVFJX2cxOU9IWHBheFN2UWpTUjU5YzdjeGFaaFl2bENpMm9iaEJIZGkybTU2b2Y3QmoxbWwxS1JmNkV5eERGQjF0cmk2QnF4Zi1FOTFTVUhoTHdSWjkxWGI4WHFCVTNyUy1mU0N4RENIRXZ3cURJX1QzVTVkb2dUVC0tUm9jT0pkV1BpZDRtLUVKSWV2X3RyOXc?oc=5",
       "date": "Mon, 07 Dec 2026 15:08:35 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "US natural gas futures fall on mild weather outlook - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFQ1SnZldVlyNlhkWGp1Ny1zQXllRDZsdV9nc3otX19PeDNId2xtelhUQzlaOG9RaWhEMUlncmEyX0ZBUUxTOW9pZUtfVFV0QkxsSzN3a3cyN3NtUmZ2VGJDZHBHZms1eGJ6a21UQk1RRG1FMGt4cjRnNzN4dVJEUnpiQzZYMnFKX18xTWdzNDRnWEZTcVBESWljbXJjQVA1MXFHa2gzdWZOQ3pWOHZwaFpn?oc=5",
+      "date": "Mon, 07 Dec 2026 15:38:05 GMT",
       "sentiment": "BEARISH"
     },
     {
@@ -108,24 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yT2QxZ1VXWVNWVEZXdFdaMlludTZybGN3NTN1UXFpeWk2aWktcnY2aXJ4dnFwSS1WVl95MWdiMmZ4V0tZb2JJUXBpVWRKUF9GN1BBNWRSLThEVldZcUFWQ3hzNWpSVUtFYXN1UUVNVGNyX29IckR6RjlCVEJNTlpEdWhmTHpTbFdfbVdMZFdiNzNnNDFPNzhSbnZmVUhNenc?oc=5",
       "date": "Mon, 07 Dec 2026 12:06:59 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2l5RlFDaUxXbmw4ZVpmLTBqaUkwRmpVNEVFOS13cnNoVlFPT2tya1ZaV2JJZmNnbldLWGpscFFKZXhORkJKWG1DQzV5ODhkTGxHbF8tZjZPT0ZIYndqellqU0lSRFZFTGJEUTBlZEstZXZRUmNWRjlfaENPNlh6cVNvT0Z3Q0hrZVNDc1hXSDRYU2VUQlMyRGxqQ1VveTFJaVZ6b05JV1JkMXR6bjVKUHhPQml3dw?oc=5",
-      "date": "Mon, 07 Dec 2026 10:07:47 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "EQT expects higher natural gas production in 2026 while reducing spending - WV News",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmlDc3BkNjkwTEw1NGhmV3d0ZkVFVVkwelkwcjFCZS1ibUk4Q0x2YkxyMllFUUdCTW1tUVlQRjBNTFR3TmhEVGpBcDhETTdBMjVIRmx0QlNGbVVTWUZhejFDdTA1NG1WMWdiTFVNTy1rdEZvX3VNX1JBLXZCd00zLUVXM0dBcUxMeFR2OGJBVFBYUmc1aVA1RXVpWnR2MkhxNHJka1JaeGJYZGJKZ1BBVDFoVXJYTXdDaklHNHFac1RhTFg4U2hjbzd0XzJJV3V6dVBZZGM2alR5UGdRTlF0Wk5LeVdsWGRVNWNjY1pjRQ?oc=5",
-      "date": "Mon, 07 Dec 2026 12:39:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US natural gas futures fall on mild weather outlook - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFQ1SnZldVlyNlhkWGp1Ny1zQXllRDZsdV9nc3otX19PeDNId2xtelhUQzlaOG9RaWhEMUlncmEyX0ZBUUxTOW9pZUtfVFV0QkxsSzN3a3cyN3NtUmZ2VGJDZHBHZms1eGJ6a21UQk1RRG1FMGt4cjRnNzN4dVJEUnpiQzZYMnFKX18xTWdzNDRnWEZTcVBESWljbXJjQVA1MXFHa2gzdWZOQ3pWOHZwaFpn?oc=5",
-      "date": "Mon, 07 Dec 2026 15:38:05 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
