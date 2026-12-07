@@ -1,13 +1,13 @@
 {
-  "updated_at": "07.12.2026 03:09 SEČ",
+  "updated_at": "07.12.2026 04:55 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.514,
-  "change_pct": -1.95,
+  "price": 3.522,
+  "change_pct": -1.73,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -12,
+  "score": -10,
   "plan": {
-    "entry": 3.514,
+    "entry": 3.522,
     "sl": 3.515,
     "tp1": 3.689,
     "tp2": 3.795,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
   },
   "indicators": {
-    "ema20": 3.584,
-    "ema50": 3.584,
+    "ema20": 3.573,
+    "ema50": 3.579,
     "ema200": 3.515,
-    "rsi": 34.2,
-    "macd": -0.0248,
-    "atr": 0.038
+    "rsi": 36.4,
+    "macd": -0.0272,
+    "atr": 0.035
   },
   "levels": {
     "r2": 3.795,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.514) je nad D1 EMA50 (3.187)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.522) je nad D1 EMA50 (3.188)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.515)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.573) < EMA50 (3.579)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.515)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 34.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 36.4 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -79,6 +79,12 @@
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
+      "date": "Sun, 06 Dec 2026 13:34:35 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
@@ -104,27 +110,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
-      "date": "Sat, 05 Dec 2026 17:40:31 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
       "date": "Fri, 04 Dec 2026 22:27:30 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Israel seeking international energy giants to invest in natural gas, energy minister says - JNS",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFVXVERyVXh4blNGSGFKaTNPZmlzUHl6TzM4czFxdURUNDFkUXdJanJHaEd5SVJ5Sk9qb245Sk9OLXlxZHZ3YlI3TlRmdVZxZWU2bUE5bkFyTkg4SkFndTU1UUp5WWprcWE4RVA5T0FNcHFKajRGdVhrdjliU1dQRklEVzFUUjBudk5YR3VTeVFaUUJRZVVMV2xUanc3aU9NYlV0ZkFYNVAyX25xeGdnWTlURk1ZNVNHX3VKcUxWVjRxeW8?oc=5",
-      "date": "Sun, 06 Dec 2026 19:03:46 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Piedmont Natural Gas lowers North Carolina rates for sixth time in 2026 - Duke Energy | News Center",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnJzZUl3NUU0VU5FeFZFdE9rWm1GUUVtcTJ3aFlTWExpWWE3ZUdMMnRtUm5uZE9FUFNEQjhmVG1WYVREeXlidjZaME96T21HaG8zWEduRUFfQW8teG4xY191d0hTMENGTmV4VjFxQXFINFNzc2RvbDNWMkdWem11VnozX3BGYkJ4NFVJNmZkbVE5SG53bkhuZHBVNWVFUEV5T2xuTG5pdFVxamhCVHc?oc=5",
       "date": "Wed, 02 Dec 2026 15:39:23 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Market Indicators – December 3, 2026 - American Gas Association",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTW1ocFotRm55Q0kwTmxPRm53Q0RNamd1aHBRVW1Oa1RwSzFoT1A4amFZNDlhb002TVFGMFpsU0k1Zm03RVpRZnFaVF9yR283SHFsTWtQaUVfczhjZEd4RFhUMGZTZmtvWlFNaC1XekcxOG8xRFRkWTFzOGJ5UnZiZm1CNHVVUHRETEFZSl85dDEtSEpHWXU1SDR6VkNlQnRR?oc=5",
+      "date": "Thu, 03 Dec 2026 18:07:50 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
