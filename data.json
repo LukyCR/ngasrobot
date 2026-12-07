@@ -1,13 +1,13 @@
 {
-  "updated_at": "07.12.2026 08:10 SEČ",
+  "updated_at": "07.12.2026 10:18 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.539,
-  "change_pct": -1.26,
+  "price": 3.497,
+  "change_pct": -2.43,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -10,
+  "score": -27,
   "plan": {
-    "entry": 3.539,
+    "entry": 3.497,
     "sl": 3.515,
     "tp1": 3.689,
     "tp2": 3.795,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
   },
   "indicators": {
-    "ema20": 3.57,
-    "ema50": 3.577,
+    "ema20": 3.547,
+    "ema50": 3.566,
     "ema200": 3.515,
-    "rsi": 40.9,
-    "macd": -0.0258,
-    "atr": 0.034
+    "rsi": 36.0,
+    "macd": -0.0282,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.795,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.539) je nad D1 EMA50 (3.188)."
+      "text": "Denní trend (D1) je býčí: cena (3.497) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.570) < EMA50 (3.577)."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.515)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.547) < EMA50 (3.566)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 40.9 – převládá prodejní tlak."
+      "text": "Cena je pod H1 EMA200 (3.515)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 36.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,10 +80,10 @@
   "warnings": [],
   "news": [
     {
-      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
-      "date": "Sun, 06 Dec 2026 13:34:35 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies? - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlNMkdEWEMzQUF0cWFZYlM1Z3ItNFF0ZFU2S1NOMWlPMzdtMExnVHRPTnNBbDdMSkxOdmJtRWdtN1B0UFNsUGxBc2NLVElUNE5ObmhSeGVCUTYzRW5IM195N3EycFlCZjgwYWw5bFVrcENqTS01dEtJY28wOXBFOFBPbFd2WWI1VVppenM2dE1nekQyOUdJRjF5WTNSMktoejRidzhiTnRXOEgwYkdHNHJxVUd2ZXprQ3p6MjhB?oc=5",
+      "date": "Mon, 07 Dec 2026 07:31:06 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
@@ -92,9 +92,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas and Oil Forecast: Brent Clears $92.50 as Saudi Trims Asia Prices by Just $1 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU2hieExVczVRaGNMUE9vZVVpUmYtal9idDVGd201UmlRblJfSVBnV3hycElzWTRZSkhJei1yUi1tUl9lZkUyY2FCS09QSzd3MHNEcGZCWkFidFVNRkFydlE0M0ZDVjVJQ2lpRFBuYmpKbzhmcXFReHdwOWFTNlNndEZsVVVfRWJ1YUcwOUNuZEJOMUVINUdneWsyR3kxcE5JOEoyVkI2czlpalVfVW03dENUd3dCemZJSXZQcWROX3g4LWI2cDEtY1QyZW1YaHQ0?oc=5",
-      "date": "Mon, 07 Dec 2026 05:33:27 GMT",
+      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
+      "date": "Sun, 06 Dec 2026 13:34:35 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmV1dnRrb1hneEFXWGpRWElzcVNnTkhUZ0hoVnJkS2R5NjloLTI1N2pnbGVoU29jZ0pCRjRiQ3pyYmlNVHl3RHBpd19OSEF4N1hZOTBqR3lNR1I0ZDVSYzh2cFFPMXBUdXp3dURyNnh4TEs3eVZfOUQ2dXNxUFRxTWdMMDNpekxPNTFERGdtN0VPTWt0MUFrcFllTXhCMW1laVhkRXdTZVY0SXBUcklnaDdhY3RsanFBZ2c?oc=5",
+      "date": "Mon, 07 Dec 2026 07:09:36 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "India's ONGC appoints Sunil Kumar as chairman - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnVJcm9lbnZ2Ql83QTB3M1cyMHBaMzZlUWtqb2hBeFVwMG5aN20wajRfem9lWEpTZnNncS1yZ191LTR3S3czTkhwS3lBQmFTcDhySzM2UElQUjlPZlJiYlpmTnpMWHBkc0Z0SzlNMWFUekwwdU9IWmNiSjVUajdtdWRZTTlBdDNCOFdrSldlc2FNRm1hMzhMMQ?oc=5",
-      "date": "Mon, 07 Dec 2026 05:32:20 GMT",
+      "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
+      "date": "Fri, 04 Dec 2026 22:27:30 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Is Ruining The US Environment - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEhHRE9mU2kwZERKNXQ0R1JtZUhTTm1NSHpXNmI3Ykc3eS1DZzhvZ2NIZFZKNF94SkkxTS1KZEs3MjNzOElYTU1fLUxzOVFmOVNXZ21GTHFXWWdPb0VMY0M2Y1FLRXJYTGtIeWFvMURMOC1kcGRDQ0kyUFFRNjJPWHl5VGNudjg0bmhN?oc=5",
       "date": "Sun, 06 Dec 2026 15:22:59 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
-      "date": "Fri, 04 Dec 2026 22:27:30 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
