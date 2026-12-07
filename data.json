@@ -1,13 +1,13 @@
 {
-  "updated_at": "07.12.2026 23:51 SEČ",
+  "updated_at": "08.12.2026 00:47 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.503,
-  "change_pct": -2.26,
+  "price": 3.501,
+  "change_pct": -2.32,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "score": -24,
   "plan": {
-    "entry": 3.503,
+    "entry": 3.501,
     "sl": 3.515,
     "tp1": 3.689,
     "tp2": 3.795,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
   },
   "indicators": {
-    "ema20": 3.511,
-    "ema50": 3.539,
+    "ema20": 3.51,
+    "ema50": 3.537,
     "ema200": 3.513,
-    "rsi": 43.7,
-    "macd": -0.019,
-    "atr": 0.03
+    "rsi": 43.1,
+    "macd": -0.0176,
+    "atr": 0.028
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.503) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.501) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.511) < EMA50 (3.539)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.510) < EMA50 (3.537)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 43.7 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 43.1 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -92,15 +92,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
-      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural Gas Services Group (NGS): Can Compression Demand Sustain Its Cheap-Stock Growth Case? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa25uemxQMHluTGJaTXZ0MERnX3hpYi1xN2kwNzQ4cFNyQW1yZThUUmlsTHF3Y0dlbW5TNjA3czk3QVpscFJsbkEyc0VTRzViUFhLcGlMVW5LXzhxM0duQ3V4OVZLNWM4Nk5wdU1rb0EwZTZqXzZNWTZWSkliOTZBcmFob1lZTU1FRjZKY0l2TWVRbWJUX1RqTVdtcw?oc=5",
+      "date": "Mon, 07 Dec 2026 23:07:12 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Price Forecast: Breakout Faces Crucial Support Test - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTdsb1V0bHdqcGxzc3g4T2YzaG9hNnhQTEZJQlVjd2hpS2tkcWo1Y1lWQTFnb3ZiVVhKblVJRWRpcV9JZTZLeGo1Qy0wNGxJY0R6VndDTmdvcXMxb0R3LTJKRTBtbWgtNjZoOE9HbHhEQ3F5RlBDOTdjelA2bDhPb0YxYU9hV2dvZmlUSl96Sl9lWTRDa3RpamE5dkF0dzVOQVRTYk9BcDVYZU9sdElxV3dyRQ?oc=5",
-      "date": "Mon, 07 Dec 2026 21:46:04 GMT",
+      "date": "Mon, 07 Dec 2026 21:51:40 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US natural gas futures fall on mild weather outlook - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFQ1SnZldVlyNlhkWGp1Ny1zQXllRDZsdV9nc3otX19PeDNId2xtelhUQzlaOG9RaWhEMUlncmEyX0ZBUUxTOW9pZUtfVFV0QkxsSzN3a3cyN3NtUmZ2VGJDZHBHZms1eGJ6a21UQk1RRG1FMGt4cjRnNzN4dVJEUnpiQzZYMnFKX18xTWdzNDRnWEZTcVBESWljbXJjQVA1MXFHa2gzdWZOQ3pWOHZwaFpn?oc=5",
-      "date": "Mon, 07 Dec 2026 15:38:05 GMT",
+      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
       "sentiment": "BEARISH"
     }
   ]
