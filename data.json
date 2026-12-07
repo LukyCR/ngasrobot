@@ -1,26 +1,26 @@
 {
-  "updated_at": "07.12.2026 11:59 SEČ",
+  "updated_at": "07.12.2026 12:53 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.505,
-  "change_pct": -2.2,
+  "price": 3.493,
+  "change_pct": -2.54,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -30,
   "plan": {
-    "entry": 3.505,
-    "sl": 3.552,
-    "tp1": 3.443,
-    "tp2": 3.396,
+    "entry": 3.493,
+    "sl": 3.539,
+    "tp1": 3.432,
+    "tp2": 3.387,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.542)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.536)."
   },
   "indicators": {
-    "ema20": 3.542,
-    "ema50": 3.563,
+    "ema20": 3.536,
+    "ema50": 3.56,
     "ema200": 3.515,
-    "rsi": 38.3,
-    "macd": -0.0285,
-    "atr": 0.031
+    "rsi": 36.0,
+    "macd": -0.0296,
+    "atr": 0.03
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.505) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.493) je nad D1 EMA50 (3.186)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.542) < EMA50 (3.563)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.536) < EMA50 (3.560)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 38.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 36.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,6 +80,12 @@
   "warnings": [],
   "news": [
     {
+      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2l5RlFDaUxXbmw4ZVpmLTBqaUkwRmpVNEVFOS13cnNoVlFPT2tya1ZaV2JJZmNnbldLWGpscFFKZXhORkJKWG1DQzV5ODhkTGxHbF8tZjZPT0ZIYndqellqU0lSRFZFTGJEUTBlZEstZXZRUmNWRjlfaENPNlh6cVNvT0Z3Q0hrZVNDc1hXSDRYU2VUQlMyRGxqQ1VveTFJaVZ6b05JV1JkMXR6bjVKUHhPQml3dw?oc=5",
       "date": "Mon, 07 Dec 2026 10:07:47 GMT",
@@ -92,15 +98,15 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
-      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWt6WUx1TW42Q29KX1VSTmJ1TXVxS0RGNTVNQzlud0ZoakU3NEp1VjhORElLYU4xU3RSeWFtOWNRNm1MQm5MN0JUNHFtaUVZSkYwaUVBQlhPSFBvZXlselRZRXR1S0tiWFhnQXRGMnVFRzVnS0VTUVVtNFJOVTIyeVFTY1dlRHF1dUtQZno5MmdTU3JHUkdsWFNWRzU?oc=5",
       "date": "Mon, 07 Dec 2026 09:21:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmV1dnRrb1hneEFXWGpRWElzcVNnTkhUZ0hoVnJkS2R5NjloLTI1N2pnbGVoU29jZ0pCRjRiQ3pyYmlNVHl3RHBpd19OSEF4N1hZOTBqR3lNR1I0ZDVSYzh2cFFPMXBUdXp3dURyNnh4TEs3eVZfOUQ2dXNxUFRxTWdMMDNpekxPNTFERGdtN0VPTWt0MUFrcFllTXhCMW1laVhkRXdTZVY0SXBUcklnaDdhY3RsanFBZ2c?oc=5",
+      "date": "Mon, 07 Dec 2026 11:02:10 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmV1dnRrb1hneEFXWGpRWElzcVNnTkhUZ0hoVnJkS2R5NjloLTI1N2pnbGVoU29jZ0pCRjRiQ3pyYmlNVHl3RHBpd19OSEF4N1hZOTBqR3lNR1I0ZDVSYzh2cFFPMXBUdXp3dURyNnh4TEs3eVZfOUQ2dXNxUFRxTWdMMDNpekxPNTFERGdtN0VPTWt0MUFrcFllTXhCMW1laVhkRXdTZVY0SXBUcklnaDdhY3RsanFBZ2c?oc=5",
-      "date": "Mon, 07 Dec 2026 07:09:36 GMT",
+      "title": "Permitting overhaul hastens natural gas boom - Axios",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
+      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "DEME joins Allseas at Canada's remote natural gas pipeline - Offshore Energy",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmlIU1doNmlLdFZQUUdrc0lremoyekNnRlBJbXVqODV6RXNxWHZ5ZzRuQmN4LWFmVzFFQjJISi1rZFhScmhzZ0JtT2VWUVJTNl9uQS05YWoxc1F5aDRHQkthN0RrVXJPN0FlVkJmY3NnQTZyLWVhYzBfdkpnWEJMZXlXc3FoU05EcXo2NnJLM0hMOTZnUllOTG9wajZYZ2Q0RlE?oc=5",
       "date": "Mon, 07 Dec 2026 10:02:50 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
