@@ -1,26 +1,26 @@
 {
-  "updated_at": "07.12.2026 10:18 SEČ",
+  "updated_at": "07.12.2026 11:59 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.497,
-  "change_pct": -2.43,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "price": 3.505,
+  "change_pct": -2.2,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -30,
   "plan": {
-    "entry": 3.497,
-    "sl": 3.515,
-    "tp1": 3.689,
-    "tp2": 3.795,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
+    "entry": 3.505,
+    "sl": 3.552,
+    "tp1": 3.443,
+    "tp2": 3.396,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.542)."
   },
   "indicators": {
-    "ema20": 3.547,
-    "ema50": 3.566,
+    "ema20": 3.542,
+    "ema50": 3.563,
     "ema200": 3.515,
-    "rsi": 36.0,
-    "macd": -0.0282,
-    "atr": 0.032
+    "rsi": 38.3,
+    "macd": -0.0285,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.497) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.505) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.547) < EMA50 (3.566)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.542) < EMA50 (3.563)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 36.0 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 38.3 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,21 +80,33 @@
   "warnings": [],
   "news": [
     {
+      "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2l5RlFDaUxXbmw4ZVpmLTBqaUkwRmpVNEVFOS13cnNoVlFPT2tya1ZaV2JJZmNnbldLWGpscFFKZXhORkJKWG1DQzV5ODhkTGxHbF8tZjZPT0ZIYndqellqU0lSRFZFTGJEUTBlZEstZXZRUmNWRjlfaENPNlh6cVNvT0Z3Q0hrZVNDc1hXSDRYU2VUQlMyRGxqQ1VveTFJaVZ6b05JV1JkMXR6bjVKUHhPQml3dw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:07:47 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies? - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlNMkdEWEMzQUF0cWFZYlM1Z3ItNFF0ZFU2S1NOMWlPMzdtMExnVHRPTnNBbDdMSkxOdmJtRWdtN1B0UFNsUGxBc2NLVElUNE5ObmhSeGVCUTYzRW5IM195N3EycFlCZjgwYWw5bFVrcENqTS01dEtJY28wOXBFOFBPbFd2WWI1VVppenM2dE1nekQyOUdJRjF5WTNSMktoejRidzhiTnRXOEgwYkdHNHJxVUd2ZXprQ3p6MjhB?oc=5",
       "date": "Mon, 07 Dec 2026 07:31:06 GMT",
       "sentiment": "BULLISH"
     },
     {
-      "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
-      "date": "Thu, 03 Dec 2026 16:00:41 GMT",
+      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWt6WUx1TW42Q29KX1VSTmJ1TXVxS0RGNTVNQzlud0ZoakU3NEp1VjhORElLYU4xU3RSeWFtOWNRNm1MQm5MN0JUNHFtaUVZSkYwaUVBQlhPSFBvZXlselRZRXR1S0tiWFhnQXRGMnVFRzVnS0VTUVVtNFJOVTIyeVFTY1dlRHF1dUtQZno5MmdTU3JHUkdsWFNWRzU?oc=5",
+      "date": "Mon, 07 Dec 2026 09:21:20 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
-      "date": "Sun, 06 Dec 2026 13:34:35 GMT",
+      "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
+      "date": "Thu, 03 Dec 2026 16:00:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,27 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "DEME joins Allseas at Canada's remote natural gas pipeline - Offshore Energy",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmlIU1doNmlLdFZQUUdrc0lremoyekNnRlBJbXVqODV6RXNxWHZ5ZzRuQmN4LWFmVzFFQjJISi1rZFhScmhzZ0JtT2VWUVJTNl9uQS05YWoxc1F5aDRHQkthN0RrVXJPN0FlVkJmY3NnQTZyLWVhYzBfdkpnWEJMZXlXc3FoU05EcXo2NnJLM0hMOTZnUllOTG9wajZYZ2Q0RlE?oc=5",
+      "date": "Mon, 07 Dec 2026 10:02:50 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Permitting overhaul hastens natural gas boom - Axios",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
       "date": "Fri, 04 Dec 2026 02:20:35 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
-      "date": "Sun, 06 Dec 2026 22:04:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Why PA natural gas boom wasn’t a ‘bridge' to renewables - Spotlight PA",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkhVMU9idnlxanpjSE91cnZIeDZOenpNOEd0S2xSeDZWQjUwR25ZbWlxV3BHVVhBOGNiVnJCNWtPRlVuVDhyRkg1amhNd0FxNUhheEE0QmlxRlNVWkxxWVlpUThUMzVlR0hLdHZ2UDRUbHdaU2thb0tfWVN5cmp3NGhveXNZWUYxY2dsZUtDQ1U?oc=5",
-      "date": "Fri, 04 Dec 2026 22:27:30 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Is Ruining The US Environment - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEhHRE9mU2kwZERKNXQ0R1JtZUhTTm1NSHpXNmI3Ykc3eS1DZzhvZ2NIZFZKNF94SkkxTS1KZEs3MjNzOElYTU1fLUxzOVFmOVNXZ21GTHFXWWdPb0VMY0M2Y1FLRXJYTGtIeWFvMURMOC1kcGRDQ0kyUFFRNjJPWHl5VGNudjg0bmhN?oc=5",
-      "date": "Sun, 06 Dec 2026 15:22:59 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
