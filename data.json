@@ -1,26 +1,26 @@
 {
-  "updated_at": "07.12.2026 21:25 SEČ",
+  "updated_at": "07.12.2026 22:47 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.504,
-  "change_pct": -2.23,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -33,
+  "price": 3.51,
+  "change_pct": -2.06,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -27,
   "plan": {
-    "entry": 3.504,
-    "sl": 3.55,
-    "tp1": 3.442,
-    "tp2": 3.396,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.512)."
+    "entry": 3.51,
+    "sl": 3.515,
+    "tp1": 3.689,
+    "tp2": 3.795,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
   },
   "indicators": {
     "ema20": 3.512,
-    "ema50": 3.54,
+    "ema50": 3.539,
     "ema200": 3.513,
-    "rsi": 44.0,
-    "macd": -0.0205,
-    "atr": 0.031
+    "rsi": 46.3,
+    "macd": -0.0185,
+    "atr": 0.03
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.504) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.510) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.512) < EMA50 (3.540)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.512) < EMA50 (3.539)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 44.0 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 46.3 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -80,21 +80,21 @@
   "warnings": [],
   "news": [
     {
-      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
-      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "More Natural Gas Storage Needed to Fortify System, US Study Says - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzFMbG1lOTlJZlRQNy1GdC10dVVvVENPSDVXMDFJd0c2cXJ5cFRyckUzYi1RYkJvWEN6UEh0YnNWbkZvVEF5MUh4ekhpRWJFdjBELWhGbzFvQ0I1TDExVExJOVk2dG5mSXpadjFPbDE2MXFLTVZuM0h2cGtYelJIaVA4Q3NIRkRJT2lDSHFTNFNzb01adXhKQXRkYk9naVBrenhWN1NiNkVqUktUaTlNSDNmSks?oc=5",
-      "date": "Mon, 07 Dec 2026 17:10:00 GMT",
+      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
+      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Winter Warmth Trips Up Natural Gas Futures; Cash Prices Regain Traction - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWJ3U01OUDcyQ2htc3ZuZ0Y5ZG1TRThDNDJibzNMNG9rT2JVdDdldDJkQzJUNk5abXRiRklsRmI4b0R6VlR2TjVoS3JhSXU5a2VlNEs5U2o0RnZxZ1BteTVaRkZxQ2gtWjlvczVFS1VhYkZxc1hONTFpNFNZVDVBR2hyUGNEVkpuZW9DblBSVTBRVTZKN3VESm9INVBwNUY5WVotZVp4dw?oc=5",
-      "date": "Mon, 07 Dec 2026 17:20:58 GMT",
+      "title": "Lower 48 Natural Gas Storage Expected to Flip from Year/Year Deficit to Surplus - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFJ2cHlQVmg2NktMT2dLODhwRnBhVUx4Z2V5bjFCLXEtTlNjelVlNjNGVENfdE1hMEtPUTVtSmt1eGlNOWI3d0FWVXdUMGNPOVhmc1RWa2tFdEVWS2RWUlV0bXZCNG5UME1uMXU2azBXNUN4UlZndVctR0tFMFZ6ZFRLOG52d09Sa01wWU1oNFFyMkVHNG54Mjd2MDd5OFUzenhIZmx6UDJZWVRpQmxBcXVB?oc=5",
+      "date": "Mon, 07 Dec 2026 19:18:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
       "sentiment": "BEARISH"
     },
     {
@@ -104,28 +104,28 @@
       "sentiment": "BEARISH"
     },
     {
+      "title": "Public Service Commission approves natural gas company merger, bond for Entergy Mississippi - Magnolia Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXFhSEdtQWFXN2NGU2d6UXVuanZLa3NRVTIxR1QyR01LeW0xQ1diV0M0T1RCT0N6V3l6VGpZZG4wWXNVamRlc0ZQTUNnZFJHNndnVGdkNUR5TmR4WkZOSmMtUWZXb2ZqckJXWTdaaDlvdTJ4RXRsTXlyTXg5REdidHE5N1FuNFFjS0lEanlTSkpVMjV4RnpqMnc4VW02SXFRQjl4UWZZMHhzV2FsZUlDSVlOb0JwaFNKNXJ1UDhDSjhuSEhYZWsxWHhB?oc=5",
+      "date": "Mon, 07 Dec 2026 20:48:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "US natural gas futures fall on mild weather outlook - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFQ1SnZldVlyNlhkWGp1Ny1zQXllRDZsdV9nc3otX19PeDNId2xtelhUQzlaOG9RaWhEMUlncmEyX0ZBUUxTOW9pZUtfVFV0QkxsSzN3a3cyN3NtUmZ2VGJDZHBHZms1eGJ6a21UQk1RRG1FMGt4cjRnNzN4dVJEUnpiQzZYMnFKX18xTWdzNDRnWEZTcVBESWljbXJjQVA1MXFHa2gzdWZOQ3pWOHZwaFpn?oc=5",
       "date": "Mon, 07 Dec 2026 15:38:05 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural Gas Price Forecast: Mixed US Weather Limits Upside Potential - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3dtVTNuMzZVQUt6R0ppRDBlRjVfeHcya1kwS1VrdGUyT1pERnhaTTBYWDRUQ3hUZXR3MFVuREtYaU81OFplUHRpVkdmTExabEd1RHI2b2NXS3FOR0xLQkFaSTl4cTdaVzNoVUl6eGdDWW1HWnhVNFExTC1veWdvdC1lNWw1SXo0ZlpNcl90NVZQMzR1TmpoblhYbHhxVHBsb1Brb29KQi12RFBBWEJQR21rZmp4SlV5SHc?oc=5",
-      "date": "Mon, 07 Dec 2026 14:35:21 GMT",
+      "title": "Natural Gas Price Forecast: Breakout Faces Crucial Support Test - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTdsb1V0bHdqcGxzc3g4T2YzaG9hNnhQTEZJQlVjd2hpS2tkcWo1Y1lWQTFnb3ZiVVhKblVJRWRpcV9JZTZLeGo1Qy0wNGxJY0R6VndDTmdvcXMxb0R3LTJKRTBtbWgtNjZoOE9HbHhEQ3F5RlBDOTdjelA2bDhPb0YxYU9hV2dvZmlUSl96Sl9lWTRDa3RpamE5dkF0dzVOQVRTYk9BcDVYZU9sdElxV3dyRQ?oc=5",
+      "date": "Mon, 07 Dec 2026 21:46:04 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "West Virginia natural gas production reaches record 3.49 trillion cubic feet in 2025, industry report says - WV News",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWkNYMnFIMnVCOVlack5uVDFZbGlkUHFDdF9CekhoeFBJN1UzNS10cm1hdUw0eGM1bWJ2My1XcUdpb3c3SUhoMldfdG9uZzVIYnJuRHVNdG5fSTEtVUdCLS1IaE9xZnB2bGhuZmVPQnJmejJmeTF4cEMyMm45UDVNX0FwcExzYzg2dDlPcXJKTXFRakFoMXk4SU5PYVZxQXMtaGozQXV2T3M5UHlrUHlUVlRVVEdiVDJpTEttdzBPam82dkJDRU5nakwtWFJvdkdFajIwTjJFU0NyOGdiTWhWQ3FYSW4wbXRZLVB2SEFxMEZjLUswUkZ0OVduUWJxaDVYQkxyNVRDUjRwUQ?oc=5",
-      "date": "Mon, 07 Dec 2026 17:53:00 GMT",
+      "title": "Rep. Tusler to Natural Gas Power Plant Company – “We Do Not Want You” - Seehafer News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1RFbEFqdU5XWnNZM0pSQTlCTFkyb1M0MURfMVZmZ2hwUWJkTjNqZm5FZzZ3N3NZajUtRmlwa2EtUVdINXdmZnpjUjcyelZRcVZqWjBJRnVwVFFiYlhKY1pwSzRMSGZkbXlHNHhRSXNoa0E3OVpGbUxYYU96YmpBXzdWZEtLVTVkZ0dCa0lJQWFSdHp4eE9wSmxyNVA5UmZMOXY5dQ?oc=5",
+      "date": "Mon, 07 Dec 2026 19:03:46 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Holds Ground Amid Mild Start to Winter: 3 Stocks to Watch - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVVrSkdudVdZTE9tZ1p5bjJWNTZtYWhiOFdWOTRZOEJyaHhVZE51a0ZUXzAyd3FOX3F0T0l2UzRFX2o2VE1sa1hQY21EU0xGSHl0QmFMSjdzUXUxSXhyUjdIQUNKRG9ObHVvZF9ycUZHOU5LcVdkcHZfMVUzQ2ZFQ05Ec1o?oc=5",
-      "date": "Mon, 07 Dec 2026 13:22:00 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
