@@ -1,25 +1,25 @@
 {
-  "updated_at": "07.12.2026 12:53 SEČ",
+  "updated_at": "07.12.2026 13:53 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.493,
-  "change_pct": -2.54,
+  "price": 3.48,
+  "change_pct": -2.9,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -30,
   "plan": {
-    "entry": 3.493,
-    "sl": 3.539,
-    "tp1": 3.432,
-    "tp2": 3.387,
+    "entry": 3.48,
+    "sl": 3.525,
+    "tp1": 3.42,
+    "tp2": 3.375,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.536)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.531)."
   },
   "indicators": {
-    "ema20": 3.536,
-    "ema50": 3.56,
-    "ema200": 3.515,
-    "rsi": 36.0,
-    "macd": -0.0296,
+    "ema20": 3.531,
+    "ema50": 3.557,
+    "ema200": 3.514,
+    "rsi": 33.5,
+    "macd": -0.0305,
     "atr": 0.03
   },
   "levels": {
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.493) je nad D1 EMA50 (3.186)."
+      "text": "Denní trend (D1) je býčí: cena (3.480) je nad D1 EMA50 (3.186)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.536) < EMA50 (3.560)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.531) < EMA50 (3.557)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.515)."
+      "text": "Cena je pod H1 EMA200 (3.514)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 36.0 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 33.5 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -92,22 +92,22 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Carbon County residents grapple with another 3-GW natural gas power proposal - Utah News Dispatch",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yT2QxZ1VXWVNWVEZXdFdaMlludTZybGN3NTN1UXFpeWk2aWktcnY2aXJ4dnFwSS1WVl95MWdiMmZ4V0tZb2JJUXBpVWRKUF9GN1BBNWRSLThEVldZcUFWQ3hzNWpSVUtFYXN1UUVNVGNyX29IckR6RjlCVEJNTlpEdWhmTHpTbFdfbVdMZFdiNzNnNDFPNzhSbnZmVUhNenc?oc=5",
+      "date": "Mon, 07 Dec 2026 12:07:09 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "EQT expects higher natural gas production in 2026 while reducing spending - WV News",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmlDc3BkNjkwTEw1NGhmV3d0ZkVFVVkwelkwcjFCZS1ibUk4Q0x2YkxyMllFUUdCTW1tUVlQRjBNTFR3TmhEVGpBcDhETTdBMjVIRmx0QlNGbVVTWUZhejFDdTA1NG1WMWdiTFVNTy1rdEZvX3VNX1JBLXZCd00zLUVXM0dBcUxMeFR2OGJBVFBYUmc1aVA1RXVpWnR2MkhxNHJka1JaeGJYZGJKZ1BBVDFoVXJYTXdDaklHNHFac1RhTFg4U2hjbzd0XzJJV3V6dVBZZGM2alR5UGdRTlF0Wk5LeVdsWGRVNWNjY1pjRQ?oc=5",
+      "date": "Mon, 07 Dec 2026 12:39:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies? - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlNMkdEWEMzQUF0cWFZYlM1Z3ItNFF0ZFU2S1NOMWlPMzdtMExnVHRPTnNBbDdMSkxOdmJtRWdtN1B0UFNsUGxBc2NLVElUNE5ObmhSeGVCUTYzRW5IM195N3EycFlCZjgwYWw5bFVrcENqTS01dEtJY28wOXBFOFBPbFd2WWI1VVppenM2dE1nekQyOUdJRjF5WTNSMktoejRidzhiTnRXOEgwYkdHNHJxVUd2ZXprQ3p6MjhB?oc=5",
       "date": "Mon, 07 Dec 2026 07:31:06 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWt6WUx1TW42Q29KX1VSTmJ1TXVxS0RGNTVNQzlud0ZoakU3NEp1VjhORElLYU4xU3RSeWFtOWNRNm1MQm5MN0JUNHFtaUVZSkYwaUVBQlhPSFBvZXlselRZRXR1S0tiWFhnQXRGMnVFRzVnS0VTUVVtNFJOVTIyeVFTY1dlRHF1dUtQZno5MmdTU3JHUkdsWFNWRzU?oc=5",
-      "date": "Mon, 07 Dec 2026 09:21:20 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "COMMENTARY: Europe rewrites its winter gas playbook at its peril - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmV1dnRrb1hneEFXWGpRWElzcVNnTkhUZ0hoVnJkS2R5NjloLTI1N2pnbGVoU29jZ0pCRjRiQ3pyYmlNVHl3RHBpd19OSEF4N1hZOTBqR3lNR1I0ZDVSYzh2cFFPMXBUdXp3dURyNnh4TEs3eVZfOUQ2dXNxUFRxTWdMMDNpekxPNTFERGdtN0VPTWt0MUFrcFllTXhCMW1laVhkRXdTZVY0SXBUcklnaDdhY3RsanFBZ2c?oc=5",
-      "date": "Mon, 07 Dec 2026 11:02:10 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Permitting overhaul hastens natural gas boom - Axios",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mbjZNZGlRWWMwQ2l3ZjRHdFRUdmllc1lCczIzZk1Pc0p0aTBtYXh5c0JjVERKeVhFTWRhc0h1ZUQyalJxUjZVNVJxdEE3UUUyazM4TVgwY1lIX01mRXF5bUl0UkI2TTlzMDdtdg?oc=5",
-      "date": "Fri, 04 Dec 2026 02:20:35 GMT",
+      "title": "Natural Gas Pipelines Will Be Key Test for New US Permitting Bill - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWt6WUx1TW42Q29KX1VSTmJ1TXVxS0RGNTVNQzlud0ZoakU3NEp1VjhORElLYU4xU3RSeWFtOWNRNm1MQm5MN0JUNHFtaUVZSkYwaUVBQlhPSFBvZXlselRZRXR1S0tiWFhnQXRGMnVFRzVnS0VTUVVtNFJOVTIyeVFTY1dlRHF1dUtQZno5MmdTU3JHUkdsWFNWRzU?oc=5",
+      "date": "Mon, 07 Dec 2026 09:21:20 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "DEME joins Allseas at Canada's remote natural gas pipeline - Offshore Energy",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmlIU1doNmlLdFZQUUdrc0lremoyekNnRlBJbXVqODV6RXNxWHZ5ZzRuQmN4LWFmVzFFQjJISi1rZFhScmhzZ0JtT2VWUVJTNl9uQS05YWoxc1F5aDRHQkthN0RrVXJPN0FlVkJmY3NnQTZyLWVhYzBfdkpnWEJMZXlXc3FoU05EcXo2NnJLM0hMOTZnUllOTG9wajZYZ2Q0RlE?oc=5",
-      "date": "Mon, 07 Dec 2026 10:02:50 GMT",
+      "title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas - Data Center Dynamics",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYWlXMFNobnVzNTdPT1NvNElMVVZZc0dxYVo5RV9heFJieVdxT1Y5TnR4dGRUWUppd3luanRtVXFMem9RMF9mODVHdW9ya2s3bl9sMS1JVTVUNTRLamtEU0Q1a0YySWROMFRYQ3VDRjl3MmhuRGhUU2tHeVA2ZVNqZjBDaEFFTTJWS2FqNkVWSzJZQ1RjYWdLbEpEcDZSaVBFNDk2LXdCSmxIV0laaVdScDBUeXlFNHhpQWVhOW9mbXQ3U3RycmVGbGVZTjZuVW5wMV9n?oc=5",
+      "date": "Mon, 07 Dec 2026 11:04:33 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
