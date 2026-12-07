@@ -1,25 +1,25 @@
 {
-  "updated_at": "07.12.2026 16:54 SEČ",
+  "updated_at": "07.12.2026 17:52 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.513,
-  "change_pct": -1.98,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "price": 3.506,
+  "change_pct": -2.18,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -30,
   "plan": {
-    "entry": 3.513,
-    "sl": 3.515,
-    "tp1": 3.689,
-    "tp2": 3.795,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.689) pro Long nebo S1 (3.515) pro Short."
+    "entry": 3.506,
+    "sl": 3.554,
+    "tp1": 3.442,
+    "tp2": 3.394,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.522)."
   },
   "indicators": {
-    "ema20": 3.524,
-    "ema50": 3.551,
+    "ema20": 3.522,
+    "ema50": 3.549,
     "ema200": 3.514,
-    "rsi": 43.3,
-    "macd": -0.0251,
+    "rsi": 41.2,
+    "macd": -0.0243,
     "atr": 0.032
   },
   "levels": {
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.513) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.506) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.524) < EMA50 (3.551)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.522) < EMA50 (3.549)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 43.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 41.2 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -77,21 +77,13 @@
       "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
     {
       "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
       "date": "Mon, 07 Dec 2026 10:55:00 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2l5RlFDaUxXbmw4ZVpmLTBqaUkwRmpVNEVFOS13cnNoVlFPT2tya1ZaV2JJZmNnbldLWGpscFFKZXhORkJKWG1DQzV5ODhkTGxHbF8tZjZPT0ZIYndqellqU0lSRFZFTGJEUTBlZEstZXZRUmNWRjlfaENPNlh6cVNvT0Z3Q0hrZVNDc1hXSDRYU2VUQlMyRGxqQ1VveTFJaVZ6b05JV1JkMXR6bjVKUHhPQml3dw?oc=5",
-      "date": "Mon, 07 Dec 2026 10:07:47 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "2.8%: US natural gas futures slide on milder December outlook, near-record output - Pipeline and Gas Journal",
@@ -118,16 +110,22 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2l5RlFDaUxXbmw4ZVpmLTBqaUkwRmpVNEVFOS13cnNoVlFPT2tya1ZaV2JJZmNnbldLWGpscFFKZXhORkJKWG1DQzV5ODhkTGxHbF8tZjZPT0ZIYndqellqU0lSRFZFTGJEUTBlZEstZXZRUmNWRjlfaENPNlh6cVNvT0Z3Q0hrZVNDc1hXSDRYU2VUQlMyRGxqQ1VveTFJaVZ6b05JV1JkMXR6bjVKUHhPQml3dw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:07:47 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "EQT expects higher natural gas production in 2026 while reducing spending - WV News",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmlDc3BkNjkwTEw1NGhmV3d0ZkVFVVkwelkwcjFCZS1ibUk4Q0x2YkxyMllFUUdCTW1tUVlQRjBNTFR3TmhEVGpBcDhETTdBMjVIRmx0QlNGbVVTWUZhejFDdTA1NG1WMWdiTFVNTy1rdEZvX3VNX1JBLXZCd00zLUVXM0dBcUxMeFR2OGJBVFBYUmc1aVA1RXVpWnR2MkhxNHJka1JaeGJYZGJKZ1BBVDFoVXJYTXdDaklHNHFac1RhTFg4U2hjbzd0XzJJV3V6dVBZZGM2alR5UGdRTlF0Wk5LeVdsWGRVNWNjY1pjRQ?oc=5",
       "date": "Mon, 07 Dec 2026 12:39:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
-      "date": "Thu, 03 Dec 2026 16:00:41 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "US natural gas futures fall on mild weather outlook - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFQ1SnZldVlyNlhkWGp1Ny1zQXllRDZsdV9nc3otX19PeDNId2xtelhUQzlaOG9RaWhEMUlncmEyX0ZBUUxTOW9pZUtfVFV0QkxsSzN3a3cyN3NtUmZ2VGJDZHBHZms1eGJ6a21UQk1RRG1FMGt4cjRnNzN4dVJEUnpiQzZYMnFKX18xTWdzNDRnWEZTcVBESWljbXJjQVA1MXFHa2gzdWZOQ3pWOHZwaFpn?oc=5",
+      "date": "Mon, 07 Dec 2026 15:38:05 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
