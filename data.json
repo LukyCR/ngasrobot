@@ -1,26 +1,26 @@
 {
-  "updated_at": "07.12.2026 19:53 SEČ",
+  "updated_at": "07.12.2026 21:25 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.491,
-  "change_pct": -2.59,
+  "price": 3.504,
+  "change_pct": -2.23,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -33,
   "plan": {
-    "entry": 3.491,
-    "sl": 3.539,
-    "tp1": 3.427,
-    "tp2": 3.378,
+    "entry": 3.504,
+    "sl": 3.55,
+    "tp1": 3.442,
+    "tp2": 3.396,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.515)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.512)."
   },
   "indicators": {
-    "ema20": 3.515,
-    "ema50": 3.544,
+    "ema20": 3.512,
+    "ema50": 3.54,
     "ema200": 3.513,
-    "rsi": 38.8,
-    "macd": -0.0241,
-    "atr": 0.032
+    "rsi": 44.0,
+    "macd": -0.0205,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.491) je nad D1 EMA50 (3.186)."
+      "text": "Denní trend (D1) je býčí: cena (3.504) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.515) < EMA50 (3.544)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.512) < EMA50 (3.540)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 38.8 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 44.0 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -86,7 +86,7 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "More Natural Gas Storage Needed to Fortify System, US Study Says - Bloomberg",
+      "title": "More Natural Gas Storage Needed to Fortify System, US Study Says - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzFMbG1lOTlJZlRQNy1GdC10dVVvVENPSDVXMDFJd0c2cXJ5cFRyckUzYi1RYkJvWEN6UEh0YnNWbkZvVEF5MUh4ekhpRWJFdjBELWhGbzFvQ0I1TDExVExJOVk2dG5mSXpadjFPbDE2MXFLTVZuM0h2cGtYelJIaVA4Q3NIRkRJT2lDSHFTNFNzb01adXhKQXRkYk9naVBrenhWN1NiNkVqUktUaTlNSDNmSks?oc=5",
       "date": "Mon, 07 Dec 2026 17:10:00 GMT",
       "sentiment": "NEUTRAL"
@@ -116,16 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "West Virginia natural gas production reaches record 3.49 trillion cubic feet in 2025, industry report says - WV News",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWkNYMnFIMnVCOVlack5uVDFZbGlkUHFDdF9CekhoeFBJN1UzNS10cm1hdUw0eGM1bWJ2My1XcUdpb3c3SUhoMldfdG9uZzVIYnJuRHVNdG5fSTEtVUdCLS1IaE9xZnB2bGhuZmVPQnJmejJmeTF4cEMyMm45UDVNX0FwcExzYzg2dDlPcXJKTXFRakFoMXk4SU5PYVZxQXMtaGozQXV2T3M5UHlrUHlUVlRVVEdiVDJpTEttdzBPam82dkJDRU5nakwtWFJvdkdFajIwTjJFU0NyOGdiTWhWQ3FYSW4wbXRZLVB2SEFxMEZjLUswUkZ0OVduUWJxaDVYQkxyNVRDUjRwUQ?oc=5",
+      "date": "Mon, 07 Dec 2026 17:53:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Holds Ground Amid Mild Start to Winter: 3 Stocks to Watch - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVVrSkdudVdZTE9tZ1p5bjJWNTZtYWhiOFdWOTRZOEJyaHhVZE51a0ZUXzAyd3FOX3F0T0l2UzRFX2o2VE1sa1hQY21EU0xGSHl0QmFMSjdzUXUxSXhyUjdIQUNKRG9ObHVvZF9ycUZHOU5LcVdkcHZfMVUzQ2ZFQ05Ec1o?oc=5",
       "date": "Mon, 07 Dec 2026 13:22:00 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "Carbon County residents grapple with another 3-GW natural gas power proposal - Utah News Dispatch",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yT2QxZ1VXWVNWVEZXdFdaMlludTZybGN3NTN1UXFpeWk2aWktcnY2aXJ4dnFwSS1WVl95MWdiMmZ4V0tZb2JJUXBpVWRKUF9GN1BBNWRSLThEVldZcUFWQ3hzNWpSVUtFYXN1UUVNVGNyX29IckR6RjlCVEJNTlpEdWhmTHpTbFdfbVdMZFdiNzNnNDFPNzhSbnZmVUhNenc?oc=5",
-      "date": "Mon, 07 Dec 2026 12:06:59 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
