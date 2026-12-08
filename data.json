@@ -1,25 +1,25 @@
 {
-  "updated_at": "08.12.2026 04:51 SEČ",
+  "updated_at": "08.12.2026 05:55 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.513,
-  "change_pct": -1.98,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 32,
+  "price": 3.507,
+  "change_pct": -2.15,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -30,
   "plan": {
-    "entry": 3.513,
-    "sl": 3.477,
-    "tp1": 3.561,
-    "tp2": 3.598,
+    "entry": 3.507,
+    "sl": 3.543,
+    "tp1": 3.459,
+    "tp2": 3.424,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.510)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.510)."
   },
   "indicators": {
     "ema20": 3.51,
-    "ema50": 3.533,
+    "ema50": 3.532,
     "ema200": 3.513,
-    "rsi": 48.3,
-    "macd": -0.0109,
+    "rsi": 46.2,
+    "macd": -0.0096,
     "atr": 0.024
   },
   "levels": {
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.513) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.507) je nad D1 EMA50 (3.187)."
+    },
+    {
+      "type": "bear",
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.510) < EMA50 (3.532)."
+    },
+    {
+      "type": "bear",
+      "text": "Cena je pod H1 EMA200 (3.513)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 46.2 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.513)."
-    },
-    {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (48.3)."
-    },
-    {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -88,7 +88,7 @@
     {
       "title": "Natural Gas Price Forecast: Breakout Faces Crucial Support Test - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTdsb1V0bHdqcGxzc3g4T2YzaG9hNnhQTEZJQlVjd2hpS2tkcWo1Y1lWQTFnb3ZiVVhKblVJRWRpcV9JZTZLeGo1Qy0wNGxJY0R6VndDTmdvcXMxb0R3LTJKRTBtbWgtNjZoOE9HbHhEQ3F5RlBDOTdjelA2bDhPb0YxYU9hV2dvZmlUSl96Sl9lWTRDa3RpamE5dkF0dzVOQVRTYk9BcDVYZU9sdElxV3dyRQ?oc=5",
-      "date": "Tue, 08 Dec 2026 03:46:04 GMT",
+      "date": "Tue, 08 Dec 2026 04:46:57 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Public Service Commission approves natural gas company merger, bond for Entergy Mississippi - Magnolia Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXFhSEdtQWFXN2NGU2d6UXVuanZLa3NRVTIxR1QyR01LeW0xQ1diV0M0T1RCT0N6V3l6VGpZZG4wWXNVamRlc0ZQTUNnZFJHNndnVGdkNUR5TmR4WkZOSmMtUWZXb2ZqckJXWTdaaDlvdTJ4RXRsTXlyTXg5REdidHE5N1FuNFFjS0lEanlTSkpVMjV4RnpqMnc4VW02SXFRQjl4UWZZMHhzV2FsZUlDSVlOb0JwaFNKNXJ1UDhDSjhuSEhYZWsxWHhB?oc=5",
-      "date": "Mon, 07 Dec 2026 20:55:00 GMT",
+      "title": "Renewable natural gas facility planned for Old Dixie Landfill - Dalton Daily Citizen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnVCZGJEdlZhNGw0Mi16ZG95dnJ5Rk5oRmtlXzNBNzNGU0VBYlVMTjhXQ1djUzVNS3d5cS1nZGZObG9lUVVGOUk1UGUxSnZtbk0wbmNqbkJSNXFpdFo3Zld4bUxXWkpRR3pfYjNXbHRjaUpTQmlsbV84Rnp4YWVwZGdFMzlSM1UwNmhRNmZqT1Qwc2g5ZEJNTFJpNWcyZlJC?oc=5",
+      "date": "Mon, 07 Dec 2026 22:23:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Appeals Panel Mulls Environment Waivers for Natural Gas Exports - Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3J6aWowRW5KbTZDZngxTzY1WlA3Rld2aWc0dFlCZmpvS0U3aFVJVEZCa3RmVWRuNkx2Yk93aVdDUUZhYy1MWGVNV3NfbVk1SF9oc20tb2lqNHRFbVN0aEUteUxNUWF5UVA5MnFyWGhGeWNlN2pWbVZGUGNwQnFDSEp2dzFWUHVRLW9vZ3NMa1BvbkdyNmM5dndCNW9NRlA2SWhBbHNTQkZLTmM3U0pxRTRKdUs2VXM?oc=5",
-      "date": "Mon, 07 Dec 2026 21:09:00 GMT",
+      "title": "Public Service Commission approves natural gas company merger, bond for Entergy Mississippi - Magnolia Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXFhSEdtQWFXN2NGU2d6UXVuanZLa3NRVTIxR1QyR01LeW0xQ1diV0M0T1RCT0N6V3l6VGpZZG4wWXNVamRlc0ZQTUNnZFJHNndnVGdkNUR5TmR4WkZOSmMtUWZXb2ZqckJXWTdaaDlvdTJ4RXRsTXlyTXg5REdidHE5N1FuNFFjS0lEanlTSkpVMjV4RnpqMnc4VW02SXFRQjl4UWZZMHhzV2FsZUlDSVlOb0JwaFNKNXJ1UDhDSjhuSEhYZWsxWHhB?oc=5",
+      "date": "Mon, 07 Dec 2026 20:55:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
