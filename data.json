@@ -1,5 +1,5 @@
 {
-  "updated_at": "08.12.2026 22:43 SEČ",
+  "updated_at": "08.12.2026 23:46 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.597,
   "change_pct": 3.45,
@@ -9,8 +9,8 @@
   "plan": {
     "entry": 3.597,
     "sl": 3.546,
-    "tp1": 3.664,
-    "tp2": 3.715,
+    "tp1": 3.665,
+    "tp2": 3.716,
     "rrr": 1.33,
     "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.586)."
   },
@@ -80,6 +80,12 @@
   "warnings": [],
   "news": [
     {
+      "title": "Chilly Weather Signals, LNG Demand Buoy Natural Gas Futures - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckpaT3BHX2pFOWNsb0ZaaWRibDJIeEtEcVdfQ0FDbzNQM0dSd0diN1k2UDc0Qjk2LW1oUlRUNVNfTmRwbWZiMlItOGpWSUNqY19HQWVTMlA0VkVsd0R5WlZOY21NMnFzN0p0QS1tVTUzREhWTERGUzV5aGZBMEtfRXhsYTNwcUVOVGw2dFQzMllaYS1XOXlJ?oc=5",
+      "date": "Tue, 08 Dec 2026 19:58:00 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
       "date": "Tue, 08 Dec 2026 18:28:02 GMT",
@@ -89,6 +95,12 @@
       "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
       "date": "Tue, 08 Dec 2026 14:21:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
+      "date": "Tue, 08 Dec 2026 21:52:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -113,18 +125,6 @@
       "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
       "date": "Tue, 08 Dec 2026 18:07:41 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "EIA Sees Soaring LNG Exports, Lower Natural Gas Prices in 2027 - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkMtMXdLRmEzalhoRUh3VWp3M2hwaXZHOUh5dEZSRzJRMGZDV01SMUlGZHRqbDE1NkYzWEJBUWNMUElVM0Z1YlRqZjctWU1PamNNc2ZkSW5rdE9jZkItMy1panZRZmFWTUE0aThtZFY2X1V0SEZPcjUtN19tSzFxUWQ0WE5ObThraVFaWVpYZWZER1BlZmFBTTlRMlBicVB0?oc=5",
-      "date": "Tue, 08 Dec 2026 20:11:13 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
-      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
