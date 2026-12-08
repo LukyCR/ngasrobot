@@ -1,13 +1,13 @@
 {
-  "updated_at": "08.12.2026 00:47 SEČ",
+  "updated_at": "08.12.2026 01:48 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.501,
-  "change_pct": -2.32,
+  "price": 3.502,
+  "change_pct": -2.29,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -24,
+  "score": -21,
   "plan": {
-    "entry": 3.501,
+    "entry": 3.502,
     "sl": 3.515,
     "tp1": 3.689,
     "tp2": 3.795,
@@ -16,11 +16,11 @@
   },
   "indicators": {
     "ema20": 3.51,
-    "ema50": 3.537,
+    "ema50": 3.536,
     "ema200": 3.513,
-    "rsi": 43.1,
-    "macd": -0.0176,
-    "atr": 0.028
+    "rsi": 43.7,
+    "macd": -0.0157,
+    "atr": 0.027
   },
   "levels": {
     "r2": 3.795,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.501) je nad D1 EMA50 (3.187)."
+      "text": "Denní trend (D1) je býčí: cena (3.502) je nad D1 EMA50 (3.187)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.510) < EMA50 (3.537)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.510) < EMA50 (3.536)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 43.1 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 43.7 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -92,6 +92,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Penske adds Cummins X15N natural gas trucks to lease fleet - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84Q2ZWS3c2bHhJNEFvYmFHc1V3eXZvN1cyVWtpSWhnbmlfeUNnbVdldjJVbVV2SUxVaDRiNlVBNms1cmRrOGNjajlfTVpTVHJkN0ctbmlGY1hoMXFXbUlsWktfU0RvRjN4NU1mczJTbVpsaDVWazlV?oc=5",
+      "date": "Mon, 07 Dec 2026 21:16:25 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Services Group (NGS): Can Compression Demand Sustain Its Cheap-Stock Growth Case? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa25uemxQMHluTGJaTXZ0MERnX3hpYi1xN2kwNzQ4cFNyQW1yZThUUmlsTHF3Y0dlbW5TNjA3czk3QVpscFJsbkEyc0VTRzViUFhLcGlMVW5LXzhxM0duQ3V4OVZLNWM4Nk5wdU1rb0EwZTZqXzZNWTZWSkliOTZBcmFob1lZTU1FRjZKY0l2TWVRbWJUX1RqTVdtcw?oc=5",
       "date": "Mon, 07 Dec 2026 23:07:12 GMT",
@@ -104,9 +110,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Penske adds Cummins X15N natural gas trucks to lease fleet - FreightWaves",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84Q2ZWS3c2bHhJNEFvYmFHc1V3eXZvN1cyVWtpSWhnbmlfeUNnbVdldjJVbVV2SUxVaDRiNlVBNms1cmRrOGNjajlfTVpTVHJkN0ctbmlGY1hoMXFXbUlsWktfU0RvRjN4NU1mczJTbVpsaDVWazlV?oc=5",
-      "date": "Mon, 07 Dec 2026 21:16:25 GMT",
+      "title": "Carbon County residents grapple with another 3-GW natural gas power proposal - Utah News Dispatch",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yT2QxZ1VXWVNWVEZXdFdaMlludTZybGN3NTN1UXFpeWk2aWktcnY2aXJ4dnFwSS1WVl95MWdiMmZ4V0tZb2JJUXBpVWRKUF9GN1BBNWRSLThEVldZcUFWQ3hzNWpSVUtFYXN1UUVNVGNyX29IckR6RjlCVEJNTlpEdWhmTHpTbFdfbVdMZFdiNzNnNDFPNzhSbnZmVUhNenc?oc=5",
+      "date": "Mon, 07 Dec 2026 12:06:59 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -120,12 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXFhSEdtQWFXN2NGU2d6UXVuanZLa3NRVTIxR1QyR01LeW0xQ1diV0M0T1RCT0N6V3l6VGpZZG4wWXNVamRlc0ZQTUNnZFJHNndnVGdkNUR5TmR4WkZOSmMtUWZXb2ZqckJXWTdaaDlvdTJ4RXRsTXlyTXg5REdidHE5N1FuNFFjS0lEanlTSkpVMjV4RnpqMnc4VW02SXFRQjl4UWZZMHhzV2FsZUlDSVlOb0JwaFNKNXJ1UDhDSjhuSEhYZWsxWHhB?oc=5",
       "date": "Mon, 07 Dec 2026 20:48:45 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Get Ready for the Natural-Gas Building Boom - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNV8yaXc1R2hQVlU1V3J1alFUZ2tFXzdkbG9ZME02dDZKT09la2o2Wk9nZXYwQVVuUXUtLVFOcmVZXzFxRERfeS1JTUFXdWxCMmI5LUJkcWNBdTNZdUJORFB6a09KZHJCTnBRN1M0VjUwTXJnMzRRRWloRk5uSzBzWU5nZEV6Nnh4ZUF5Sw?oc=5",
-      "date": "Mon, 07 Dec 2026 10:55:00 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
