@@ -1,26 +1,26 @@
 {
-  "updated_at": "08.12.2026 10:57 SEČ",
+  "updated_at": "08.12.2026 11:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.608,
-  "change_pct": 3.77,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 24,
+  "price": 3.638,
+  "change_pct": 4.63,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 42,
   "plan": {
-    "entry": 3.608,
-    "sl": 3.449,
-    "tp1": 3.524,
-    "tp2": 3.572,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.524) pro Long nebo S1 (3.449) pro Short."
+    "entry": 3.638,
+    "sl": 3.598,
+    "tp1": 3.691,
+    "tp2": 3.731,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.545)."
   },
   "indicators": {
-    "ema20": 3.534,
-    "ema50": 3.539,
-    "ema200": 3.515,
-    "rsi": 72.1,
-    "macd": 0.0117,
-    "atr": 0.026
+    "ema20": 3.545,
+    "ema50": 3.543,
+    "ema200": 3.517,
+    "rsi": 76.3,
+    "macd": 0.0185,
+    "atr": 0.027
   },
   "levels": {
     "r2": 3.572,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.608) je nad D1 EMA50 (3.202)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.638) je nad D1 EMA50 (3.203)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.515)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.545) > EMA50 (3.543)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.517)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) je překoupené (72.1) – riziko korekce."
+      "text": "RSI (14) je překoupené (76.3) – riziko korekce."
     },
     {
       "type": "bull",
@@ -80,21 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
-      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Boardwalk advances first phase of proposed $5 billion natural gas pipeline project - The Owensboro Times",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnpqT213YnpSMk9YZ2VpRTNYLUNIeGRxLU50NTU3Q2hBM05BRjR1OGRhNmh2ckstUDJTV3UxMU5MdmJxS1I1c1JfNjFic0g1WnFiMU1OUVd4NFNSUk5jSmxyMHVOWWxiRm0zVjBNNTZLV2tGNUN3d3liTl9KbExVSlM1S1BXcU5fQ2R6bEZRbEJWenpHbEVVTDVmNXBDRDhHNHNTeEFKT1cxMnFyWnN1clN4bnk0R05lN210SkFFVUZjM0pW?oc=5",
       "date": "Tue, 08 Dec 2026 06:23:36 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast — NGF27 ($3.490) $3.66 Upside Target on 21 Bcf/d LNG - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ01zTkZJcmp4c19WWEY1Q2tyREswaTluZmdEdVdSNEFqc1NFckctZW1nZ1RZeGd6LXJkbXpjeGdZMDloa1AzYmhMMXZ2ZVJ4M3Q4Z2NSVzAyRkVnT1Y2N21KV3JuX0xqNlhDNDNkakY2Z3NBUDlkRFBKRkxKMTl6SHFHeWZMeFlxdERQTGE0SXk1ZUtjMTJoUVBHVlZ5cl9fdVJOcFdqRUI5THhIRjkwYkU1aEtCNWo5ZE44?oc=5",
-      "date": "Mon, 07 Dec 2026 21:03:28 GMT",
+      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
+      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -119,6 +113,12 @@
       "title": "Penske adds Cummins X15N natural gas trucks to lease fleet - FreightWaves",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84Q2ZWS3c2bHhJNEFvYmFHc1V3eXZvN1cyVWtpSWhnbmlfeUNnbVdldjJVbVV2SUxVaDRiNlVBNms1cmRrOGNjajlfTVpTVHJkN0ctbmlGY1hoMXFXbUlsWktfU0RvRjN4NU1mczJTbVpsaDVWazlV?oc=5",
       "date": "Mon, 07 Dec 2026 21:16:25 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas generation set summer record as renewables gained market share - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
+      "date": "Thu, 03 Dec 2026 16:00:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
