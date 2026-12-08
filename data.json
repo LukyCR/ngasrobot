@@ -1,26 +1,26 @@
 {
-  "updated_at": "08.12.2026 21:43 SEČ",
+  "updated_at": "08.12.2026 22:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.597,
   "change_pct": 3.45,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "score": 41,
   "plan": {
     "entry": 3.597,
-    "sl": 3.544,
-    "tp1": 3.668,
-    "tp2": 3.722,
+    "sl": 3.546,
+    "tp1": 3.664,
+    "tp2": 3.715,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.585)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.586)."
   },
   "indicators": {
-    "ema20": 3.585,
-    "ema50": 3.564,
-    "ema200": 3.525,
+    "ema20": 3.586,
+    "ema50": 3.566,
+    "ema200": 3.526,
     "rsi": 54.6,
-    "macd": 0.0226,
-    "atr": 0.036
+    "macd": 0.0206,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.572,
@@ -58,19 +58,19 @@
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.585) > EMA50 (3.564)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.586) > EMA50 (3.566)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.525)."
+      "text": "Cena se drží nad H1 EMA200 (3.526)."
     },
     {
       "type": "bull",
       "text": "RSI (14) na H1 je 54.6 – zdravé nákupní momentum."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -80,15 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
-      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
       "date": "Tue, 08 Dec 2026 18:28:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
+      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,15 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Boardwalk advances first phase of proposed $5 billion natural gas pipeline project - The Owensboro Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnpqT213YnpSMk9YZ2VpRTNYLUNIeGRxLU50NTU3Q2hBM05BRjR1OGRhNmh2ckstUDJTV3UxMU5MdmJxS1I1c1JfNjFic0g1WnFiMU1OUVd4NFNSUk5jSmxyMHVOWWxiRm0zVjBNNTZLV2tGNUN3d3liTl9KbExVSlM1S1BXcU5fQ2R6bEZRbEJWenpHbEVVTDVmNXBDRDhHNHNTeEFKT1cxMnFyWnN1clN4bnk0R05lN210SkFFVUZjM0pW?oc=5",
-      "date": "Tue, 08 Dec 2026 06:23:36 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural gas price on Dec 9, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDZYSzZsTWVJelZidFM2b0owQXdqVnpmaXZpb3JsQ2ZtWGxWNnVGSWNkMHdKaTdRU1N2aDA5V2tKVFdjemV3cFpYNVJGS2VnZGRMMjNYbTR2T1hQdU9fUElIZW12RDBTbkJJd3pEWF9qVG5nd0xMWTAxanZjNVdqdTRoTUFmRWhiUll3bjBsaWliTndNbUFiM0dYajExY2ZoaEhWTnRhRUdtQkNjWmFGTVB5Z0ota1Nja2RlSmszbmZLUWs?oc=5",
       "date": "Tue, 08 Dec 2026 10:53:50 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Boardwalk advances first phase of proposed $5 billion natural gas pipeline project - The Owensboro Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnpqT213YnpSMk9YZ2VpRTNYLUNIeGRxLU50NTU3Q2hBM05BRjR1OGRhNmh2ckstUDJTV3UxMU5MdmJxS1I1c1JfNjFic0g1WnFiMU1OUVd4NFNSUk5jSmxyMHVOWWxiRm0zVjBNNTZLV2tGNUN3d3liTl9KbExVSlM1S1BXcU5fQ2R6bEZRbEJWenpHbEVVTDVmNXBDRDhHNHNTeEFKT1cxMnFyWnN1clN4bnk0R05lN210SkFFVUZjM0pW?oc=5",
+      "date": "Tue, 08 Dec 2026 06:23:36 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +122,9 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "US natural gas output and demand to hit record highs in 2026 and 2027, EIA says - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNmJUNDFkU1JLYnhueTVVREprUzYxNEg5TThGSWNhb1U2Vi1lbHEzZmE1LW9PMGwtVWphUGVDWEhFNThjdWZPeGJSR2xUNkRMZUxMdUtxc1Q0OGxCd0M1dzZPT1BSNUVuNlZiek01NUJaRUVlUUtaV2V1b3dubG9IV1pnckRSR1BFLUUwWTQ2cW1SMzFsUjl0bk1vUE42dHVVU3V0VUlURW9wbEF1dU1uZTYzUEFkX1RXZXBpQ0RwQ1IwakV5RGV1N0ZZWi1PRVJkbk1BQlR5MHJHRE05UEk2Wkx3?oc=5",
-      "date": "Tue, 08 Dec 2026 19:45:43 GMT",
+      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
+      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
