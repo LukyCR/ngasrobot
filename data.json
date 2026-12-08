@@ -1,26 +1,26 @@
 {
-  "updated_at": "08.12.2026 16:51 SEČ",
+  "updated_at": "08.12.2026 17:57 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.614,
-  "change_pct": 3.94,
+  "price": 3.633,
+  "change_pct": 4.49,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "score": 56,
   "plan": {
-    "entry": 3.614,
-    "sl": 3.56,
-    "tp1": 3.686,
-    "tp2": 3.739,
+    "entry": 3.633,
+    "sl": 3.576,
+    "tp1": 3.708,
+    "tp2": 3.765,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.567)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.572)."
   },
   "indicators": {
-    "ema20": 3.567,
-    "ema50": 3.553,
-    "ema200": 3.521,
-    "rsi": 62.6,
-    "macd": 0.0235,
-    "atr": 0.036
+    "ema20": 3.572,
+    "ema50": 3.556,
+    "ema200": 3.522,
+    "rsi": 64.7,
+    "macd": 0.025,
+    "atr": 0.038
   },
   "levels": {
     "r2": 3.572,
@@ -54,37 +54,41 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.614) je nad D1 EMA50 (3.203)."
+      "text": "Denní trend (D1) je býčí: cena (3.633) je nad D1 EMA50 (3.203)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.567) > EMA50 (3.553)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.572) > EMA50 (3.556)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.521)."
+      "text": "Cena se drží nad H1 EMA200 (3.522)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 62.6 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 64.7 – zdravé nákupní momentum."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
+    {
+      "title": "Natural Gas Bounces on Short Covering - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUldRUmc5MWZKYmpha1VHUk5ISzFoNmtnT2RRd0ZkRkJnb1VpbFhzOGktN3N6WWE5czVFZGtxeV9vN05JaklhcjZULVVZcHhfLXhqNkRlYUtFc2JGX3pEMU03M0VDbFJURkpsRng3NU5IUmk4eWRvRUpveHN4WHZ4cmJJZnZrNW5oTWhBQm52a05zYUxrcVZ4YkFR?oc=5",
+      "date": "Tue, 08 Dec 2026 15:27:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
-      "date": "Tue, 08 Dec 2026 14:02:31 GMT",
+      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -100,16 +104,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Demand Gains Momentum: Are Producers Ready to Benefit? - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzZNMVZ6aTBpMkZ6SlBheXFCQ21fOVNYdlZ6eU1ZQmZicmZPM3ZyckliWkM3MUh0UTRIbTVZU1dzVWRJQm5rWG8wX1U4RTFHWjl2eGFscWwwMEplZ3FYbzhFY2x6Qnc4b3FrVl83OFhVSXREWVJzRjQ3MERBLWVkaDFVWU96bm03M0E?oc=5",
-      "date": "Tue, 08 Dec 2026 13:17:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "HDD Gains Trigger Natural Gas Dip Buying, Though Meaningful Cold Eludes - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWFnS1ptVFMwV09oR2F2SHU0WklkcTJCbzRLVFJNaTZPOVl1WW51NmFJb216czFiaGp5LWNKYkZqWTBraEwwalZJeTZIbURWVGQ4TnJuZ0U3Q1V5Nk9DeFljVkZSNUQ3ZmFLMXZjVEY5SHU4V2I2R0dXWkM2M09TUmQxUXlPMVp6YUxQMVcxb2lsOGR0dTcxazdxbUplZ0lfQmxha2d2QQ?oc=5",
-      "date": "Tue, 08 Dec 2026 13:39:39 GMT",
-      "sentiment": "BULLISH"
+      "title": "Chugach Reserves Kenai LNG Capacity as Alaska Faces Widening Natural Gas Shortfall - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3dOWWtBWUFZNXliaXZJRWZtRDV4QnBkQVExUzdOSVBlSlhCRENEOVdLYUVSdjhNZklRWnBHU2hERkNHYzJ2cGVfVkp3Wng3UnpBalFlVTVtWVM3bjlIQTd2c255aXBuYkdtNXBTSXlBZ0xmR1JwMm1BV2tGNFpRckR0TUVRZFNpMHlBWHpGSXpJSTlsM0todkxDVXl6VE5xUDlTYmFLRkYyT1pJVlR3TEpMc0lvQU0?oc=5",
+      "date": "Tue, 08 Dec 2026 13:51:22 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
@@ -118,9 +116,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
-      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
+      "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTmRjNDhHd3NONFRkX1JhbFlNOEtUVGdMQXVDb2xOWWlQbFpMMVhDNm5kN19mRnFla054cFBzNW1yTG1OWHVvN0IwZ0hnSWN1VmUydzl6dzM1S2tWRXZuSl9EZXN0cDc1NWt6MHVuUU1iUWtqbUdHMm1UeEVEeExBWHpJTzJwSlhINVNhd09HZ3R6dWlJTDNid20wRDBlanE2STBVR1Q4a2pGZUFoMTFSenpocEhBckhra0VMM05GMkRmTXJDMloxZ3BHbUFpNDRiMXkxN0c0enRWUXE1dFNkVFJPb1RpRFR2bk9BSHd6Zw?oc=5",
+      "date": "Tue, 08 Dec 2026 14:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
