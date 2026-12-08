@@ -1,25 +1,25 @@
 {
-  "updated_at": "08.12.2026 18:50 SEČ",
+  "updated_at": "08.12.2026 19:45 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.651,
-  "change_pct": 5.0,
+  "price": 3.627,
+  "change_pct": 4.31,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 56,
+  "score": 47,
   "plan": {
-    "entry": 3.651,
-    "sl": 3.596,
-    "tp1": 3.724,
-    "tp2": 3.779,
+    "entry": 3.627,
+    "sl": 3.571,
+    "tp1": 3.702,
+    "tp2": 3.758,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.580)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.583)."
   },
   "indicators": {
-    "ema20": 3.58,
-    "ema50": 3.56,
-    "ema200": 3.523,
-    "rsi": 67.1,
-    "macd": 0.0288,
+    "ema20": 3.583,
+    "ema50": 3.562,
+    "ema200": 3.524,
+    "rsi": 61.8,
+    "macd": 0.0277,
     "atr": 0.037
   },
   "levels": {
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.651) je nad D1 EMA50 (3.204)."
+      "text": "Denní trend (D1) je býčí: cena (3.627) je nad D1 EMA50 (3.203)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.580) > EMA50 (3.560)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.583) > EMA50 (3.562)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.523)."
+      "text": "Cena se drží nad H1 EMA200 (3.524)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 67.1 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 61.8 – zdravé nákupní momentum."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -80,15 +80,21 @@
   "warnings": [],
   "news": [
     {
-      "title": "Natural Gas Bounces on Short Covering - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUldRUmc5MWZKYmpha1VHUk5ISzFoNmtnT2RRd0ZkRkJnb1VpbFhzOGktN3N6WWE5czVFZGtxeV9vN05JaklhcjZULVVZcHhfLXhqNkRlYUtFc2JGX3pEMU03M0VDbFJURkpsRng3NU5IUmk4eWRvRUpveHN4WHZ4cmJJZnZrNW5oTWhBQm52a05zYUxrcVZ4YkFR?oc=5",
-      "date": "Tue, 08 Dec 2026 15:27:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
       "date": "Tue, 08 Dec 2026 14:21:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
+      "date": "Tue, 08 Dec 2026 18:28:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Heating budgets face new pressure as PUC approves People's Natural Gas rate hike - WJAC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JjcHJUZ1QwclJ1U0dKSDNEQnFpMFRJRkJPM2xieDBWdjhUdjlIUy1UOEw1QUs2amJMclBrYU5wMUlTVVNSSEp6VEJlWUJtMFROZnVLeEVSU0U4MVgySV83dkJSVnJOUDRZWTZUWWhSZFV2dFBrN0xQZEduYk5FeUJiTDlNNGhsdXExakxSLXhXM0ZkT21uOFZVMVF2aW9nY21fZjN2bTVDY1pNQkE?oc=5",
+      "date": "Tue, 08 Dec 2026 18:09:08 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,28 +110,22 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
+      "date": "Tue, 08 Dec 2026 18:07:41 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Chugach Reserves Kenai LNG Capacity as Alaska Faces Widening Natural Gas Shortfall - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3dOWWtBWUFZNXliaXZJRWZtRDV4QnBkQVExUzdOSVBlSlhCRENEOVdLYUVSdjhNZklRWnBHU2hERkNHYzJ2cGVfVkp3Wng3UnpBalFlVTVtWVM3bjlIQTd2c255aXBuYkdtNXBTSXlBZ0xmR1JwMm1BV2tGNFpRckR0TUVRZFNpMHlBWHpGSXpJSTlsM0todkxDVXl6VE5xUDlTYmFLRkYyT1pJVlR3TEpMc0lvQU0?oc=5",
       "date": "Tue, 08 Dec 2026 13:51:22 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
-      "date": "Tue, 08 Dec 2026 14:55:46 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTmRjNDhHd3NONFRkX1JhbFlNOEtUVGdMQXVDb2xOWWlQbFpMMVhDNm5kN19mRnFla054cFBzNW1yTG1OWHVvN0IwZ0hnSWN1VmUydzl6dzM1S2tWRXZuSl9EZXN0cDc1NWt6MHVuUU1iUWtqbUdHMm1UeEVEeExBWHpJTzJwSlhINVNhd09HZ3R6dWlJTDNid20wRDBlanE2STBVR1Q4a2pGZUFoMTFSenpocEhBckhra0VMM05GMkRmTXJDMloxZ3BHbUFpNDRiMXkxN0c0enRWUXE1dFNkVFJPb1RpRFR2bk9BSHd6Zw?oc=5",
       "date": "Tue, 08 Dec 2026 14:00:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: I Expect a Range as Warm Weather Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXVLbW1XQUU3cVdBQ3pkendqNnptTUpyNld0THdubEhYTzFjbHplWnhGU3F1Wmtjb20zQUpvVjFYSUtXM3AxM2VIV3ZsOEthQlV6S0prS3VNOVNTVEVzM2RWSWo4VnpMUi1iVnZBQmhCejdwaTRZSHR4Y0JpbW9GeXh3cWhEV3V0VmpSeldsemVSenQ4SzBrVFBuM2U0aW9hR2hGc3FJRzJFa25UVnVfcy1MWU01RVk?oc=5",
-      "date": "Tue, 08 Dec 2026 13:56:47 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
