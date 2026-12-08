@@ -1,26 +1,26 @@
 {
-  "updated_at": "08.12.2026 15:12 SEČ",
+  "updated_at": "08.12.2026 16:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.608,
-  "change_pct": 3.77,
+  "price": 3.614,
+  "change_pct": 3.94,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 50,
   "plan": {
-    "entry": 3.608,
+    "entry": 3.614,
     "sl": 3.56,
-    "tp1": 3.673,
-    "tp2": 3.721,
+    "tp1": 3.686,
+    "tp2": 3.739,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.561)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.567)."
   },
   "indicators": {
-    "ema20": 3.561,
-    "ema50": 3.551,
-    "ema200": 3.52,
-    "rsi": 61.3,
-    "macd": 0.022,
-    "atr": 0.032
+    "ema20": 3.567,
+    "ema50": 3.553,
+    "ema200": 3.521,
+    "rsi": 62.6,
+    "macd": 0.0235,
+    "atr": 0.036
   },
   "levels": {
     "r2": 3.572,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.608) je nad D1 EMA50 (3.202)."
+      "text": "Denní trend (D1) je býčí: cena (3.614) je nad D1 EMA50 (3.203)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.561) > EMA50 (3.551)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.567) > EMA50 (3.553)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.520)."
+      "text": "Cena se drží nad H1 EMA200 (3.521)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 61.3 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 62.6 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -82,21 +82,15 @@
   ],
   "news": [
     {
+      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
+      "date": "Tue, 08 Dec 2026 14:02:31 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas price on Dec 9, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDZYSzZsTWVJelZidFM2b0owQXdqVnpmaXZpb3JsQ2ZtWGxWNnVGSWNkMHdKaTdRU1N2aDA5V2tKVFdjemV3cFpYNVJGS2VnZGRMMjNYbTR2T1hQdU9fUElIZW12RDBTbkJJd3pEWF9qVG5nd0xMWTAxanZjNVdqdTRoTUFmRWhiUll3bjBsaWliTndNbUFiM0dYajExY2ZoaEhWTnRhRUdtQkNjWmFGTVB5Z0ota1Nja2RlSmszbmZLUWs?oc=5",
       "date": "Tue, 08 Dec 2026 10:53:50 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
-      "date": "Tue, 08 Dec 2026 14:01:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
-      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -106,28 +100,34 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Breakout Faces Crucial Support Test - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTdsb1V0bHdqcGxzc3g4T2YzaG9hNnhQTEZJQlVjd2hpS2tkcWo1Y1lWQTFnb3ZiVVhKblVJRWRpcV9JZTZLeGo1Qy0wNGxJY0R6VndDTmdvcXMxb0R3LTJKRTBtbWgtNjZoOE9HbHhEQ3F5RlBDOTdjelA2bDhPb0YxYU9hV2dvZmlUSl96Sl9lWTRDa3RpamE5dkF0dzVOQVRTYk9BcDVYZU9sdElxV3dyRQ?oc=5",
-      "date": "Tue, 08 Dec 2026 05:44:00 GMT",
+      "title": "Natural Gas Demand Gains Momentum: Are Producers Ready to Benefit? - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzZNMVZ6aTBpMkZ6SlBheXFCQ21fOVNYdlZ6eU1ZQmZicmZPM3ZyckliWkM3MUh0UTRIbTVZU1dzVWRJQm5rWG8wX1U4RTFHWjl2eGFscWwwMEplZ3FYbzhFY2x6Qnc4b3FrVl83OFhVSXREWVJzRjQ3MERBLWVkaDFVWU96bm03M0E?oc=5",
+      "date": "Tue, 08 Dec 2026 13:17:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Services Group (NGS): Can Compression Demand Sustain Its Cheap-Stock Growth Case? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa25uemxQMHluTGJaTXZ0MERnX3hpYi1xN2kwNzQ4cFNyQW1yZThUUmlsTHF3Y0dlbW5TNjA3czk3QVpscFJsbkEyc0VTRzViUFhLcGlMVW5LXzhxM0duQ3V4OVZLNWM4Nk5wdU1rb0EwZTZqXzZNWTZWSkliOTZBcmFob1lZTU1FRjZKY0l2TWVRbWJUX1RqTVdtcw?oc=5",
-      "date": "Mon, 07 Dec 2026 23:07:12 GMT",
+      "title": "HDD Gains Trigger Natural Gas Dip Buying, Though Meaningful Cold Eludes - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWFnS1ptVFMwV09oR2F2SHU0WklkcTJCbzRLVFJNaTZPOVl1WW51NmFJb216czFiaGp5LWNKYkZqWTBraEwwalZJeTZIbURWVGQ4TnJuZ0U3Q1V5Nk9DeFljVkZSNUQ3ZmFLMXZjVEY5SHU4V2I2R0dXWkM2M09TUmQxUXlPMVp6YUxQMVcxb2lsOGR0dTcxazdxbUplZ0lfQmxha2d2QQ?oc=5",
+      "date": "Tue, 08 Dec 2026 13:39:39 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
+      "date": "Tue, 08 Dec 2026 14:55:46 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility - Waste360",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZ3cllXR2lpLUF4MEV6Z1JnQkMyNnJWMHktOVVuamZNbzNqMkwtWXdSTTN6dDdsRllVVzZRWC1oOGpCLWRlRFV2NGRzd0FtbXRpcm5PVS1zZERQak5WY2VCb1lfbUkwVTZmUEJvQ083Rk5PU1dCX0NOMjRTeC1kTGxqNF9ZdVVKVmFiNTZkSG1SMzk3VDRCcGFjblNzcXNYMlFaRlZzM2xYY2NHdEFEdUxWLXE1dw?oc=5",
-      "date": "Tue, 08 Dec 2026 11:03:13 GMT",
+      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
+      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Lower 48 Natural Gas Storage Expected to Flip from Year/Year Deficit to Surplus - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFJ2cHlQVmg2NktMT2dLODhwRnBhVUx4Z2V5bjFCLXEtTlNjelVlNjNGVENfdE1hMEtPUTVtSmt1eGlNOWI3d0FWVXdUMGNPOVhmc1RWa2tFdEVWS2RWUlV0bXZCNG5UME1uMXU2azBXNUN4UlZndVctR0tFMFZ6ZFRLOG52d09Sa01wWU1oNFFyMkVHNG54Mjd2MDd5OFUzenhIZmx6UDJZWVRpQmxBcXVB?oc=5",
-      "date": "Mon, 07 Dec 2026 19:18:00 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Price Forecast: I Expect a Range as Warm Weather Looms - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXVLbW1XQUU3cVdBQ3pkendqNnptTUpyNld0THdubEhYTzFjbHplWnhGU3F1Wmtjb20zQUpvVjFYSUtXM3AxM2VIV3ZsOEthQlV6S0prS3VNOVNTVEVzM2RWSWo4VnpMUi1iVnZBQmhCejdwaTRZSHR4Y0JpbW9GeXh3cWhEV3V0VmpSeldsemVSenQ4SzBrVFBuM2U0aW9hR2hGc3FJRzJFa25UVnVfcy1MWU01RVk?oc=5",
+      "date": "Tue, 08 Dec 2026 13:56:47 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
