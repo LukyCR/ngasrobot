@@ -1,26 +1,26 @@
 {
-  "updated_at": "08.12.2026 07:56 SEČ",
+  "updated_at": "08.12.2026 09:24 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.532,
-  "change_pct": 1.58,
+  "price": 3.582,
+  "change_pct": 3.02,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 44,
   "plan": {
-    "entry": 3.532,
-    "sl": 3.497,
-    "tp1": 3.579,
-    "tp2": 3.614,
+    "entry": 3.582,
+    "sl": 3.545,
+    "tp1": 3.631,
+    "tp2": 3.668,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.514)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.525)."
   },
   "indicators": {
-    "ema20": 3.514,
-    "ema50": 3.532,
-    "ema200": 3.513,
-    "rsi": 55.2,
-    "macd": -0.0046,
-    "atr": 0.024
+    "ema20": 3.525,
+    "ema50": 3.535,
+    "ema200": 3.514,
+    "rsi": 67.8,
+    "macd": 0.0046,
+    "atr": 0.025
   },
   "levels": {
     "r2": 3.572,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.532) je nad D1 EMA50 (3.199)."
+      "text": "Denní trend (D1) je býčí: cena (3.582) je nad D1 EMA50 (3.201)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.513)."
+      "text": "Cena se drží nad H1 EMA200 (3.514)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 55.2 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 67.8 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -88,13 +88,13 @@
     {
       "title": "Natural Gas Price Forecast: Breakout Faces Crucial Support Test - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTdsb1V0bHdqcGxzc3g4T2YzaG9hNnhQTEZJQlVjd2hpS2tkcWo1Y1lWQTFnb3ZiVVhKblVJRWRpcV9JZTZLeGo1Qy0wNGxJY0R6VndDTmdvcXMxb0R3LTJKRTBtbWgtNjZoOE9HbHhEQ3F5RlBDOTdjelA2bDhPb0YxYU9hV2dvZmlUSl96Sl9lWTRDa3RpamE5dkF0dzVOQVRTYk9BcDVYZU9sdElxV3dyRQ?oc=5",
-      "date": "Tue, 08 Dec 2026 04:46:57 GMT",
+      "date": "Tue, 08 Dec 2026 05:44:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Boardwalk advances first phase of proposed $5 billion natural gas pipeline project - The Owensboro Times",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnpqT213YnpSMk9YZ2VpRTNYLUNIeGRxLU50NTU3Q2hBM05BRjR1OGRhNmh2ckstUDJTV3UxMU5MdmJxS1I1c1JfNjFic0g1WnFiMU1OUVd4NFNSUk5jSmxyMHVOWWxiRm0zVjBNNTZLV2tGNUN3d3liTl9KbExVSlM1S1BXcU5fQ2R6bEZRbEJWenpHbEVVTDVmNXBDRDhHNHNTeEFKT1cxMnFyWnN1clN4bnk0R05lN210SkFFVUZjM0pW?oc=5",
-      "date": "Tue, 08 Dec 2026 06:14:45 GMT",
+      "date": "Tue, 08 Dec 2026 06:23:36 GMT",
       "sentiment": "NEUTRAL"
     },
     {
