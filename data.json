@@ -1,25 +1,25 @@
 {
-  "updated_at": "08.12.2026 06:51 SEČ",
+  "updated_at": "08.12.2026 07:56 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.519,
-  "change_pct": 1.21,
+  "price": 3.532,
+  "change_pct": 1.58,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 32,
+  "score": 44,
   "plan": {
-    "entry": 3.519,
-    "sl": 3.483,
-    "tp1": 3.567,
-    "tp2": 3.602,
+    "entry": 3.532,
+    "sl": 3.497,
+    "tp1": 3.579,
+    "tp2": 3.614,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.511)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.514)."
   },
   "indicators": {
-    "ema20": 3.511,
-    "ema50": 3.533,
+    "ema20": 3.514,
+    "ema50": 3.532,
     "ema200": 3.513,
-    "rsi": 50.7,
-    "macd": -0.0089,
+    "rsi": 55.2,
+    "macd": -0.0046,
     "atr": 0.024
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.519) je nad D1 EMA50 (3.199)."
+      "text": "Denní trend (D1) je býčí: cena (3.532) je nad D1 EMA50 (3.199)."
     },
     {
       "type": "neutral",
@@ -65,8 +65,8 @@
       "text": "Cena se drží nad H1 EMA200 (3.513)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.7)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 55.2 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -92,6 +92,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Boardwalk advances first phase of proposed $5 billion natural gas pipeline project - The Owensboro Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnpqT213YnpSMk9YZ2VpRTNYLUNIeGRxLU50NTU3Q2hBM05BRjR1OGRhNmh2ckstUDJTV3UxMU5MdmJxS1I1c1JfNjFic0g1WnFiMU1OUVd4NFNSUk5jSmxyMHVOWWxiRm0zVjBNNTZLV2tGNUN3d3liTl9KbExVSlM1S1BXcU5fQ2R6bEZRbEJWenpHbEVVTDVmNXBDRDhHNHNTeEFKT1cxMnFyWnN1clN4bnk0R05lN210SkFFVUZjM0pW?oc=5",
+      "date": "Tue, 08 Dec 2026 06:14:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Services Group (NGS): Can Compression Demand Sustain Its Cheap-Stock Growth Case? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa25uemxQMHluTGJaTXZ0MERnX3hpYi1xN2kwNzQ4cFNyQW1yZThUUmlsTHF3Y0dlbW5TNjA3czk3QVpscFJsbkEyc0VTRzViUFhLcGlMVW5LXzhxM0duQ3V4OVZLNWM4Nk5wdU1rb0EwZTZqXzZNWTZWSkliOTZBcmFob1lZTU1FRjZKY0l2TWVRbWJUX1RqTVdtcw?oc=5",
       "date": "Mon, 07 Dec 2026 23:07:12 GMT",
@@ -113,12 +119,6 @@
       "title": "Southern Natural Gas begins construction on 1.3-Bft3d SSE4 expansion - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGlBOEExdDRudlQ5YkhvckEzdktjN0M1UkxDMDhOSzNsbXZhdlE3ZkFPaFJmZkVuVVNFNDhQTlVjSHViR0V6N3hoNDRIMHluM21BYTBPVzR5WV9nSjdhbzNjRDhyQmgwbUxmVzVFRFFRSERpSFpSemFuQzQ0c1hUeFptdHlXOU16aFJuZ01Vc3VVVmNKSWdFWU53RF9EVEM0RHZMYmw4RGh5OWpRT2pka2JaRDgyemloM3VOLWpCa1NiaFpJTWc?oc=5",
       "date": "Mon, 07 Dec 2026 19:05:47 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Renewable natural gas facility planned for Old Dixie Landfill - Dalton Daily Citizen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnVCZGJEdlZhNGw0Mi16ZG95dnJ5Rk5oRmtlXzNBNzNGU0VBYlVMTjhXQ1djUzVNS3d5cS1nZGZObG9lUVVGOUk1UGUxSnZtbk0wbmNqbkJSNXFpdFo3Zld4bUxXWkpRR3pfYjNXbHRjaUpTQmlsbV84Rnp4YWVwZGdFMzlSM1UwNmhRNmZqT1Qwc2g5ZEJNTFJpNWcyZlJC?oc=5",
-      "date": "Mon, 07 Dec 2026 22:23:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
