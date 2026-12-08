@@ -1,26 +1,26 @@
 {
-  "updated_at": "08.12.2026 23:46 SEČ",
+  "updated_at": "09.12.2026 00:47 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.597,
-  "change_pct": 3.45,
+  "price": 3.6,
+  "change_pct": 3.54,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 41,
   "plan": {
-    "entry": 3.597,
-    "sl": 3.546,
+    "entry": 3.6,
+    "sl": 3.551,
     "tp1": 3.665,
-    "tp2": 3.716,
+    "tp2": 3.714,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.586)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.587)."
   },
   "indicators": {
-    "ema20": 3.586,
-    "ema50": 3.566,
-    "ema200": 3.526,
-    "rsi": 54.6,
-    "macd": 0.0206,
-    "atr": 0.034
+    "ema20": 3.587,
+    "ema50": 3.567,
+    "ema200": 3.527,
+    "rsi": 55.2,
+    "macd": 0.0191,
+    "atr": 0.033
   },
   "levels": {
     "r2": 3.572,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.597) je nad D1 EMA50 (3.202)."
+      "text": "Denní trend (D1) je býčí: cena (3.600) je nad D1 EMA50 (3.202)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.586) > EMA50 (3.566)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.587) > EMA50 (3.567)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.526)."
+      "text": "Cena se drží nad H1 EMA200 (3.527)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 54.6 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 55.2 – zdravé nákupní momentum."
     },
     {
       "type": "bear",
@@ -80,10 +80,22 @@
   "warnings": [],
   "news": [
     {
-      "title": "Chilly Weather Signals, LNG Demand Buoy Natural Gas Futures - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckpaT3BHX2pFOWNsb0ZaaWRibDJIeEtEcVdfQ0FDbzNQM0dSd0diN1k2UDc0Qjk2LW1oUlRUNVNfTmRwbWZiMlItOGpWSUNqY19HQWVTMlA0VkVsd0R5WlZOY21NMnFzN0p0QS1tVTUzREhWTERGUzV5aGZBMEtfRXhsYTNwcUVOVGw2dFQzMllaYS1XOXlJ?oc=5",
-      "date": "Tue, 08 Dec 2026 19:58:00 GMT",
+      "title": "EIA Sees Soaring LNG Exports, Lower Natural Gas Prices in 2027 - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2dEcmJDU0tieHdqMXE3cmtMc0RwVXh3dWNxMXRiZG0wVV9mVWd3Umk0Y1hlRTBhRjZfcjd0Z2paNVc3UFczOC1YX3VlTmRLeDhiZllvVkpmWnJnMEw1OWd3anBydVFGMjdVTWpZWGo2eS1vVG91c2pQeGhSZHdmRElhUmMzTk9PdjhXRmg1b19TejR6czU3TWxFUQ?oc=5",
+      "date": "Tue, 08 Dec 2026 20:11:00 GMT",
       "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural gas power plant could be in Brookings County - KELOLAND.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHI0UllRelRWbmFSdGRqYmZ6QkxzbFVnaTc3bU9xUDA2WXJzQkV1bWg0TjVEODJVMjNtTXhDMlBFU292SGs1Y3BDcFgyQm5BSGdTTmhfXzFOZzkxaEZhbFdOT1p3cHFQWFhiRm5GOG1BaGx4UGtydXhNOTdhWm5wTjk5dFNLTkx3cEtBUEowRVF4aU5JS1JPelN2MDF6MGprZVHSAacBQVVfeXFMUFZxQWFpXzFPY0E0TFFTMzhiX0lmcnZYX1RZRFpLY3MxQ2E3NDNXN0ZIekFrUmhHMHZONkZWOGFyNUVCMGxKeWZESUFvNU5wREhGSFF0c1M3Z1pTaUJHNWZnMEZsUlU1dmZNZngxT3Q1MDBNR3lrRzJ0VWdaajZyVVYwdUN1cHVuUnhYY1FUM25sSTh6NXVSa2tod3o3VlRxWUdjMEZLTGM?oc=5",
+      "date": "Tue, 08 Dec 2026 22:39:24 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
+      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
@@ -100,31 +112,19 @@
     {
       "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
-      "date": "Tue, 08 Dec 2026 21:52:28 GMT",
+      "date": "Tue, 08 Dec 2026 23:30:52 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
+      "date": "Tue, 08 Dec 2026 21:09:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Heating budgets face new pressure as PUC approves People's Natural Gas rate hike - WJAC",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JjcHJUZ1QwclJ1U0dKSDNEQnFpMFRJRkJPM2xieDBWdjhUdjlIUy1UOEw1QUs2amJMclBrYU5wMUlTVVNSSEp6VEJlWUJtMFROZnVLeEVSU0U4MVgySV83dkJSVnJOUDRZWTZUWWhSZFV2dFBrN0xQZEduYk5FeUJiTDlNNGhsdXExakxSLXhXM0ZkT21uOFZVMVF2aW9nY21fZjN2bTVDY1pNQkE?oc=5",
       "date": "Tue, 08 Dec 2026 18:09:08 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas price on Dec 9, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDZYSzZsTWVJelZidFM2b0owQXdqVnpmaXZpb3JsQ2ZtWGxWNnVGSWNkMHdKaTdRU1N2aDA5V2tKVFdjemV3cFpYNVJGS2VnZGRMMjNYbTR2T1hQdU9fUElIZW12RDBTbkJJd3pEWF9qVG5nd0xMWTAxanZjNVdqdTRoTUFmRWhiUll3bjBsaWliTndNbUFiM0dYajExY2ZoaEhWTnRhRUdtQkNjWmFGTVB5Z0ota1Nja2RlSmszbmZLUWs?oc=5",
-      "date": "Tue, 08 Dec 2026 10:53:50 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Boardwalk advances first phase of proposed $5 billion natural gas pipeline project - The Owensboro Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQnpqT213YnpSMk9YZ2VpRTNYLUNIeGRxLU50NTU3Q2hBM05BRjR1OGRhNmh2ckstUDJTV3UxMU5MdmJxS1I1c1JfNjFic0g1WnFiMU1OUVd4NFNSUk5jSmxyMHVOWWxiRm0zVjBNNTZLV2tGNUN3d3liTl9KbExVSlM1S1BXcU5fQ2R6bEZRbEJWenpHbEVVTDVmNXBDRDhHNHNTeEFKT1cxMnFyWnN1clN4bnk0R05lN210SkFFVUZjM0pW?oc=5",
-      "date": "Tue, 08 Dec 2026 06:23:36 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
-      "date": "Tue, 08 Dec 2026 18:07:41 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
