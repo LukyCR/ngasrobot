@@ -1,26 +1,26 @@
 {
-  "updated_at": "09.12.2026 09:57 SEČ",
+  "updated_at": "09.12.2026 11:37 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.595,
-  "change_pct": -0.33,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "price": 3.578,
+  "change_pct": -0.8,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 8,
   "plan": {
-    "entry": 3.595,
-    "sl": 3.554,
-    "tp1": 3.649,
-    "tp2": 3.69,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.587)."
+    "entry": 3.578,
+    "sl": 3.517,
+    "tp1": 3.677,
+    "tp2": 3.748,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.677) pro Long nebo S1 (3.517) pro Short."
   },
   "indicators": {
-    "ema20": 3.587,
-    "ema50": 3.573,
-    "ema200": 3.532,
-    "rsi": 53.7,
-    "macd": 0.0065,
-    "atr": 0.027
+    "ema20": 3.586,
+    "ema50": 3.574,
+    "ema200": 3.533,
+    "rsi": 48.5,
+    "macd": 0.0049,
+    "atr": 0.026
   },
   "levels": {
     "r2": 3.748,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.595) je nad D1 EMA50 (3.218)."
-    },
-    {
-      "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.587) > EMA50 (3.573)."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.532)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 53.7 – zdravé nákupní momentum."
+      "text": "Denní trend (D1) je býčí: cena (3.578) je nad D1 EMA50 (3.217)."
     },
     {
       "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.533)."
+    },
+    {
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (48.5)."
+    },
+    {
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -80,15 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "Technical Rebound Shows Natural Gas Markets ‘Not Throwing in the Towel on January’ - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHFKZ1JCVFR4MmhJRE40cWtqZ3dTQzVsNmdzUlE5bnNsTi1LSV90aE41MlNScnMwRU91eUF0S0hnT3BxUjlLVllSOUFNMlZINWZDX1JMTnYzYVhfUGtOcFM3OTFlbTVhU29OLUhsNnIyTXhibXIzemVfU2NkZUJKbWdSUUJtc1RkRVM1SER2VjZxRE9Cckk4QUZYR041VEJLVURzSVVLcFpwb2lzSXJDLU9uS0g?oc=5",
-      "date": "Tue, 08 Dec 2026 17:54:00 GMT",
+      "title": "Natural gas price on Dec 10, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMXNWTGI3R1ZQNkREY3R6QzRsRW54cFRsQndUYkV0UE9leW0tT0hLZXNVZGFzMXJmLUJWLU5LYWc0NG54VExCMzhUSklIR2JId2xuOXE3bnFaMVhxLWU2WmpHT2hGZ24tWWg0VzlUaVlFdlA5eGpJSFptUksxTjNuYV9VN3ByNENXMTI5N1hGekZKTUp5dE5IcEd1U3diMGxPMjNJbmFKLWs1LTI2V3hZQkNUUURtSXIzX2hMSVUzYVVVcEtq?oc=5",
+      "date": "Wed, 09 Dec 2026 10:11:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5",
-      "date": "Wed, 09 Dec 2026 05:45:00 GMT",
+      "title": "Technical Rebound Shows Natural Gas Markets ‘Not Throwing in the Towel on January’ - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHFKZ1JCVFR4MmhJRE40cWtqZ3dTQzVsNmdzUlE5bnNsTi1LSV90aE41MlNScnMwRU91eUF0S0hnT3BxUjlLVllSOUFNMlZINWZDX1JMTnYzYVhfUGtOcFM3OTFlbTVhU29OLUhsNnIyTXhibXIzemVfU2NkZUJKbWdSUUJtc1RkRVM1SER2VjZxRE9Cckk4QUZYR041VEJLVURzSVVLcFpwb2lzSXJDLU9uS0g?oc=5",
+      "date": "Tue, 08 Dec 2026 17:54:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,6 +104,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5",
+      "date": "Wed, 09 Dec 2026 05:45:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "UPDATE: Proposed 470-mile natural gas pipeline would cut through parts of TN Valley - Local 3 News",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR0tVbFF6cVJIRWlHdHFBWDJLU19KRGEtX0xnOHBMNmFONTh6ZUtTM1BFX0d5UVZOdThJMDgxTjZGV2I1Wkd0ZDU4SVBsRXFQR2RGaGRvcmtNMXdULVZ3ZjlqTEE1YjFyR1NFWjl6dkhHMldsX19PVkE5dnN4eE54RC1GaHRmVDFYMERSZGdFTEluWWE3ZV82dFFOUmVjN1FQRzEwOEYzcHNBUm5FbE5zSVUtdGFvM3p6RlVKdnhKbWdvOUctcHFWdWlOZ3hCVDEtWFM5c3NMaVJqUFdNVEhnWHB5NEk3UE1XeUcyZ29HNU16a1dTOGlBVHVqY3lyS1k?oc=5",
       "date": "Tue, 08 Dec 2026 22:16:42 GMT",
@@ -113,12 +119,6 @@
       "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
       "date": "Tue, 08 Dec 2026 18:28:02 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas power plant could be in Brookings County - KELOLAND.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHI0UllRelRWbmFSdGRqYmZ6QkxzbFVnaTc3bU9xUDA2WXJzQkV1bWg0TjVEODJVMjNtTXhDMlBFU292SGs1Y3BDcFgyQm5BSGdTTmhfXzFOZzkxaEZhbFdOT1p3cHFQWFhiRm5GOG1BaGx4UGtydXhNOTdhWm5wTjk5dFNLTkx3cEtBUEowRVF4aU5JS1JPelN2MDF6MGprZVHSAacBQVVfeXFMUFZxQWFpXzFPY0E0TFFTMzhiX0lmcnZYX1RZRFpLY3MxQ2E3NDNXN0ZIekFrUmhHMHZONkZWOGFyNUVCMGxKeWZESUFvNU5wREhGSFF0c1M3Z1pTaUJHNWZnMEZsUlU1dmZNZngxT3Q1MDBNR3lrRzJ0VWdaajZyVVYwdUN1cHVuUnhYY1FUM25sSTh6NXVSa2tod3o3VlRxWUdjMEZLTGM?oc=5",
-      "date": "Tue, 08 Dec 2026 22:39:24 GMT",
       "sentiment": "NEUTRAL"
     },
     {
