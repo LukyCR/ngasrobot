@@ -1,26 +1,26 @@
 {
-  "updated_at": "09.12.2026 13:23 SEČ",
+  "updated_at": "09.12.2026 15:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.543,
-  "change_pct": -1.77,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -4,
+  "price": 3.647,
+  "change_pct": 1.11,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 62,
   "plan": {
-    "entry": 3.543,
-    "sl": 3.517,
-    "tp1": 3.677,
-    "tp2": 3.748,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.677) pro Long nebo S1 (3.517) pro Short."
+    "entry": 3.647,
+    "sl": 3.597,
+    "tp1": 3.713,
+    "tp2": 3.763,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.591)."
   },
   "indicators": {
-    "ema20": 3.581,
-    "ema50": 3.572,
-    "ema200": 3.533,
-    "rsi": 39.5,
-    "macd": -0.0007,
-    "atr": 0.027
+    "ema20": 3.591,
+    "ema50": 3.577,
+    "ema200": 3.535,
+    "rsi": 64.0,
+    "macd": 0.0078,
+    "atr": 0.033
   },
   "levels": {
     "r2": 3.748,
@@ -54,30 +54,32 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.543) je nad D1 EMA50 (3.216)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.647) je nad D1 EMA50 (3.220)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.533)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.591) > EMA50 (3.577)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 39.5 – převládá prodejní tlak."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.535)."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 64.0 – zdravé nákupní momentum."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Natural gas price on Dec 10, 2026 at 5:00 PM EST - Robinhood",
@@ -86,9 +88,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Technical Rebound Shows Natural Gas Markets ‘Not Throwing in the Towel on January’ - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHFKZ1JCVFR4MmhJRE40cWtqZ3dTQzVsNmdzUlE5bnNsTi1LSV90aE41MlNScnMwRU91eUF0S0hnT3BxUjlLVllSOUFNMlZINWZDX1JMTnYzYVhfUGtOcFM3OTFlbTVhU29OLUhsNnIyTXhibXIzemVfU2NkZUJKbWdSUUJtc1RkRVM1SER2VjZxRE9Cckk4QUZYR041VEJLVURzSVVLcFpwb2lzSXJDLU9uS0g?oc=5",
-      "date": "Tue, 08 Dec 2026 17:54:00 GMT",
+      "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction - POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVNtM21VZlc1T0t4WTBtcWh0TWI2RTZXb3lRV2lDTGFVMzBKY3ExUDE3MXlxSzR2eUE4Z0JDUXhxLTBuNDFoMnZRSXpGb3RYd3JCNTFfNnlZMFZ3OG9PUDRRbEZjdTdQd2NxZGVtOEZEVnZraU5HLW9rcG5ibHljMk5rU2NLODZ0b2Q5cHZsMFdyVndIWDVEb3NnWmpGckljVUdyQXdDM0FHV2ZoZzhZc3d1SldyNnUxN2V4emZpSERvUFVnQ2c?oc=5",
+      "date": "Wed, 09 Dec 2026 14:20:04 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Boardwalk Greenlights First Phase of $5 Billion 450-Mile Borealis Natural Gas Pipeline - Pipeline Technology Journal",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNejZJYV9zRHNxZFlwYkhYUWM5RWVEZWRmSlVxeHBUVU5Ybi05NUlQa0xKVnE4cFVMZTRIV0RVWnk0b0tQai1rWklFbFg5Wm45ODZiNUs2SEt6SXN1MndpUGZMdzdud1BqbXJ0VEc4R0Fwa1Q4RXVkTzJyQjAtVG95UVpMNjE1NHg4U1FxMzNpTkY5RUowX21zSlM2TWozWHZJQlJQRk1jb0xnaVJPN0RZTTVZRk1pNEVYeUtvUw?oc=5",
+      "date": "Wed, 09 Dec 2026 14:19:06 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Gains Rebuffed at $3.61 as Traders Await Weather Signals - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk1TajJacjMtYW4wQkxYWndoTmhrUjJtVHQ1VjVtako1YnlIQWpKRlBTUXlDZFpLMElNbmk5amt6TDk4eWRwSnlhSjNfeTRxZDFVSmxHUlBMeFQ2RWxVdUl6dzlnZE1ibWJ6WTRPREpjZlNuUUhCYUY0OHI4NWRWNVVESGYydHJTSmxhSUZhWlI4M1FfdnNXazl5NW5Gam41SXJFNThpZw?oc=5",
+      "date": "Wed, 09 Dec 2026 13:52:14 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -113,18 +127,6 @@
       "title": "UPDATE: Proposed 470-mile natural gas pipeline would cut through parts of TN Valley - Local 3 News",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR0tVbFF6cVJIRWlHdHFBWDJLU19KRGEtX0xnOHBMNmFONTh6ZUtTM1BFX0d5UVZOdThJMDgxTjZGV2I1Wkd0ZDU4SVBsRXFQR2RGaGRvcmtNMXdULVZ3ZjlqTEE1YjFyR1NFWjl6dkhHMldsX19PVkE5dnN4eE54RC1GaHRmVDFYMERSZGdFTEluWWE3ZV82dFFOUmVjN1FQRzEwOEYzcHNBUm5FbE5zSVUtdGFvM3p6RlVKdnhKbWdvOUctcHFWdWlOZ3hCVDEtWFM5c3NMaVJqUFdNVEhnWHB5NEk3UE1XeUcyZ29HNU16a1dTOGlBVHVqY3lyS1k?oc=5",
       "date": "Tue, 08 Dec 2026 22:16:42 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
-      "date": "Tue, 08 Dec 2026 18:28:02 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "U.S. needs more natural gas storage, report says - Transport Topics",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
-      "date": "Mon, 07 Dec 2026 19:00:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
