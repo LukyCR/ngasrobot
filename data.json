@@ -1,26 +1,26 @@
 {
-  "updated_at": "09.12.2026 00:47 SEČ",
+  "updated_at": "09.12.2026 01:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.6,
-  "change_pct": 3.54,
+  "price": 3.595,
+  "change_pct": 3.39,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 41,
   "plan": {
-    "entry": 3.6,
-    "sl": 3.551,
-    "tp1": 3.665,
-    "tp2": 3.714,
+    "entry": 3.595,
+    "sl": 3.549,
+    "tp1": 3.657,
+    "tp2": 3.703,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.587)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.588)."
   },
   "indicators": {
-    "ema20": 3.587,
-    "ema50": 3.567,
+    "ema20": 3.588,
+    "ema50": 3.568,
     "ema200": 3.527,
-    "rsi": 55.2,
-    "macd": 0.0191,
-    "atr": 0.033
+    "rsi": 54.1,
+    "macd": 0.0171,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.572,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.600) je nad D1 EMA50 (3.202)."
+      "text": "Denní trend (D1) je býčí: cena (3.595) je nad D1 EMA50 (3.202)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.587) > EMA50 (3.567)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.588) > EMA50 (3.568)."
     },
     {
       "type": "bull",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 55.2 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 54.1 – zdravé nákupní momentum."
     },
     {
       "type": "bear",
@@ -92,9 +92,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
-      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
+      "title": "UPDATE: Proposed 470-mile natural gas pipeline would cut through parts of TN Valley - Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR0tVbFF6cVJIRWlHdHFBWDJLU19KRGEtX0xnOHBMNmFONTh6ZUtTM1BFX0d5UVZOdThJMDgxTjZGV2I1Wkd0ZDU4SVBsRXFQR2RGaGRvcmtNMXdULVZ3ZjlqTEE1YjFyR1NFWjl6dkhHMldsX19PVkE5dnN4eE54RC1GaHRmVDFYMERSZGdFTEluWWE3ZV82dFFOUmVjN1FQRzEwOEYzcHNBUm5FbE5zSVUtdGFvM3p6RlVKdnhKbWdvOUctcHFWdWlOZ3hCVDEtWFM5c3NMaVJqUFdNVEhnWHB5NEk3UE1XeUcyZ29HNU16a1dTOGlBVHVqY3lyS1k?oc=5",
+      "date": "Tue, 08 Dec 2026 22:25:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,21 +104,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
-      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
       "date": "Tue, 08 Dec 2026 23:30:52 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Proposed natural gas pipeline would cut through parts of the Tennessee Valley - Local 3 News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLVIxcl9YMEZpODN6eTZmbWxwRzdUc1FkcFV3UW5jZzJtM1E1dVNsbFRtdmVvQ0trWnZYLTdwTVFxVXpIZHdoRjM1YjMtM0J1T0dBSW9qUjdaVFZDdHh4SHJhWmRyR1N2d2lCVDE3T0VuWW1IN0QyV2hsbjdNdFAwekJnLXJLendselNKZ1RxMGx6VFl1Qm0xWnFQdnVIVTRsOE1CdGhBenROeDcyOTFpLVVqbG5jZWJyU3JXelc5ZWhYQTJxcWhXX3hpbkZadVdsWjFPbzEtcE0zSkpBREZlemFtNTVjWk05bmlLeHN5SDhIaC1tZXVyeA?oc=5",
-      "date": "Tue, 08 Dec 2026 21:09:23 GMT",
+      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
+      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
+      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
       "sentiment": "NEUTRAL"
     },
     {
