@@ -1,26 +1,26 @@
 {
-  "updated_at": "09.12.2026 01:54 SEČ",
+  "updated_at": "09.12.2026 03:15 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.595,
-  "change_pct": 3.39,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 41,
+  "price": 3.572,
+  "change_pct": 2.73,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 11,
   "plan": {
-    "entry": 3.595,
-    "sl": 3.549,
-    "tp1": 3.657,
-    "tp2": 3.703,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.588)."
+    "entry": 3.572,
+    "sl": 3.449,
+    "tp1": 3.524,
+    "tp2": 3.572,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.524) pro Long nebo S1 (3.449) pro Short."
   },
   "indicators": {
-    "ema20": 3.588,
+    "ema20": 3.585,
     "ema50": 3.568,
-    "ema200": 3.527,
-    "rsi": 54.1,
-    "macd": 0.0171,
-    "atr": 0.031
+    "ema200": 3.528,
+    "rsi": 48.1,
+    "macd": 0.0111,
+    "atr": 0.03
   },
   "levels": {
     "r2": 3.572,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.595) je nad D1 EMA50 (3.202)."
+      "text": "Denní trend (D1) je býčí: cena (3.572) je nad D1 EMA50 (3.201)."
+    },
+    {
+      "type": "neutral",
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.588) > EMA50 (3.568)."
+      "text": "Cena se drží nad H1 EMA200 (3.528)."
     },
     {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.527)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 54.1 – zdravé nákupní momentum."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (48.1)."
     },
     {
       "type": "bear",
@@ -98,15 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
-      "date": "Tue, 08 Dec 2026 18:28:02 GMT",
+      "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
+      "date": "Wed, 09 Dec 2026 01:33:37 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
-      "date": "Tue, 08 Dec 2026 23:30:52 GMT",
+      "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
+      "date": "Tue, 08 Dec 2026 18:28:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
-      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
+      "title": "Life in the Fast Lane – Permitting Bill Fast-Tracks Natural Gas Pipelines, Puts Solar on a Clock - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3JKcnc2bTZkNmdxX2FpWW8yZmJza2RLYnJVSUZhVnR2aVppckFDYnpNUEVudDhkVWZyLTNEOWNHdjByZllIdUR2aUlzWFBwYXQ4aDJvMXVFWk5OOHJOUEk4WVk4dW9yZTBvQmhiaU45WVJ5cV9RcWZwOTBCWmtXUU1tR2NkaEpCc2dHMzZZREJzd1lvbXp6aTBaazJMQ0JjUmhKUlZaeVI?oc=5",
+      "date": "Wed, 09 Dec 2026 02:05:25 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Heating budgets face new pressure as PUC approves People's Natural Gas rate hike - WJAC",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3JjcHJUZ1QwclJ1U0dKSDNEQnFpMFRJRkJPM2xieDBWdjhUdjlIUy1UOEw1QUs2amJMclBrYU5wMUlTVVNSSEp6VEJlWUJtMFROZnVLeEVSU0U4MVgySV83dkJSVnJOUDRZWTZUWWhSZFV2dFBrN0xQZEduYk5FeUJiTDlNNGhsdXExakxSLXhXM0ZkT21uOFZVMVF2aW9nY21fZjN2bTVDY1pNQkE?oc=5",
-      "date": "Tue, 08 Dec 2026 18:09:08 GMT",
+      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
+      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
