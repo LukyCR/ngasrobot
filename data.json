@@ -1,26 +1,26 @@
 {
-  "updated_at": "09.12.2026 17:31 SEČ",
+  "updated_at": "09.12.2026 19:10 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.592,
-  "change_pct": -0.42,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 20,
+  "price": 3.68,
+  "change_pct": 2.02,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 62,
   "plan": {
-    "entry": 3.592,
-    "sl": 3.517,
-    "tp1": 3.677,
-    "tp2": 3.748,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.677) pro Long nebo S1 (3.517) pro Short."
+    "entry": 3.68,
+    "sl": 3.624,
+    "tp1": 3.754,
+    "tp2": 3.81,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.611)."
   },
   "indicators": {
-    "ema20": 3.593,
-    "ema50": 3.579,
-    "ema200": 3.537,
-    "rsi": 50.6,
-    "macd": 0.0071,
-    "atr": 0.035
+    "ema20": 3.611,
+    "ema50": 3.588,
+    "ema200": 3.54,
+    "rsi": 64.4,
+    "macd": 0.0193,
+    "atr": 0.037
   },
   "levels": {
     "r2": 3.748,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.592) je nad D1 EMA50 (3.218)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.680) je nad D1 EMA50 (3.221)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.537)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.611) > EMA50 (3.588)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.6)."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.540)."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 64.4 – zdravé nákupní momentum."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -110,21 +110,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Gains Rebuffed at $3.61 as Traders Await Weather Signals - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk1TajJacjMtYW4wQkxYWndoTmhrUjJtVHQ1VjVtako1YnlIQWpKRlBTUXlDZFpLMElNbmk5amt6TDk4eWRwSnlhSjNfeTRxZDFVSmxHUlBMeFQ2RWxVdUl6dzlnZE1ibWJ6WTRPREpjZlNuUUhCYUY0OHI4NWRWNVVESGYydHJTSmxhSUZhWlI4M1FfdnNXazl5NW5Gam41SXJFNThpZw?oc=5",
-      "date": "Wed, 09 Dec 2026 13:52:14 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US natural gas futures edge up on strong LNG flows, output decline - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXA5LUZuNExtTnlZdHJUUUdfeHBLWUg3V052SWhqVW4zMHJ1WE9oU2hzUFRCM3FfT0ZsWnQ3WnBmWmgtN1pzZ3F3cWJMRl82RDU2azg3WHBVUWhUeGVTT3RLNnI0M25CSFVFTFRZZncxQ081d3YzbmtpYnlTanE5MG10Q0NGSTR3bUtFWndjcGxXODFXLTdGTDNnemFBYUowS09oMlFkX2lYN1Q3RmZZRElPUHlnUlIzQlE?oc=5",
-      "date": "Wed, 09 Dec 2026 15:21:11 GMT",
+      "title": "Natural Gas Rally Loses Steam, Storage Surplus Threatens to Swell - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVk9jUDRPbURjeTkxQnR5bXJTeDFQOTZmZmN6UWZfOElrc3FCQUhoWE9ySUs0aUJmalBlV3VmaE9xNVFJNExhWEdhTG9LUjN0OGlleXFJcWpOaTZMd0dGQnRPLWJnYkVWTm93Vkh5UFJmclNZMjdzZnpydXlzM0RKSm5JdUsyN3g2aFRvTG43LU1HS2NhblU0cTVUR2dMWkxjLUlNcg?oc=5",
+      "date": "Wed, 09 Dec 2026 16:38:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "U.S. needs more natural gas storage, report says - Transport Topics",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY2drTGZxVjJud0x5bFBoMVhULW0zeXloeVdERUxkX1ptX21iS1B2bUhEcE81T3F0cnM0N1ZneFdlZXJOVTBnUGt0cFZMVjR2OGU1STRHMmdELWljSWhqQ0w3YlBwckNWdlFUQg?oc=5",
       "date": "Mon, 07 Dec 2026 19:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "WhiteHawk Minerals Announces $51.8 Million in Natural Gas Mineral and Royalty Acquisitions - citybiz",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZlhBYmowR3VFUFphY3lnMlNfVkFudERCeTczR2lBZnA4cUJGandOME9ra3I3VTVFejhSWnRmMUM0NnY4cVVpQ3ktNHZuX3JLNXMtQnVCdkx1dWVWX0ZDcVljNkllZ0RSQ0lfSmQtaFQ5MWpFa3BDeUNkREdscS1qWll1U1IxVGFBU2VMWHczRXZ0WVZTWUxJWjB5dzBFbjFoOW92T1lGZVB6YlZ5eDF4M1F1NHQxUmtiQS1aLS1icTViOVl2MnNn?oc=5",
+      "date": "Wed, 09 Dec 2026 16:25:02 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
