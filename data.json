@@ -1,26 +1,26 @@
 {
-  "updated_at": "09.12.2026 03:15 SEČ",
+  "updated_at": "09.12.2026 05:12 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.572,
-  "change_pct": 2.73,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 11,
+  "price": 3.592,
+  "change_pct": 3.31,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 53,
   "plan": {
-    "entry": 3.572,
-    "sl": 3.449,
-    "tp1": 3.524,
-    "tp2": 3.572,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.524) pro Long nebo S1 (3.449) pro Short."
+    "entry": 3.592,
+    "sl": 3.55,
+    "tp1": 3.649,
+    "tp2": 3.691,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.586)."
   },
   "indicators": {
-    "ema20": 3.585,
-    "ema50": 3.568,
-    "ema200": 3.528,
-    "rsi": 48.1,
-    "macd": 0.0111,
-    "atr": 0.03
+    "ema20": 3.586,
+    "ema50": 3.57,
+    "ema200": 3.529,
+    "rsi": 53.2,
+    "macd": 0.0091,
+    "atr": 0.028
   },
   "levels": {
     "r2": 3.572,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.572) je nad D1 EMA50 (3.201)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.592) je nad D1 EMA50 (3.202)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.528)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.586) > EMA50 (3.570)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.529)."
+    },
+    {
+      "type": "bull",
+      "text": "RSI (14) na H1 je 53.2 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (48.1)."
-    },
-    {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -79,6 +79,18 @@
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
+      "date": "Wed, 09 Dec 2026 03:50:11 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "UPDATE: Proposed 470-mile natural gas pipeline would cut through parts of TN Valley - Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR0tVbFF6cVJIRWlHdHFBWDJLU19KRGEtX0xnOHBMNmFONTh6ZUtTM1BFX0d5UVZOdThJMDgxTjZGV2I1Wkd0ZDU4SVBsRXFQR2RGaGRvcmtNMXdULVZ3ZjlqTEE1YjFyR1NFWjl6dkhHMldsX19PVkE5dnN4eE54RC1GaHRmVDFYMERSZGdFTEluWWE3ZV82dFFOUmVjN1FQRzEwOEYzcHNBUm5FbE5zSVUtdGFvM3p6RlVKdnhKbWdvOUctcHFWdWlOZ3hCVDEtWFM5c3NMaVJqUFdNVEhnWHB5NEk3UE1XeUcyZ29HNU16a1dTOGlBVHVqY3lyS1k?oc=5",
+      "date": "Tue, 08 Dec 2026 22:16:42 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "EIA Sees Soaring LNG Exports, Lower Natural Gas Prices in 2027 - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2dEcmJDU0tieHdqMXE3cmtMc0RwVXh3dWNxMXRiZG0wVV9mVWd3Umk0Y1hlRTBhRjZfcjd0Z2paNVc3UFczOC1YX3VlTmRLeDhiZllvVkpmWnJnMEw1OWd3anBydVFGMjdVTWpZWGo2eS1vVG91c2pQeGhSZHdmRElhUmMzTk9PdjhXRmg1b19TejR6czU3TWxFUQ?oc=5",
@@ -92,27 +104,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "UPDATE: Proposed 470-mile natural gas pipeline would cut through parts of TN Valley - Local 3 News",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR0tVbFF6cVJIRWlHdHFBWDJLU19KRGEtX0xnOHBMNmFONTh6ZUtTM1BFX0d5UVZOdThJMDgxTjZGV2I1Wkd0ZDU4SVBsRXFQR2RGaGRvcmtNMXdULVZ3ZjlqTEE1YjFyR1NFWjl6dkhHMldsX19PVkE5dnN4eE54RC1GaHRmVDFYMERSZGdFTEluWWE3ZV82dFFOUmVjN1FQRzEwOEYzcHNBUm5FbE5zSVUtdGFvM3p6RlVKdnhKbWdvOUctcHFWdWlOZ3hCVDEtWFM5c3NMaVJqUFdNVEhnWHB5NEk3UE1XeUcyZ29HNU16a1dTOGlBVHVqY3lyS1k?oc=5",
-      "date": "Tue, 08 Dec 2026 22:25:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
-      "date": "Wed, 09 Dec 2026 01:33:37 GMT",
+      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
+      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "4%: US natural gas futures climb on near-record LNG feedgas, lower daily output - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlpUWFA4eUxwYnNZdGt3dGwzeER3UERaZTJmcDRnbHpXaVJjSEE2aG5xVVFfaFRXUGo5VmRhNEVobDZtc29LVlNXWWs5cUtjVjUtMS0tTFd0MWpKNGxZNGtJSllma1BhTFJzYzlNLWtrRlNCaFZveU14dzAtaVJhMFlaZC1Hc0E3TVpGSXpSUlJLb01uTVJJdzJ4ZHB6d2NVa0tjY0x1LUM1WTZMZ2F6RXNjRGRvZ1Ez?oc=5",
       "date": "Tue, 08 Dec 2026 18:28:02 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
-      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
