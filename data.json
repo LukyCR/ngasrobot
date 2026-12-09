@@ -1,33 +1,33 @@
 {
-  "updated_at": "09.12.2026 05:12 SEČ",
+  "updated_at": "09.12.2026 07:29 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.592,
-  "change_pct": 3.31,
+  "price": 3.602,
+  "change_pct": -0.14,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "score": 50,
   "plan": {
-    "entry": 3.592,
-    "sl": 3.55,
-    "tp1": 3.649,
-    "tp2": 3.691,
+    "entry": 3.602,
+    "sl": 3.561,
+    "tp1": 3.656,
+    "tp2": 3.697,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.586)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.587)."
   },
   "indicators": {
-    "ema20": 3.586,
-    "ema50": 3.57,
-    "ema200": 3.529,
-    "rsi": 53.2,
-    "macd": 0.0091,
-    "atr": 0.028
+    "ema20": 3.587,
+    "ema50": 3.572,
+    "ema200": 3.531,
+    "rsi": 55.6,
+    "macd": 0.0082,
+    "atr": 0.027
   },
   "levels": {
-    "r2": 3.572,
-    "r1": 3.524,
-    "pivot": 3.497,
-    "s1": 3.449,
-    "s2": 3.422
+    "r2": 3.748,
+    "r1": 3.677,
+    "pivot": 3.588,
+    "s1": 3.517,
+    "s2": 3.428
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.592) je nad D1 EMA50 (3.202)."
+      "text": "Denní trend (D1) je býčí: cena (3.602) je nad D1 EMA50 (3.218)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.586) > EMA50 (3.570)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.587) > EMA50 (3.572)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.529)."
+      "text": "Cena se drží nad H1 EMA200 (3.531)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 53.2 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 55.6 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,9 +80,21 @@
   "warnings": [],
   "news": [
     {
+      "title": "Technical Rebound Shows Natural Gas Markets ‘Not Throwing in the Towel on January’ - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHFKZ1JCVFR4MmhJRE40cWtqZ3dTQzVsNmdzUlE5bnNsTi1LSV90aE41MlNScnMwRU91eUF0S0hnT3BxUjlLVllSOUFNMlZINWZDX1JMTnYzYVhfUGtOcFM3OTFlbTVhU29OLUhsNnIyTXhibXIzemVfU2NkZUJKbWdSUUJtc1RkRVM1SER2VjZxRE9Cckk4QUZYR041VEJLVURzSVVLcFpwb2lzSXJDLU9uS0g?oc=5",
+      "date": "Tue, 08 Dec 2026 17:54:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Price Forecast: Bulls Defend Support, Targeting $4.62 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmp2QlNudTlYVU5xTEc1M2pHUjhMTWJTSG81Ynh2SnM0MGZiNjVoMmZ4NHdBbUc1b1BsUkRHSUxlbVY3aEpFNjFSUFQtdXBpZ3VHSlNMYmxvMF9heDBIMG9mdGFEN29ZZkI1MTY0eTdOb2F5Yi1KX3VIcy1vUGdxQmg3aDVJTG5vU1F5NWJBbXd4WXpNLWtJaTVrWDNoREszN2dHbUtZWjVfZ0NUakR5OFJpQQ?oc=5",
-      "date": "Wed, 09 Dec 2026 03:50:11 GMT",
+      "date": "Wed, 09 Dec 2026 04:34:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5",
+      "date": "Wed, 09 Dec 2026 05:45:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -92,21 +104,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EIA Sees Soaring LNG Exports, Lower Natural Gas Prices in 2027 - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2dEcmJDU0tieHdqMXE3cmtMc0RwVXh3dWNxMXRiZG0wVV9mVWd3Umk0Y1hlRTBhRjZfcjd0Z2paNVc3UFczOC1YX3VlTmRLeDhiZllvVkpmWnJnMEw1OWd3anBydVFGMjdVTWpZWGo2eS1vVG91c2pQeGhSZHdmRElhUmMzTk9PdjhXRmg1b19TejR6czU3TWxFUQ?oc=5",
-      "date": "Tue, 08 Dec 2026 20:11:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "Natural gas power plant could be in Brookings County - KELOLAND.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHI0UllRelRWbmFSdGRqYmZ6QkxzbFVnaTc3bU9xUDA2WXJzQkV1bWg0TjVEODJVMjNtTXhDMlBFU292SGs1Y3BDcFgyQm5BSGdTTmhfXzFOZzkxaEZhbFdOT1p3cHFQWFhiRm5GOG1BaGx4UGtydXhNOTdhWm5wTjk5dFNLTkx3cEtBUEowRVF4aU5JS1JPelN2MDF6MGprZVHSAacBQVVfeXFMUFZxQWFpXzFPY0E0TFFTMzhiX0lmcnZYX1RZRFpLY3MxQ2E3NDNXN0ZIekFrUmhHMHZONkZWOGFyNUVCMGxKeWZESUFvNU5wREhGSFF0c1M3Z1pTaUJHNWZnMEZsUlU1dmZNZngxT3Q1MDBNR3lrRzJ0VWdaajZyVVYwdUN1cHVuUnhYY1FUM25sSTh6NXVSa2tod3o3VlRxWUdjMEZLTGM?oc=5",
       "date": "Tue, 08 Dec 2026 22:39:24 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
-      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Life in the Fast Lane – Permitting Bill Fast-Tracks Natural Gas Pipelines, Puts Solar on a Clock - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3JKcnc2bTZkNmdxX2FpWW8yZmJza2RLYnJVSUZhVnR2aVppckFDYnpNUEVudDhkVWZyLTNEOWNHdjByZllIdUR2aUlzWFBwYXQ4aDJvMXVFWk5OOHJOUEk4WVk4dW9yZTBvQmhiaU45WVJ5cV9RcWZwOTBCWmtXUU1tR2NkaEpCc2dHMzZZREJzd1lvbXp6aTBaazJMQ0JjUmhKUlZaeVI?oc=5",
-      "date": "Wed, 09 Dec 2026 02:05:25 GMT",
+      "title": "Record Natural Gas Output Could Ease Farm Costs - RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56ekNweWZPS2hod3ZLS3hPSjc3MmdJdjRBN0lvVkQ4RV9YMUxHTlNFMUZPWkRhTzAxVnVKUm9UUGRRa3pUa1A0b0xJSi1vdlNJUXpVeTFKSDlpeWpPMnhraWh0cnFRS3p0Vy15OUJuNElmd3VJNzZYdQ?oc=5",
+      "date": "Tue, 08 Dec 2026 14:21:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Turlock residents shelter in place during natural gas leak near high school - FOX40",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3ZHLUgycnFJaW5qN01tQXk3dGdQenF0cXItTWlTakZuS2V4QWlpdGgxZnNLbmFGSWJqb3RabFpPV2dGb0R6MmhqUk9HclNBUFNMOUFwY3NnNks1blNDVkFKOGdDUnI1M2w4TWl0TkhXQWVwek9zRmUzcFFidWNFU0pkWk1ZWlZ4WlJ0d0JPTzdlVk4wLXcxY0RpdUVvSFdsUXlVMHJKZEJHMVQyZHh5UUFsRFA2VzdIYmfSAb8BQVVfeXFMT3RPUU5IUGpTU2gwWTFXMXRfakFlQUlfbHpMY2h4cWRGZVhvVThmdHBzX3lEa1NEa0thREZsMF9Kc0hFYWpvekoyOW9KRDJfa0sxelNRQWZlcFpkTjhlNUpTSXpRMXg3Y3kxSTFRanhBRW1BVkJPdXUyeV9nYThqR1BNNGlUekcwRnZ6aThCSzZQUTNMWjFzN1BjSkFGWkVRaU5ZVlM1UXdqZ19tLUNYV1pvaGRnODYtdDdtV0pFUnc?oc=5",
-      "date": "Tue, 08 Dec 2026 20:32:15 GMT",
+      "title": "Life in the Fast Lane – Permitting Bill Fast-Tracks Natural Gas Pipelines, Puts Solar on a Clock - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3JKcnc2bTZkNmdxX2FpWW8yZmJza2RLYnJVSUZhVnR2aVppckFDYnpNUEVudDhkVWZyLTNEOWNHdjByZllIdUR2aUlzWFBwYXQ4aDJvMXVFWk5OOHJOUEk4WVk4dW9yZTBvQmhiaU45WVJ5cV9RcWZwOTBCWmtXUU1tR2NkaEpCc2dHMzZZREJzd1lvbXp6aTBaazJMQ0JjUmhKUlZaeVI?oc=5",
+      "date": "Wed, 09 Dec 2026 02:05:25 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
