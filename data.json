@@ -1,33 +1,33 @@
 {
-  "updated_at": "10.12.2026 04:30 SEČ",
+  "updated_at": "10.12.2026 06:31 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.679,
-  "change_pct": 2.0,
+  "price": 3.674,
+  "change_pct": 0.71,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "score": 50,
   "plan": {
-    "entry": 3.679,
-    "sl": 3.632,
-    "tp1": 3.741,
-    "tp2": 3.788,
+    "entry": 3.674,
+    "sl": 3.626,
+    "tp1": 3.738,
+    "tp2": 3.786,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.650)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.646)."
   },
   "indicators": {
-    "ema20": 3.65,
-    "ema50": 3.614,
-    "ema200": 3.551,
-    "rsi": 59.1,
-    "macd": 0.0269,
-    "atr": 0.031
+    "ema20": 3.646,
+    "ema50": 3.611,
+    "ema200": 3.549,
+    "rsi": 58.4,
+    "macd": 0.0268,
+    "atr": 0.032
   },
   "levels": {
-    "r2": 3.748,
-    "r1": 3.677,
-    "pivot": 3.588,
-    "s1": 3.517,
-    "s2": 3.428
+    "r2": 3.819,
+    "r1": 3.733,
+    "pivot": 3.633,
+    "s1": 3.547,
+    "s2": 3.447
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.679) je nad D1 EMA50 (3.221)."
+      "text": "Denní trend (D1) je býčí: cena (3.674) je nad D1 EMA50 (3.238)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.650) > EMA50 (3.614)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.646) > EMA50 (3.611)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.551)."
+      "text": "Cena se drží nad H1 EMA200 (3.549)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 59.1 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 58.4 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,51 +80,9 @@
   "warnings": [],
   "news": [
     {
-      "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
-      "date": "Thu, 10 Dec 2026 03:23:48 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMk1wWWNYZWVjVWxtS3V6SDhVV19Ha08zQ20tQ3Fjd2E4anU3c0toeVVGVXB3TTU1Zmd5dk1RTlpqbFA3OXpmU1R6VDZtcWVnZWpuejhwa3htVEd2a08yNVlKV29yRWotd1pFcVFqNmwzb1dkX1g0eFJ6RjhmMDdyMko3dzlnWUctczhJay15bTNLUXFxMlZLWHR6Y0tQUExsbTFIWkFSRFUycTdDUDF4NXJfQmUtX20tRkw1YkFBbTVibWlYbUtRM1NmY3prNTZ2NTd2VkdfMDJTYUVSN1hKY1M2S0ktbmZYMUxqbHBwUWtJdlg3Wm9lSEx4Z09XV0JsMFE?oc=5",
-      "date": "Wed, 09 Dec 2026 21:38:20 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
-      "date": "Wed, 09 Dec 2026 22:09:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Eversource's $150 million Connecticut natural gas pipeline project awaits environmental review - fox61.com",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNX1M5ZmVxa01KTEYwQWR6UUo0ajRIRGZUYldKT3JhNWpmYTFEZFFySndRMmxteDd6bjNLdlNGS0xfRVhwX19MdlVhMnI1eERaYzNEMURPUmpSN1l2djExWUl6QTI5aGEyTXpMQjJuQ2xBd3BsdmRsLXptSHBQUzZrWjdvRjJqbGxIQjhxWGw0alRYcG9qRUUzQTc2TENwSDNiMjRsWlV0a2dCQS03a0cxelN0OEIzaHdmU1RmM01zRGNLMnNYaGlSbHUwcjNNRm5ZOVNMLWNsSDhoTThFYkNBZ3E2VnltemVuMjEwZGZLZWd4bFlzSTNPcUxza2JFeVN5azhsaGMtdXlkcFVKZmFqYw?oc=5",
-      "date": "Wed, 09 Dec 2026 23:11:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas driller pleads no contest to violating Pa.’s environment laws - PennLive.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak5yMWxMa1lhUHVSTDhXNzRYNklrVG83NzZQbVZ3ZmROOFkxbU50RXRJejZySGtOWk1RZkNrcGRXUUtvWnFZdG9pT0hLRDlwc0RJMmdvOVRYTC1rYWVBZnY3alJXdnN4Vm9EOVhDN2RMVWNqZ2ZrVWI3QW1tMmh5Si0tMk1XUEg3Y2xRaXN2a2NFRmthLWFtTEo3RFV2djhNWjc2VEFvS3ZONlJvaXNnVmN0T1LSAcgBQVVfeXFMTU01c3hqX1l1WFlnU0c5S3lnb0lxcGFoMzJpTXo2enZLTDBmdG80WTNsSURpY3RtNUxBcGJxRlgxb0VuSzFOVFozMGhud0VEaF93R3lTZlBURmNkUk1zdmRQNlF5emtoYWxXczl4NkNfaUtHUzVrZFNzUU1pRmJiT1hZWW1WWEU5UC1NVVpxYy1JU3Bad3c5bnZqd25xUWFoVC1IbjU2eE4zYmxXbFRUQnpKQUN6aWVwMU1WcEUtVTl2bTlOV19rZ18?oc=5",
-      "date": "Thu, 10 Dec 2026 02:04:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Residents oppose Evergy natural gas plant at hearing - Maryville Forum",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJLek9uUmVJUGhnMU5lVXg4U3dnM0xadmN2S2YtZkNWemNoWGlvVnl3azc0TFREMXFkYTgwV1VpQmhESDJidTlUMWhROEtzUjd0ZEFYVTVSY2hzNzJETGkwREl3a0xhbXBDUFpnNnY3ZzNMVTRfVDlvaFF5NjZCeEpnbDM1WU94aG9vWF9PMVlRVl9kU0VudEVBOA?oc=5",
-      "date": "Thu, 10 Dec 2026 01:45:36 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "El Niño Is Pushing Colombia Toward Importing Half Its Natural Gas - Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFlURTBLTkxYVlBjNWdBb1N1TjF0V3gzcGlpNDBzU2cwODNaUWdyRk9MdWJQVWtBX3VkdDBveGJvcTNIR241Xy1McGdmMHVHT2t3MVBNeFdCZVBQX3FHS3l6M25RenhZZ0lJMFRWOFEwMUktRWxXdFdldHBDblpmbQ?oc=5",
-      "date": "Thu, 10 Dec 2026 03:20:14 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction - POWER Magazine",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVNtM21VZlc1T0t4WTBtcWh0TWI2RTZXb3lRV2lDTGFVMzBKY3ExUDE3MXlxSzR2eUE4Z0JDUXhxLTBuNDFoMnZRSXpGb3RYd3JCNTFfNnlZMFZ3OG9PUDRRbEZjdTdQd2NxZGVtOEZEVnZraU5HLW9rcG5ibHljMk5rU2NLODZ0b2Q5cHZsMFdyVndIWDVEb3NnWmpGckljVUdyQXdDM0FHV2ZoZzhZc3d1SldyNnUxN2V4emZpSERvUFVnQ2c?oc=5",
-      "date": "Wed, 09 Dec 2026 18:57:55 GMT",
+      "title": "Nepodařilo se načíst zprávy: HTTP Error 429: Too Many Requests",
+      "link": "#",
+      "date": "",
       "sentiment": "NEUTRAL"
     }
   ]
