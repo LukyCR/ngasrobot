@@ -1,26 +1,26 @@
 {
-  "updated_at": "10.12.2026 02:08 SEČ",
+  "updated_at": "10.12.2026 04:30 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.681,
-  "change_pct": 2.05,
+  "price": 3.679,
+  "change_pct": 2.0,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 53,
   "plan": {
-    "entry": 3.681,
-    "sl": 3.628,
-    "tp1": 3.752,
-    "tp2": 3.805,
+    "entry": 3.679,
+    "sl": 3.632,
+    "tp1": 3.741,
+    "tp2": 3.788,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.639)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.650)."
   },
   "indicators": {
-    "ema20": 3.639,
-    "ema50": 3.605,
-    "ema200": 3.547,
-    "rsi": 60.1,
-    "macd": 0.0281,
-    "atr": 0.036
+    "ema20": 3.65,
+    "ema50": 3.614,
+    "ema200": 3.551,
+    "rsi": 59.1,
+    "macd": 0.0269,
+    "atr": 0.031
   },
   "levels": {
     "r2": 3.748,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.681) je nad D1 EMA50 (3.221)."
+      "text": "Denní trend (D1) je býčí: cena (3.679) je nad D1 EMA50 (3.221)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.639) > EMA50 (3.605)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.650) > EMA50 (3.614)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.547)."
+      "text": "Cena se drží nad H1 EMA200 (3.551)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 60.1 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 59.1 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -79,6 +79,12 @@
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
+      "date": "Thu, 10 Dec 2026 03:23:48 GMT",
+      "sentiment": "BULLISH"
+    },
     {
       "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMk1wWWNYZWVjVWxtS3V6SDhVV19Ha08zQ20tQ3Fjd2E4anU3c0toeVVGVXB3TTU1Zmd5dk1RTlpqbFA3OXpmU1R6VDZtcWVnZWpuejhwa3htVEd2a08yNVlKV29yRWotd1pFcVFqNmwzb1dkX1g0eFJ6RjhmMDdyMko3dzlnWUctczhJay15bTNLUXFxMlZLWHR6Y0tQUExsbTFIWkFSRFUycTdDUDF4NXJfQmUtX20tRkw1YkFBbTVibWlYbUtRM1NmY3prNTZ2NTd2VkdfMDJTYUVSN1hKY1M2S0ktbmZYMUxqbHBwUWtJdlg3Wm9lSEx4Z09XV0JsMFE?oc=5",
@@ -98,33 +104,27 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
-      "date": "Thu, 10 Dec 2026 00:21:09 GMT",
-      "sentiment": "BULLISH"
+      "title": "Natural gas driller pleads no contest to violating Pa.’s environment laws - PennLive.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak5yMWxMa1lhUHVSTDhXNzRYNklrVG83NzZQbVZ3ZmROOFkxbU50RXRJejZySGtOWk1RZkNrcGRXUUtvWnFZdG9pT0hLRDlwc0RJMmdvOVRYTC1rYWVBZnY3alJXdnN4Vm9EOVhDN2RMVWNqZ2ZrVWI3QW1tMmh5Si0tMk1XUEg3Y2xRaXN2a2NFRmthLWFtTEo3RFV2djhNWjc2VEFvS3ZONlJvaXNnVmN0T1LSAcgBQVVfeXFMTU01c3hqX1l1WFlnU0c5S3lnb0lxcGFoMzJpTXo2enZLTDBmdG80WTNsSURpY3RtNUxBcGJxRlgxb0VuSzFOVFozMGhud0VEaF93R3lTZlBURmNkUk1zdmRQNlF5emtoYWxXczl4NkNfaUtHUzVrZFNzUU1pRmJiT1hZWW1WWEU5UC1NVVpxYy1JU3Bad3c5bnZqd25xUWFoVC1IbjU2eE4zYmxXbFRUQnpKQUN6aWVwMU1WcEUtVTl2bTlOV19rZ18?oc=5",
+      "date": "Thu, 10 Dec 2026 02:04:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Residents oppose Evergy natural gas plant at hearing - Maryville Forum",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJLek9uUmVJUGhnMU5lVXg4U3dnM0xadmN2S2YtZkNWemNoWGlvVnl3azc0TFREMXFkYTgwV1VpQmhESDJidTlUMWhROEtzUjd0ZEFYVTVSY2hzNzJETGkwREl3a0xhbXBDUFpnNnY3ZzNMVTRfVDlvaFF5NjZCeEpnbDM1WU94aG9vWF9PMVlRVl9kU0VudEVBOA?oc=5",
+      "date": "Thu, 10 Dec 2026 01:45:36 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "El Niño Is Pushing Colombia Toward Importing Half Its Natural Gas - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFlURTBLTkxYVlBjNWdBb1N1TjF0V3gzcGlpNDBzU2cwODNaUWdyRk9MdWJQVWtBX3VkdDBveGJvcTNIR241Xy1McGdmMHVHT2t3MVBNeFdCZVBQX3FHS3l6M25RenhZZ0lJMFRWOFEwMUktRWxXdFdldHBDblpmbQ?oc=5",
+      "date": "Thu, 10 Dec 2026 03:20:14 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction - POWER Magazine",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVNtM21VZlc1T0t4WTBtcWh0TWI2RTZXb3lRV2lDTGFVMzBKY3ExUDE3MXlxSzR2eUE4Z0JDUXhxLTBuNDFoMnZRSXpGb3RYd3JCNTFfNnlZMFZ3OG9PUDRRbEZjdTdQd2NxZGVtOEZEVnZraU5HLW9rcG5ibHljMk5rU2NLODZ0b2Q5cHZsMFdyVndIWDVEb3NnWmpGckljVUdyQXdDM0FHV2ZoZzhZc3d1SldyNnUxN2V4emZpSERvUFVnQ2c?oc=5",
       "date": "Wed, 09 Dec 2026 18:57:55 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Boardwalk Greenlights First Phase of $5 Billion 450-Mile Borealis Natural Gas Pipeline - Pipeline Technology Journal",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNejZJYV9zRHNxZFlwYkhYUWM5RWVEZWRmSlVxeHBUVU5Ybi05NUlQa0xKVnE4cFVMZTRIV0RVWnk0b0tQai1rWklFbFg5Wm45ODZiNUs2SEt6SXN1MndpUGZMdzdud1BqbXJ0VEc4R0Fwa1Q4RXVkTzJyQjAtVG95UVpMNjE1NHg4U1FxMzNpTkY5RUowX21zSlM2TWozWHZJQlJQRk1jb0xnaVJPN0RZTTVZRk1pNEVYeUtvUw?oc=5",
-      "date": "Wed, 09 Dec 2026 14:19:06 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas price on Dec 10, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMXNWTGI3R1ZQNkREY3R6QzRsRW54cFRsQndUYkV0UE9leW0tT0hLZXNVZGFzMXJmLUJWLU5LYWc0NG54VExCMzhUSklIR2JId2xuOXE3bnFaMVhxLWU2WmpHT2hGZ24tWWg0VzlUaVlFdlA5eGpJSFptUksxTjNuYV9VN3ByNENXMTI5N1hGekZKTUp5dE5IcEd1U3diMGxPMjNJbmFKLWs1LTI2V3hZQkNUUURtSXIzX2hMSVUzYVVVcEtq?oc=5",
-      "date": "Wed, 09 Dec 2026 10:11:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Antero Resources upgraded by J.P. Morgan as natural gas stocks offer 2027 upside (AR:NYSE) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3VZcFFVWDRKZEJHY1E1VVNmVlVCa2p6TlVodVZIS0lhMWktY1JMUjQ4QWhURlA0X21HdzJnbnZJcFlraWx6NDg4SGZMNjByRTRrTEM3RENQSl9pZkZkWHd6Q2FScmh6eTM0ck1ydE9qNzA4VUNzOVAwNTNQeHhpY05YaVZ1dXBkTUs4MUNRT2U4SWNOV3djYXlJeXpaVkRLZmI0TGhpRHl6U1JMNEhZa3VOX0c4N3ZX?oc=5",
-      "date": "Wed, 09 Dec 2026 15:13:50 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
