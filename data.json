@@ -1,26 +1,26 @@
 {
-  "updated_at": "10.12.2026 14:23 SEČ",
+  "updated_at": "10.12.2026 16:30 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.826,
-  "change_pct": 4.88,
+  "price": 3.901,
+  "change_pct": 6.94,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "score": 39,
   "plan": {
-    "entry": 3.826,
-    "sl": 3.757,
-    "tp1": 3.918,
-    "tp2": 3.987,
+    "entry": 3.901,
+    "sl": 3.827,
+    "tp1": 4.0,
+    "tp2": 4.074,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.681)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.723)."
   },
   "indicators": {
-    "ema20": 3.681,
-    "ema50": 3.639,
-    "ema200": 3.563,
-    "rsi": 70.7,
-    "macd": 0.0332,
-    "atr": 0.046
+    "ema20": 3.723,
+    "ema50": 3.66,
+    "ema200": 3.57,
+    "rsi": 74.3,
+    "macd": 0.0576,
+    "atr": 0.049
   },
   "levels": {
     "r2": 3.819,
@@ -41,32 +41,32 @@
   },
   "eia": {
     "available": true,
-    "report_date": "November 27, 2026",
-    "total_bcf": 3834,
-    "weekly_change_text": "-24 Bcf (čerpání)",
-    "weekly_change_bcf": -24,
-    "vs_5y_text": "+96 Bcf nad 5Y průměrem (Přebytek)",
-    "vs_ly_text": "-91 Bcf oproti loňsku",
+    "report_date": "December 4, 2026",
+    "total_bcf": 3811,
+    "weekly_change_text": "-23 Bcf (čerpání)",
+    "weekly_change_bcf": -23,
+    "vs_5y_text": "+169 Bcf nad 5Y průměrem (Přebytek)",
+    "vs_ly_text": "+40 Bcf oproti loňsku",
     "bias": "BEARISH",
     "score_impact": -8,
-    "summary": "Zásoby k November 27, 2026: 3834 Bcf | Týdenní změna: -24 Bcf (čerpání) | +96 Bcf nad 5Y průměrem (Přebytek)."
+    "summary": "Zásoby k December 4, 2026: 3811 Bcf | Týdenní změna: -23 Bcf (čerpání) | +169 Bcf nad 5Y průměrem (Přebytek)."
   },
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.826) je nad D1 EMA50 (3.244)."
+      "text": "Denní trend (D1) je býčí: cena (3.901) je nad D1 EMA50 (3.246)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.681) > EMA50 (3.639)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.723) > EMA50 (3.660)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.563)."
+      "text": "Cena se drží nad H1 EMA200 (3.570)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (70.7)."
+      "type": "bear",
+      "text": "RSI (14) je překoupené (74.3) – riziko korekce."
     },
     {
       "type": "bull",
@@ -74,7 +74,7 @@
     },
     {
       "type": "bear",
-      "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
+      "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
   "warnings": [
@@ -82,6 +82,18 @@
     "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
   ],
   "news": [
+    {
+      "title": "Natural Gas Price Forecast: Henry Hub Breaks Higher Before EIA Data - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWlTc2Q4OEJadHFPdk1TOWZwZGFSRjlOd25HNTUxQXNqSTI0QUxucElTWnc3M3ZVM2VmZFZGZmlzWjU2aXpUOEVGRjBrOG53ckg1eVJwN3dZYUg5cTRrRlRKZVNhN3ljOXdBVlhiLXZxRGdhZlFDdFp2U0ZQZEZpZmNVWEZER0xtSXJPcUlTV0J5aExnbU9YMlJ2Wll3Q3N4NmQ4NG9pUGhidmZqSDNqWXhUanFMdEh4?oc=5",
+      "date": "Thu, 10 Dec 2026 13:57:13 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Mild Winter Pushes Chicago Natural Gas Prices to Record 26% Discount to Henry Hub - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWRhMmc5cnd0dEZlWVFpQnUyOXFwclo4NTBydG5qM2FCU3hpR0c3VDI2Mm9pemJWaFZnSV9oM3Jybk1ZUUdIN2NfLU43azNHNHB0SnBDTE9QdlRYamtmTXBqNEU4dFBucTRPcFphTVNscW9QMno3S3F2M0VpY2dRWFdrN3hqVFJiaE4yR0pVY2lsU0tlOEpXMzZEaW1UUlluMVdhcXRCSk1GRTNoZmJiMENzZUh6ZlJZMXc?oc=5",
+      "date": "Thu, 10 Dec 2026 13:59:49 GMT",
+      "sentiment": "BEARISH"
+    },
     {
       "title": "Renewable Natural Gas Producers See $24 Million in Annualized Earning Gains with LoCI Controls - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVhXc2k5V25LUDlqR3VwV2pDb3VsTjVJdUdhYl92Z29DTklNWnkzQjdBZFdyLW1Edjhkdm5ZMmh6aFlyWHNEWHpIT2RHYmktTUpXalQwT2JjQlhPZlc1c0xxSVdJRE5sNFpqX1c4aWlLX3lMQkxJbWtjenZqc0lxay1ObXB4aWlOc3p1bQ?oc=5",
@@ -95,21 +107,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
-      "date": "Thu, 10 Dec 2026 04:21:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Atmos Energy Just Raised Its Dividend 9%. These 3 Natural Gas Utilities Keep Paying More - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTHhTd3o2cm1acU9GaGNmM1NEODdxV1B5RlZKRFJVcGhXekEzQm5YdE5pdFBqb3hycW5henV2a3I1VzcxZHBkUEU2UWV2RTVrUzh3dXVEb2RINU5iV0xJVmdyaS1GV1Z6UVlTTC01Y2F0ZUFHc25SY18zOVZJR19GWFFKNVJySGVodHNhaXl5VmIydV9yNGw3aThUaThVTnloVGJzb0xBbDRPajlyUDZPblBkZmpIbmdzbmNqVFNtT2RzdmZrT3czRlBn?oc=5",
-      "date": "Thu, 10 Dec 2026 12:17:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMk1wWWNYZWVjVWxtS3V6SDhVV19Ha08zQ20tQ3Fjd2E4anU3c0toeVVGVXB3TTU1Zmd5dk1RTlpqbFA3OXpmU1R6VDZtcWVnZWpuejhwa3htVEd2a08yNVlKV29yRWotd1pFcVFqNmwzb1dkX1g0eFJ6RjhmMDdyMko3dzlnWUctczhJay15bTNLUXFxMlZLWHR6Y0tQUExsbTFIWkFSRFUycTdDUDF4NXJfQmUtX20tRkw1YkFBbTVibWlYbUtRM1NmY3prNTZ2NTd2VkdfMDJTYUVSN1hKY1M2S0ktbmZYMUxqbHBwUWtJdlg3Wm9lSEx4Z09XV0JsMFE?oc=5",
-      "date": "Wed, 09 Dec 2026 21:38:20 GMT",
+      "title": "US natural gas stockpiles likely fell by 29 billion cubic feet last week - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZmxkOTdVMVhPaW5la01YMi1GdHUzODVFWmotdERlXzJPZmRXajV1NXdQenUzZEEyNENPa1lLLU5SV3NwVUpTdnZVSjBKTEFKd1VmX1daWVE1QjNsemdyYTRCZDJyRmYydU1zVXlTRWJ0M0tZTjZjUHRpSGRjZDdvVjFkT3liZTFKcklscEh5V3NfanhOWGpGS3QzcEZkUFRVeVFYS1dJa2VsZVZ2Q2gxV29FTjlaQkFPRkpNQmJzcmYtTDFoblY0bDJ0cktic0Z4aEh4N0tJZFJMZw?oc=5",
+      "date": "Thu, 10 Dec 2026 13:45:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -119,15 +119,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
-      "date": "Wed, 09 Dec 2026 22:09:28 GMT",
+      "title": "TVA Has Eyes On Todd County For Natural Gas Plant Construction - WPKY",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNC01ekhVeDM5THlzVWdHa0FJd2VaQ2tibzVlelMwOGNraVVqUVY3VEJxRkJSYjEzd3REcVhnazJvbWFMRUx6ajJVczJlUjJydEVYaG5TOFRId1hyUC1tZ2piV1pucXRONmRneG9henZJaUozemN6bGlBcmNEblpBN1hucjVYM1BjZFU0QmNiaDgzNl9RbHNQd1RhaTU4a1hOaDYydWtMU2swTVFNRmE4NQ?oc=5",
+      "date": "Thu, 10 Dec 2026 14:15:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas driller pleads no contest to violating Pa.’s environment laws - PennLive.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak5yMWxMa1lhUHVSTDhXNzRYNklrVG83NzZQbVZ3ZmROOFkxbU50RXRJejZySGtOWk1RZkNrcGRXUUtvWnFZdG9pT0hLRDlwc0RJMmdvOVRYTC1rYWVBZnY3alJXdnN4Vm9EOVhDN2RMVWNqZ2ZrVWI3QW1tMmh5Si0tMk1XUEg3Y2xRaXN2a2NFRmthLWFtTEo3RFV2djhNWjc2VEFvS3ZONlJvaXNnVmN0T1LSAcgBQVVfeXFMTU01c3hqX1l1WFlnU0c5S3lnb0lxcGFoMzJpTXo2enZLTDBmdG80WTNsSURpY3RtNUxBcGJxRlgxb0VuSzFOVFozMGhud0VEaF93R3lTZlBURmNkUk1zdmRQNlF5emtoYWxXczl4NkNfaUtHUzVrZFNzUU1pRmJiT1hZWW1WWEU5UC1NVVpxYy1JU3Bad3c5bnZqd25xUWFoVC1IbjU2eE4zYmxXbFRUQnpKQUN6aWVwMU1WcEUtVTl2bTlOV19rZ18?oc=5",
-      "date": "Thu, 10 Dec 2026 02:04:00 GMT",
+      "title": "Atmos Energy Just Raised Its Dividend 9%. These 3 Natural Gas Utilities Keep Paying More - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTHhTd3o2cm1acU9GaGNmM1NEODdxV1B5RlZKRFJVcGhXekEzQm5YdE5pdFBqb3hycW5henV2a3I1VzcxZHBkUEU2UWV2RTVrUzh3dXVEb2RINU5iV0xJVmdyaS1GV1Z6UVlTTC01Y2F0ZUFHc25SY18zOVZJR19GWFFKNVJySGVodHNhaXl5VmIydV9yNGw3aThUaThVTnloVGJzb0xBbDRPajlyUDZPblBkZmpIbmdzbmNqVFNtT2RzdmZrT3czRlBn?oc=5",
+      "date": "Thu, 10 Dec 2026 12:17:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
