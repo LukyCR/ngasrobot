@@ -1,26 +1,26 @@
 {
-  "updated_at": "10.12.2026 00:55 SEČ",
+  "updated_at": "10.12.2026 02:08 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.693,
-  "change_pct": 2.38,
+  "price": 3.681,
+  "change_pct": 2.05,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 53,
   "plan": {
-    "entry": 3.693,
-    "sl": 3.637,
-    "tp1": 3.767,
-    "tp2": 3.823,
+    "entry": 3.681,
+    "sl": 3.628,
+    "tp1": 3.752,
+    "tp2": 3.805,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.635)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.639)."
   },
   "indicators": {
-    "ema20": 3.635,
-    "ema50": 3.602,
-    "ema200": 3.545,
-    "rsi": 62.8,
-    "macd": 0.0278,
-    "atr": 0.037
+    "ema20": 3.639,
+    "ema50": 3.605,
+    "ema200": 3.547,
+    "rsi": 60.1,
+    "macd": 0.0281,
+    "atr": 0.036
   },
   "levels": {
     "r2": 3.748,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.693) je nad D1 EMA50 (3.222)."
+      "text": "Denní trend (D1) je býčí: cena (3.681) je nad D1 EMA50 (3.221)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.635) > EMA50 (3.602)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.639) > EMA50 (3.605)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.545)."
+      "text": "Cena se drží nad H1 EMA200 (3.547)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 62.8 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 60.1 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -79,6 +79,12 @@
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMk1wWWNYZWVjVWxtS3V6SDhVV19Ha08zQ20tQ3Fjd2E4anU3c0toeVVGVXB3TTU1Zmd5dk1RTlpqbFA3OXpmU1R6VDZtcWVnZWpuejhwa3htVEd2a08yNVlKV29yRWotd1pFcVFqNmwzb1dkX1g0eFJ6RjhmMDdyMko3dzlnWUctczhJay15bTNLUXFxMlZLWHR6Y0tQUExsbTFIWkFSRFUycTdDUDF4NXJfQmUtX20tRkw1YkFBbTVibWlYbUtRM1NmY3prNTZ2NTd2VkdfMDJTYUVSN1hKY1M2S0ktbmZYMUxqbHBwUWtJdlg3Wm9lSEx4Z09XV0JsMFE?oc=5",
+      "date": "Wed, 09 Dec 2026 21:38:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
@@ -94,14 +100,8 @@
     {
       "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
-      "date": "Wed, 09 Dec 2026 22:02:47 GMT",
+      "date": "Thu, 10 Dec 2026 00:21:09 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMk1wWWNYZWVjVWxtS3V6SDhVV19Ha08zQ20tQ3Fjd2E4anU3c0toeVVGVXB3TTU1Zmd5dk1RTlpqbFA3OXpmU1R6VDZtcWVnZWpuejhwa3htVEd2a08yNVlKV29yRWotd1pFcVFqNmwzb1dkX1g0eFJ6RjhmMDdyMko3dzlnWUctczhJay15bTNLUXFxMlZLWHR6Y0tQUExsbTFIWkFSRFUycTdDUDF4NXJfQmUtX20tRkw1YkFBbTVibWlYbUtRM1NmY3prNTZ2NTd2VkdfMDJTYUVSN1hKY1M2S0ktbmZYMUxqbHBwUWtJdlg3Wm9lSEx4Z09XV0JsMFE?oc=5",
-      "date": "Wed, 09 Dec 2026 21:38:20 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction - POWER Magazine",
