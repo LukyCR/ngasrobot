@@ -1,13 +1,13 @@
 {
-  "updated_at": "10.12.2026 10:53 SEČ",
+  "updated_at": "10.12.2026 12:28 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.636,
-  "change_pct": -0.33,
+  "price": 3.607,
+  "change_pct": -1.12,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 23,
+  "score": -1,
   "plan": {
-    "entry": 3.636,
+    "entry": 3.607,
     "sl": 3.547,
     "tp1": 3.733,
     "tp2": 3.819,
@@ -15,11 +15,11 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.733) pro Long nebo S1 (3.547) pro Short."
   },
   "indicators": {
-    "ema20": 3.644,
+    "ema20": 3.639,
     "ema50": 3.619,
-    "ema200": 3.556,
-    "rsi": 49.6,
-    "macd": 0.0072,
+    "ema200": 3.557,
+    "rsi": 44.5,
+    "macd": 0.002,
     "atr": 0.032
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.636) je nad D1 EMA50 (3.236)."
+      "text": "Denní trend (D1) je býčí: cena (3.607) je nad D1 EMA50 (3.235)."
     },
     {
       "type": "neutral",
@@ -62,34 +62,36 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.556)."
+      "text": "Cena se drží nad H1 EMA200 (3.557)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.6)."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 44.5 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +96 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
+  ],
   "news": [
+    {
+      "title": "More Natural Gas, No Place to Put It: Lack of Infrastructure Hurts Energy Reliability - NH Journal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHE0bEdNa0E3cDhaZlI3bWN6TmY3UVJlU3ZqaHQ0LXNCcW5HVHQ1Wkl1a0R6SVN3LWs2V0xmVG80SWhRVjhMTlQ0Q1MzOEIxMG5abFFIMlFFQnp3bFRtMUhKSHg4anZIdUc5YWtiMDZEODc5R0ZKRjhTNjdIc0J5dGhKeXpVOW9hTHlYWkdaQlFFTkNUcnVrNlJNdFZRVkhpdm8ycFo3dDE5UQ?oc=5",
+      "date": "Thu, 10 Dec 2026 03:53:32 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
       "date": "Thu, 10 Dec 2026 04:21:00 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Palmyra-Macedon Middle School closed again Thursday due to natural gas leak - 13WHAM-TV",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2UtQ0g2Q2RpUHl6SDNWcUpyV1hSOWpaMmE2MnY1RDZSYXl4cHh1Z0JfVWZtWFpUSGp0bHo5LVhSTU9aVDRwU0hHR2F0UUxQR2xjMVJKbzRTUjZyQWZNMEUzalFNZmhuVUVLUWdsSGhoaUVCdEJWVnU1dmRBQXlsWmhkTGp5R0hySGc0UUJWeWtjWjVEMnhEamJvSDVQMWdPd3FWeS1oRjY?oc=5",
-      "date": "Thu, 10 Dec 2026 03:43:08 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
@@ -98,9 +100,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "More Natural Gas, No Place to Put It: Lack of Infrastructure Hurts Energy Reliability - NH Journal",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHE0bEdNa0E3cDhaZlI3bWN6TmY3UVJlU3ZqaHQ0LXNCcW5HVHQ1Wkl1a0R6SVN3LWs2V0xmVG80SWhRVjhMTlQ0Q1MzOEIxMG5abFFIMlFFQnp3bFRtMUhKSHg4anZIdUc5YWtiMDZEODc5R0ZKRjhTNjdIc0J5dGhKeXpVOW9hTHlYWkdaQlFFTkNUcnVrNlJNdFZRVkhpdm8ycFo3dDE5UQ?oc=5",
-      "date": "Thu, 10 Dec 2026 03:53:32 GMT",
+      "title": "Palmyra-Macedon Middle School closed again Thursday due to natural gas leak - 13WHAM-TV",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2UtQ0g2Q2RpUHl6SDNWcUpyV1hSOWpaMmE2MnY1RDZSYXl4cHh1Z0JfVWZtWFpUSGp0bHo5LVhSTU9aVDRwU0hHR2F0UUxQR2xjMVJKbzRTUjZyQWZNMEUzalFNZmhuVUVLUWdsSGhoaUVCdEJWVnU1dmRBQXlsWmhkTGp5R0hySGc0UUJWeWtjWjVEMnhEamJvSDVQMWdPd3FWeS1oRjY?oc=5",
+      "date": "Thu, 10 Dec 2026 03:43:08 GMT",
       "sentiment": "NEUTRAL"
     },
     {
