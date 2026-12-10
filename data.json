@@ -1,26 +1,26 @@
 {
-  "updated_at": "10.12.2026 23:13 SEČ",
+  "updated_at": "11.12.2026 00:58 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.026,
-  "change_pct": 10.36,
+  "price": 4.021,
+  "change_pct": 10.22,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 30,
   "plan": {
-    "entry": 4.026,
-    "sl": 3.952,
-    "tp1": 4.125,
-    "tp2": 4.199,
+    "entry": 4.021,
+    "sl": 3.949,
+    "tp1": 4.116,
+    "tp2": 4.188,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.846)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.862)."
   },
   "indicators": {
-    "ema20": 3.846,
-    "ema50": 3.731,
-    "ema200": 3.595,
-    "rsi": 78.0,
-    "macd": 0.1002,
-    "atr": 0.049
+    "ema20": 3.862,
+    "ema50": 3.742,
+    "ema200": 3.599,
+    "rsi": 76.9,
+    "macd": 0.1015,
+    "atr": 0.048
   },
   "levels": {
     "r2": 3.819,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.026) je nad D1 EMA50 (3.251)."
+      "text": "Denní trend (D1) je býčí: cena (4.021) je nad D1 EMA50 (3.251)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.846) > EMA50 (3.731)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.862) > EMA50 (3.742)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.595)."
+      "text": "Cena se drží nad H1 EMA200 (3.599)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) je překoupené (78.0) – riziko korekce."
+      "text": "RSI (14) je překoupené (76.9) – riziko korekce."
     },
     {
       "type": "neutral",
@@ -80,6 +80,12 @@
   "warnings": [],
   "news": [
     {
+      "title": "Proposed San Francisco ordinance would require natural gas shutoff valves - NBC Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3BNRzFGMkJWV1dnX0VfZ0hFbGw5cndIM21UTVJrS2tRYlNMSkx1XzZTaW4wWXo2QTZSa3g2enFtSmRpYXJ5REdEVE1uY0pTb3ZsVDI5UU1NcGlmcXJNa19xcE9RNkt6dXZZd040djBHcTZrMnlZR2M0Nmx6aWx4bVgzOGN4bXZsMjU3Ykg5aHd1QjMwSktNalM5ejFZZ3dnY0xZX2NHOTdQZ9IBsgFBVV95cUxQZkx5YUZYN2RFV2tRTkhNLTIzZzM5a0JtZWV0VmpUZ0RSVFpQZzZ2ZE9HVUdXWDYzOU04WjJzSEhaaTUzdHBVd2YzNzZFYmRXNE04WmlaZ0V6SUpxUGtCZnp1Qkp3VjJZOUpTYk1xOVhSQUsxSW03OGVnSC1QQnRHOS03ZUJhQUFlMmFIaFl6ZEp1aHRWSGJ0dUIta1ItU0ZwRTlhMG9WbUMxbHBRZ2FIaFpn?oc=5",
+      "date": "Thu, 10 Dec 2026 19:03:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGJka3N1eW1CVks4UmJOMjdKTE41akg0elRnRk5zTHUtN3Z6U19zRVBNMHNBS3dDWWRiV0dndVZ5bDR6Tm5paVRzNUtPWGRzd1JNNHZPcEdzUlN2ZGlOTUVON2dLQUN0alUxTEVOcmZCY1J2LXA4SWNjeVM3bk9NYWNqWVI3eTZQSGlNSmhaUHd2STFPQy1Ec0F2U0NZWlJTWlFWTTJJTFd5Znc?oc=5",
       "date": "Thu, 10 Dec 2026 19:37:06 GMT",
@@ -92,21 +98,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Proposed San Francisco ordinance would require natural gas shutoff valves - NBC Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3BNRzFGMkJWV1dnX0VfZ0hFbGw5cndIM21UTVJrS2tRYlNMSkx1XzZTaW4wWXo2QTZSa3g2enFtSmRpYXJ5REdEVE1uY0pTb3ZsVDI5UU1NcGlmcXJNa19xcE9RNkt6dXZZd040djBHcTZrMnlZR2M0Nmx6aWx4bVgzOGN4bXZsMjU3Ykg5aHd1QjMwSktNalM5ejFZZ3dnY0xZX2NHOTdQZ9IBsgFBVV95cUxQZkx5YUZYN2RFV2tRTkhNLTIzZzM5a0JtZWV0VmpUZ0RSVFpQZzZ2ZE9HVUdXWDYzOU04WjJzSEhaaTUzdHBVd2YzNzZFYmRXNE04WmlaZ0V6SUpxUGtCZnp1Qkp3VjJZOUpTYk1xOVhSQUsxSW03OGVnSC1QQnRHOS03ZUJhQUFlMmFIaFl6ZEp1aHRWSGJ0dUIta1ItU0ZwRTlhMG9WbUMxbHBRZ2FIaFpn?oc=5",
-      "date": "Thu, 10 Dec 2026 19:03:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Price Forecast: Breakout Accelerates Toward $4.38 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGdKNzgwbUZRZF9oZnFqUXA2RkpZZjRfM0Q2NVBvUVBwN1FreUhJX3RLNEtEYmlmUjFRRzhKamxBNXBqVEZTb0E4aVhRZWY3eFFvcUU4eUZMWVBpbG92aTltV1Jxc0taME1sdGRMYy1xVEI4V0ItSGcxWURZWjVrSTdDaEFaTEluT2tCNzNUTHhZcTlPTFVWenQ5UjdTQjZ2djZiUkMwT25TcUFuZ0Jr?oc=5",
       "date": "Thu, 10 Dec 2026 22:03:07 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "IUC hearings underway for Alliant Energy’s natural gas plant - Business Record",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQODB5MXVPelA2ek1jc0ZrU3Rpa1JuRk9obk9KMkZrbmJTU3pmUlRjR3dFMEhrNGQ4U0hXaFZyOGZXQ2R2YVVlbWpKY21pMkpDOXRaUDFZOUlPNDlNdmJCUjlYekdNYmw5eFVtMmJiTFRhSnQ1al9JYVVwQ0ladnZxcmR0MGZSVFVOa2pMOWxnWG9ULTAyblE?oc=5",
-      "date": "Thu, 10 Dec 2026 16:57:39 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +110,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "$3.87/MMBtu: U.S. natural gas futures hit 10-month high as LNG feedgas, demand rise - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFR6aWVwU0M5bG9WZWVaZnExazlKMEF3SEFZakwyQmNuTEdPbEJYN2k0c1dac1RpZW1vUnMwNjRnWDkxSk5NcXdyVEVUNWh6SnZ3cUdfRGhyWUoxekdiMVV1dEwzM21jX2g1R0RkQTFVTnJ5ZTB5aVNKR2UtN0tDeGhzSFJmSTRCeUVaT2J0X2swY2NxM01od1UxR3dmNG9HSEVCR0FHakpuY09QUTVheXJsd0x6cFpr?oc=5",
-      "date": "Thu, 10 Dec 2026 15:45:45 GMT",
+      "title": "PUC Urges Natural Gas Customers To Prepare for Higher Winter Heating Costs With Energy-Saving And Bill Assistance Resources - PA Environment Digest Blog",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjFCUUoycGdWU0VXT0VfTXhRSW9GNGRuYThXWFpHWnRqVjlQLXFPSHlFcVBlV0p3bXVLZWN6ZC0zTlRvM3ozSDlWVlp0Z3RjQ3dIZUJ1bWV5c1NpcGpHTW1fQ2MyMDhxQ2xpdzhseTVScG9hd1lmc0pBSUFlakxYMHNPX1Y2a0dQeE5XWVJ3UQ?oc=5",
+      "date": "Thu, 10 Dec 2026 22:14:13 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Türkiye’s natural gas equation and road to 2027 - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzVRbVBxOXk0akhjNC1MeHQ3NFNEQlpob2VFc2xrZ3dURWlUb3Fnc1A3bEhkR0RvQ0hYRWhiaDZ6RUthaWVLYWtMeU1uclNuLVIyT3VRa3ptZmtYV1BNNlpMY2E5Rk1CSmhXbXdscHpiQmVpZTNDSDhzR3dCVDBPOWlORTYySWtUVDlkbWxaWDg?oc=5",
-      "date": "Thu, 10 Dec 2026 21:05:00 GMT",
+      "title": "IUC hearings underway for Alliant Energy’s natural gas plant - Business Record",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQODB5MXVPelA2ek1jc0ZrU3Rpa1JuRk9obk9KMkZrbmJTU3pmUlRjR3dFMEhrNGQ4U0hXaFZyOGZXQ2R2YVVlbWpKY21pMkpDOXRaUDFZOUlPNDlNdmJCUjlYekdNYmw5eFVtMmJiTFRhSnQ1al9JYVVwQ0ladnZxcmR0MGZSVFVOa2pMOWxnWG9ULTAyblE?oc=5",
+      "date": "Thu, 10 Dec 2026 16:57:55 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "$3.87/MMBtu: U.S. natural gas futures hit 10-month high as LNG feedgas, demand rise - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFR6aWVwU0M5bG9WZWVaZnExazlKMEF3SEFZakwyQmNuTEdPbEJYN2k0c1dac1RpZW1vUnMwNjRnWDkxSk5NcXdyVEVUNWh6SnZ3cUdfRGhyWUoxekdiMVV1dEwzM21jX2g1R0RkQTFVTnJ5ZTB5aVNKR2UtN0tDeGhzSFJmSTRCeUVaT2J0X2swY2NxM01od1UxR3dmNG9HSEVCR0FHakpuY09QUTVheXJsd0x6cFpr?oc=5",
+      "date": "Thu, 10 Dec 2026 15:45:45 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
