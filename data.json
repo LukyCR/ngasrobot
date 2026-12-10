@@ -1,26 +1,26 @@
 {
-  "updated_at": "10.12.2026 12:28 SEČ",
+  "updated_at": "10.12.2026 14:23 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.607,
-  "change_pct": -1.12,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -1,
+  "price": 3.826,
+  "change_pct": 4.88,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 53,
   "plan": {
-    "entry": 3.607,
-    "sl": 3.547,
-    "tp1": 3.733,
-    "tp2": 3.819,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.733) pro Long nebo S1 (3.547) pro Short."
+    "entry": 3.826,
+    "sl": 3.757,
+    "tp1": 3.918,
+    "tp2": 3.987,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.681)."
   },
   "indicators": {
-    "ema20": 3.639,
-    "ema50": 3.619,
-    "ema200": 3.557,
-    "rsi": 44.5,
-    "macd": 0.002,
-    "atr": 0.032
+    "ema20": 3.681,
+    "ema50": 3.639,
+    "ema200": 3.563,
+    "rsi": 70.7,
+    "macd": 0.0332,
+    "atr": 0.046
   },
   "levels": {
     "r2": 3.819,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.607) je nad D1 EMA50 (3.235)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.826) je nad D1 EMA50 (3.244)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.557)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.681) > EMA50 (3.639)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 44.5 – převládá prodejní tlak."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.563)."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (70.7)."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -78,9 +78,16 @@
     }
   ],
   "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw).",
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
   ],
   "news": [
+    {
+      "title": "Renewable Natural Gas Producers See $24 Million in Annualized Earning Gains with LoCI Controls - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVhXc2k5V25LUDlqR3VwV2pDb3VsTjVJdUdhYl92Z29DTklNWnkzQjdBZFdyLW1Edjhkdm5ZMmh6aFlyWHNEWHpIT2RHYmktTUpXalQwT2JjQlhPZlc1c0xxSVdJRE5sNFpqX1c4aWlLX3lMQkxJbWtjenZqc0lxay1ObXB4aWlOc3p1bQ?oc=5",
+      "date": "Thu, 10 Dec 2026 13:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "More Natural Gas, No Place to Put It: Lack of Infrastructure Hurts Energy Reliability - NH Journal",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHE0bEdNa0E3cDhaZlI3bWN6TmY3UVJlU3ZqaHQ0LXNCcW5HVHQ1Wkl1a0R6SVN3LWs2V0xmVG80SWhRVjhMTlQ0Q1MzOEIxMG5abFFIMlFFQnp3bFRtMUhKSHg4anZIdUc5YWtiMDZEODc5R0ZKRjhTNjdIc0J5dGhKeXpVOW9hTHlYWkdaQlFFTkNUcnVrNlJNdFZRVkhpdm8ycFo3dDE5UQ?oc=5",
@@ -92,6 +99,12 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
       "date": "Thu, 10 Dec 2026 04:21:00 GMT",
       "sentiment": "BULLISH"
+    },
+    {
+      "title": "Atmos Energy Just Raised Its Dividend 9%. These 3 Natural Gas Utilities Keep Paying More - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTHhTd3o2cm1acU9GaGNmM1NEODdxV1B5RlZKRFJVcGhXekEzQm5YdE5pdFBqb3hycW5henV2a3I1VzcxZHBkUEU2UWV2RTVrUzh3dXVEb2RINU5iV0xJVmdyaS1GV1Z6UVlTTC01Y2F0ZUFHc25SY18zOVZJR19GWFFKNVJySGVodHNhaXl5VmIydV9yNGw3aThUaThVTnloVGJzb0xBbDRPajlyUDZPblBkZmpIbmdzbmNqVFNtT2RzdmZrT3czRlBn?oc=5",
+      "date": "Thu, 10 Dec 2026 12:17:00 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
@@ -112,21 +125,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Eversource's $150 million Connecticut natural gas pipeline project awaits environmental review - fox61.com",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNX1M5ZmVxa01KTEYwQWR6UUo0ajRIRGZUYldKT3JhNWpmYTFEZFFySndRMmxteDd6bjNLdlNGS0xfRVhwX19MdlVhMnI1eERaYzNEMURPUmpSN1l2djExWUl6QTI5aGEyTXpMQjJuQ2xBd3BsdmRsLXptSHBQUzZrWjdvRjJqbGxIQjhxWGw0alRYcG9qRUUzQTc2TENwSDNiMjRsWlV0a2dCQS03a0cxelN0OEIzaHdmU1RmM01zRGNLMnNYaGlSbHUwcjNNRm5ZOVNMLWNsSDhoTThFYkNBZ3E2VnltemVuMjEwZGZLZWd4bFlzSTNPcUxza2JFeVN5azhsaGMtdXlkcFVKZmFqYw?oc=5",
-      "date": "Wed, 09 Dec 2026 23:11:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Colombia Could Import at Least Half of Its Natural Gas From Early 2027 as El Niño Drains Reservoirs - Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFlURTBLTkxYVlBjNWdBb1N1TjF0V3gzcGlpNDBzU2cwODNaUWdyRk9MdWJQVWtBX3VkdDBveGJvcTNIR241Xy1McGdmMHVHT2t3MVBNeFdCZVBQX3FHS3l6M25RenhZZ0lJMFRWOFEwMUktRWxXdFdldHBDblpmbQ?oc=5",
-      "date": "Thu, 10 Dec 2026 03:20:14 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Residents oppose Evergy natural gas plant at hearing - Maryville Forum",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJLek9uUmVJUGhnMU5lVXg4U3dnM0xadmN2S2YtZkNWemNoWGlvVnl3azc0TFREMXFkYTgwV1VpQmhESDJidTlUMWhROEtzUjd0ZEFYVTVSY2hzNzJETGkwREl3a0xhbXBDUFpnNnY3ZzNMVTRfVDlvaFF5NjZCeEpnbDM1WU94aG9vWF9PMVlRVl9kU0VudEVBOA?oc=5",
-      "date": "Thu, 10 Dec 2026 01:45:36 GMT",
+      "title": "Natural gas driller pleads no contest to violating Pa.’s environment laws - PennLive.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak5yMWxMa1lhUHVSTDhXNzRYNklrVG83NzZQbVZ3ZmROOFkxbU50RXRJejZySGtOWk1RZkNrcGRXUUtvWnFZdG9pT0hLRDlwc0RJMmdvOVRYTC1rYWVBZnY3alJXdnN4Vm9EOVhDN2RMVWNqZ2ZrVWI3QW1tMmh5Si0tMk1XUEg3Y2xRaXN2a2NFRmthLWFtTEo3RFV2djhNWjc2VEFvS3ZONlJvaXNnVmN0T1LSAcgBQVVfeXFMTU01c3hqX1l1WFlnU0c5S3lnb0lxcGFoMzJpTXo2enZLTDBmdG80WTNsSURpY3RtNUxBcGJxRlgxb0VuSzFOVFozMGhud0VEaF93R3lTZlBURmNkUk1zdmRQNlF5emtoYWxXczl4NkNfaUtHUzVrZFNzUU1pRmJiT1hZWW1WWEU5UC1NVVpxYy1JU3Bad3c5bnZqd25xUWFoVC1IbjU2eE4zYmxXbFRUQnpKQUN6aWVwMU1WcEUtVTl2bTlOV19rZ18?oc=5",
+      "date": "Thu, 10 Dec 2026 02:04:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
