@@ -1,26 +1,26 @@
 {
-  "updated_at": "10.12.2026 06:31 SEČ",
+  "updated_at": "10.12.2026 08:31 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.674,
-  "change_pct": 0.71,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "price": 3.602,
+  "change_pct": -1.26,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -1,
   "plan": {
-    "entry": 3.674,
-    "sl": 3.626,
-    "tp1": 3.738,
-    "tp2": 3.786,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.646)."
+    "entry": 3.602,
+    "sl": 3.547,
+    "tp1": 3.733,
+    "tp2": 3.819,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.733) pro Long nebo S1 (3.547) pro Short."
   },
   "indicators": {
-    "ema20": 3.646,
-    "ema50": 3.611,
-    "ema200": 3.549,
-    "rsi": 58.4,
-    "macd": 0.0268,
-    "atr": 0.032
+    "ema20": 3.644,
+    "ema50": 3.614,
+    "ema200": 3.552,
+    "rsi": 43.6,
+    "macd": 0.0155,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.819,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.674) je nad D1 EMA50 (3.238)."
-    },
-    {
-      "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.646) > EMA50 (3.611)."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.549)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 58.4 – zdravé nákupní momentum."
+      "text": "Denní trend (D1) je býčí: cena (3.602) je nad D1 EMA50 (3.235)."
     },
     {
       "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.552)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 43.6 – převládá prodejní tlak."
+    },
+    {
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -80,9 +80,51 @@
   "warnings": [],
   "news": [
     {
-      "title": "Nepodařilo se načíst zprávy: HTTP Error 429: Too Many Requests",
-      "link": "#",
-      "date": "",
+      "title": "Natural Gas Price Forecast: Colder Weather Raises Short-Covering Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHd0TDNRckhUc1Ribk1vamlnYmJzTXpGSUNUNGFxWGhKbUJGS3VkeER0UGNwdE1yLW5KRjhkVUVWR1JpMURuT0tjLXVLNFNCYldLd3dib0JuZWI2UGs0UVJ2VTNjcWowRGl5VlVjV1lpOVR4UFIzMzliblR2dHpHTjctX25FSHE1UkhpZm1nQURQNktJZ1hPS1NjUTFNYk5BVUtRVjFsWWZBaDJZenR3S0hvMlZ6NmVDZFZF?oc=5",
+      "date": "Thu, 10 Dec 2026 04:21:00 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "More Natural Gas, No Place to Put It: Lack of Infrastructure Hurts Energy Reliability - NH Journal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHE0bEdNa0E3cDhaZlI3bWN6TmY3UVJlU3ZqaHQ0LXNCcW5HVHQ1Wkl1a0R6SVN3LWs2V0xmVG80SWhRVjhMTlQ0Q1MzOEIxMG5abFFIMlFFQnp3bFRtMUhKSHg4anZIdUc5YWtiMDZEODc5R0ZKRjhTNjdIc0J5dGhKeXpVOW9hTHlYWkdaQlFFTkNUcnVrNlJNdFZRVkhpdm8ycFo3dDE5UQ?oc=5",
+      "date": "Thu, 10 Dec 2026 03:53:32 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Palmyra-Macedon Middle School closed again Thursday due to natural gas leak - 13WHAM-TV",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2UtQ0g2Q2RpUHl6SDNWcUpyV1hSOWpaMmE2MnY1RDZSYXl4cHh1Z0JfVWZtWFpUSGp0bHo5LVhSTU9aVDRwU0hHR2F0UUxQR2xjMVJKbzRTUjZyQWZNMEUzalFNZmhuVUVLUWdsSGhoaUVCdEJWVnU1dmRBQXlsWmhkTGp5R0hySGc0UUJWeWtjWjVEMnhEamJvSDVQMWdPd3FWeS1oRjY?oc=5",
+      "date": "Thu, 10 Dec 2026 03:43:08 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Flagship natural gas heat & power plant with carbon capture planned for tech, agriculture in Illinois - Power Engineering Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMk1wWWNYZWVjVWxtS3V6SDhVV19Ha08zQ20tQ3Fjd2E4anU3c0toeVVGVXB3TTU1Zmd5dk1RTlpqbFA3OXpmU1R6VDZtcWVnZWpuejhwa3htVEd2a08yNVlKV29yRWotd1pFcVFqNmwzb1dkX1g0eFJ6RjhmMDdyMko3dzlnWUctczhJay15bTNLUXFxMlZLWHR6Y0tQUExsbTFIWkFSRFUycTdDUDF4NXJfQmUtX20tRkw1YkFBbTVibWlYbUtRM1NmY3prNTZ2NTd2VkdfMDJTYUVSN1hKY1M2S0ktbmZYMUxqbHBwUWtJdlg3Wm9lSEx4Z09XV0JsMFE?oc=5",
+      "date": "Wed, 09 Dec 2026 21:38:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
+      "date": "Wed, 09 Dec 2026 22:09:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Residents oppose Evergy natural gas plant at hearing - Maryville Forum",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJLek9uUmVJUGhnMU5lVXg4U3dnM0xadmN2S2YtZkNWemNoWGlvVnl3azc0TFREMXFkYTgwV1VpQmhESDJidTlUMWhROEtzUjd0ZEFYVTVSY2hzNzJETGkwREl3a0xhbXBDUFpnNnY3ZzNMVTRfVDlvaFF5NjZCeEpnbDM1WU94aG9vWF9PMVlRVl9kU0VudEVBOA?oc=5",
+      "date": "Thu, 10 Dec 2026 01:45:36 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Eversource's $150 million Connecticut natural gas pipeline project awaits environmental review - fox61.com",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNX1M5ZmVxa01KTEYwQWR6UUo0ajRIRGZUYldKT3JhNWpmYTFEZFFySndRMmxteDd6bjNLdlNGS0xfRVhwX19MdlVhMnI1eERaYzNEMURPUmpSN1l2djExWUl6QTI5aGEyTXpMQjJuQ2xBd3BsdmRsLXptSHBQUzZrWjdvRjJqbGxIQjhxWGw0alRYcG9qRUUzQTc2TENwSDNiMjRsWlV0a2dCQS03a0cxelN0OEIzaHdmU1RmM01zRGNLMnNYaGlSbHUwcjNNRm5ZOVNMLWNsSDhoTThFYkNBZ3E2VnltemVuMjEwZGZLZWd4bFlzSTNPcUxza2JFeVN5azhsaGMtdXlkcFVKZmFqYw?oc=5",
+      "date": "Wed, 09 Dec 2026 23:11:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Colombia Could Import at Least Half of Its Natural Gas From Early 2027 as El Niño Drains Reservoirs - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFlURTBLTkxYVlBjNWdBb1N1TjF0V3gzcGlpNDBzU2cwODNaUWdyRk9MdWJQVWtBX3VkdDBveGJvcTNIR241Xy1McGdmMHVHT2t3MVBNeFdCZVBQX3FHS3l6M25RenhZZ0lJMFRWOFEwMUktRWxXdFdldHBDblpmbQ?oc=5",
+      "date": "Thu, 10 Dec 2026 03:20:14 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
