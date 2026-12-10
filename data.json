@@ -1,13 +1,13 @@
 {
-  "updated_at": "10.12.2026 08:31 SEČ",
+  "updated_at": "10.12.2026 10:53 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.602,
-  "change_pct": -1.26,
+  "price": 3.636,
+  "change_pct": -0.33,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -1,
+  "score": 23,
   "plan": {
-    "entry": 3.602,
+    "entry": 3.636,
     "sl": 3.547,
     "tp1": 3.733,
     "tp2": 3.819,
@@ -16,11 +16,11 @@
   },
   "indicators": {
     "ema20": 3.644,
-    "ema50": 3.614,
-    "ema200": 3.552,
-    "rsi": 43.6,
-    "macd": 0.0155,
-    "atr": 0.034
+    "ema50": 3.619,
+    "ema200": 3.556,
+    "rsi": 49.6,
+    "macd": 0.0072,
+    "atr": 0.032
   },
   "levels": {
     "r2": 3.819,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.602) je nad D1 EMA50 (3.235)."
+      "text": "Denní trend (D1) je býčí: cena (3.636) je nad D1 EMA50 (3.236)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.552)."
+      "text": "Cena se drží nad H1 EMA200 (3.556)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 43.6 – převládá prodejní tlak."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (49.6)."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -86,12 +86,6 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "More Natural Gas, No Place to Put It: Lack of Infrastructure Hurts Energy Reliability - NH Journal",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHE0bEdNa0E3cDhaZlI3bWN6TmY3UVJlU3ZqaHQ0LXNCcW5HVHQ1Wkl1a0R6SVN3LWs2V0xmVG80SWhRVjhMTlQ0Q1MzOEIxMG5abFFIMlFFQnp3bFRtMUhKSHg4anZIdUc5YWtiMDZEODc5R0ZKRjhTNjdIc0J5dGhKeXpVOW9hTHlYWkdaQlFFTkNUcnVrNlJNdFZRVkhpdm8ycFo3dDE5UQ?oc=5",
-      "date": "Thu, 10 Dec 2026 03:53:32 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Palmyra-Macedon Middle School closed again Thursday due to natural gas leak - 13WHAM-TV",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2UtQ0g2Q2RpUHl6SDNWcUpyV1hSOWpaMmE2MnY1RDZSYXl4cHh1Z0JfVWZtWFpUSGp0bHo5LVhSTU9aVDRwU0hHR2F0UUxQR2xjMVJKbzRTUjZyQWZNMEUzalFNZmhuVUVLUWdsSGhoaUVCdEJWVnU1dmRBQXlsWmhkTGp5R0hySGc0UUJWeWtjWjVEMnhEamJvSDVQMWdPd3FWeS1oRjY?oc=5",
       "date": "Thu, 10 Dec 2026 03:43:08 GMT",
@@ -104,15 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
-      "date": "Wed, 09 Dec 2026 22:09:28 GMT",
+      "title": "More Natural Gas, No Place to Put It: Lack of Infrastructure Hurts Energy Reliability - NH Journal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHE0bEdNa0E3cDhaZlI3bWN6TmY3UVJlU3ZqaHQ0LXNCcW5HVHQ1Wkl1a0R6SVN3LWs2V0xmVG80SWhRVjhMTlQ0Q1MzOEIxMG5abFFIMlFFQnp3bFRtMUhKSHg4anZIdUc5YWtiMDZEODc5R0ZKRjhTNjdIc0J5dGhKeXpVOW9hTHlYWkdaQlFFTkNUcnVrNlJNdFZRVkhpdm8ycFo3dDE5UQ?oc=5",
+      "date": "Thu, 10 Dec 2026 03:53:32 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Residents oppose Evergy natural gas plant at hearing - Maryville Forum",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJLek9uUmVJUGhnMU5lVXg4U3dnM0xadmN2S2YtZkNWemNoWGlvVnl3azc0TFREMXFkYTgwV1VpQmhESDJidTlUMWhROEtzUjd0ZEFYVTVSY2hzNzJETGkwREl3a0xhbXBDUFpnNnY3ZzNMVTRfVDlvaFF5NjZCeEpnbDM1WU94aG9vWF9PMVlRVl9kU0VudEVBOA?oc=5",
-      "date": "Thu, 10 Dec 2026 01:45:36 GMT",
+      "title": "Benign Weather Weighs: Natural Gas Cash Prices Retreat - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWM5VFE2TkdpUG0zeWFMUEZsSXhFTm5GMjNiUUJIVS1XMUw3eDViaVB5TFYyeENlMG5TMjduTkg0aEhkOXhkZFNPNVlzR3NjVE03N1l2MGNkNy1fcHZrekVQUHViLUZZTnhsbFQzT0RkWkd5Vl82VFljVWViTnlNUEpINWphS2R2YmlIR000dDU?oc=5",
+      "date": "Wed, 09 Dec 2026 22:09:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -125,6 +119,12 @@
       "title": "Colombia Could Import at Least Half of Its Natural Gas From Early 2027 as El Niño Drains Reservoirs - Latin Times",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFlURTBLTkxYVlBjNWdBb1N1TjF0V3gzcGlpNDBzU2cwODNaUWdyRk9MdWJQVWtBX3VkdDBveGJvcTNIR241Xy1McGdmMHVHT2t3MVBNeFdCZVBQX3FHS3l6M25RenhZZ0lJMFRWOFEwMUktRWxXdFdldHBDblpmbQ?oc=5",
       "date": "Thu, 10 Dec 2026 03:20:14 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Residents oppose Evergy natural gas plant at hearing - Maryville Forum",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlJLek9uUmVJUGhnMU5lVXg4U3dnM0xadmN2S2YtZkNWemNoWGlvVnl3azc0TFREMXFkYTgwV1VpQmhESDJidTlUMWhROEtzUjd0ZEFYVTVSY2hzNzJETGkwREl3a0xhbXBDUFpnNnY3ZzNMVTRfVDlvaFF5NjZCeEpnbDM1WU94aG9vWF9PMVlRVl9kU0VudEVBOA?oc=5",
+      "date": "Thu, 10 Dec 2026 01:45:36 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
