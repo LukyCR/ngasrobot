@@ -1,25 +1,25 @@
 {
-  "updated_at": "11.12.2026 06:24 SEČ",
+  "updated_at": "11.12.2026 08:26 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.019,
-  "change_pct": 1.13,
+  "price": 4.004,
+  "change_pct": 0.75,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 41,
   "plan": {
-    "entry": 4.019,
-    "sl": 3.956,
-    "tp1": 4.103,
-    "tp2": 4.166,
+    "entry": 4.004,
+    "sl": 3.941,
+    "tp1": 4.088,
+    "tp2": 4.151,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.929)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.944)."
   },
   "indicators": {
-    "ema20": 3.929,
-    "ema50": 3.794,
-    "ema200": 3.62,
-    "rsi": 69.9,
-    "macd": 0.0941,
+    "ema20": 3.944,
+    "ema50": 3.811,
+    "ema200": 3.628,
+    "rsi": 66.7,
+    "macd": 0.084,
     "atr": 0.042
   },
   "levels": {
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.019) je nad D1 EMA50 (3.279)."
+      "text": "Denní trend (D1) je býčí: cena (4.004) je nad D1 EMA50 (3.279)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.929) > EMA50 (3.794)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.944) > EMA50 (3.811)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.620)."
+      "text": "Cena se drží nad H1 EMA200 (3.628)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (69.9)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 66.7 – zdravé nákupní momentum."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -110,21 +110,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Storage Capacity: Affordability Answer To Demand Spikes - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUMxREtLUTliOHJMdmJJOGJBN2NvVXI3aVdySGxvc0JBWnlSSUVlTW9XSG5zXzJMdGdFd1V4TnY5VjJ1Zk5lREhOYVRLOUh5MlZaVUhFdVpjN1B6dmxVVVdwVENjWS1tVXR2S0tWUVRoa3dFWmxlakdYSExGMW5sNnV1bmlfSTBoSDJpTHZJTlpmbl9EUEJQMGQ4RTdtbFpDVUotSkl4Q2lacnNjcmVHQVdldldWNHlO?oc=5",
-      "date": "Thu, 10 Dec 2026 15:30:50 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Price Forecast: Breakout Accelerates Toward $4.38 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGdKNzgwbUZRZF9oZnFqUXA2RkpZZjRfM0Q2NVBvUVBwN1FreUhJX3RLNEtEYmlmUjFRRzhKamxBNXBqVEZTb0E4aVhRZWY3eFFvcUU4eUZMWVBpbG92aTltV1Jxc0taME1sdGRMYy1xVEI4V0ItSGcxWURZWjVrSTdDaEFaTEluT2tCNzNUTHhZcTlPTFVWenQ5UjdTQjZ2djZiUkMwT25TcUFuZ0Jr?oc=5",
       "date": "Fri, 11 Dec 2026 04:30:10 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Roads reopen after natural gas leak closes streets in Salem - Statesman Journal",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1lLQkhUN2lHXzhwYjVlT3IzeVZzXzhkZkwzZG8wNEtmamxMcXh1aHJIc3lOUkV2c2pxLXZLOXROanFpZkw2aWtIUm5jX2wxRVpYMWU0bkpReGNVRGV4ZVFxc29jak9kMndJb2wyNi1IV2F2eW1UT1hHNVcxYXFfUThhUUpzYVlQRUxybW9UT041MGFuQ1llbEVicEZaZDI5YUZZemNJZ2VxSUFSaVhub2s3SWc?oc=5",
-      "date": "Thu, 10 Dec 2026 23:55:00 GMT",
+      "title": "Natural Gas Storage Capacity: Affordability Answer To Demand Spikes - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUMxREtLUTliOHJMdmJJOGJBN2NvVXI3aVdySGxvc0JBWnlSSUVlTW9XSG5zXzJMdGdFd1V4TnY5VjJ1Zk5lREhOYVRLOUh5MlZaVUhFdVpjN1B6dmxVVVdwVENjWS1tVXR2S0tWUVRoa3dFWmxlakdYSExGMW5sNnV1bmlfSTBoSDJpTHZJTlpmbl9EUEJQMGQ4RTdtbFpDVUotSkl4Q2lacnNjcmVHQVdldldWNHlO?oc=5",
+      "date": "Thu, 10 Dec 2026 15:30:50 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "CenterPoint Energy completes natural gas pipe modernization project - The Republic News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNExNSE9lUlUzMzRtN0dFbHUwWHJIc21lVWQ1eHNqSURjcHRmUGRZUUw5T09wN3YyR1Z6U2o2TGc3c1p6bjNyeFNuY2tiWjE2MDQyMmJZLWN4cWZJYXljcUFyX3Q1SEJGOXJjSF9QU1RrY1VfM0JzbHFGN0ZfYlhxRDRvbVNYdnA2dElUM3I5eVNvd0VTNEtBN0RHQUJxcDBTMXVNTTFaSzk5WGs?oc=5",
+      "date": "Fri, 11 Dec 2026 05:16:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
