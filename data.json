@@ -1,16 +1,16 @@
 {
-  "updated_at": "11.12.2026 22:54 SEČ",
+  "updated_at": "11.12.2026 23:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.003,
-  "change_pct": 0.73,
+  "price": 4.001,
+  "change_pct": 0.68,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 56,
   "plan": {
-    "entry": 4.003,
-    "sl": 3.92,
-    "tp1": 4.114,
-    "tp2": 4.197,
+    "entry": 4.001,
+    "sl": 3.918,
+    "tp1": 4.112,
+    "tp2": 4.195,
     "rrr": 1.33,
     "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.995)."
   },
@@ -18,8 +18,8 @@
     "ema20": 3.995,
     "ema50": 3.902,
     "ema200": 3.682,
-    "rsi": 54.9,
-    "macd": 0.0273,
+    "rsi": 54.5,
+    "macd": 0.0272,
     "atr": 0.055
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.003) je nad D1 EMA50 (3.279)."
+      "text": "Denní trend (D1) je býčí: cena (4.001) je nad D1 EMA50 (3.279)."
     },
     {
       "type": "bull",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 54.9 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 54.5 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -82,10 +82,10 @@
   ],
   "news": [
     {
-      "title": "Appalachian natural gas prices fall 54%, raising concerns for West Virginia producers - WV News",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUNMUGFVZWxyY21NQklIS2lFLXVvbEZueEphMTNpbTdsdVF6dUxBQVFMcEpmNnByaFgtN3h5eHJMZ3ZwOEtlZ3JSX0dSRFViVjZIMDE2YjNoaVowUGUxdmtYeWU5cFB3Wmc0bzktTTF6d2RETjFzVXJtaHYzMW1ZNVk2LUZ4LVBweFg2NVZUazN6VjQ5YzRKbjZkY2Jzc0xoMzZpcDBWUllJeFFYbXdDeVl0QVl0R3B3NUpLRWtheUI0cVRkM0tpcERzeEZ4T05uTVV5MkZTN2NIYURwMUNuWVFBZGs5elB0cmV3MFJJcFNkVEhvSk03QVZpWGo?oc=5",
-      "date": "Fri, 11 Dec 2026 18:16:00 GMT",
-      "sentiment": "BEARISH"
+      "title": "January Natural Gas Futures Claim — Then Cede — $4 Handle - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzhhY2lTRkowMGFVZGpfZkVSSWRfQ0wxeXdFRkYxMkx1NnVqZldpb25HOEkxVnhJbkJnMWgtcmFyZUwycS1JSzdHZGtLbUFaMHk5anVSc3h6TFcxOHdWUjlwbWV3SXc4VW1mbmFtZmM4RG8xZUtOMmpmeEszRFZtQ1RnY0x4eGJ2T0RUOUJVcw?oc=5",
+      "date": "Fri, 11 Dec 2026 19:59:32 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "U.S. natural gas futures top $4 for fresh 10-month high on LNG flows, cooler forecasts - Pipeline and Gas Journal",
@@ -94,15 +94,15 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Appalachian natural gas prices fall 54%, raising concerns for West Virginia producers - WV News",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUNMUGFVZWxyY21NQklIS2lFLXVvbEZueEphMTNpbTdsdVF6dUxBQVFMcEpmNnByaFgtN3h5eHJMZ3ZwOEtlZ3JSX0dSRFViVjZIMDE2YjNoaVowUGUxdmtYeWU5cFB3Wmc0bzktTTF6d2RETjFzVXJtaHYzMW1ZNVk2LUZ4LVBweFg2NVZUazN6VjQ5YzRKbjZkY2Jzc0xoMzZpcDBWUllJeFFYbXdDeVl0QVl0R3B3NUpLRWtheUI0cVRkM0tpcERzeEZ4T05uTVV5MkZTN2NIYURwMUNuWVFBZGs5elB0cmV3MFJJcFNkVEhvSk03QVZpWGo?oc=5",
+      "date": "Fri, 11 Dec 2026 18:16:00 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "Proposed $5 billion natural gas pipeline would cross Tri-State - 14 News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUNhM0pyaVZuc0oyUldERU5NRENvMGxtenBlR1VFOVlDTjd4RHN5VW9UeGpjWnRVbDhNdjhndUxaQnVPdjV2REt4eXNVV216TzRxQUIyTVF6V2NCZ0ZSRjRNcDRrNkFId1NWdmJqSWVmekstaHcxX3p0clA0dG1VR091SlJ1MGxTUmdMVFhxR2lPLWxuN2VkX09NN00?oc=5",
       "date": "Fri, 11 Dec 2026 21:07:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Bears Fighting to Foil $4 Foray as Short Squeeze Tightens - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05nb2M0Y2h0Q1N3dDRDUE1DSkhYVGsyZDI3U3ZYYTFZbGsyXzMzMkJlSGh1X3hZWWpXeEROUktCY0pHMzR0TmI3UnFiT0pxUWVjNWQwM21pRkdWMmJWQkpqLTg1UGlJMXVLY3JybzVVQks1YlNOX0haRXh1cDluRE1NT2ZVNWhpUWNsMWJWVUtaNDlWbUxLVEt5NC1aUzRwQU9reA?oc=5",
-      "date": "Fri, 11 Dec 2026 13:42:35 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,12 +110,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkRHT0RxLTNNRklDaHNQb1p0QndFRFRCZDUtYVBCYjhjWEtubmJZaEc3cWJsN1plOE1nYUxhR1d4MmdROXhRRWNLYk9XQjc1SDZtTzM5ZGItZWhyVjR3bmQ3OWJqQjdZZEoxeUM2UXZOSVdxN0pCZUY3amljai16REQwVjd0QTg3cFdYNzhJTmhIdnhmT01NOTRVV2dJX3dqd0xpZ0FId09SaHg1WXpr?oc=5",
       "date": "Fri, 11 Dec 2026 08:27:35 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "PUC urges natural gas customers to prepare for higher winter bills - WPXI",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEE1TFdjOHRVQ3E3clZQazRJZ0lOTzhCNzJ2amRkUi05UUpTTEk1Qm9LdHBQaEJoU040RmgyOHdtNjk4czV5d2xsMEctVzg4RV9BN0hvb19palpKcnZaX29hYkFsaXY4OVlwOU9YSkNvRzAwekhaOUxJRkRoeDNPSGljc092ODZ4TjNmLXZEeHUzQ2Vyc3RMMEF1Vll2enFpSEg3LXVHcE1tbExlTFBkQnBVTVN3U1Q5YURB0gHPAUFVX3lxTFBsdWZaTEI4SWxPWVRuZ1gxdTBoYWpIalpRT05CWGVkS1p0Z3laMVZFMTd0eUxncGN5Ui1wSWc4cXVEUFBtNXFKZDBJYTJfTDRrWW9DeFkteGh5UnF6akVOMXNOUm93QzJSMUdqdEpDeGhLVWMtcDhFRzhNQUgzWXhxMDhrZVRlbUNTakRzUXVLTDRuUTNxc21CLWhmbDZGX2ZHd05Ya1ItcUdpN041ZTRuUGRwczVTeXNodDVQWnM1bmdYYlI3T3hQekZVUmtmUQ?oc=5",
-      "date": "Fri, 11 Dec 2026 19:38:46 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Price Forecast: Breakout Rally Targets $4.38 Resistance - FXEmpire",
@@ -127,6 +121,12 @@
       "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
       "date": "Fri, 11 Dec 2026 12:19:21 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Commanders allowed to use ‘some' natural gas at the new RFK Stadium - NBC4 Washington",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjNQeU9KM1pTS3hRTVZmWWRleTRRM2xXeHAtZlE1YXFiaVdYVkxMMl9COWI4bTJkYUl3R0dvZVlreF9ZSXZHNXp0Y3JxT29CVVJQMHdQcEluSy02YXJqUmdWWXpmREQ5cnQ0b1ViQmZWOHNLVzB2aDNKQXljemQ2YU5Xd0lWZGp3TW1tX1RHdmoyNlpESGxUSFM0RWtCV2VNcFVVeTh1enRad2J2bE5raFZGWm8xQdIBvgFBVV95cUxQbDJ5ZUh1TWppT1hMdnZYUEhxVDVTUE15d0VGYThkS0NicmhQcGlITkdsWlp5bFcwS3V1cFNFU3NJWWlDbVREcWdUekJIZnZKWldBN2ZyQnQwV1p3c24tYTdTRFBFV2xvbTFPOS13Rkl0Q1B4M29zdW50RTloWlNLQnRIWUNVOHl0eFRldkJTWS1GczRpMWUwY2lSNzY1dmxUZDFRMjhTT1N2cE9ueEZXUm9EbnhsR2JOSGRYWUNR?oc=5",
+      "date": "Fri, 11 Dec 2026 01:45:56 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
