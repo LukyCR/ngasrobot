@@ -1,26 +1,26 @@
 {
-  "updated_at": "11.12.2026 18:11 SEČ",
+  "updated_at": "11.12.2026 19:59 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.984,
-  "change_pct": 0.25,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 26,
+  "price": 4.008,
+  "change_pct": 0.86,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 56,
   "plan": {
-    "entry": 3.984,
-    "sl": 3.7,
-    "tp1": 4.143,
-    "tp2": 4.313,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.143) pro Long nebo S1 (3.700) pro Short."
+    "entry": 4.008,
+    "sl": 3.915,
+    "tp1": 4.132,
+    "tp2": 4.226,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.993)."
   },
   "indicators": {
-    "ema20": 3.99,
-    "ema50": 3.884,
-    "ema200": 3.668,
-    "rsi": 52.6,
-    "macd": 0.0384,
-    "atr": 0.058
+    "ema20": 3.993,
+    "ema50": 3.89,
+    "ema200": 3.672,
+    "rsi": 55.8,
+    "macd": 0.0366,
+    "atr": 0.062
   },
   "levels": {
     "r2": 4.313,
@@ -54,36 +54,50 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.984) je nad D1 EMA50 (3.278)."
+      "text": "Denní trend (D1) je býčí: cena (4.008) je nad D1 EMA50 (3.279)."
+    },
+    {
+      "type": "bull",
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.993) > EMA50 (3.890)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.672)."
+    },
+    {
+      "type": "bull",
+      "text": "RSI (14) na H1 je 55.8 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.668)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 52.6 – zdravé nákupní momentum."
-    },
-    {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+  ],
   "news": [
+    {
+      "title": "U.S. natural gas futures top $4 for fresh 10-month high on LNG flows, cooler forecasts - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnhxUDl0TlExeWJQTVZlekJ3TjYxVmZNUkFlTm9ZUE0yczJVVFl2X01iY2w4THVjMGJ5eDNRTEdnMWVWYUtHc3RJWkl3ejk1SnZWQmo5WWlQNzdoVEFKQVRlZ2lucTVjSncxcV96cldqOUhNMUY5UFhCUWZDRGhRcEs2YU94SEhFMjFWdHY4TVhkWHNiRFdCNmI0M1RTUUJuWm8tUGFyMWhRWllnZkRSOFc1NXdhWXE5UV9xYl83c2luOGZGT0E?oc=5",
+      "date": "Fri, 11 Dec 2026 16:46:07 GMT",
+      "sentiment": "BULLISH"
+    },
     {
       "title": "Natural Gas Bears Fighting to Foil $4 Foray as Short Squeeze Tightens - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05nb2M0Y2h0Q1N3dDRDUE1DSkhYVGsyZDI3U3ZYYTFZbGsyXzMzMkJlSGh1X3hZWWpXeEROUktCY0pHMzR0TmI3UnFiT0pxUWVjNWQwM21pRkdWMmJWQkpqLTg1UGlJMXVLY3JybzVVQks1YlNOX0haRXh1cDluRE1NT2ZVNWhpUWNsMWJWVUtaNDlWbUxLVEt5NC1aUzRwQU9reA?oc=5",
       "date": "Fri, 11 Dec 2026 13:42:35 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Appalachian natural gas prices fall 54%, raising concerns for West Virginia producers - WV News",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUNMUGFVZWxyY21NQklIS2lFLXVvbEZueEphMTNpbTdsdVF6dUxBQVFMcEpmNnByaFgtN3h5eHJMZ3ZwOEtlZ3JSX0dSRFViVjZIMDE2YjNoaVowUGUxdmtYeWU5cFB3Wmc0bzktTTF6d2RETjFzVXJtaHYzMW1ZNVk2LUZ4LVBweFg2NVZUazN6VjQ5YzRKbjZkY2Jzc0xoMzZpcDBWUllJeFFYbXdDeVl0QVl0R3B3NUpLRWtheUI0cVRkM0tpcERzeEZ4T05uTVV5MkZTN2NIYURwMUNuWVFBZGs5elB0cmV3MFJJcFNkVEhvSk03QVZpWGo?oc=5",
+      "date": "Fri, 11 Dec 2026 18:16:00 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Natural Gas futures surge nearly 9% despite 23 Bcf EIA draw. - CME Group",
@@ -92,22 +106,16 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
-      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "U.S. natural gas futures top $4 for fresh 10-month high on LNG flows, cooler forecasts - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnhxUDl0TlExeWJQTVZlekJ3TjYxVmZNUkFlTm9ZUE0yczJVVFl2X01iY2w4THVjMGJ5eDNRTEdnMWVWYUtHc3RJWkl3ejk1SnZWQmo5WWlQNzdoVEFKQVRlZ2lucTVjSncxcV96cldqOUhNMUY5UFhCUWZDRGhRcEs2YU94SEhFMjFWdHY4TVhkWHNiRFdCNmI0M1RTUUJuWm8tUGFyMWhRWllnZkRSOFc1NXdhWXE5UV9xYl83c2luOGZGT0E?oc=5",
-      "date": "Fri, 11 Dec 2026 16:46:07 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
       "date": "Fri, 11 Dec 2026 12:19:21 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
+      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline - EnergyNow.com",
@@ -120,12 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjNQeU9KM1pTS3hRTVZmWWRleTRRM2xXeHAtZlE1YXFiaVdYVkxMMl9COWI4bTJkYUl3R0dvZVlreF9ZSXZHNXp0Y3JxT29CVVJQMHdQcEluSy02YXJqUmdWWXpmREQ5cnQ0b1ViQmZWOHNLVzB2aDNKQXljemQ2YU5Xd0lWZGp3TW1tX1RHdmoyNlpESGxUSFM0RWtCV2VNcFVVeTh1enRad2J2bE5raFZGWm8xQdIBvgFBVV95cUxQbDJ5ZUh1TWppT1hMdnZYUEhxVDVTUE15d0VGYThkS0NicmhQcGlITkdsWlp5bFcwS3V1cFNFU3NJWWlDbVREcWdUekJIZnZKWldBN2ZyQnQwV1p3c24tYTdTRFBFV2xvbTFPOS13Rkl0Q1B4M29zdW50RTloWlNLQnRIWUNVOHl0eFRldkJTWS1GczRpMWUwY2lSNzY1dmxUZDFRMjhTT1N2cE9ueEZXUm9EbnhsR2JOSGRYWUNR?oc=5",
       "date": "Fri, 11 Dec 2026 01:45:56 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "3 US Natural Gas Stocks Building The Next Pipeline Growth Cycle - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPek13a25WdThSOTZiX0RnVmRMVXdrWi1vRURlb0xqdDl0Z3ZINmtJY2dacVB2RkNLMG5EY2JRY2FrQ3NUb3ZrSFc2dGFJdjhSVngtQjNVd194Rmh1TXFsYzg3UERqVC1KaWFZUUhpNW9Fc2pYTzhyNHRnUWM3Z1ZZY3dtU284bm8?oc=5",
-      "date": "Fri, 11 Dec 2026 01:19:00 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
