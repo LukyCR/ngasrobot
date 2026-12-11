@@ -1,26 +1,26 @@
 {
-  "updated_at": "11.12.2026 19:59 SEČ",
+  "updated_at": "11.12.2026 21:23 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.008,
-  "change_pct": 0.86,
+  "price": 4.01,
+  "change_pct": 0.91,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 56,
+  "score": 53,
   "plan": {
-    "entry": 4.008,
-    "sl": 3.915,
-    "tp1": 4.132,
-    "tp2": 4.226,
+    "entry": 4.01,
+    "sl": 3.923,
+    "tp1": 4.126,
+    "tp2": 4.212,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.993)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.994)."
   },
   "indicators": {
-    "ema20": 3.993,
-    "ema50": 3.89,
-    "ema200": 3.672,
-    "rsi": 55.8,
-    "macd": 0.0366,
-    "atr": 0.062
+    "ema20": 3.994,
+    "ema50": 3.898,
+    "ema200": 3.678,
+    "rsi": 56.1,
+    "macd": 0.0299,
+    "atr": 0.058
   },
   "levels": {
     "r2": 4.313,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.008) je nad D1 EMA50 (3.279)."
+      "text": "Denní trend (D1) je býčí: cena (4.010) je nad D1 EMA50 (3.279)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.993) > EMA50 (3.890)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.994) > EMA50 (3.898)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.672)."
+      "text": "Cena se drží nad H1 EMA200 (3.678)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 55.8 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 56.1 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -82,6 +82,12 @@
   ],
   "news": [
     {
+      "title": "Appalachian natural gas prices fall 54%, raising concerns for West Virginia producers - WV News",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUNMUGFVZWxyY21NQklIS2lFLXVvbEZueEphMTNpbTdsdVF6dUxBQVFMcEpmNnByaFgtN3h5eHJMZ3ZwOEtlZ3JSX0dSRFViVjZIMDE2YjNoaVowUGUxdmtYeWU5cFB3Wmc0bzktTTF6d2RETjFzVXJtaHYzMW1ZNVk2LUZ4LVBweFg2NVZUazN6VjQ5YzRKbjZkY2Jzc0xoMzZpcDBWUllJeFFYbXdDeVl0QVl0R3B3NUpLRWtheUI0cVRkM0tpcERzeEZ4T05uTVV5MkZTN2NIYURwMUNuWVFBZGs5elB0cmV3MFJJcFNkVEhvSk03QVZpWGo?oc=5",
+      "date": "Fri, 11 Dec 2026 18:16:00 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "U.S. natural gas futures top $4 for fresh 10-month high on LNG flows, cooler forecasts - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnhxUDl0TlExeWJQTVZlekJ3TjYxVmZNUkFlTm9ZUE0yczJVVFl2X01iY2w4THVjMGJ5eDNRTEdnMWVWYUtHc3RJWkl3ejk1SnZWQmo5WWlQNzdoVEFKQVRlZ2lucTVjSncxcV96cldqOUhNMUY5UFhCUWZDRGhRcEs2YU94SEhFMjFWdHY4TVhkWHNiRFdCNmI0M1RTUUJuWm8tUGFyMWhRWllnZkRSOFc1NXdhWXE5UV9xYl83c2luOGZGT0E?oc=5",
       "date": "Fri, 11 Dec 2026 16:46:07 GMT",
@@ -92,12 +98,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05nb2M0Y2h0Q1N3dDRDUE1DSkhYVGsyZDI3U3ZYYTFZbGsyXzMzMkJlSGh1X3hZWWpXeEROUktCY0pHMzR0TmI3UnFiT0pxUWVjNWQwM21pRkdWMmJWQkpqLTg1UGlJMXVLY3JybzVVQks1YlNOX0haRXh1cDluRE1NT2ZVNWhpUWNsMWJWVUtaNDlWbUxLVEt5NC1aUzRwQU9reA?oc=5",
       "date": "Fri, 11 Dec 2026 13:42:35 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Appalachian natural gas prices fall 54%, raising concerns for West Virginia producers - WV News",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUNMUGFVZWxyY21NQklIS2lFLXVvbEZueEphMTNpbTdsdVF6dUxBQVFMcEpmNnByaFgtN3h5eHJMZ3ZwOEtlZ3JSX0dSRFViVjZIMDE2YjNoaVowUGUxdmtYeWU5cFB3Wmc0bzktTTF6d2RETjFzVXJtaHYzMW1ZNVk2LUZ4LVBweFg2NVZUazN6VjQ5YzRKbjZkY2Jzc0xoMzZpcDBWUllJeFFYbXdDeVl0QVl0R3B3NUpLRWtheUI0cVRkM0tpcERzeEZ4T05uTVV5MkZTN2NIYURwMUNuWVFBZGs5elB0cmV3MFJJcFNkVEhvSk03QVZpWGo?oc=5",
-      "date": "Fri, 11 Dec 2026 18:16:00 GMT",
-      "sentiment": "BEARISH"
     },
     {
       "title": "Natural Gas futures surge nearly 9% despite 23 Bcf EIA draw. - CME Group",
@@ -112,10 +112,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
-      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
-      "sentiment": "BULLISH"
+      "title": "Mayors across the Carolinas proclaim Dec. 12 ‘Share the Warmth Day’ to highlight energy bill assistance available to neighbors in need - Duke Energy | News Center",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbGNKbE9ZN3VwazBmekhJRWRmVkg4bU1CM1d4ODQycW1MeDhnaWJEMEpaVWxWeUVKbHloUmZIRkFpNXhVTGNhc1NuT0I3cEpqQkRQV2NQZm1xVTZkVXN0b1lPa2VQbU9fQkFwQ1ZqSzlPVkVXSVJTeU53RGN0UGFMR0tVWHNOLTZHb01nM1lmeEhldnFaX0w1M2dQWG9KcHY1SHVVN3NJckV3MnQ0bmN6dzhUZjF1Z3RKOGpFSTFKLTdadkU0YkRUSnFrXzdlT3RERV83ZGlEU00zYkhTVktTR2JDV3hMZ0R1UnBFM0JRY21PT2xzaFF2TnZDdzFJUQ?oc=5",
+      "date": "Fri, 11 Dec 2026 15:17:33 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline - EnergyNow.com",
@@ -124,10 +124,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Commanders allowed to use ‘some' natural gas at the new RFK Stadium - NBC4 Washington",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjNQeU9KM1pTS3hRTVZmWWRleTRRM2xXeHAtZlE1YXFiaVdYVkxMMl9COWI4bTJkYUl3R0dvZVlreF9ZSXZHNXp0Y3JxT29CVVJQMHdQcEluSy02YXJqUmdWWXpmREQ5cnQ0b1ViQmZWOHNLVzB2aDNKQXljemQ2YU5Xd0lWZGp3TW1tX1RHdmoyNlpESGxUSFM0RWtCV2VNcFVVeTh1enRad2J2bE5raFZGWm8xQdIBvgFBVV95cUxQbDJ5ZUh1TWppT1hMdnZYUEhxVDVTUE15d0VGYThkS0NicmhQcGlITkdsWlp5bFcwS3V1cFNFU3NJWWlDbVREcWdUekJIZnZKWldBN2ZyQnQwV1p3c24tYTdTRFBFV2xvbTFPOS13Rkl0Q1B4M29zdW50RTloWlNLQnRIWUNVOHl0eFRldkJTWS1GczRpMWUwY2lSNzY1dmxUZDFRMjhTT1N2cE9ueEZXUm9EbnhsR2JOSGRYWUNR?oc=5",
-      "date": "Fri, 11 Dec 2026 01:45:56 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
+      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
+      "sentiment": "BULLISH"
     }
   ]
 }
