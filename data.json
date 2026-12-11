@@ -1,13 +1,13 @@
 {
-  "updated_at": "11.12.2026 10:38 SEČ",
+  "updated_at": "11.12.2026 12:22 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.023,
-  "change_pct": 1.23,
+  "price": 4.047,
+  "change_pct": 1.84,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 29,
   "plan": {
-    "entry": 4.023,
+    "entry": 4.047,
     "sl": 3.7,
     "tp1": 4.143,
     "tp2": 4.313,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.143) pro Long nebo S1 (3.700) pro Short."
   },
   "indicators": {
-    "ema20": 3.966,
-    "ema50": 3.836,
-    "ema200": 3.64,
-    "rsi": 69.5,
-    "macd": 0.0729,
-    "atr": 0.043
+    "ema20": 3.982,
+    "ema50": 3.853,
+    "ema200": 3.648,
+    "rsi": 69.9,
+    "macd": 0.0689,
+    "atr": 0.042
   },
   "levels": {
     "r2": 4.313,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.023) je nad D1 EMA50 (3.280)."
+      "text": "Denní trend (D1) je býčí: cena (4.047) je nad D1 EMA50 (3.281)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.966) > EMA50 (3.836)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.982) > EMA50 (3.853)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.640)."
+      "text": "Cena se drží nad H1 EMA200 (3.648)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (69.5)."
+      "text": "RSI (14) na H1 je neutrální (69.9)."
     },
     {
       "type": "bear",
@@ -88,7 +88,13 @@
     {
       "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGZCcm13cUEyZzZad0JaNlRFT0R5NEFIQzF2ZkFkVXUxRWtfN3pNbXVWbXhpWGZtZk5GN0hKaUZwNkhPbTVid01HdWJSWkJxaURXTXFycXFWMVFsUlZnNXVoSVlhSGtwdkNJemtYYWJaV0lKbElsT0lLcmdudk9MdHBJUkNfeXV6XzEzUzVHYmowRXJsV2xmMEgzNHVpVjAtTW1DdnVid0NaUW41Y2JmRWROQ1Qtb0l1?oc=5",
-      "date": "Fri, 11 Dec 2026 08:37:30 GMT",
+      "date": "Fri, 11 Dec 2026 08:46:34 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTzgwcWtfMWV2eWFfYTNMOUNkVUtWSGJyVHFSdk9jcC0xX2w5TWU0LXVLcUxUU3dCd1pndW5qcU1RVzQ2elp1cUhFenVmbTFORmFRejRSYmRPZTh6VW9pQ2hUNzBrdmluV1Z2MThPMmNwVEpIYVl6eUV2RnlkVUluOHo0N3ZINE80NHNJMWh2YzNQTHpfZkN1c2VhZ2VKUzUwTFA3bnM2VlJlUGtkWTRtZVRkX2h4N1BpUV9abFdRMk9CcXhP?oc=5",
+      "date": "Fri, 11 Dec 2026 10:22:49 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Proposed San Francisco ordinance would require natural gas shutoff valves - NBC Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3BNRzFGMkJWV1dnX0VfZ0hFbGw5cndIM21UTVJrS2tRYlNMSkx1XzZTaW4wWXo2QTZSa3g2enFtSmRpYXJ5REdEVE1uY0pTb3ZsVDI5UU1NcGlmcXJNa19xcE9RNkt6dXZZd040djBHcTZrMnlZR2M0Nmx6aWx4bVgzOGN4bXZsMjU3Ykg5aHd1QjMwSktNalM5ejFZZ3dnY0xZX2NHOTdQZ9IBsgFBVV95cUxQZkx5YUZYN2RFV2tRTkhNLTIzZzM5a0JtZWV0VmpUZ0RSVFpQZzZ2ZE9HVUdXWDYzOU04WjJzSEhaaTUzdHBVd2YzNzZFYmRXNE04WmlaZ0V6SUpxUGtCZnp1Qkp3VjJZOUpTYk1xOVhSQUsxSW03OGVnSC1QQnRHOS03ZUJhQUFlMmFIaFl6ZEp1aHRWSGJ0dUIta1ItU0ZwRTlhMG9WbUMxbHBRZ2FIaFpn?oc=5",
-      "date": "Thu, 10 Dec 2026 19:03:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Storage Capacity: Affordability Answer To Demand Spikes - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUMxREtLUTliOHJMdmJJOGJBN2NvVXI3aVdySGxvc0JBWnlSSUVlTW9XSG5zXzJMdGdFd1V4TnY5VjJ1Zk5lREhOYVRLOUh5MlZaVUhFdVpjN1B6dmxVVVdwVENjWS1tVXR2S0tWUVRoa3dFWmxlakdYSExGMW5sNnV1bmlfSTBoSDJpTHZJTlpmbl9EUEJQMGQ4RTdtbFpDVUotSkl4Q2lacnNjcmVHQVdldldWNHlO?oc=5",
-      "date": "Thu, 10 Dec 2026 15:30:50 GMT",
+      "title": "CenterPoint Energy completes natural gas pipe modernization project - The Republic News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNExNSE9lUlUzMzRtN0dFbHUwWHJIc21lVWQ1eHNqSURjcHRmUGRZUUw5T09wN3YyR1Z6U2o2TGc3c1p6bjNyeFNuY2tiWjE2MDQyMmJZLWN4cWZJYXljcUFyX3Q1SEJGOXJjSF9QU1RrY1VfM0JzbHFGN0ZfYlhxRDRvbVNYdnA2dElUM3I5eVNvd0VTNEtBN0RHQUJxcDBTMXVNTTFaSzk5WGs?oc=5",
+      "date": "Fri, 11 Dec 2026 05:16:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
