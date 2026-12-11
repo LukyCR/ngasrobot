@@ -1,26 +1,26 @@
 {
-  "updated_at": "11.12.2026 16:22 SEČ",
+  "updated_at": "11.12.2026 18:11 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.022,
-  "change_pct": 1.21,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 41,
+  "price": 3.984,
+  "change_pct": 0.25,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 26,
   "plan": {
-    "entry": 4.022,
-    "sl": 3.931,
-    "tp1": 4.144,
-    "tp2": 4.235,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.992)."
+    "entry": 3.984,
+    "sl": 3.7,
+    "tp1": 4.143,
+    "tp2": 4.313,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.143) pro Long nebo S1 (3.700) pro Short."
   },
   "indicators": {
-    "ema20": 3.992,
-    "ema50": 3.876,
-    "ema200": 3.662,
-    "rsi": 57.6,
-    "macd": 0.0503,
-    "atr": 0.061
+    "ema20": 3.99,
+    "ema50": 3.884,
+    "ema200": 3.668,
+    "rsi": 52.6,
+    "macd": 0.0384,
+    "atr": 0.058
   },
   "levels": {
     "r2": 4.313,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.022) je nad D1 EMA50 (3.280)."
+      "text": "Denní trend (D1) je býčí: cena (3.984) je nad D1 EMA50 (3.278)."
+    },
+    {
+      "type": "neutral",
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.992) > EMA50 (3.876)."
+      "text": "Cena se drží nad H1 EMA200 (3.668)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.662)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 57.6 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 52.6 – zdravé nákupní momentum."
     },
     {
       "type": "bear",
@@ -77,14 +77,12 @@
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
     {
-      "title": "Natural Gas Pushes Over $4/mmBtu Ahead of January - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2dqaXl1NEhTTldaZy1pb1VWbWxUR3gzU0NkdjlKX3c2SGNIVDFZOXFuQjZNVU4yZGFITzdDYmhwTkRZd3U2UEVKQmtNYXVORFFtc0gxWTVQZjhPeDFPOUdhV00yM0JUc0dDbW5GZ0F4Mm11QTZOYkVkTmx1OXJ2eGlTRmhZYWxnOXg4UFlvaENld0llNGlZdmZDRzRkaHN6dzBKY3k1b1g?oc=5",
-      "date": "Fri, 11 Dec 2026 15:13:00 GMT",
+      "title": "Natural Gas Bears Fighting to Foil $4 Foray as Short Squeeze Tightens - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05nb2M0Y2h0Q1N3dDRDUE1DSkhYVGsyZDI3U3ZYYTFZbGsyXzMzMkJlSGh1X3hZWWpXeEROUktCY0pHMzR0TmI3UnFiT0pxUWVjNWQwM21pRkdWMmJWQkpqLTg1UGlJMXVLY3JybzVVQks1YlNOX0haRXh1cDluRE1NT2ZVNWhpUWNsMWJWVUtaNDlWbUxLVEt5NC1aUzRwQU9reA?oc=5",
+      "date": "Fri, 11 Dec 2026 13:42:35 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -94,15 +92,21 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
+      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "U.S. natural gas futures top $4 for fresh 10-month high on LNG flows, cooler forecasts - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnhxUDl0TlExeWJQTVZlekJ3TjYxVmZNUkFlTm9ZUE0yczJVVFl2X01iY2w4THVjMGJ5eDNRTEdnMWVWYUtHc3RJWkl3ejk1SnZWQmo5WWlQNzdoVEFKQVRlZ2lucTVjSncxcV96cldqOUhNMUY5UFhCUWZDRGhRcEs2YU94SEhFMjFWdHY4TVhkWHNiRFdCNmI0M1RTUUJuWm8tUGFyMWhRWllnZkRSOFc1NXdhWXE5UV9xYl83c2luOGZGT0E?oc=5",
+      "date": "Fri, 11 Dec 2026 16:46:07 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
       "date": "Fri, 11 Dec 2026 12:19:21 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Bears Fighting to Foil $4 Foray as Short Squeeze Tightens - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05nb2M0Y2h0Q1N3dDRDUE1DSkhYVGsyZDI3U3ZYYTFZbGsyXzMzMkJlSGh1X3hZWWpXeEROUktCY0pHMzR0TmI3UnFiT0pxUWVjNWQwM21pRkdWMmJWQkpqLTg1UGlJMXVLY3JybzVVQks1YlNOX0haRXh1cDluRE1NT2ZVNWhpUWNsMWJWVUtaNDlWbUxLVEt5NC1aUzRwQU9reA?oc=5",
-      "date": "Fri, 11 Dec 2026 13:42:35 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,12 +114,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGZCcm13cUEyZzZad0JaNlRFT0R5NEFIQzF2ZkFkVXUxRWtfN3pNbXVWbXhpWGZtZk5GN0hKaUZwNkhPbTVid01HdWJSWkJxaURXTXFycXFWMVFsUlZnNXVoSVlhSGtwdkNJemtYYWJaV0lKbElsT0lLcmdudk9MdHBJUkNfeXV6XzEzUzVHYmowRXJsV2xmMEgzNHVpVjAtTW1DdnVid0NaUW41Y2JmRWROQ1Qtb0l1?oc=5",
       "date": "Fri, 11 Dec 2026 08:29:54 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
-      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
-      "sentiment": "BULLISH"
     },
     {
       "title": "Commanders allowed to use ‘some' natural gas at the new RFK Stadium - NBC4 Washington",
