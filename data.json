@@ -1,26 +1,26 @@
 {
-  "updated_at": "11.12.2026 00:58 SEČ",
+  "updated_at": "11.12.2026 02:16 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.021,
-  "change_pct": 10.22,
+  "price": 4.029,
+  "change_pct": 10.44,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 30,
   "plan": {
-    "entry": 4.021,
-    "sl": 3.949,
+    "entry": 4.029,
+    "sl": 3.964,
     "tp1": 4.116,
-    "tp2": 4.188,
+    "tp2": 4.181,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.862)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.892)."
   },
   "indicators": {
-    "ema20": 3.862,
-    "ema50": 3.742,
-    "ema200": 3.599,
-    "rsi": 76.9,
-    "macd": 0.1015,
-    "atr": 0.048
+    "ema20": 3.892,
+    "ema50": 3.764,
+    "ema200": 3.607,
+    "rsi": 77.3,
+    "macd": 0.1008,
+    "atr": 0.043
   },
   "levels": {
     "r2": 3.819,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.021) je nad D1 EMA50 (3.251)."
+      "text": "Denní trend (D1) je býčí: cena (4.029) je nad D1 EMA50 (3.251)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.862) > EMA50 (3.742)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.892) > EMA50 (3.764)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.599)."
+      "text": "Cena se drží nad H1 EMA200 (3.607)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) je překoupené (76.9) – riziko korekce."
+      "text": "RSI (14) je překoupené (77.3) – riziko korekce."
     },
     {
       "type": "neutral",
@@ -80,21 +80,27 @@
   "warnings": [],
   "news": [
     {
+      "title": "Traders Cast Aside Wimpy Storage Print, Send Natural Gas Futures Flying Toward $4 - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbU9QbU9NVlcyMkE4dGJwUUNodFB0cE5aZ1lBZDdJX3kwaVJLMnYtTUVFdG1UTm8xSGstRnd4a2JzUENMQ0lsN2dVV1NLVWNRVDFyWldoMElsYVVxU20wRVBGYWRBMndFNFBNck9kSWhkTUw0REdQOU1iX25ZR1VRdFF6aFZMbWtIZ0Q2Q2tzLVhGOW5VR3RQb1I0NlNyQUZyT0dPYUF6UV9hamNjNFBvdmhlQQ?oc=5",
+      "date": "Thu, 10 Dec 2026 19:57:49 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Proposed San Francisco ordinance would require natural gas shutoff valves - NBC Bay Area",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3BNRzFGMkJWV1dnX0VfZ0hFbGw5cndIM21UTVJrS2tRYlNMSkx1XzZTaW4wWXo2QTZSa3g2enFtSmRpYXJ5REdEVE1uY0pTb3ZsVDI5UU1NcGlmcXJNa19xcE9RNkt6dXZZd040djBHcTZrMnlZR2M0Nmx6aWx4bVgzOGN4bXZsMjU3Ykg5aHd1QjMwSktNalM5ejFZZ3dnY0xZX2NHOTdQZ9IBsgFBVV95cUxQZkx5YUZYN2RFV2tRTkhNLTIzZzM5a0JtZWV0VmpUZ0RSVFpQZzZ2ZE9HVUdXWDYzOU04WjJzSEhaaTUzdHBVd2YzNzZFYmRXNE04WmlaZ0V6SUpxUGtCZnp1Qkp3VjJZOUpTYk1xOVhSQUsxSW03OGVnSC1QQnRHOS03ZUJhQUFlMmFIaFl6ZEp1aHRWSGJ0dUIta1ItU0ZwRTlhMG9WbUMxbHBRZ2FIaFpn?oc=5",
       "date": "Thu, 10 Dec 2026 19:03:45 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGJka3N1eW1CVks4UmJOMjdKTE41akg0elRnRk5zTHUtN3Z6U19zRVBNMHNBS3dDWWRiV0dndVZ5bDR6Tm5paVRzNUtPWGRzd1JNNHZPcEdzUlN2ZGlOTUVON2dLQUN0alUxTEVOcmZCY1J2LXA4SWNjeVM3bk9NYWNqWVI3eTZQSGlNSmhaUHd2STFPQy1Ec0F2U0NZWlJTWlFWTTJJTFd5Znc?oc=5",
-      "date": "Thu, 10 Dec 2026 19:37:06 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Storage Capacity: Affordability Answer To Demand Spikes - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUMxREtLUTliOHJMdmJJOGJBN2NvVXI3aVdySGxvc0JBWnlSSUVlTW9XSG5zXzJMdGdFd1V4TnY5VjJ1Zk5lREhOYVRLOUh5MlZaVUhFdVpjN1B6dmxVVVdwVENjWS1tVXR2S0tWUVRoa3dFWmxlakdYSExGMW5sNnV1bmlfSTBoSDJpTHZJTlpmbl9EUEJQMGQ4RTdtbFpDVUotSkl4Q2lacnNjcmVHQVdldldWNHlO?oc=5",
       "date": "Thu, 10 Dec 2026 15:30:50 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Commanders allowed to use ‘some' natural gas at the new RFK Stadium - NBC4 Washington",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3V1WldkVUxfMmp6X29FcElHNTJiZWtqVVp4VlFMS3dONmFWd040TV92X3drb2tIVnNaVTlOYVhQTmlLUjFXR0JULVBma3VXWnMxdTN3dkhWMzJqZzhiZlN3T19LS1AyZ3Y3OEEyeENMaXJKM1hkdW9OWTVJWUh3RXZSQnI1R1ZUVHVRRTNNXzU2SUlaYzJhUFZOY0NNbHBZZkhYdVRGeHVCd3ROQkZlMDV1SXhZb05RY3R6dmxn0gHGAUFVX3lxTE4wNFQzVWs1dDBfVS1sdk9lQ3NTeEY4UVNaLWdMMWs2ZktHUTEzTE0tdHJUM3pFQXU4c193WFhLeWlEV0c2RGxqWnhWYmdrZ29kclNDaFRReGoxd3pUMzEzR094cnB0MzVDTXZiMEh1VC1NbC1Lb3lSLV93N25KRDZ4S3ctd0FXeDdpbTFCWEw2SWpHdEZqTWV0djBaR1JSLVpkWDJ6cDBrblp3VzVmc1llYlFPbzR5ZnBzeVZfU2tDMkVJU2tSdw?oc=5",
+      "date": "Fri, 11 Dec 2026 00:27:05 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "PUC Urges Natural Gas Customers To Prepare for Higher Winter Heating Costs With Energy-Saving And Bill Assistance Resources - PA Environment Digest Blog",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjFCUUoycGdWU0VXT0VfTXhRSW9GNGRuYThXWFpHWnRqVjlQLXFPSHlFcVBlV0p3bXVLZWN6ZC0zTlRvM3ozSDlWVlp0Z3RjQ3dIZUJ1bWV5c1NpcGpHTW1fQ2MyMDhxQ2xpdzhseTVScG9hd1lmc0pBSUFlakxYMHNPX1Y2a0dQeE5XWVJ3UQ?oc=5",
-      "date": "Thu, 10 Dec 2026 22:14:13 GMT",
+      "title": "Scarcity Drives the Next Wave of Gas-to-Power Investment, M&A - Hart Energy",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRTFHc3A4S1JnWFJUcXk0RkdNdWRHOFVUT3Eta0NHbS1QNkUxYmVVTHY2Wmk2TUhsRVlnYUZhOUVKZ0EtdTFYVWl0dFhRb3NCckRMSzl4a3Bxa2czMXQ3NVVfQ05xbWpZU1lHYk50QmJwRWZDZFF6amdYRlRwMFYwYXNvT2FYR3N6RnlhWHJZYUduU2RzeHZOS3NuenBZUURIY2JlT2JpR2xoekRqXzIyZEN1UQ?oc=5",
+      "date": "Fri, 11 Dec 2026 01:13:40 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "IUC hearings underway for Alliant Energy’s natural gas plant - Business Record",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQODB5MXVPelA2ek1jc0ZrU3Rpa1JuRk9obk9KMkZrbmJTU3pmUlRjR3dFMEhrNGQ4U0hXaFZyOGZXQ2R2YVVlbWpKY21pMkpDOXRaUDFZOUlPNDlNdmJCUjlYekdNYmw5eFVtMmJiTFRhSnQ1al9JYVVwQ0ladnZxcmR0MGZSVFVOa2pMOWxnWG9ULTAyblE?oc=5",
       "date": "Thu, 10 Dec 2026 16:57:55 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "$3.87/MMBtu: U.S. natural gas futures hit 10-month high as LNG feedgas, demand rise - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFR6aWVwU0M5bG9WZWVaZnExazlKMEF3SEFZakwyQmNuTEdPbEJYN2k0c1dac1RpZW1vUnMwNjRnWDkxSk5NcXdyVEVUNWh6SnZ3cUdfRGhyWUoxekdiMVV1dEwzM21jX2g1R0RkQTFVTnJ5ZTB5aVNKR2UtN0tDeGhzSFJmSTRCeUVaT2J0X2swY2NxM01od1UxR3dmNG9HSEVCR0FHakpuY09QUTVheXJsd0x6cFpr?oc=5",
-      "date": "Thu, 10 Dec 2026 15:45:45 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
