@@ -1,26 +1,26 @@
 {
-  "updated_at": "11.12.2026 12:22 SEČ",
+  "updated_at": "11.12.2026 14:10 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.047,
-  "change_pct": 1.84,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 29,
+  "price": 4.023,
+  "change_pct": 1.23,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 53,
   "plan": {
-    "entry": 4.047,
-    "sl": 3.7,
-    "tp1": 4.143,
-    "tp2": 4.313,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.143) pro Long nebo S1 (3.700) pro Short."
+    "entry": 4.023,
+    "sl": 3.939,
+    "tp1": 4.136,
+    "tp2": 4.22,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.982)."
   },
   "indicators": {
     "ema20": 3.982,
-    "ema50": 3.853,
-    "ema200": 3.648,
-    "rsi": 69.9,
-    "macd": 0.0689,
-    "atr": 0.042
+    "ema50": 3.862,
+    "ema200": 3.654,
+    "rsi": 60.4,
+    "macd": 0.0547,
+    "atr": 0.056
   },
   "levels": {
     "r2": 4.313,
@@ -54,30 +54,32 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.047) je nad D1 EMA50 (3.281)."
+      "text": "Denní trend (D1) je býčí: cena (4.023) je nad D1 EMA50 (3.280)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.982) > EMA50 (3.853)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.982) > EMA50 (3.862)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.648)."
+      "text": "Cena se drží nad H1 EMA200 (3.654)."
+    },
+    {
+      "type": "bull",
+      "text": "RSI (14) na H1 je 60.4 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (69.9)."
-    },
-    {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Natural Gas futures surge nearly 9% despite 23 Bcf EIA draw. - CME Group",
@@ -86,15 +88,15 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGZCcm13cUEyZzZad0JaNlRFT0R5NEFIQzF2ZkFkVXUxRWtfN3pNbXVWbXhpWGZtZk5GN0hKaUZwNkhPbTVid01HdWJSWkJxaURXTXFycXFWMVFsUlZnNXVoSVlhSGtwdkNJemtYYWJaV0lKbElsT0lLcmdudk9MdHBJUkNfeXV6XzEzUzVHYmowRXJsV2xmMEgzNHVpVjAtTW1DdnVid0NaUW41Y2JmRWROQ1Qtb0l1?oc=5",
-      "date": "Fri, 11 Dec 2026 08:46:34 GMT",
+      "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
+      "date": "Fri, 11 Dec 2026 12:19:21 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST Commodities Prediction Market - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTzgwcWtfMWV2eWFfYTNMOUNkVUtWSGJyVHFSdk9jcC0xX2w5TWU0LXVLcUxUU3dCd1pndW5qcU1RVzQ2elp1cUhFenVmbTFORmFRejRSYmRPZTh6VW9pQ2hUNzBrdmluV1Z2MThPMmNwVEpIYVl6eUV2RnlkVUluOHo0N3ZINE80NHNJMWh2YzNQTHpfZkN1c2VhZ2VKUzUwTFA3bnM2VlJlUGtkWTRtZVRkX2h4N1BpUV9abFdRMk9CcXhP?oc=5",
-      "date": "Fri, 11 Dec 2026 10:22:49 GMT",
+      "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGZCcm13cUEyZzZad0JaNlRFT0R5NEFIQzF2ZkFkVXUxRWtfN3pNbXVWbXhpWGZtZk5GN0hKaUZwNkhPbTVid01HdWJSWkJxaURXTXFycXFWMVFsUlZnNXVoSVlhSGtwdkNJemtYYWJaV0lKbElsT0lLcmdudk9MdHBJUkNfeXV6XzEzUzVHYmowRXJsV2xmMEgzNHVpVjAtTW1DdnVid0NaUW41Y2JmRWROQ1Qtb0l1?oc=5",
+      "date": "Fri, 11 Dec 2026 08:46:34 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +112,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Breakout Accelerates Toward $4.38 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGdKNzgwbUZRZF9oZnFqUXA2RkpZZjRfM0Q2NVBvUVBwN1FreUhJX3RLNEtEYmlmUjFRRzhKamxBNXBqVEZTb0E4aVhRZWY3eFFvcUU4eUZMWVBpbG92aTltV1Jxc0taME1sdGRMYy1xVEI4V0ItSGcxWURZWjVrSTdDaEFaTEluT2tCNzNUTHhZcTlPTFVWenQ5UjdTQjZ2djZiUkMwT25TcUFuZ0Jr?oc=5",
-      "date": "Fri, 11 Dec 2026 05:58:00 GMT",
+      "title": "CenterPoint Energy completes natural gas pipe modernization project - The Republic News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNExNSE9lUlUzMzRtN0dFbHUwWHJIc21lVWQ1eHNqSURjcHRmUGRZUUw5T09wN3YyR1Z6U2o2TGc3c1p6bjNyeFNuY2tiWjE2MDQyMmJZLWN4cWZJYXljcUFyX3Q1SEJGOXJjSF9QU1RrY1VfM0JzbHFGN0ZfYlhxRDRvbVNYdnA2dElUM3I5eVNvd0VTNEtBN0RHQUJxcDBTMXVNTTFaSzk5WGs?oc=5",
+      "date": "Fri, 11 Dec 2026 05:16:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Proposed San Francisco ordinance would require natural gas shutoff valves - NBC Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3BNRzFGMkJWV1dnX0VfZ0hFbGw5cndIM21UTVJrS2tRYlNMSkx1XzZTaW4wWXo2QTZSa3g2enFtSmRpYXJ5REdEVE1uY0pTb3ZsVDI5UU1NcGlmcXJNa19xcE9RNkt6dXZZd040djBHcTZrMnlZR2M0Nmx6aWx4bVgzOGN4bXZsMjU3Ykg5aHd1QjMwSktNalM5ejFZZ3dnY0xZX2NHOTdQZ9IBsgFBVV95cUxQZkx5YUZYN2RFV2tRTkhNLTIzZzM5a0JtZWV0VmpUZ0RSVFpQZzZ2ZE9HVUdXWDYzOU04WjJzSEhaaTUzdHBVd2YzNzZFYmRXNE04WmlaZ0V6SUpxUGtCZnp1Qkp3VjJZOUpTYk1xOVhSQUsxSW03OGVnSC1QQnRHOS03ZUJhQUFlMmFIaFl6ZEp1aHRWSGJ0dUIta1ItU0ZwRTlhMG9WbUMxbHBRZ2FIaFpn?oc=5",
+      "date": "Thu, 10 Dec 2026 19:03:45 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUZ4OTl0RHJwRDdqd1hOTnlsaDVncmVHV3duNG1yNVB4cExKSnJHb2RXV3VnVDh2WWpyeEJDX3J0VEVpQlc3dzJlYWFWRXI3alphcm04Ni1vRk9SWXpBcTBjTW1fcnY4Y01ObUJJallPSjFIUTdKU25lenR6cHFTa21LcUpwMUNUTTBZakV3MVFnUnl2eWJYcXRWR3VOUlQ1YXdEUDg3VFBpLXpybG5uTTZiOFRHZHJZdDRN?oc=5",
       "date": "Fri, 11 Dec 2026 03:18:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "CenterPoint Energy completes natural gas pipe modernization project - The Republic News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNExNSE9lUlUzMzRtN0dFbHUwWHJIc21lVWQ1eHNqSURjcHRmUGRZUUw5T09wN3YyR1Z6U2o2TGc3c1p6bjNyeFNuY2tiWjE2MDQyMmJZLWN4cWZJYXljcUFyX3Q1SEJGOXJjSF9QU1RrY1VfM0JzbHFGN0ZfYlhxRDRvbVNYdnA2dElUM3I5eVNvd0VTNEtBN0RHQUJxcDBTMXVNTTFaSzk5WGs?oc=5",
-      "date": "Fri, 11 Dec 2026 05:16:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
