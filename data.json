@@ -1,26 +1,26 @@
 {
-  "updated_at": "11.12.2026 21:23 SEČ",
+  "updated_at": "11.12.2026 22:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.01,
-  "change_pct": 0.91,
+  "price": 4.003,
+  "change_pct": 0.73,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "score": 56,
   "plan": {
-    "entry": 4.01,
-    "sl": 3.923,
-    "tp1": 4.126,
-    "tp2": 4.212,
+    "entry": 4.003,
+    "sl": 3.92,
+    "tp1": 4.114,
+    "tp2": 4.197,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.994)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.995)."
   },
   "indicators": {
-    "ema20": 3.994,
-    "ema50": 3.898,
-    "ema200": 3.678,
-    "rsi": 56.1,
-    "macd": 0.0299,
-    "atr": 0.058
+    "ema20": 3.995,
+    "ema50": 3.902,
+    "ema200": 3.682,
+    "rsi": 54.9,
+    "macd": 0.0273,
+    "atr": 0.055
   },
   "levels": {
     "r2": 4.313,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.010) je nad D1 EMA50 (3.279)."
+      "text": "Denní trend (D1) je býčí: cena (4.003) je nad D1 EMA50 (3.279)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.994) > EMA50 (3.898)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.995) > EMA50 (3.902)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.678)."
+      "text": "Cena se drží nad H1 EMA200 (3.682)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 56.1 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 54.9 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -94,6 +94,12 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Proposed $5 billion natural gas pipeline would cross Tri-State - 14 News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUNhM0pyaVZuc0oyUldERU5NRENvMGxtenBlR1VFOVlDTjd4RHN5VW9UeGpjWnRVbDhNdjhndUxaQnVPdjV2REt4eXNVV216TzRxQUIyTVF6V2NCZ0ZSRjRNcDRrNkFId1NWdmJqSWVmekstaHcxX3p0clA0dG1VR091SlJ1MGxTUmdMVFhxR2lPLWxuN2VkX09NN00?oc=5",
+      "date": "Fri, 11 Dec 2026 21:07:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Bears Fighting to Foil $4 Foray as Short Squeeze Tightens - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb05nb2M0Y2h0Q1N3dDRDUE1DSkhYVGsyZDI3U3ZYYTFZbGsyXzMzMkJlSGh1X3hZWWpXeEROUktCY0pHMzR0TmI3UnFiT0pxUWVjNWQwM21pRkdWMmJWQkpqLTg1UGlJMXVLY3JybzVVQks1YlNOX0haRXh1cDluRE1NT2ZVNWhpUWNsMWJWVUtaNDlWbUxLVEt5NC1aUzRwQU9reA?oc=5",
       "date": "Fri, 11 Dec 2026 13:42:35 GMT",
@@ -106,28 +112,22 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "PUC urges natural gas customers to prepare for higher winter bills - WPXI",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEE1TFdjOHRVQ3E3clZQazRJZ0lOTzhCNzJ2amRkUi05UUpTTEk1Qm9LdHBQaEJoU040RmgyOHdtNjk4czV5d2xsMEctVzg4RV9BN0hvb19palpKcnZaX29hYkFsaXY4OVlwOU9YSkNvRzAwekhaOUxJRkRoeDNPSGljc092ODZ4TjNmLXZEeHUzQ2Vyc3RMMEF1Vll2enFpSEg3LXVHcE1tbExlTFBkQnBVTVN3U1Q5YURB0gHPAUFVX3lxTFBsdWZaTEI4SWxPWVRuZ1gxdTBoYWpIalpRT05CWGVkS1p0Z3laMVZFMTd0eUxncGN5Ui1wSWc4cXVEUFBtNXFKZDBJYTJfTDRrWW9DeFkteGh5UnF6akVOMXNOUm93QzJSMUdqdEpDeGhLVWMtcDhFRzhNQUgzWXhxMDhrZVRlbUNTakRzUXVLTDRuUTNxc21CLWhmbDZGX2ZHd05Ya1ItcUdpN041ZTRuUGRwczVTeXNodDVQWnM1bmdYYlI3T3hQekZVUmtmUQ?oc=5",
+      "date": "Fri, 11 Dec 2026 19:38:46 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Breakout Rally Targets $4.38 Resistance - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2YxdzY4cHh4cnc5X1o3cWJ2dDJMa2ItT2htMW5CbndHRmpwcHdHOXgtdGcydkNKTkFoSTZyTWVQcXU1ZzZyUlRMTVZDVUU3SFRKc1NhbFk2cnNkaGF2YUtkMDd3NUo5REpjM2UyNHZ1aVdSWVFaSENROER0ei1GMkRsLXVCOGxaY1ZubjRJUEJ4SmhuYlE5UFJ4U0I3YkJDTjVfcTR4ZWpBRXBjMVJjZFpENFFXekk?oc=5",
+      "date": "Fri, 11 Dec 2026 21:47:40 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
       "date": "Fri, 11 Dec 2026 12:19:21 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Mayors across the Carolinas proclaim Dec. 12 ‘Share the Warmth Day’ to highlight energy bill assistance available to neighbors in need - Duke Energy | News Center",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbGNKbE9ZN3VwazBmekhJRWRmVkg4bU1CM1d4ODQycW1MeDhnaWJEMEpaVWxWeUVKbHloUmZIRkFpNXhVTGNhc1NuT0I3cEpqQkRQV2NQZm1xVTZkVXN0b1lPa2VQbU9fQkFwQ1ZqSzlPVkVXSVJTeU53RGN0UGFMR0tVWHNOLTZHb01nM1lmeEhldnFaX0w1M2dQWG9KcHY1SHVVN3NJckV3MnQ0bmN6dzhUZjF1Z3RKOGpFSTFKLTdadkU0YkRUSnFrXzdlT3RERV83ZGlEU00zYkhTVktTR2JDV3hMZ0R1UnBFM0JRY21PT2xzaFF2TnZDdzFJUQ?oc=5",
-      "date": "Fri, 11 Dec 2026 15:17:33 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "BEYOND THE PIPELINE: Propane Extends America’s Natural Gas Advantage Beyond the Pipeline - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGZCcm13cUEyZzZad0JaNlRFT0R5NEFIQzF2ZkFkVXUxRWtfN3pNbXVWbXhpWGZtZk5GN0hKaUZwNkhPbTVid01HdWJSWkJxaURXTXFycXFWMVFsUlZnNXVoSVlhSGtwdkNJemtYYWJaV0lKbElsT0lLcmdudk9MdHBJUkNfeXV6XzEzUzVHYmowRXJsV2xmMEgzNHVpVjAtTW1DdnVid0NaUW41Y2JmRWROQ1Qtb0l1?oc=5",
-      "date": "Fri, 11 Dec 2026 08:29:54 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: I Stay Bullish as $4 Resistance Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjh4ejc3aTc1RlRGRkc0cXRPOW94YVpaMDdoNHdOdWNrMHphQk1jMnhnV3c3dUd0OTR2X1dvaV8tcUxtbkNDSWpVLXphY0p5bl9RUnBBMG92bl9kMGZ6a1JBZXlVQ1dwVXF5dlpCZjkxVDIxM05YckNybERjODZld2tmQTNCSm1uWHZ4bkZYd2dQOTI2eUo4bnBMbVBGRkZnYnNlQzdhUUJweEJid1ZNcWR5a0k?oc=5",
-      "date": "Fri, 11 Dec 2026 13:20:06 GMT",
-      "sentiment": "BULLISH"
     }
   ]
 }
