@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12.2026 02:16 SEČ",
+  "updated_at": "11.12.2026 04:25 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 4.029,
   "change_pct": 10.44,
@@ -8,19 +8,19 @@
   "score": 30,
   "plan": {
     "entry": 4.029,
-    "sl": 3.964,
+    "sl": 3.963,
     "tp1": 4.116,
-    "tp2": 4.181,
+    "tp2": 4.182,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.892)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.919)."
   },
   "indicators": {
-    "ema20": 3.892,
-    "ema50": 3.764,
-    "ema200": 3.607,
-    "rsi": 77.3,
-    "macd": 0.1008,
-    "atr": 0.043
+    "ema20": 3.919,
+    "ema50": 3.785,
+    "ema200": 3.616,
+    "rsi": 72.8,
+    "macd": 0.0978,
+    "atr": 0.044
   },
   "levels": {
     "r2": 3.819,
@@ -58,15 +58,15 @@
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.892) > EMA50 (3.764)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.919) > EMA50 (3.785)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.607)."
+      "text": "Cena se drží nad H1 EMA200 (3.616)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) je překoupené (77.3) – riziko korekce."
+      "text": "RSI (14) je překoupené (72.8) – riziko korekce."
     },
     {
       "type": "neutral",
@@ -80,6 +80,18 @@
   "warnings": [],
   "news": [
     {
+      "title": "Commanders allowed to use ‘some' natural gas at the new RFK Stadium - NBC4 Washington",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjNQeU9KM1pTS3hRTVZmWWRleTRRM2xXeHAtZlE1YXFiaVdYVkxMMl9COWI4bTJkYUl3R0dvZVlreF9ZSXZHNXp0Y3JxT29CVVJQMHdQcEluSy02YXJqUmdWWXpmREQ5cnQ0b1ViQmZWOHNLVzB2aDNKQXljemQ2YU5Xd0lWZGp3TW1tX1RHdmoyNlpESGxUSFM0RWtCV2VNcFVVeTh1enRad2J2bE5raFZGWm8xQdIBvgFBVV95cUxQbDJ5ZUh1TWppT1hMdnZYUEhxVDVTUE15d0VGYThkS0NicmhQcGlITkdsWlp5bFcwS3V1cFNFU3NJWWlDbVREcWdUekJIZnZKWldBN2ZyQnQwV1p3c24tYTdTRFBFV2xvbTFPOS13Rkl0Q1B4M29zdW50RTloWlNLQnRIWUNVOHl0eFRldkJTWS1GczRpMWUwY2lSNzY1dmxUZDFRMjhTT1N2cE9ueEZXUm9EbnhsR2JOSGRYWUNR?oc=5",
+      "date": "Fri, 11 Dec 2026 01:45:56 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Roads reopen after natural gas leak closes streets in Salem - Statesman Journal",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1lLQkhUN2lHXzhwYjVlT3IzeVZzXzhkZkwzZG8wNEtmamxMcXh1aHJIc3lOUkV2c2pxLXZLOXROanFpZkw2aWtIUm5jX2wxRVpYMWU0bkpReGNVRGV4ZVFxc29jak9kMndJb2wyNi1IV2F2eW1UT1hHNVcxYXFfUThhUUpzYVlQRUxybW9UT041MGFuQ1llbEVicEZaZDI5YUZZemNJZ2VxSUFSaVhub2s3SWc?oc=5",
+      "date": "Thu, 10 Dec 2026 23:55:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Traders Cast Aside Wimpy Storage Print, Send Natural Gas Futures Flying Toward $4 - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbU9QbU9NVlcyMkE4dGJwUUNodFB0cE5aZ1lBZDdJX3kwaVJLMnYtTUVFdG1UTm8xSGstRnd4a2JzUENMQ0lsN2dVV1NLVWNRVDFyWldoMElsYVVxU20wRVBGYWRBMndFNFBNck9kSWhkTUw0REdQOU1iX25ZR1VRdFF6aFZMbWtIZ0Q2Q2tzLVhGOW5VR3RQb1I0NlNyQUZyT0dPYUF6UV9hamNjNFBvdmhlQQ?oc=5",
       "date": "Thu, 10 Dec 2026 19:57:49 GMT",
@@ -92,40 +104,28 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural gas plants for massive Ohio data center project draw support, criticism - FOX19 | Cincinnati",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1ZMLXpDYUhtVG1WUkpHbUxMUFd3OWJ1NDczZTZHRnhRcTE3UWEydUxqcTdVeE9vOExFZVA5RHFWN0ppQ1JQaERPSzRBVWxJRDN3QzgzSGVfS3JaMmtaemJla3BmbUlPUzMwZ1RoaG82YS1FMTFhMXh5VXE4OWoybWw2THNQMVNtX1Zkck1CVUtjUlBkcmwzY0gzTU5Rc1ZSSHFtVnMwWWFPVW5D?oc=5",
+      "date": "Fri, 11 Dec 2026 03:02:00 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural Gas Storage Capacity: Affordability Answer To Demand Spikes - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUMxREtLUTliOHJMdmJJOGJBN2NvVXI3aVdySGxvc0JBWnlSSUVlTW9XSG5zXzJMdGdFd1V4TnY5VjJ1Zk5lREhOYVRLOUh5MlZaVUhFdVpjN1B6dmxVVVdwVENjWS1tVXR2S0tWUVRoa3dFWmxlakdYSExGMW5sNnV1bmlfSTBoSDJpTHZJTlpmbl9EUEJQMGQ4RTdtbFpDVUotSkl4Q2lacnNjcmVHQVdldldWNHlO?oc=5",
       "date": "Thu, 10 Dec 2026 15:30:50 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Commanders allowed to use ‘some' natural gas at the new RFK Stadium - NBC4 Washington",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3V1WldkVUxfMmp6X29FcElHNTJiZWtqVVp4VlFMS3dONmFWd040TV92X3drb2tIVnNaVTlOYVhQTmlLUjFXR0JULVBma3VXWnMxdTN3dkhWMzJqZzhiZlN3T19LS1AyZ3Y3OEEyeENMaXJKM1hkdW9OWTVJWUh3RXZSQnI1R1ZUVHVRRTNNXzU2SUlaYzJhUFZOY0NNbHBZZkhYdVRGeHVCd3ROQkZlMDV1SXhZb05RY3R6dmxn0gHGAUFVX3lxTE4wNFQzVWs1dDBfVS1sdk9lQ3NTeEY4UVNaLWdMMWs2ZktHUTEzTE0tdHJUM3pFQXU4c193WFhLeWlEV0c2RGxqWnhWYmdrZ29kclNDaFRReGoxd3pUMzEzR094cnB0MzVDTXZiMEh1VC1NbC1Lb3lSLV93N25KRDZ4S3ctd0FXeDdpbTFCWEw2SWpHdEZqTWV0djBaR1JSLVpkWDJ6cDBrblp3VzVmc1llYlFPbzR5ZnBzeVZfU2tDMkVJU2tSdw?oc=5",
-      "date": "Fri, 11 Dec 2026 00:27:05 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Price Forecast: Breakout Accelerates Toward $4.38 - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGdKNzgwbUZRZF9oZnFqUXA2RkpZZjRfM0Q2NVBvUVBwN1FreUhJX3RLNEtEYmlmUjFRRzhKamxBNXBqVEZTb0E4aVhRZWY3eFFvcUU4eUZMWVBpbG92aTltV1Jxc0taME1sdGRMYy1xVEI4V0ItSGcxWURZWjVrSTdDaEFaTEluT2tCNzNUTHhZcTlPTFVWenQ5UjdTQjZ2djZiUkMwT25TcUFuZ0Jr?oc=5",
-      "date": "Thu, 10 Dec 2026 22:03:07 GMT",
+      "date": "Fri, 11 Dec 2026 01:30:01 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Editorial | Inform people about the natural gas alarm law - Queens Post",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmc2VFNSSHFoc2VvLTYxcjcxU2VKbldVTjk0aDlyc2FhQ0VQdUNhbFZCU2FCQ3NCTTJmUk1aWTVVa3VfRk9MUnhUVDZaS21MRjVHczJnam1KUkRSNGRSUWV0N3ZlUDdiZkhRd29zMzZJRjVobTdka19wR0liM1RySU51cTVfTVE?oc=5",
-      "date": "Thu, 10 Dec 2026 21:25:08 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Scarcity Drives the Next Wave of Gas-to-Power Investment, M&A - Hart Energy",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRTFHc3A4S1JnWFJUcXk0RkdNdWRHOFVUT3Eta0NHbS1QNkUxYmVVTHY2Wmk2TUhsRVlnYUZhOUVKZ0EtdTFYVWl0dFhRb3NCckRMSzl4a3Bxa2czMXQ3NVVfQ05xbWpZU1lHYk50QmJwRWZDZFF6amdYRlRwMFYwYXNvT2FYR3N6RnlhWHJZYUduU2RzeHZOS3NuenBZUURIY2JlT2JpR2xoekRqXzIyZEN1UQ?oc=5",
-      "date": "Fri, 11 Dec 2026 01:13:40 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "IUC hearings underway for Alliant Energy’s natural gas plant - Business Record",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQODB5MXVPelA2ek1jc0ZrU3Rpa1JuRk9obk9KMkZrbmJTU3pmUlRjR3dFMEhrNGQ4U0hXaFZyOGZXQ2R2YVVlbWpKY21pMkpDOXRaUDFZOUlPNDlNdmJCUjlYekdNYmw5eFVtMmJiTFRhSnQ1al9JYVVwQ0ladnZxcmR0MGZSVFVOa2pMOWxnWG9ULTAyblE?oc=5",
-      "date": "Thu, 10 Dec 2026 16:57:55 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "3 US Natural Gas Stocks Building The Next Pipeline Growth Cycle - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPek13a25WdThSOTZiX0RnVmRMVXdrWi1vRURlb0xqdDl0Z3ZINmtJY2dacVB2RkNLMG5EY2JRY2FrQ3NUb3ZrSFc2dGFJdjhSVngtQjNVd194Rmh1TXFsYzg3UERqVC1KaWFZUUhpNW9Fc2pYTzhyNHRnUWM3Z1ZZY3dtU284bm8?oc=5",
+      "date": "Fri, 11 Dec 2026 01:19:00 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
