@@ -1,26 +1,26 @@
 {
-  "updated_at": "14.12.2026 20:16 SEČ",
+  "updated_at": "14.12.2026 22:09 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.972,
-  "change_pct": 0.03,
+  "price": 3.915,
+  "change_pct": -1.41,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 59,
+  "score": 47,
   "plan": {
-    "entry": 3.972,
-    "sl": 3.889,
-    "tp1": 4.082,
-    "tp2": 4.165,
+    "entry": 3.915,
+    "sl": 3.834,
+    "tp1": 4.023,
+    "tp2": 4.104,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.909)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.905)."
   },
   "indicators": {
-    "ema20": 3.909,
-    "ema50": 3.899,
-    "ema200": 3.722,
-    "rsi": 57.8,
-    "macd": -0.0109,
-    "atr": 0.055
+    "ema20": 3.905,
+    "ema50": 3.897,
+    "ema200": 3.724,
+    "rsi": 50.8,
+    "macd": -0.0123,
+    "atr": 0.054
   },
   "levels": {
     "r2": 4.192,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.972) je nad D1 EMA50 (3.305)."
+      "text": "Denní trend (D1) je býčí: cena (3.915) je nad D1 EMA50 (3.303)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.909) > EMA50 (3.899)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.905) > EMA50 (3.897)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.722)."
+      "text": "Cena se drží nad H1 EMA200 (3.724)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 57.8 – zdravé nákupní momentum."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (50.8)."
     },
     {
       "type": "bull",
@@ -98,21 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EQT CEO Toby Rice talks data centers' power needs, natural gas demand - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
-      "date": "Mon, 14 Dec 2026 17:34:27 GMT",
+      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
+      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Futures Gap Lower as Warmer Models Sap Short-Covering Rally - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFhNQ3lGdjF2aElRYjYxMkNxM290RGpqekE3REhSR3JfVW54MXZCYWotZUxLR09vTE05Mk5kQTlFVmxSb2tVNmdWbWRRcUpPdzVpRzd6TXpNVWNmTzd5Z0RXRlFWdGR3Ul9EeW9VNk0xazlERVVVNE1TMzJQT2pZV0JfRzlPTllkQkVlWm9pSlhHYjdUajBwbVh3dG5IRVoyc2FTOEtaT1M?oc=5",
-      "date": "Mon, 14 Dec 2026 13:42:50 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
-      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
+      "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
+      "date": "Mon, 14 Dec 2026 17:53:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,10 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Comment Period Extended for Proposed Natural Gas Safety Standards - Legis1",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXNEJtYXRSNm85UmFQZ19tbEJGYW5VX3d1U1l5QW8zOGZBNUt5TkxNR251cksxUXdpemVUR2NBMTdma0lTcjNCNVRiVUhOZEtTVFZYQzIzU1hCY3k5X0xMRkNtLWVXNkhMOWNZOUJQRzkwdDhBbDgtVg?oc=5",
-      "date": "Mon, 14 Dec 2026 17:26:15 GMT",
+      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
+      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Faces Supply Surplus After Failed $4 Close - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjJyR0RoUG8zdlFGd0pMMTd6SWUtdXdxejMxNk1pNXAtbWkxZktxNDctekZPTmVUd293OFVqVVdTdDFtZl9Qd1lZV3I5NDUzYWJ5azZUSi12YkpqTV85T3NoMzJ4OHdrSXozWWtBdEp3RXFDZnRocF83TzlrTTJsVFMtdmdJY2lCQ2pTdTJIU01OQVVJX1pxWTZFZUJUVGFWdjlzVUhPMA?oc=5",
+      "date": "Mon, 14 Dec 2026 14:42:21 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
