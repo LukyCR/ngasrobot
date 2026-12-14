@@ -1,13 +1,13 @@
 {
-  "updated_at": "14.12.2026 10:32 SEČ",
+  "updated_at": "14.12.2026 12:49 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.927,
-  "change_pct": -1.11,
+  "price": 3.916,
+  "change_pct": -1.39,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 11,
+  "score": 8,
   "plan": {
-    "entry": 3.927,
+    "entry": 3.916,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.941,
+    "ema20": 3.934,
     "ema50": 3.905,
-    "ema200": 3.705,
-    "rsi": 47.6,
-    "macd": -0.0096,
-    "atr": 0.049
+    "ema200": 3.709,
+    "rsi": 46.5,
+    "macd": -0.012,
+    "atr": 0.048
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.927) je nad D1 EMA50 (3.303)."
+      "text": "Denní trend (D1) je býčí: cena (3.916) je nad D1 EMA50 (3.303)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.705)."
+      "text": "Cena se drží nad H1 EMA200 (3.709)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 47.6 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 46.5 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -84,6 +84,18 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
       "date": "Fri, 11 Dec 2026 22:39:49 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Dec 15, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1FXT3M3bWJCSTQ5VzZjaEhCN1ZEMXExVHdJTkdWVHFYaDZxZ3F0YlpLMi10NVVUNHRLa2diRHdoQzRJc3g2UEV3UFdkY0JSZklkU1l1Y1drSjNVNFByRWRXTjlpQnIwaXBCYjF6NkgxemN5Y29DVXlhVUJlQmVISVJ2UnRtXzBBVmFGUmh3bWEwOGhjODREMno4NHVsazZYbzRGZ3BrS3A5MkZyTXF6ajZQTFh5SGgwRmY0c19OVk4waXp0?oc=5",
+      "date": "Mon, 14 Dec 2026 10:20:22 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "European Natural Gas Prices Fall to Two-Month Lows Despite Middle East Tensions and Winter Energy Supply Concerns - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV05nSkVVWnNFeXljc2lIQXB5RkxBcmVaS3hLek5yM2RFQjdTTkR3UjFlXzV1eXctc3p5VDFYc1FhcVNUUUZyMHZWWWRKdGE0XzNwRE45MS1MR3RlZmktU0tkNHYzbms3X08wQTJITmVpbGhUakZPN3htUFFfbkdMUVA1ZkpvbDRR?oc=5",
+      "date": "Mon, 14 Dec 2026 11:25:59 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
@@ -110,21 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
-      "date": "Sun, 13 Dec 2026 13:18:02 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "OPINION: Why New Jersey needs the NESE natural gas pipeline - NJBIZ",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yaGtxXzVCZHFUeGlrbG8yN3B1ZkkxU0ZjWlVNdEZiVFUyRWUtNmJKeEpPUkJGb05GZEMxVkpYWXlWQkt6Tm5NNFE1My1SZkt1ZGhLdi1YV3Z0cklFbDRoQmRaM3VGNnNybGVaU21OUlo2QUE1dWxZ?oc=5",
-      "date": "Mon, 14 Dec 2026 05:08:41 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "BP reaches deal with Azerbaijan’s SOCAR on U.S. natural gas assets (BP) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORHh4ZktxWVZudU5heFBHd0U2RGtsQ0Zwbjh6M3BJVnFjSEJSVDZXcXlPVWF0WmZDc2RmdlB1Q09JT1pGREUxdzg2aTdXcGdmM3lEbXlPS1diWlZBMVdSUzV4YmJTMElFcUJsUFhWV3lGbkJYS0VjOHRUSkI1Y21RWDUzZWt2b2ozbjBxVE5TTVJfajRsaU1TUjZKNFNFOXFWMTllbExR?oc=5",
-      "date": "Sun, 13 Dec 2026 20:57:24 GMT",
+      "date": "Mon, 14 Dec 2026 05:17:41 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
