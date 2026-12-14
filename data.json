@@ -1,26 +1,26 @@
 {
-  "updated_at": "14.12.2026 18:29 SEČ",
+  "updated_at": "14.12.2026 20:16 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.854,
-  "change_pct": -2.95,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 2,
+  "price": 3.972,
+  "change_pct": 0.03,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 59,
   "plan": {
-    "entry": 3.854,
-    "sl": 3.879,
-    "tp1": 4.081,
-    "tp2": 4.192,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
+    "entry": 3.972,
+    "sl": 3.889,
+    "tp1": 4.082,
+    "tp2": 4.165,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.909)."
   },
   "indicators": {
-    "ema20": 3.898,
-    "ema50": 3.894,
-    "ema200": 3.718,
-    "rsi": 42.0,
-    "macd": -0.0258,
-    "atr": 0.051
+    "ema20": 3.909,
+    "ema50": 3.899,
+    "ema200": 3.722,
+    "rsi": 57.8,
+    "macd": -0.0109,
+    "atr": 0.055
   },
   "levels": {
     "r2": 4.192,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.854) je nad D1 EMA50 (3.300)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.972) je nad D1 EMA50 (3.305)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.718)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.909) > EMA50 (3.899)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 42.0 – převládá prodejní tlak."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.722)."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 57.8 – zdravé nákupní momentum."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -92,9 +92,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
-      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
+      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
+      "date": "Mon, 14 Dec 2026 13:41:27 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "EQT CEO Toby Rice talks data centers' power needs, natural gas demand - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
+      "date": "Mon, 14 Dec 2026 17:34:27 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,27 +110,21 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural Gas Faces Supply Surplus After Failed $4 Close - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjJyR0RoUG8zdlFGd0pMMTd6SWUtdXdxejMxNk1pNXAtbWkxZktxNDctekZPTmVUd293OFVqVVdTdDFtZl9Qd1lZV3I5NDUzYWJ5azZUSi12YkpqTV85T3NoMzJ4OHdrSXozWWtBdEp3RXFDZnRocF83TzlrTTJsVFMtdmdJY2lCQ2pTdTJIU01OQVVJX1pxWTZFZUJUVGFWdjlzVUhPMA?oc=5",
-      "date": "Mon, 14 Dec 2026 14:42:21 GMT",
-      "sentiment": "BEARISH"
+      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
+      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 15, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1FXT3M3bWJCSTQ5VzZjaEhCN1ZEMXExVHdJTkdWVHFYaDZxZ3F0YlpLMi10NVVUNHRLa2diRHdoQzRJc3g2UEV3UFdkY0JSZklkU1l1Y1drSjNVNFByRWRXTjlpQnIwaXBCYjF6NkgxemN5Y29DVXlhVUJlQmVISVJ2UnRtXzBBVmFGUmh3bWEwOGhjODREMno4NHVsazZYbzRGZ3BrS3A5MkZyTXF6ajZQTFh5SGgwRmY0c19OVk4waXp0?oc=5",
-      "date": "Mon, 14 Dec 2026 10:20:22 GMT",
+      "title": "BP's US shale unit sells some natural gas assets to SOCAR - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHZGUzIwWnVScDJReEp0eXcycDAzaVJVVFUzdVpyNHlQX21nRlJIVU1GVlFYejZONS01Z05QOEJNWUtBdEFIS0Q2cmxqWjRMVi1JTjk5aVpyUkEyNHJnVXU1ek55S1BaY0twdTRUaGpDWEJfZUdkNVpmcjhQcWpXNmhsaVJwd2JYNERmLVR5dUlRRzZrdkRFdFpXVW5yWmp6Z1J0YjRwUE9XelRKZElVWWpCbVRwcVh6R3c?oc=5",
+      "date": "Mon, 14 Dec 2026 17:40:32 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Comment Period Extended for Proposed Natural Gas Safety Standards - Legis1",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXNEJtYXRSNm85UmFQZ19tbEJGYW5VX3d1U1l5QW8zOGZBNUt5TkxNR251cksxUXdpemVUR2NBMTdma0lTcjNCNVRiVUhOZEtTVFZYQzIzU1hCY3k5X0xMRkNtLWVXNkhMOWNZOUJQRzkwdDhBbDgtVg?oc=5",
-      "date": "Mon, 14 Dec 2026 16:58:48 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Extends Weekly Gains, Hits Highest Since January - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkZCdUpHUG1nRmRvVXRiX2loTUhSX2YxUWVidXJYd3VxZV9ZTXpHRDRVZkR0T1I1eVVkQW5QY3MydWw1d1dfX0drZUJsS29EZ0FNSVBhZkFjbWdScWpYZ2N2VVEzUnhTWVAzWm55TXFUckNNU0U3Q24tUnNNZHZrTjl2VkdVTUVQcEtGMTVzdzlOWV8xYnplUEh2M3YyT29NSGIyU20wWXJOZEhhRWIzN1EzdERTUQ?oc=5",
-      "date": "Mon, 14 Dec 2026 14:24:00 GMT",
+      "date": "Mon, 14 Dec 2026 17:26:15 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
