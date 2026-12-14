@@ -1,13 +1,13 @@
 {
-  "updated_at": "14.12.2026 16:49 SEČ",
+  "updated_at": "14.12.2026 18:29 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.88,
-  "change_pct": -2.29,
+  "price": 3.854,
+  "change_pct": -2.95,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 5,
+  "score": 2,
   "plan": {
-    "entry": 3.88,
+    "entry": 3.854,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.91,
-    "ema50": 3.898,
-    "ema200": 3.715,
-    "rsi": 44.7,
-    "macd": -0.0224,
-    "atr": 0.053
+    "ema20": 3.898,
+    "ema50": 3.894,
+    "ema200": 3.718,
+    "rsi": 42.0,
+    "macd": -0.0258,
+    "atr": 0.051
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.880) je nad D1 EMA50 (3.301)."
+      "text": "Denní trend (D1) je býčí: cena (3.854) je nad D1 EMA50 (3.300)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.715)."
+      "text": "Cena se drží nad H1 EMA200 (3.718)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 44.7 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 42.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -77,9 +77,7 @@
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
@@ -94,22 +92,22 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Futures Gap Lower as Warmer Models Sap Short-Covering Rally - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFhNQ3lGdjF2aElRYjYxMkNxM290RGpqekE3REhSR3JfVW54MXZCYWotZUxLR09vTE05Mk5kQTlFVmxSb2tVNmdWbWRRcUpPdzVpRzd6TXpNVWNmTzd5Z0RXRlFWdGR3Ul9EeW9VNk0xazlERVVVNE1TMzJQT2pZV0JfRzlPTllkQkVlWm9pSlhHYjdUajBwbVh3dG5IRVoyc2FTOEtaT1M?oc=5",
-      "date": "Mon, 14 Dec 2026 13:42:50 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
       "date": "Mon, 14 Dec 2026 13:55:20 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Weekly Forecast Hinges on Weather and EIA Storage Report - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeG9MOU1GM2txYlRsYVhBbF9NbjdISzB1cU9JLTV0ZXE4TGkwUXJLTzdYN3I5RkY3MjN2VkVNLVQ4bXl0VDgwcGp2RlpWMVBxUE01b1p0a3hKbUtmYjlnTVRwV3VvaGcxbUpkSmVxMXBIMXRWdzB0dTc2eUltaE1WaUZ4QTVQY3A0dV9qMllOTmwwTS1nOXRudUN1ZXpvUkVvUlhGME5DYkJ4aEcyMkk4RGE5YWdZMlBRLUJJSWVxdWo5UQ?oc=5",
-      "date": "Mon, 14 Dec 2026 13:51:45 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Futures Gap Lower as Warmer Models Sap Short-Covering Rally - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFhNQ3lGdjF2aElRYjYxMkNxM290RGpqekE3REhSR3JfVW54MXZCYWotZUxLR09vTE05Mk5kQTlFVmxSb2tVNmdWbWRRcUpPdzVpRzd6TXpNVWNmTzd5Z0RXRlFWdGR3Ul9EeW9VNk0xazlERVVVNE1TMzJQT2pZV0JfRzlPTllkQkVlWm9pSlhHYjdUajBwbVh3dG5IRVoyc2FTOEtaT1M?oc=5",
+      "date": "Mon, 14 Dec 2026 13:42:50 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas Faces Supply Surplus After Failed $4 Close - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjJyR0RoUG8zdlFGd0pMMTd6SWUtdXdxejMxNk1pNXAtbWkxZktxNDctekZPTmVUd293OFVqVVdTdDFtZl9Qd1lZV3I5NDUzYWJ5azZUSi12YkpqTV85T3NoMzJ4OHdrSXozWWtBdEp3RXFDZnRocF83TzlrTTJsVFMtdmdJY2lCQ2pTdTJIU01OQVVJX1pxWTZFZUJUVGFWdjlzVUhPMA?oc=5",
+      "date": "Mon, 14 Dec 2026 14:42:21 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Natural gas price on Dec 15, 2026 at 5:00 PM EST - Robinhood",
@@ -118,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Southern Natural Gas Company submits pre-filing requests for 470-mile pipeline - News Channel 5 Nashville",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXJJZ1JaWGpwT3BMTVdMYjJkbm8wUUdxUTR0cHFwV3RkVjJlU3RfaGtDOElNNHpJSVNzQ3Z2dk05M2tkaFJpckwtSHpvSTB2OHlNSi1vNV9MQ0RmbEVrNkZwTTNYNEkteUZ5TGVFR3NfUmtTMnFPUGZTT0Z2dXZTQUMta2U1aFM4SUR0dXNkUnNZYTNsOE1Gd0s0RGdlLUQ5YjdzRlZnYWJKbnp2Wi1Ib3Z3?oc=5",
-      "date": "Mon, 14 Dec 2026 14:27:04 GMT",
+      "title": "Comment Period Extended for Proposed Natural Gas Safety Standards - Legis1",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXNEJtYXRSNm85UmFQZ19tbEJGYW5VX3d1U1l5QW8zOGZBNUt5TkxNR251cksxUXdpemVUR2NBMTdma0lTcjNCNVRiVUhOZEtTVFZYQzIzU1hCY3k5X0xMRkNtLWVXNkhMOWNZOUJQRzkwdDhBbDgtVg?oc=5",
+      "date": "Mon, 14 Dec 2026 16:58:48 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBydC1faXJxQmFfRFpFdDFrbFA2Mm1LNGRTXzJ2YXVJcy16ZDdnNFgxOEdKeGNwVUNCS2xNLTVDOUZRT2R3YjZnVk12bTZyeE0wQ2o0Y0toLVVwd1RySm1JVHk0ZGVNYlJTSGVoNVJacDBjLXZ0MUduZTMzeVFPbnlpdjRDMzlwbWRsZkNxeEFHUTRqWF9lMTJ0TWRFMzQ?oc=5",
-      "date": "Mon, 14 Dec 2026 08:05:17 GMT",
+      "title": "Natural Gas Extends Weekly Gains, Hits Highest Since January - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkZCdUpHUG1nRmRvVXRiX2loTUhSX2YxUWVidXJYd3VxZV9ZTXpHRDRVZkR0T1I1eVVkQW5QY3MydWw1d1dfX0drZUJsS29EZ0FNSVBhZkFjbWdScWpYZ2N2VVEzUnhTWVAzWm55TXFUckNNU0U3Q24tUnNNZHZrTjl2VkdVTUVQcEtGMTVzdzlOWV8xYnplUEh2M3YyT29NSGIyU20wWXJOZEhhRWIzN1EzdERTUQ?oc=5",
+      "date": "Mon, 14 Dec 2026 14:24:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
