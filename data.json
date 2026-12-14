@@ -1,13 +1,13 @@
 {
-  "updated_at": "14.12.2026 04:25 SEČ",
+  "updated_at": "14.12.2026 06:34 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.898,
-  "change_pct": -1.84,
+  "price": 3.917,
+  "change_pct": -1.36,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 11,
   "plan": {
-    "entry": 3.898,
+    "entry": 3.917,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.952,
+    "ema20": 3.954,
     "ema50": 3.899,
     "ema200": 3.692,
-    "rsi": 41.6,
-    "macd": -0.0103,
-    "atr": 0.05
+    "rsi": 44.9,
+    "macd": -0.0089,
+    "atr": 0.052
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.898) je nad D1 EMA50 (3.302)."
+      "text": "Denní trend (D1) je býčí: cena (3.917) je nad D1 EMA50 (3.303)."
     },
     {
       "type": "neutral",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 41.6 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 44.9 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -88,7 +88,7 @@
     {
       "title": "Natural Gas News: Short Covering Fuels Rally as January Cold Remains in Focus - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzFuNzhqQzNXU3ZDRFRoRlZhMmJUVGVJX2RDZkVfQU9NSk5DTFU5bk96ZEVPa3pQWVloa2NkeFpXTHhXVTA1TUFmWExGellEMUlVTC1ob1VWUEZXV1ZSNXNkRF9VaW84U0NPaDNXVy1KZlRtNUdSZGRBZ20zaXVObHRQVzFTU2pxenBBV2k1RU9jWU9BQ1dyaUJ2R1ZkdUhlN0s3TGRfSkROVjl1SmY5bklEUDlxT2ppNVUyQlEydjVPVXFILWc?oc=5",
-      "date": "Mon, 14 Dec 2026 03:04:06 GMT",
+      "date": "Mon, 14 Dec 2026 05:02:48 GMT",
       "sentiment": "BULLISH"
     },
     {
@@ -104,15 +104,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "BP’s US shale unit reaches agreement with SOCAR for natural gas assets By Reuters - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjhnRWE1M25iUWU0b0dSdVpRWGN4cU9sNFI4cGhaSHNtZXVQR0E0MHIxQ2ZPQjhyZUZHMVhSQlhiOVBRRkhwRlR0T196YnN1NDBjNTVrc0FXX1pPVjZOUmc2dlV1MEpCdzNFeXIzdnp3bF96N01fLWxUdDRwZnJ2bXFKN20ydG53ZEhIYi1fWjM4SWc5Y3FQalFVaWdJYUVsSzhpRTNLVnhWXzBySjlwNDBFV0JuV25XT0dJbTV1YUw3M09K?oc=5",
-      "date": "Sun, 13 Dec 2026 20:31:20 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "BP's US shale unit reaches agreement with SOCAR for natural gas assets - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNXRhcDhrM1RORzdDNUc1RkFtbldYOUVfNkc5ckxoNlhVR0I0bDhXWFBvdFRRQldJZ0xrQUdmQzU0OF85NTIyVjMycXVWN21oVTkza0JBOGtSdXlyRGhsZGNoc3VaTmJ0RnRRaWNDbmtnUk5BemZSN0RLbXNUcjFDWjQtcVZMUlVJOUZtdGhQLXBwVzBuQ0Y4YnNaaU8xUjByTzItWW13QlRfOFpHOEluMDN1bkJWTlZaSUNDNG92WE1sMlpVWDF4RldSRE9HN2dYVlR6Y2trbw?oc=5",
-      "date": "Sun, 13 Dec 2026 20:18:12 GMT",
+      "title": "OPINION: Why New Jersey needs the NESE natural gas pipeline - NJBIZ",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yaGtxXzVCZHFUeGlrbG8yN3B1ZkkxU0ZjWlVNdEZiVFUyRWUtNmJKeEpPUkJGb05GZEMxVkpYWXlWQkt6Tm5NNFE1My1SZkt1ZGhLdi1YV3Z0cklFbDRoQmRaM3VGNnNybGVaU21OUlo2QUE1dWxZ?oc=5",
+      "date": "Mon, 14 Dec 2026 05:08:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
-      "date": "Mon, 14 Dec 2026 01:32:38 GMT",
+      "title": "BP’s US shale unit reaches agreement with SOCAR for natural gas assets By Reuters - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjhnRWE1M25iUWU0b0dSdVpRWGN4cU9sNFI4cGhaSHNtZXVQR0E0MHIxQ2ZPQjhyZUZHMVhSQlhiOVBRRkhwRlR0T196YnN1NDBjNTVrc0FXX1pPVjZOUmc2dlV1MEpCdzNFeXIzdnp3bF96N01fLWxUdDRwZnJ2bXFKN20ydG53ZEhIYi1fWjM4SWc5Y3FQalFVaWdJYUVsSzhpRTNLVnhWXzBySjlwNDBFV0JuV25XT0dJbTV1YUw3M09K?oc=5",
+      "date": "Sun, 13 Dec 2026 20:31:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "BP's US shale unit reaches agreement with SOCAR for natural gas assets - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNXRhcDhrM1RORzdDNUc1RkFtbldYOUVfNkc5ckxoNlhVR0I0bDhXWFBvdFRRQldJZ0xrQUdmQzU0OF85NTIyVjMycXVWN21oVTkza0JBOGtSdXlyRGhsZGNoc3VaTmJ0RnRRaWNDbmtnUk5BemZSN0RLbXNUcjFDWjQtcVZMUlVJOUZtdGhQLXBwVzBuQ0Y4YnNaaU8xUjByTzItWW13QlRfOFpHOEluMDN1bkJWTlZaSUNDNG92WE1sMlpVWDF4RldSRE9HN2dYVlR6Y2trbw?oc=5",
+      "date": "Sun, 13 Dec 2026 20:18:12 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
