@@ -1,13 +1,13 @@
 {
-  "updated_at": "14.12.2026 14:44 SEČ",
+  "updated_at": "14.12.2026 16:49 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.83,
-  "change_pct": -3.55,
+  "price": 3.88,
+  "change_pct": -2.29,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -7,
+  "score": 5,
   "plan": {
-    "entry": 3.83,
+    "entry": 3.88,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.918,
-    "ema50": 3.901,
-    "ema200": 3.712,
-    "rsi": 35.0,
-    "macd": -0.0213,
-    "atr": 0.05
+    "ema20": 3.91,
+    "ema50": 3.898,
+    "ema200": 3.715,
+    "rsi": 44.7,
+    "macd": -0.0224,
+    "atr": 0.053
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.830) je nad D1 EMA50 (3.299)."
+      "text": "Denní trend (D1) je býčí: cena (3.880) je nad D1 EMA50 (3.301)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.712)."
+      "text": "Cena se drží nad H1 EMA200 (3.715)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 35.0 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 44.7 – převládá prodejní tlak."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -88,45 +88,45 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
+      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Futures Gap Lower as Warmer Models Sap Short-Covering Rally - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFhNQ3lGdjF2aElRYjYxMkNxM290RGpqekE3REhSR3JfVW54MXZCYWotZUxLR09vTE05Mk5kQTlFVmxSb2tVNmdWbWRRcUpPdzVpRzd6TXpNVWNmTzd5Z0RXRlFWdGR3Ul9EeW9VNk0xazlERVVVNE1TMzJQT2pZV0JfRzlPTllkQkVlWm9pSlhHYjdUajBwbVh3dG5IRVoyc2FTOEtaT1M?oc=5",
+      "date": "Mon, 14 Dec 2026 13:42:50 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
+      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas News: Weekly Forecast Hinges on Weather and EIA Storage Report - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeG9MOU1GM2txYlRsYVhBbF9NbjdISzB1cU9JLTV0ZXE4TGkwUXJLTzdYN3I5RkY3MjN2VkVNLVQ4bXl0VDgwcGp2RlpWMVBxUE01b1p0a3hKbUtmYjlnTVRwV3VvaGcxbUpkSmVxMXBIMXRWdzB0dTc2eUltaE1WaUZ4QTVQY3A0dV9qMllOTmwwTS1nOXRudUN1ZXpvUkVvUlhGME5DYkJ4aEcyMkk4RGE5YWdZMlBRLUJJSWVxdWo5UQ?oc=5",
+      "date": "Mon, 14 Dec 2026 13:51:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas price on Dec 15, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU1FXT3M3bWJCSTQ5VzZjaEhCN1ZEMXExVHdJTkdWVHFYaDZxZ3F0YlpLMi10NVVUNHRLa2diRHdoQzRJc3g2UEV3UFdkY0JSZklkU1l1Y1drSjNVNFByRWRXTjlpQnIwaXBCYjF6NkgxemN5Y29DVXlhVUJlQmVISVJ2UnRtXzBBVmFGUmh3bWEwOGhjODREMno4NHVsazZYbzRGZ3BrS3A5MkZyTXF6ajZQTFh5SGgwRmY0c19OVk4waXp0?oc=5",
       "date": "Mon, 14 Dec 2026 10:20:22 GMT",
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Southern Natural Gas Company submits pre-filing requests for 470-mile pipeline - News Channel 5 Nashville",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXJJZ1JaWGpwT3BMTVdMYjJkbm8wUUdxUTR0cHFwV3RkVjJlU3RfaGtDOElNNHpJSVNzQ3Z2dk05M2tkaFJpckwtSHpvSTB2OHlNSi1vNV9MQ0RmbEVrNkZwTTNYNEkteUZ5TGVFR3NfUmtTMnFPUGZTT0Z2dXZTQUMta2U1aFM4SUR0dXNkUnNZYTNsOE1Gd0s0RGdlLUQ5YjdzRlZnYWJKbnp2Wi1Ib3Z3?oc=5",
+      "date": "Mon, 14 Dec 2026 14:27:04 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBydC1faXJxQmFfRFpFdDFrbFA2Mm1LNGRTXzJ2YXVJcy16ZDdnNFgxOEdKeGNwVUNCS2xNLTVDOUZRT2R3YjZnVk12bTZyeE0wQ2o0Y0toLVVwd1RySm1JVHk0ZGVNYlJTSGVoNVJacDBjLXZ0MUduZTMzeVFPbnlpdjRDMzlwbWRsZkNxeEFHUTRqWF9lMTJ0TWRFMzQ?oc=5",
       "date": "Mon, 14 Dec 2026 08:05:17 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "European Natural Gas Prices Fall to Two-Month Lows Despite Middle East Tensions and Winter Energy Supply Concerns - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV05nSkVVWnNFeXljc2lIQXB5RkxBcmVaS3hLek5yM2RFQjdTTkR3UjFlXzV1eXctc3p5VDFYc1FhcVNUUUZyMHZWWWRKdGE0XzNwRE45MS1MR3RlZmktU0tkNHYzbms3X08wQTJITmVpbGhUakZPN3htUFFfbkdMUVA1ZkpvbDRR?oc=5",
-      "date": "Mon, 14 Dec 2026 11:25:59 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Natural Gas Futures Gap Lower as Warmer Models Sap Short-Covering Rally - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMlV2ZVJFd1k3TVRSRWZtSEFlVzFyUVR3X2t3Q05TaUdrTkl6RFhkR0FLUGMxTE9xcGw1cXNteWtlSC1kTzV6alFBSjFaNTdOUXdQaDIyVDZDRUloMFE1Ul9ISUtmVlNnUnlXRTZKNkFIclhEZzFZa2Fad0ZiYzJyUXRmTkR5RUVrNnU1TGRrcmhWYnRLMW1DRXh3aV82ZEZJQUpKc2ppdVozQ1c1b0E?oc=5",
-      "date": "Mon, 14 Dec 2026 13:42:50 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "America's natural gas exports reshape global energy - Axios",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5",
-      "date": "Sat, 12 Dec 2026 17:31:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: Short Covering Fuels Rally as January Cold Remains in Focus - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzFuNzhqQzNXU3ZDRFRoRlZhMmJUVGVJX2RDZkVfQU9NSk5DTFU5bk96ZEVPa3pQWVloa2NkeFpXTHhXVTA1TUFmWExGellEMUlVTC1ob1VWUEZXV1ZSNXNkRF9VaW84U0NPaDNXVy1KZlRtNUdSZGRBZ20zaXVObHRQVzFTU2pxenBBV2k1RU9jWU9BQ1dyaUJ2R1ZkdUhlN0s3TGRfSkROVjl1SmY5bklEUDlxT2ppNVUyQlEydjVPVXFILWc?oc=5",
-      "date": "Mon, 14 Dec 2026 06:00:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "What's the future of natural gas power in Illinois? - AdVantageNews.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDZ1NVFEZzBYTmJVbGV0V2FyaFVxOEYwNjY4NFBtM2pZSjYyaUVHdmg2VnBwLURrbHJKNkgxLVZncWVESUtNRFl6ZWc4d3RDSlZCZ1NRMnA4NWw0UksxdFpqTXIwTGU1Q0xPdG12M2pJZ0dFY1pneDFDa0htY09GQ0NlcVVXbDlpaTlhVlotS0l1bXRWOE5IRnBodDN0ZXJnX0pQaUJ4SjlOa2xMTVBvQW1LYlNrNmN2NHFnX3RIX2FwMlF0S3ZVczlybzVkQkxtY1FYMmRVbw?oc=5",
-      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
