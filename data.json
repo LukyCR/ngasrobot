@@ -1,26 +1,26 @@
 {
-  "updated_at": "14.12.2026 22:09 SEČ",
+  "updated_at": "15.12.2026 00:13 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.915,
-  "change_pct": -1.41,
+  "price": 3.906,
+  "change_pct": -1.64,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 47,
+  "score": 53,
   "plan": {
-    "entry": 3.915,
-    "sl": 3.834,
-    "tp1": 4.023,
-    "tp2": 4.104,
+    "entry": 3.906,
+    "sl": 3.833,
+    "tp1": 4.004,
+    "tp2": 4.077,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.905)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.904)."
   },
   "indicators": {
-    "ema20": 3.905,
-    "ema50": 3.897,
-    "ema200": 3.724,
-    "rsi": 50.8,
-    "macd": -0.0123,
-    "atr": 0.054
+    "ema20": 3.904,
+    "ema50": 3.898,
+    "ema200": 3.727,
+    "rsi": 49.6,
+    "macd": -0.0101,
+    "atr": 0.049
   },
   "levels": {
     "r2": 4.192,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.915) je nad D1 EMA50 (3.303)."
+      "text": "Denní trend (D1) je býčí: cena (3.906) je nad D1 EMA50 (3.302)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.905) > EMA50 (3.897)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.904) > EMA50 (3.898)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.724)."
+      "text": "Cena se drží nad H1 EMA200 (3.727)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.8)."
+      "text": "RSI (14) na H1 je neutrální (49.6)."
     },
     {
       "type": "bull",
@@ -86,6 +86,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
+      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
       "date": "Mon, 14 Dec 2026 14:49:26 GMT",
@@ -98,12 +104,6 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
-      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
       "date": "Mon, 14 Dec 2026 17:53:16 GMT",
@@ -112,20 +112,20 @@
     {
       "title": "BP's US shale unit sells some natural gas assets to SOCAR - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHZGUzIwWnVScDJReEp0eXcycDAzaVJVVFUzdVpyNHlQX21nRlJIVU1GVlFYejZONS01Z05QOEJNWUtBdEFIS0Q2cmxqWjRMVi1JTjk5aVpyUkEyNHJnVXU1ek55S1BaY0twdTRUaGpDWEJfZUdkNVpmcjhQcWpXNmhsaVJwd2JYNERmLVR5dUlRRzZrdkRFdFpXVW5yWmp6Z1J0YjRwUE9XelRKZElVWWpCbVRwcVh6R3c?oc=5",
-      "date": "Mon, 14 Dec 2026 17:40:32 GMT",
+      "date": "Mon, 14 Dec 2026 18:47:10 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
-      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
+      "title": "Natural gas line hit in Buda - KVUE",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbVgyTDlraTAwOU11Qk5DU3lvQ1FfOEQtVTFpTHJtY1Bnd1ZBNmpXeldaNlQyTTVDd3JBNHRqT3d1Qmh2djhjODhvRlR2aVRyUGcxTV9ZeENYNzhtSmRwSV8yblFGMzRCRGMzNTQzYzh6ZHEwbVpBNXl4ZDYzYm1rUUJEVzhoQk1VNWp5MVVrUnJnOC1xdVc4MGpLUDlhcW1VRVVhZVhsUmFtbUxvLUEzMlZn?oc=5",
+      "date": "Mon, 14 Dec 2026 22:36:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Faces Supply Surplus After Failed $4 Close - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjJyR0RoUG8zdlFGd0pMMTd6SWUtdXdxejMxNk1pNXAtbWkxZktxNDctekZPTmVUd293OFVqVVdTdDFtZl9Qd1lZV3I5NDUzYWJ5azZUSi12YkpqTV85T3NoMzJ4OHdrSXozWWtBdEp3RXFDZnRocF83TzlrTTJsVFMtdmdJY2lCQ2pTdTJIU01OQVVJX1pxWTZFZUJUVGFWdjlzVUhPMA?oc=5",
-      "date": "Mon, 14 Dec 2026 14:42:21 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
+      "date": "Mon, 14 Dec 2026 22:11:58 GMT",
+      "sentiment": "BULLISH"
     }
   ]
 }
