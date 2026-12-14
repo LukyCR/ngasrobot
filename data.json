@@ -1,13 +1,13 @@
 {
-  "updated_at": "14.12.2026 06:34 SEČ",
+  "updated_at": "14.12.2026 10:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.917,
-  "change_pct": -1.36,
+  "price": 3.927,
+  "change_pct": -1.11,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 11,
   "plan": {
-    "entry": 3.917,
+    "entry": 3.927,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.954,
-    "ema50": 3.899,
-    "ema200": 3.692,
-    "rsi": 44.9,
-    "macd": -0.0089,
-    "atr": 0.052
+    "ema20": 3.941,
+    "ema50": 3.905,
+    "ema200": 3.705,
+    "rsi": 47.6,
+    "macd": -0.0096,
+    "atr": 0.049
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.917) je nad D1 EMA50 (3.303)."
+      "text": "Denní trend (D1) je býčí: cena (3.927) je nad D1 EMA50 (3.303)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.692)."
+      "text": "Cena se drží nad H1 EMA200 (3.705)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 44.9 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 47.6 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -86,21 +86,33 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Short Covering Fuels Rally as January Cold Remains in Focus - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzFuNzhqQzNXU3ZDRFRoRlZhMmJUVGVJX2RDZkVfQU9NSk5DTFU5bk96ZEVPa3pQWVloa2NkeFpXTHhXVTA1TUFmWExGellEMUlVTC1ob1VWUEZXV1ZSNXNkRF9VaW84U0NPaDNXVy1KZlRtNUdSZGRBZ20zaXVObHRQVzFTU2pxenBBV2k1RU9jWU9BQ1dyaUJ2R1ZkdUhlN0s3TGRfSkROVjl1SmY5bklEUDlxT2ppNVUyQlEydjVPVXFILWc?oc=5",
-      "date": "Mon, 14 Dec 2026 05:02:48 GMT",
-      "sentiment": "BULLISH"
+      "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBydC1faXJxQmFfRFpFdDFrbFA2Mm1LNGRTXzJ2YXVJcy16ZDdnNFgxOEdKeGNwVUNCS2xNLTVDOUZRT2R3YjZnVk12bTZyeE0wQ2o0Y0toLVVwd1RySm1JVHk0ZGVNYlJTSGVoNVJacDBjLXZ0MUduZTMzeVFPbnlpdjRDMzlwbWRsZkNxeEFHUTRqWF9lMTJ0TWRFMzQ?oc=5",
+      "date": "Mon, 14 Dec 2026 08:05:17 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
-      "date": "Sun, 13 Dec 2026 13:18:02 GMT",
+      "title": "Todd County could be the site of a future TVA natural gas power plant - WHOP Radio – Hopkinsville, KY",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmV5a0R3S1VzY1hETjdUelc4M3FWS0NXX2RZYlBHOF82ODZaT05jTHRaOEgzcGRObnYxSzhVbmdCT254SVFGSzFmdWlQcDJrZExZN0xzMHVUZHZiS1hRTWRrc1c0M3YwSjJ6ZWEzNFl6VHVnMlpLMXNWUWduSHZkRkdCTFlZd2t4X1JHN1Q1WHM0TnhGNm9yakdZVlJld1M5dmc?oc=5",
+      "date": "Mon, 14 Dec 2026 09:01:49 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas News: Short Covering Fuels Rally as January Cold Remains in Focus - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzFuNzhqQzNXU3ZDRFRoRlZhMmJUVGVJX2RDZkVfQU9NSk5DTFU5bk96ZEVPa3pQWVloa2NkeFpXTHhXVTA1TUFmWExGellEMUlVTC1ob1VWUEZXV1ZSNXNkRF9VaW84U0NPaDNXVy1KZlRtNUdSZGRBZ20zaXVObHRQVzFTU2pxenBBV2k1RU9jWU9BQ1dyaUJ2R1ZkdUhlN0s3TGRfSkROVjl1SmY5bklEUDlxT2ppNVUyQlEydjVPVXFILWc?oc=5",
+      "date": "Mon, 14 Dec 2026 06:00:00 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "America's natural gas exports reshape global energy - Axios",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5",
       "date": "Sat, 12 Dec 2026 17:31:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Dec 14, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeERQaDNsMVBUMW0tbHpLSXhNNlRCNm1kWnR6M3Frd01FVFBta3V0SlJUYzhEMVJ2WnBoU01PN1lMbHhzenZrYXZVdDgyQTlIeDBhY2kwdXd3aHJiSlVZTTdfamU2TjNtNExfTS14elB5UkFYajFyUVlwUU8tc09KN3g2Vm4tUVpzR2ZzM1FkOE5ieUs4SnBEdUlGWXZGbTNCQ0tLUVNORUxwQXFGNnpNQWw5LU83d1lmUmdrR3BGbHlPOG14?oc=5",
+      "date": "Sun, 13 Dec 2026 13:18:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -113,18 +125,6 @@
       "title": "BP reaches deal with Azerbaijan’s SOCAR on U.S. natural gas assets (BP) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORHh4ZktxWVZudU5heFBHd0U2RGtsQ0Zwbjh6M3BJVnFjSEJSVDZXcXlPVWF0WmZDc2RmdlB1Q09JT1pGREUxdzg2aTdXcGdmM3lEbXlPS1diWlZBMVdSUzV4YmJTMElFcUJsUFhWV3lGbkJYS0VjOHRUSkI1Y21RWDUzZWt2b2ozbjBxVE5TTVJfajRsaU1TUjZKNFNFOXFWMTllbExR?oc=5",
       "date": "Sun, 13 Dec 2026 20:57:24 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "BP’s US shale unit reaches agreement with SOCAR for natural gas assets By Reuters - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjhnRWE1M25iUWU0b0dSdVpRWGN4cU9sNFI4cGhaSHNtZXVQR0E0MHIxQ2ZPQjhyZUZHMVhSQlhiOVBRRkhwRlR0T196YnN1NDBjNTVrc0FXX1pPVjZOUmc2dlV1MEpCdzNFeXIzdnp3bF96N01fLWxUdDRwZnJ2bXFKN20ydG53ZEhIYi1fWjM4SWc5Y3FQalFVaWdJYUVsSzhpRTNLVnhWXzBySjlwNDBFV0JuV25XT0dJbTV1YUw3M09K?oc=5",
-      "date": "Sun, 13 Dec 2026 20:31:20 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "BP's US shale unit reaches agreement with SOCAR for natural gas assets - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNXRhcDhrM1RORzdDNUc1RkFtbldYOUVfNkc5ckxoNlhVR0I0bDhXWFBvdFRRQldJZ0xrQUdmQzU0OF85NTIyVjMycXVWN21oVTkza0JBOGtSdXlyRGhsZGNoc3VaTmJ0RnRRaWNDbmtnUk5BemZSN0RLbXNUcjFDWjQtcVZMUlVJOUZtdGhQLXBwVzBuQ0Y4YnNaaU8xUjByTzItWW13QlRfOFpHOEluMDN1bkJWTlZaSUNDNG92WE1sMlpVWDF4RldSRE9HN2dYVlR6Y2trbw?oc=5",
-      "date": "Sun, 13 Dec 2026 20:18:12 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
