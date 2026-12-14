@@ -1,13 +1,13 @@
 {
-  "updated_at": "14.12.2026 12:49 SEČ",
+  "updated_at": "14.12.2026 14:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.916,
-  "change_pct": -1.39,
+  "price": 3.83,
+  "change_pct": -3.55,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 8,
+  "score": -7,
   "plan": {
-    "entry": 3.916,
+    "entry": 3.83,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.934,
-    "ema50": 3.905,
-    "ema200": 3.709,
-    "rsi": 46.5,
-    "macd": -0.012,
-    "atr": 0.048
+    "ema20": 3.918,
+    "ema50": 3.901,
+    "ema200": 3.712,
+    "rsi": 35.0,
+    "macd": -0.0213,
+    "atr": 0.05
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.916) je nad D1 EMA50 (3.303)."
+      "text": "Denní trend (D1) je býčí: cena (3.830) je nad D1 EMA50 (3.299)."
     },
     {
       "type": "neutral",
@@ -62,22 +62,24 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.709)."
+      "text": "Cena se drží nad H1 EMA200 (3.712)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 46.5 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 35.0 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
@@ -92,21 +94,27 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "European Natural Gas Prices Fall to Two-Month Lows Despite Middle East Tensions and Winter Energy Supply Concerns - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV05nSkVVWnNFeXljc2lIQXB5RkxBcmVaS3hLek5yM2RFQjdTTkR3UjFlXzV1eXctc3p5VDFYc1FhcVNUUUZyMHZWWWRKdGE0XzNwRE45MS1MR3RlZmktU0tkNHYzbms3X08wQTJITmVpbGhUakZPN3htUFFfbkdMUVA1ZkpvbDRR?oc=5",
-      "date": "Mon, 14 Dec 2026 11:25:59 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "bp, SOCAR Agree on US Natural Gas Development in Louisiana and Texas - Egypt Oil & Gas",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFBydC1faXJxQmFfRFpFdDFrbFA2Mm1LNGRTXzJ2YXVJcy16ZDdnNFgxOEdKeGNwVUNCS2xNLTVDOUZRT2R3YjZnVk12bTZyeE0wQ2o0Y0toLVVwd1RySm1JVHk0ZGVNYlJTSGVoNVJacDBjLXZ0MUduZTMzeVFPbnlpdjRDMzlwbWRsZkNxeEFHUTRqWF9lMTJ0TWRFMzQ?oc=5",
       "date": "Mon, 14 Dec 2026 08:05:17 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Todd County could be the site of a future TVA natural gas power plant - WHOP Radio – Hopkinsville, KY",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmV5a0R3S1VzY1hETjdUelc4M3FWS0NXX2RZYlBHOF82ODZaT05jTHRaOEgzcGRObnYxSzhVbmdCT254SVFGSzFmdWlQcDJrZExZN0xzMHVUZHZiS1hRTWRrc1c0M3YwSjJ6ZWEzNFl6VHVnMlpLMXNWUWduSHZkRkdCTFlZd2t4X1JHN1Q1WHM0TnhGNm9yakdZVlJld1M5dmc?oc=5",
-      "date": "Mon, 14 Dec 2026 09:01:49 GMT",
+      "title": "European Natural Gas Prices Fall to Two-Month Lows Despite Middle East Tensions and Winter Energy Supply Concerns - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV05nSkVVWnNFeXljc2lIQXB5RkxBcmVaS3hLek5yM2RFQjdTTkR3UjFlXzV1eXctc3p5VDFYc1FhcVNUUUZyMHZWWWRKdGE0XzNwRE45MS1MR3RlZmktU0tkNHYzbms3X08wQTJITmVpbGhUakZPN3htUFFfbkdMUVA1ZkpvbDRR?oc=5",
+      "date": "Mon, 14 Dec 2026 11:25:59 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas Futures Gap Lower as Warmer Models Sap Short-Covering Rally - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMlV2ZVJFd1k3TVRSRWZtSEFlVzFyUVR3X2t3Q05TaUdrTkl6RFhkR0FLUGMxTE9xcGw1cXNteWtlSC1kTzV6alFBSjFaNTdOUXdQaDIyVDZDRUloMFE1Ul9ISUtmVlNnUnlXRTZKNkFIclhEZzFZa2Fad0ZiYzJyUXRmTkR5RUVrNnU1TGRrcmhWYnRLMW1DRXh3aV82ZEZJQUpKc2ppdVozQ1c1b0E?oc=5",
+      "date": "Mon, 14 Dec 2026 13:42:50 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "America's natural gas exports reshape global energy - Axios",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5",
+      "date": "Sat, 12 Dec 2026 17:31:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +124,9 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "America's natural gas exports reshape global energy - Axios",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5",
-      "date": "Sat, 12 Dec 2026 17:31:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "OPINION: Why New Jersey needs the NESE natural gas pipeline - NJBIZ",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yaGtxXzVCZHFUeGlrbG8yN3B1ZkkxU0ZjWlVNdEZiVFUyRWUtNmJKeEpPUkJGb05GZEMxVkpYWXlWQkt6Tm5NNFE1My1SZkt1ZGhLdi1YV3Z0cklFbDRoQmRaM3VGNnNybGVaU21OUlo2QUE1dWxZ?oc=5",
-      "date": "Mon, 14 Dec 2026 05:17:41 GMT",
+      "title": "What's the future of natural gas power in Illinois? - AdVantageNews.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDZ1NVFEZzBYTmJVbGV0V2FyaFVxOEYwNjY4NFBtM2pZSjYyaUVHdmg2VnBwLURrbHJKNkgxLVZncWVESUtNRFl6ZWc4d3RDSlZCZ1NRMnA4NWw0UksxdFpqTXIwTGU1Q0xPdG12M2pJZ0dFY1pneDFDa0htY09GQ0NlcVVXbDlpaTlhVlotS0l1bXRWOE5IRnBodDN0ZXJnX0pQaUJ4SjlOa2xMTVBvQW1LYlNrNmN2NHFnX3RIX2FwMlF0S3ZVczlybzVkQkxtY1FYMmRVbw?oc=5",
+      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
