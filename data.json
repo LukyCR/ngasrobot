@@ -1,13 +1,13 @@
 {
-  "updated_at": "15.12.2026 02:21 SEČ",
+  "updated_at": "15.12.2026 04:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.882,
-  "change_pct": -2.24,
+  "price": 3.879,
+  "change_pct": -2.32,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 11,
   "plan": {
-    "entry": 3.882,
+    "entry": 3.879,
     "sl": 3.879,
     "tp1": 4.081,
     "tp2": 4.192,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.9,
+    "ema20": 3.897,
     "ema50": 3.896,
-    "ema200": 3.73,
-    "rsi": 46.1,
-    "macd": -0.0107,
-    "atr": 0.045
+    "ema200": 3.733,
+    "rsi": 45.5,
+    "macd": -0.0105,
+    "atr": 0.041
   },
   "levels": {
     "r2": 4.192,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.882) je nad D1 EMA50 (3.301)."
+      "text": "Denní trend (D1) je býčí: cena (3.879) je nad D1 EMA50 (3.301)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.730)."
+      "text": "Cena se drží nad H1 EMA200 (3.733)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 46.1 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 45.5 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,15 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
-      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Fri, 11 Dec 2026 22:39:49 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
-      "date": "Mon, 14 Dec 2026 13:41:27 GMT",
+      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
+      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -106,7 +106,7 @@
     {
       "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
-      "date": "Mon, 14 Dec 2026 22:11:58 GMT",
+      "date": "Tue, 15 Dec 2026 02:01:08 GMT",
       "sentiment": "BULLISH"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas line hit in Buda - KVUE",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbVgyTDlraTAwOU11Qk5DU3lvQ1FfOEQtVTFpTHJtY1Bnd1ZBNmpXeldaNlQyTTVDd3JBNHRqT3d1Qmh2djhjODhvRlR2aVRyUGcxTV9ZeENYNzhtSmRwSV8yblFGMzRCRGMzNTQzYzh6ZHEwbVpBNXl4ZDYzYm1rUUJEVzhoQk1VNWp5MVVrUnJnOC1xdVc4MGpLUDlhcW1VRVVhZVhsUmFtbUxvLUEzMlZn?oc=5",
-      "date": "Mon, 14 Dec 2026 22:36:41 GMT",
+      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
+      "date": "Mon, 14 Dec 2026 13:41:27 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas leak forces UNM-Taos Klauer Campus closure - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbkRTaE1GYzhHMUxxekFwSXNsZzU1VzMydlJyQmNyZjlTcHM1T2lFSG4wOGhLUEttU3pnUVJwVzFrWEpfZlN6MUJka0xCTW1SYzFTQkN6aWRjZ3JEY2hHSDFxWHVhSEpGZE1kN2czeS1Fd0ZrdUF5QzFCUE5CNkhSOTVxVTNEZlBTSHNzN3NRRzRHUW03SGx3YXlDVERicFl3ZzhZcGZyMkFsNm5lUDExTFQ1TXFyb1JPTk95NGl6NTBxc191NjZDNFlXMXJLVVUzWGNZZTFheEIzSTg?oc=5",
-      "date": "Mon, 14 Dec 2026 22:06:21 GMT",
+      "title": "Natural gas line hit in Buda - KVUE",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbVgyTDlraTAwOU11Qk5DU3lvQ1FfOEQtVTFpTHJtY1Bnd1ZBNmpXeldaNlQyTTVDd3JBNHRqT3d1Qmh2djhjODhvRlR2aVRyUGcxTV9ZeENYNzhtSmRwSV8yblFGMzRCRGMzNTQzYzh6ZHEwbVpBNXl4ZDYzYm1rUUJEVzhoQk1VNWp5MVVrUnJnOC1xdVc4MGpLUDlhcW1VRVVhZVhsUmFtbUxvLUEzMlZn?oc=5",
+      "date": "Mon, 14 Dec 2026 22:36:41 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
