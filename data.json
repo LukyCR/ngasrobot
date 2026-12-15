@@ -1,26 +1,26 @@
 {
-  "updated_at": "15.12.2026 12:33 SEČ",
+  "updated_at": "15.12.2026 14:26 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.896,
-  "change_pct": -1.09,
+  "price": 3.912,
+  "change_pct": -0.69,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 35,
+  "score": 47,
   "plan": {
-    "entry": 3.896,
-    "sl": 3.837,
-    "tp1": 3.975,
-    "tp2": 4.034,
+    "entry": 3.912,
+    "sl": 3.847,
+    "tp1": 3.998,
+    "tp2": 4.063,
     "rrr": 1.33,
     "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.894)."
   },
   "indicators": {
     "ema20": 3.894,
-    "ema50": 3.895,
-    "ema200": 3.746,
-    "rsi": 49.6,
-    "macd": -0.0064,
-    "atr": 0.039
+    "ema50": 3.894,
+    "ema200": 3.749,
+    "rsi": 53.6,
+    "macd": -0.0053,
+    "atr": 0.043
   },
   "levels": {
     "r2": 4.086,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.896) je nad D1 EMA50 (3.327)."
+      "text": "Denní trend (D1) je býčí: cena (3.912) je nad D1 EMA50 (3.327)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.746)."
+      "text": "Cena se drží nad H1 EMA200 (3.749)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.6)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 53.6 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -77,7 +77,9 @@
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
@@ -110,21 +112,21 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
-      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Are Demand Pressures Straining U.S. Natural Gas? - Industrial Info Resources",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjgwczJYeFNRZVh3LTRzbWlNaDdGaU9ycEV6c05OT013Zlc1RTBlSlI3Qjhseml0dzNsS1lpRXgzREVraWM3OGROOUI0TjItbEpSVk5UWlIxaGhRdk91TWdTVDJkclJySDNfUDM3YjJ4dDVGdWhDOHhnTnJoc0x4NW50MkltM1p0cFNVTzJOZjNEem1iNFlYR2otSmE1UQ?oc=5",
       "date": "Tue, 15 Dec 2026 08:21:48 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
-      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
+      "title": "Pressurized 1-kL trial produced PHB from pipeline natural gas - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzVHY29CZGlKM3EzSFlpNEg1SE4zSldHLUVGUzBPaFczcVplZlRNVGdBdDhGN1ZJVUZIbXJ4MGtyODQ0MjAyT01fR1RQZUtBNzFrRkdfN0VfZTNkUnA1eVJNbFVFMTRGWTF6RjVKMHhBRFMtVDlrWUJTQV95Nk9YZGlXMC1ES0lwNmhJUEhBOA?oc=5",
+      "date": "Tue, 15 Dec 2026 12:43:53 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Mapping the Market: US natural gas prices may be set to rise further - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObUJIVElQLUN3cDJHVzJTUmppRGlIbG43cm94cVB2LUs0Vm1ZSl9BcmFVTGlRSFg2dzBJNlk2dm8zRGM3NmlDN3Q1OGU5eUZmUWowVFYxZkhDeXNIQThRNWtmeF9fdlNoTXdDTk9uMC1pckRtYW12c1V6bEhyWEI1OERqc2s1YldDNkRMQzZyby1FN2ZidXNabDNqSGlKZkFyMktQMnEzM3dDekdPVkpzaWYyeFV3ZS1TOE9ZXzF3cEM3NU1lX05IX3ZZTHhDbnRoNGZR?oc=5",
+      "date": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
