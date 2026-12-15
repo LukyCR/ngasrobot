@@ -1,26 +1,26 @@
 {
-  "updated_at": "15.12.2026 06:34 SEČ",
+  "updated_at": "15.12.2026 08:42 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.904,
-  "change_pct": -0.89,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "price": 3.885,
+  "change_pct": -1.37,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 11,
   "plan": {
-    "entry": 3.904,
-    "sl": 3.844,
-    "tp1": 3.985,
-    "tp2": 4.045,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.900)."
+    "entry": 3.885,
+    "sl": 3.833,
+    "tp1": 4.013,
+    "tp2": 4.086,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.013) pro Long nebo S1 (3.833) pro Short."
   },
   "indicators": {
-    "ema20": 3.9,
+    "ema20": 3.899,
     "ema50": 3.897,
-    "ema200": 3.737,
-    "rsi": 50.2,
+    "ema200": 3.738,
+    "rsi": 46.7,
     "macd": -0.0064,
-    "atr": 0.04
+    "atr": 0.042
   },
   "levels": {
     "r2": 4.086,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.904) je nad D1 EMA50 (3.327)."
-    },
-    {
-      "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.900) > EMA50 (3.897)."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.737)."
+      "text": "Denní trend (D1) je býčí: cena (3.885) je nad D1 EMA50 (3.326)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.2)."
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "text": "Cena se drží nad H1 EMA200 (3.738)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 46.7 – převládá prodejní tlak."
+    },
+    {
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -104,15 +104,15 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
-      "date": "Mon, 14 Dec 2026 17:53:16 GMT",
+      "title": "Hundreds of Peninsula mobile home residents left without natural gas for nearly two weeks - KTVU",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlFhRlZtbF9yN0JkaVF3bVpFQTF3MUJnMnZDYTEzMTg5NUs2SFdiazFXTGxRcTNwUDBXek4tOUQ4ZExuWk9MTmZEOEw4ZHdlX2pHbjBJclBYVHNneXFrclQ5VHRIMlVmNVpRZ0tabUdTay03a1RUVzRNMms5TW8zWVlDV2E5YUxFck83SVNWR3hsSm5xVzQ5X0lkOUdfcGgzX1g5eUJ1QVN5WFVn?oc=5",
+      "date": "Tue, 15 Dec 2026 06:43:30 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Proposed 470-mile natural gas pipeline faces opposition from Tennessee landowners - WJHL",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0l2d3BBaF9pMU84bllhNW8yWlVYU3hyckljcmZMQVREX0NnS2pIRVZkNUFxc3Vndmk4dVJ5OW9GTGNlYXh4OUtHTE9Cd2MySG9HTTFaMUJlOUt4OWlzV0FfQm1VVW9TWFZmUWdabE9BYWpJRnp6WVNiZzlZMmdoNWUtX1E5cmVPNXRxLUR3RjgxWW5FR2dxdGtkUWtURTRjV3loZHFmdllMb0twMWtTLVZsUlAwai1Fek5yRVFMRkxMWm9PR3fSAcsBQVVfeXFMUEhfb09NTTJITkxOWFlQRC1jUl9kYVZTUGwxWlVrc0JBZ1lKOExVaFplbHV4RjhwMkYtTG4yaU5RNXBzTmVnNmMxaktBaWRFUm5QeGtUTU9yaEVZOHJxaTVsQ0pvTmxQYVpwUFZTSHVVN25hR3FvbFFnRW5NcUpMb3l2RG9SYUVqWi1tWHc4em9QSUpKOGd1VUhNUkxEU0NRQmQwWnVOWFJ1OVFGRHNqWWN1dXVJNXpXY3BkRE1pYnlpSXRLa1NEcDFoams?oc=5",
-      "date": "Mon, 14 Dec 2026 23:25:33 GMT",
+      "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
+      "date": "Mon, 14 Dec 2026 17:53:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
