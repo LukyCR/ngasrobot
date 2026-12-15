@@ -1,13 +1,13 @@
 {
-  "updated_at": "15.12.2026 08:42 SEČ",
+  "updated_at": "15.12.2026 10:53 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.885,
-  "change_pct": -1.37,
+  "price": 3.869,
+  "change_pct": -1.78,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 11,
+  "score": -7,
   "plan": {
-    "entry": 3.885,
+    "entry": 3.869,
     "sl": 3.833,
     "tp1": 4.013,
     "tp2": 4.086,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.013) pro Long nebo S1 (3.833) pro Short."
   },
   "indicators": {
-    "ema20": 3.899,
-    "ema50": 3.897,
-    "ema200": 3.738,
-    "rsi": 46.7,
-    "macd": -0.0064,
-    "atr": 0.042
+    "ema20": 3.894,
+    "ema50": 3.895,
+    "ema200": 3.743,
+    "rsi": 43.6,
+    "macd": -0.008,
+    "atr": 0.04
   },
   "levels": {
     "r2": 4.086,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.885) je nad D1 EMA50 (3.326)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.738)."
+      "text": "Denní trend (D1) je býčí: cena (3.869) je nad D1 EMA50 (3.326)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 46.7 – převládá prodejní tlak."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.894) < EMA50 (3.895)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.743)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 43.6 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -86,21 +86,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
-      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
-      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
-      "date": "Tue, 15 Dec 2026 05:03:55 GMT",
+      "date": "Tue, 15 Dec 2026 06:07:00 GMT",
       "sentiment": "BULLISH"
     },
     {
@@ -110,9 +98,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
-      "date": "Mon, 14 Dec 2026 17:53:16 GMT",
+      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
+      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
+      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Are Demand Pressures Straining U.S. Natural Gas? - Industrial Info Resources",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjgwczJYeFNRZVh3LTRzbWlNaDdGaU9ycEV6c05OT013Zlc1RTBlSlI3Qjhseml0dzNsS1lpRXgzREVraWM3OGROOUI0TjItbEpSVk5UWlIxaGhRdk91TWdTVDJkclJySDNfUDM3YjJ4dDVGdWhDOHhnTnJoc0x4NW50MkltM1p0cFNVTzJOZjNEem1iNFlYR2otSmE1UQ?oc=5",
+      "date": "Tue, 15 Dec 2026 08:21:48 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
-      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
+      "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
+      "date": "Mon, 14 Dec 2026 17:53:16 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
