@@ -1,26 +1,26 @@
 {
-  "updated_at": "15.12.2026 10:53 SEČ",
+  "updated_at": "15.12.2026 12:33 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.869,
-  "change_pct": -1.78,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -7,
+  "price": 3.896,
+  "change_pct": -1.09,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 35,
   "plan": {
-    "entry": 3.869,
-    "sl": 3.833,
-    "tp1": 4.013,
-    "tp2": 4.086,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.013) pro Long nebo S1 (3.833) pro Short."
+    "entry": 3.896,
+    "sl": 3.837,
+    "tp1": 3.975,
+    "tp2": 4.034,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.894)."
   },
   "indicators": {
     "ema20": 3.894,
     "ema50": 3.895,
-    "ema200": 3.743,
-    "rsi": 43.6,
-    "macd": -0.008,
-    "atr": 0.04
+    "ema200": 3.746,
+    "rsi": 49.6,
+    "macd": -0.0064,
+    "atr": 0.039
   },
   "levels": {
     "r2": 4.086,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.869) je nad D1 EMA50 (3.326)."
-    },
-    {
-      "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.894) < EMA50 (3.895)."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.743)."
-    },
-    {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 43.6 – převládá prodejní tlak."
+      "text": "Denní trend (D1) je býčí: cena (3.896) je nad D1 EMA50 (3.327)."
     },
     {
       "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.746)."
+    },
+    {
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (49.6)."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -86,27 +86,33 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Mapping the Market: US natural gas prices may be set to rise further - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTG1uc0I2OE00cXEwZl9Ccnh6MjRsaWExZlAzT1FSendTeUpra1lSdDBzcHh2blQxNVROemhVVDYzN2cxQzg3eEJQY05KX1pDQzV0MEZNR1JDcnV2cjZGaHhjcGtHWGlpeC1vQ05DQnBTd1ZuSnljdE1aRU1sOWR2SWhNTQ?oc=5",
+      "date": "Tue, 15 Dec 2026 11:04:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Hundreds of Peninsula mobile home residents left without natural gas for nearly two weeks - KTVU",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlFhRlZtbF9yN0JkaVF3bVpFQTF3MUJnMnZDYTEzMTg5NUs2SFdiazFXTGxRcTNwUDBXek4tOUQ4ZExuWk9MTmZEOEw4ZHdlX2pHbjBJclBYVHNneXFrclQ5VHRIMlVmNVpRZ0tabUdTay03a1RUVzRNMms5TW8zWVlDV2E5YUxFck83SVNWR3hsSm5xVzQ5X0lkOUdfcGgzX1g5eUJ1QVN5WFVn0gGyAUFVX3lxTE41b09kd2tnWGNKbS1udjUyWWthN0tQYlY4LUJkYjZjTGJ3a25GV0JQMkpvMG5zaEg0bjBBWHlBU1AxNzFTNWdhb3F5ZC1GRDB1akpPa2VUSmcyWjBFTklVZU5Pak13aDZmSFNsblpGYjUtT2VMckNXM09fT1ZIeW1jY09sVVlQT3l0ZnR6U0lBY2FJeUZVOFBmSy1MUnVkdGZhQ2lHZHFpN3ZyTXRIcFp5T0E?oc=5",
+      "date": "Tue, 15 Dec 2026 06:43:30 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Dec 16, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamh3T1dkX3A2ak9rRmhRQm9uQldZOHViU3dIdDk3NmpCTy1URzdoNDVZOTlmdVZ1WU1UTTBhX0UzdGZrZEwwczFPUkhlUTBybDJrNDZlSDNubmZObnByaHQ1dl9WWW1XUkpJS2N2cHFYM0FOc2dWOGlqWTNyWnk0cEdxZldfaE15eG1QSHpuUTJ2SzR6UkM0YW9qbnpYemtBYnUyTmZqQjFnR2JUQmlncUlyWERSQm1TNDJDamhKRTZiY1Ft?oc=5",
+      "date": "Tue, 15 Dec 2026 10:11:08 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
       "date": "Tue, 15 Dec 2026 06:07:00 GMT",
       "sentiment": "BULLISH"
     },
     {
-      "title": "Hundreds of Peninsula mobile home residents left without natural gas for nearly two weeks - KTVU",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlFhRlZtbF9yN0JkaVF3bVpFQTF3MUJnMnZDYTEzMTg5NUs2SFdiazFXTGxRcTNwUDBXek4tOUQ4ZExuWk9MTmZEOEw4ZHdlX2pHbjBJclBYVHNneXFrclQ5VHRIMlVmNVpRZ0tabUdTay03a1RUVzRNMms5TW8zWVlDV2E5YUxFck83SVNWR3hsSm5xVzQ5X0lkOUdfcGgzX1g5eUJ1QVN5WFVn?oc=5",
-      "date": "Tue, 15 Dec 2026 06:43:30 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
       "date": "Mon, 14 Dec 2026 18:49:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
-      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Has More Natural Gas Than It Can Use as War Chokes Global Supply - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaW9YckZKR1BkZFJLdDZ1bERpSzllSjlmUkV1anV5WXZXRlhaeFJER0NkWmJ2Tm9BeG9SSjUwVjhhV2sxQW4yNFVjQmh1bGZwQk5xSTZUR2M4THBEM0dhQjExSW9IU3BKR3lRb2EtMS0xWklobTF2RzN1SGhBYmJkWUJJc1lqN0Vzcy1iOTdZdnA5T3N6OHk5V2JnLUktYU0?oc=5",
-      "date": "Mon, 14 Dec 2026 13:41:27 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
-      "date": "Mon, 14 Dec 2026 17:53:16 GMT",
+      "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
+      "date": "Mon, 14 Dec 2026 14:49:26 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
