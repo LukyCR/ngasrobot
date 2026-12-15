@@ -1,13 +1,13 @@
 {
-  "updated_at": "15.12.2026 20:12 SEČ",
+  "updated_at": "15.12.2026 22:00 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.833,
-  "change_pct": -2.69,
+  "price": 3.864,
+  "change_pct": -1.9,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -19,
   "plan": {
-    "entry": 3.833,
+    "entry": 3.864,
     "sl": 3.833,
     "tp1": 4.013,
     "tp2": 4.086,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.013) pro Long nebo S1 (3.833) pro Short."
   },
   "indicators": {
-    "ema20": 3.882,
-    "ema50": 3.89,
-    "ema200": 3.756,
-    "rsi": 39.3,
-    "macd": -0.0128,
-    "atr": 0.044
+    "ema20": 3.881,
+    "ema50": 3.889,
+    "ema200": 3.757,
+    "rsi": 45.8,
+    "macd": -0.0119,
+    "atr": 0.045
   },
   "levels": {
     "r2": 4.086,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.833) je nad D1 EMA50 (3.324)."
+      "text": "Denní trend (D1) je býčí: cena (3.864) je nad D1 EMA50 (3.326)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.882) < EMA50 (3.890)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.881) < EMA50 (3.889)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.756)."
+      "text": "Cena se drží nad H1 EMA200 (3.757)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 39.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 45.8 – převládá prodejní tlak."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -82,7 +82,7 @@
     {
       "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
-      "date": "Tue, 15 Dec 2026 16:45:08 GMT",
+      "date": "Tue, 15 Dec 2026 19:50:00 GMT",
       "sentiment": "BULLISH"
     },
     {
@@ -92,10 +92,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZno0RDE2amQ5cXAyZEtVWU00a01jTnplYXRuM2xMdXkydFZtYWphWE5XSE9rb20xWUhYOE9LaVJJY2ozSVJ0eEp4YjBtZ2pzOXlDMlpEaUJBMmdJRXBuc1liZGxoWExtTThmeUhRZkljeGVvVEVuOXB4NmZON01VUmg2M0FLb3Q3WFlYcURiN0FrcFBuY2xVSkJJX1FxdDAzXzJPX21jYTUwUjRHN0ZLQlZGREU5TG9BTmc?oc=5",
-      "date": "Tue, 15 Dec 2026 14:09:00 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Vaca Muerta Natural Gas Could Fuel $10B AI Data Center Buildout - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXpSSTRVZTZjaGlTU2pzRWlVMm4tQndYOGU1OXJNRnN1VUxRcFBZNjFVQXlhdTFxbU9kbDZ1N3lJa2gyUjFEeGpPUnE5bF95R2RRSVpReGpQTXZweXg5eUE2NEItRGNIWjZhZnkzc3RndG9rZTZPbVd0X3M3VWpDVDl1cU01MUczSE91d0YzZ09sT0NCaElGbm82UUY?oc=5",
+      "date": "Tue, 15 Dec 2026 18:55:54 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Mapped: Which U.S. States Have a Natural Gas Surplus? - Visual Capitalist",
@@ -104,10 +104,10 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural Gas Corrects as Heating Demand Outlook Softens - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTZ6bzZadzdHalNlUnR2R0lLUDVjYjRUcHR0aUJkRmZHWUgtelVTTFRfLUdxVkszVFZiVUc1T2UxWHJnUFdyeDJLQkdES3NZTV9uLXpkazZZSGNwdzNZRXR1UGZTUmI3LTZHeHYzQm5mS3lkaXJhT3hDWGpUSzJ3emJuSHNfT3NaR1ZhdU5fS0RVV2pLRWVFU2VpeDFhV1NpZjlKcm1tVHM?oc=5",
-      "date": "Tue, 15 Dec 2026 14:59:53 GMT",
-      "sentiment": "BULLISH"
+      "title": "U.S. natural gas futures ease to $3.91 on near-record output, mild weather - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkpxRzFXZmJQUDg5cXFRV3VPalVmT1h5MVg5MEIzb2NJNk0xeHVzN3Z2X0Z1SE5UaDd1LVZlYnJqLWFMSWwzcnozUTJialdPeTEwZkp2amtYVGY5U1VDZ2J3Y2licVB5LVRoY3lDT1FIWkFtN1FrdThaX2czX2VvbzZ2Sm5jU2wtX1FVa2tlM3duYjJtcnVDUWg3VXU5T2xuMm5ibjUyVHRZNjFpTGZnOXdGcmxpNVNnSTZZMA?oc=5",
+      "date": "Tue, 15 Dec 2026 20:14:54 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "No injuries as small natural gas leak from appliance brings large Seattle Fire response to Capitol Hill apartment building - CHS Capitol Hill Seattle",
@@ -122,10 +122,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Planned liquid natural gas terminal draws opposition in Sonoran coastal community - KJZZ",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGcxVmJrckdlQ2Z0RE9pRm4yRldqV2t5a1ZHMmNHR3M4OG8telUwaXQyRmVvWTRSTktZTC16d3FJZHZDZUdiMW15TzdOTjZTRXB5cnJNMXR0SWtJdm90OW1lQXBGZGdFeXBuem1HWjNkRzk5eVEwYUdOdVFTVjRaejR0WVhFbmh4NDY0SzMyNDN6V050Zm40SWQ2bG5WNS1uTW0tMW9kZmVYYURweEdocHVOSGZwR2ZKMmh6TVVpeEVHQ2hVU2g0?oc=5",
-      "date": "Tue, 15 Dec 2026 12:00:00 GMT",
-      "sentiment": "BULLISH"
+      "title": "Sheboygan Plan Commission Voting on Construction of Natural Gas Regulator Station - Seehafer News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeW5oNVJCLVVqUUlXY1dydk91R3U1bGdsQzZ4aGluS0Y0b2t5U3VtT0loR1N4Um1vWHFoMjRxTUNxZGJFNlRDUk13WVVaMXpxUUxfMU9kQ05adENEOC1yNnZXa0w3c3diSmpCT3lKY2xfZXE4eHIwVjVORDZTa0JaeWE4dkhTZENRdVpUNFdnNjU1UDNSY09PM3R1SkZxODJxR1I5UFNiTVVjWUxCYmdUUjdHTkRXNnpYQ0ZsVjE5cw?oc=5",
+      "date": "Tue, 15 Dec 2026 18:06:46 GMT",
+      "sentiment": "NEUTRAL"
     }
   ]
 }
