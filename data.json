@@ -1,26 +1,26 @@
 {
-  "updated_at": "15.12.2026 00:13 SEČ",
+  "updated_at": "15.12.2026 02:21 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.906,
-  "change_pct": -1.64,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "price": 3.882,
+  "change_pct": -2.24,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 11,
   "plan": {
-    "entry": 3.906,
-    "sl": 3.833,
-    "tp1": 4.004,
-    "tp2": 4.077,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.904)."
+    "entry": 3.882,
+    "sl": 3.879,
+    "tp1": 4.081,
+    "tp2": 4.192,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.081) pro Long nebo S1 (3.879) pro Short."
   },
   "indicators": {
-    "ema20": 3.904,
-    "ema50": 3.898,
-    "ema200": 3.727,
-    "rsi": 49.6,
-    "macd": -0.0101,
-    "atr": 0.049
+    "ema20": 3.9,
+    "ema50": 3.896,
+    "ema200": 3.73,
+    "rsi": 46.1,
+    "macd": -0.0107,
+    "atr": 0.045
   },
   "levels": {
     "r2": 4.192,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.906) je nad D1 EMA50 (3.302)."
-    },
-    {
-      "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.904) > EMA50 (3.898)."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.727)."
+      "text": "Denní trend (D1) je býčí: cena (3.882) je nad D1 EMA50 (3.301)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.6)."
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "text": "Cena se drží nad H1 EMA200 (3.730)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 46.1 – převládá prodejní tlak."
+    },
+    {
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -79,18 +79,6 @@
   ],
   "warnings": [],
   "news": [
-    {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Fri, 11 Dec 2026 22:39:49 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
-      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
     {
       "title": "National Petroleum Council Releases Natural Gas Storage Report - American Gas Association",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWd0Y1c2ZEQzNTd1YV9CRDVOMnRWTktEWVBub3NJZG5mR090MklScGtOZTFvai1LRG9GR0REaGgzUjlYdl82MzNHcFJrclpTSEJfTDJqYXl4bjEta1lILUswUER1MEFlUWhsZW9oT0ptcDg2WmJZdE41cGVXWVp2cW00cVdEQXRUOGZj?oc=5",
@@ -104,15 +92,27 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Futures Pull Back as Overbought Signals Put $3.69 Support in Play - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbS1JQWR3c3FYNTlKRFZWU0NpZDJGYzlZTHNydlcwMUh2VGYxb1pCdzJFa3JwMXNfVzgtV3VwUXcxNW9PdTNYY1F3MjFGcUkwOUVDRnpiS2gxenpMX09oUVNQVTJSTFpRRllhUldWUFRsdXVTNkxGajVvZksxT2hkSFBqRXJMTF83dHdieDF3c0g0bElYcXRJOGhmSU5DU0xVQUdwaGdOMEkxRzVoX0E?oc=5",
+      "date": "Mon, 14 Dec 2026 18:49:03 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "EQT CEO Toby Rice on data centers’ power needs and natural gas demand - CNBC",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejBLOHhIdms1TEN4dGxTR1hrWUdLajNUMVdkM2IwVWFUajZfdVo0RzFaYkM4QnRlX3hMU2Q4Nm9kQ1ptLThNd3JNTmZ6aHpnS3M4Snl3Q3JVY3FrdGhETktXNEZpM0tteDlHZ1lOLU1fY1lhMVZFRUIxaTdwd2duUHNFaWhpWEJFTGFyX0FNdThESlhldklENDJGenFPVGZ2UmhEdFBBU0dHNHY4d3Zr?oc=5",
       "date": "Mon, 14 Dec 2026 17:53:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "BP's US shale unit sells some natural gas assets to SOCAR - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHZGUzIwWnVScDJReEp0eXcycDAzaVJVVFUzdVpyNHlQX21nRlJIVU1GVlFYejZONS01Z05QOEJNWUtBdEFIS0Q2cmxqWjRMVi1JTjk5aVpyUkEyNHJnVXU1ek55S1BaY0twdTRUaGpDWEJfZUdkNVpmcjhQcWpXNmhsaVJwd2JYNERmLVR5dUlRRzZrdkRFdFpXVW5yWmp6Z1J0YjRwUE9XelRKZElVWWpCbVRwcVh6R3c?oc=5",
-      "date": "Mon, 14 Dec 2026 18:47:10 GMT",
+      "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
+      "date": "Mon, 14 Dec 2026 22:11:58 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Amperon Expands AI-Powered Forecasting to Natural Gas Market - POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmJLRVVDY2M1ajF1TGkwRVlORko4b1BLWnYtekJpSmxFdEJNTlppVk5QVDYtTUxiYUpDRDEwV1diV1dRMGtmS09TT09ibF9mb3hMMllJZ1NkNW11N2Y3Ujg4UzJCdXQ5V2lRbU5wajlKU1A4ZEczWmpkNlkzMW44OVB6WHZoSGU4QmRnUF94dw?oc=5",
+      "date": "Mon, 14 Dec 2026 13:55:20 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,10 +122,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
-      "date": "Mon, 14 Dec 2026 22:11:58 GMT",
-      "sentiment": "BULLISH"
+      "title": "Natural gas leak forces UNM-Taos Klauer Campus closure - The Taos News",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbkRTaE1GYzhHMUxxekFwSXNsZzU1VzMydlJyQmNyZjlTcHM1T2lFSG4wOGhLUEttU3pnUVJwVzFrWEpfZlN6MUJka0xCTW1SYzFTQkN6aWRjZ3JEY2hHSDFxWHVhSEpGZE1kN2czeS1Fd0ZrdUF5QzFCUE5CNkhSOTVxVTNEZlBTSHNzN3NRRzRHUW03SGx3YXlDVERicFl3ZzhZcGZyMkFsNm5lUDExTFQ1TXFyb1JPTk95NGl6NTBxc191NjZDNFlXMXJLVVUzWGNZZTFheEIzSTg?oc=5",
+      "date": "Mon, 14 Dec 2026 22:06:21 GMT",
+      "sentiment": "NEUTRAL"
     }
   ]
 }
