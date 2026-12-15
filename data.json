@@ -1,26 +1,26 @@
 {
-  "updated_at": "15.12.2026 16:32 SEČ",
+  "updated_at": "15.12.2026 18:17 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.914,
-  "change_pct": -0.63,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "price": 3.869,
+  "change_pct": -1.78,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 11,
   "plan": {
-    "entry": 3.914,
-    "sl": 3.843,
-    "tp1": 4.009,
-    "tp2": 4.081,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.901)."
+    "entry": 3.869,
+    "sl": 3.833,
+    "tp1": 4.013,
+    "tp2": 4.086,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.013) pro Long nebo S1 (3.833) pro Short."
   },
   "indicators": {
-    "ema20": 3.901,
-    "ema50": 3.898,
-    "ema200": 3.752,
-    "rsi": 52.5,
-    "macd": 0.0012,
-    "atr": 0.048
+    "ema20": 3.896,
+    "ema50": 3.896,
+    "ema200": 3.755,
+    "rsi": 44.2,
+    "macd": -0.0031,
+    "atr": 0.045
   },
   "levels": {
     "r2": 4.086,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.914) je nad D1 EMA50 (3.327)."
+      "text": "Denní trend (D1) je býčí: cena (3.869) je nad D1 EMA50 (3.326)."
+    },
+    {
+      "type": "neutral",
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.901) > EMA50 (3.898)."
+      "text": "Cena se drží nad H1 EMA200 (3.755)."
     },
     {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.752)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 52.5 – zdravé nákupní momentum."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 44.2 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -77,9 +77,7 @@
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
@@ -88,10 +86,28 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
+      "date": "Tue, 15 Dec 2026 16:45:08 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Mapping the Market: US natural gas prices may be set to rise further - Reuters",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTG1uc0I2OE00cXEwZl9Ccnh6MjRsaWExZlAzT1FSendTeUpra1lSdDBzcHh2blQxNVROemhVVDYzN2cxQzg3eEJQY05KX1pDQzV0MEZNR1JDcnV2cjZGaHhjcGtHWGlpeC1vQ05DQnBTd1ZuSnljdE1aRU1sOWR2SWhNTQ?oc=5",
       "date": "Tue, 15 Dec 2026 11:04:02 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZno0RDE2amQ5cXAyZEtVWU00a01jTnplYXRuM2xMdXkydFZtYWphWE5XSE9rb20xWUhYOE9LaVJJY2ozSVJ0eEp4YjBtZ2pzOXlDMlpEaUJBMmdJRXBuc1liZGxoWExtTThmeUhRZkljeGVvVEVuOXB4NmZON01VUmg2M0FLb3Q3WFlYcURiN0FrcFBuY2xVSkJJX1FxdDAzXzJPX21jYTUwUjRHN0ZLQlZGREU5TG9BTmc?oc=5",
+      "date": "Tue, 15 Dec 2026 14:09:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Mapped: Which U.S. States Have a Natural Gas Surplus? - Visual Capitalist",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVdkdjJOeDEwSnpBMnVZOUhkV1BMeDBDXy0zOHVhR09zT0xhY0RLOWFDUUprNnJOeFlocmN2NFBpbl9OSnZGMTYyUDFYVG0za09BN0Q1ZnhwenNJa3h4VG5tUUpSbksxRFpaM25DMmt4STVsTTd5b3hxUEZpbzlGUTAyZENudUM0Smphbk95aVV4MUZvOWtz?oc=5",
+      "date": "Tue, 15 Dec 2026 16:11:00 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "In the Know: Natural gas debate, new childcare opportunities and holiday fun in Northeast Wisconsin - NBC26",
@@ -106,28 +122,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 16, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamh3T1dkX3A2ak9rRmhRQm9uQldZOHViU3dIdDk3NmpCTy1URzdoNDVZOTlmdVZ1WU1UTTBhX0UzdGZrZEwwczFPUkhlUTBybDJrNDZlSDNubmZObnByaHQ1dl9WWW1XUkpJS2N2cHFYM0FOc2dWOGlqWTNyWnk0cEdxZldfaE15eG1QSHpuUTJ2SzR6UkM0YW9qbnpYemtBYnUyTmZqQjFnR2JUQmlncUlyWERSQm1TNDJDamhKRTZiY1Ft?oc=5",
-      "date": "Tue, 15 Dec 2026 10:11:08 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Corrects as Heating Demand Outlook Softens - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTZ6bzZadzdHalNlUnR2R0lLUDVjYjRUcHR0aUJkRmZHWUgtelVTTFRfLUdxVkszVFZiVUc1T2UxWHJnUFdyeDJLQkdES3NZTV9uLXpkazZZSGNwdzNZRXR1UGZTUmI3LTZHeHYzQm5mS3lkaXJhT3hDWGpUSzJ3emJuSHNfT3NaR1ZhdU5fS0RVV2pLRWVFU2VpeDFhV1NpZjlKcm1tVHM?oc=5",
       "date": "Tue, 15 Dec 2026 14:59:53 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Pressurized 1-kL trial produced PHB from pipeline natural gas - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzVHY29CZGlKM3EzSFlpNEg1SE4zSldHLUVGUzBPaFczcVplZlRNVGdBdDhGN1ZJVUZIbXJ4MGtyODQ0MjAyT01fR1RQZUtBNzFrRkdfN0VfZTNkUnA1eVJNbFVFMTRGWTF6RjVKMHhBRFMtVDlrWUJTQV95Nk9YZGlXMC1ES0lwNmhJUEhBOA?oc=5",
-      "date": "Tue, 15 Dec 2026 12:43:53 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Mapping the Market: US natural gas prices may be set to rise further - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObUJIVElQLUN3cDJHVzJTUmppRGlIbG43cm94cVB2LUs0Vm1ZSl9BcmFVTGlRSFg2dzBJNlk2dm8zRGM3NmlDN3Q1OGU5eUZmUWowVFYxZkhDeXNIQThRNWtmeF9fdlNoTXdDTk9uMC1pckRtYW12c1V6bEhyWEI1OERqc2s1YldDNkRMQzZyby1FN2ZidXNabDNqSGlKZkFyMktQMnEzM3dDekdPVkpzaWYyeFV3ZS1TOE9ZXzF3cEM3NU1lX05IX3ZZTHhDbnRoNGZR?oc=5",
-      "date": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
