@@ -1,13 +1,13 @@
 {
-  "updated_at": "15.12.2026 18:17 SEČ",
+  "updated_at": "15.12.2026 20:12 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.869,
-  "change_pct": -1.78,
+  "price": 3.833,
+  "change_pct": -2.69,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 11,
+  "score": -19,
   "plan": {
-    "entry": 3.869,
+    "entry": 3.833,
     "sl": 3.833,
     "tp1": 4.013,
     "tp2": 4.086,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (4.013) pro Long nebo S1 (3.833) pro Short."
   },
   "indicators": {
-    "ema20": 3.896,
-    "ema50": 3.896,
-    "ema200": 3.755,
-    "rsi": 44.2,
-    "macd": -0.0031,
-    "atr": 0.045
+    "ema20": 3.882,
+    "ema50": 3.89,
+    "ema200": 3.756,
+    "rsi": 39.3,
+    "macd": -0.0128,
+    "atr": 0.044
   },
   "levels": {
     "r2": 4.086,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.869) je nad D1 EMA50 (3.326)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.755)."
+      "text": "Denní trend (D1) je býčí: cena (3.833) je nad D1 EMA50 (3.324)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 44.2 – převládá prodejní tlak."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.882) < EMA50 (3.890)."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.756)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 39.3 – převládá prodejní tlak."
+    },
+    {
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -79,12 +79,6 @@
   ],
   "warnings": [],
   "news": [
-    {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Fri, 11 Dec 2026 22:39:49 GMT",
-      "sentiment": "NEUTRAL"
-    },
     {
       "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
@@ -110,10 +104,16 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "In the Know: Natural gas debate, new childcare opportunities and holiday fun in Northeast Wisconsin - NBC26",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVm9uUTRyNWNyeWlFQ0hfeWxVa0IwWkgxTHlrbjZjR1ZMVElKSDBxRXJEUF85UWFxMFM1ZWVTZEpKSXdtR2JaY3BfRHpXMXdvX3BrdFlBaFhUdC1fT0R0VUE3OW1LLW1tdVZqMTZwQ1d2MmFMWk1MaUowdnFtcklhbmZRTV9kOFZta3oxMV8wcjZ4QUdSRThEMkxtWW8wOW16TTNYekZBZkNHN1djVDQ1UW1BbElnd0pneGJiMmlwZmtmeTdJb3BfRENqOWFNVmV5?oc=5",
-      "date": "Tue, 15 Dec 2026 12:09:49 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Corrects as Heating Demand Outlook Softens - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTZ6bzZadzdHalNlUnR2R0lLUDVjYjRUcHR0aUJkRmZHWUgtelVTTFRfLUdxVkszVFZiVUc1T2UxWHJnUFdyeDJLQkdES3NZTV9uLXpkazZZSGNwdzNZRXR1UGZTUmI3LTZHeHYzQm5mS3lkaXJhT3hDWGpUSzJ3emJuSHNfT3NaR1ZhdU5fS0RVV2pLRWVFU2VpeDFhV1NpZjlKcm1tVHM?oc=5",
+      "date": "Tue, 15 Dec 2026 14:59:53 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "No injuries as small natural gas leak from appliance brings large Seattle Fire response to Capitol Hill apartment building - CHS Capitol Hill Seattle",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa2pwSFRrV3VBQVN0d1FVYUxLMHh2djJ3QjNZcmEydTJxeVJHaGlWZS1abGtZWXFIRFpGTDlmRXV3RXJUeHZZelZpY2t4dW82VU9zQjdVa0dEblo5ZHExMHpYX0pxUkY0UXpJTnRZMkhFZi1LclZwd3ZCTjNOWlhXZ1I3QjNJYVplcHlVZ3l0MUlZdm5yR0JNa2RYWnR4ZlVkTUVFZ1BmMUdJTmJWVFRibEphU0x0OWtBZXVZYTJKdzFCYXZUVlR5TjduWEEzZ3RsMlBPZkM0QkFfaWwzV3JybThjQ0MtZmx5cUdYRzE0Smx6Y21icmlGeTBR?oc=5",
+      "date": "Tue, 15 Dec 2026 17:35:21 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Hundreds of Peninsula mobile home residents left without natural gas for nearly two weeks - KTVU",
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Corrects as Heating Demand Outlook Softens - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTZ6bzZadzdHalNlUnR2R0lLUDVjYjRUcHR0aUJkRmZHWUgtelVTTFRfLUdxVkszVFZiVUc1T2UxWHJnUFdyeDJLQkdES3NZTV9uLXpkazZZSGNwdzNZRXR1UGZTUmI3LTZHeHYzQm5mS3lkaXJhT3hDWGpUSzJ3emJuSHNfT3NaR1ZhdU5fS0RVV2pLRWVFU2VpeDFhV1NpZjlKcm1tVHM?oc=5",
-      "date": "Tue, 15 Dec 2026 14:59:53 GMT",
+      "title": "Planned liquid natural gas terminal draws opposition in Sonoran coastal community - KJZZ",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGcxVmJrckdlQ2Z0RE9pRm4yRldqV2t5a1ZHMmNHR3M4OG8telUwaXQyRmVvWTRSTktZTC16d3FJZHZDZUdiMW15TzdOTjZTRXB5cnJNMXR0SWtJdm90OW1lQXBGZGdFeXBuem1HWjNkRzk5eVEwYUdOdVFTVjRaejR0WVhFbmh4NDY0SzMyNDN6V050Zm40SWQ2bG5WNS1uTW0tMW9kZmVYYURweEdocHVOSGZwR2ZKMmh6TVVpeEVHQ2hVU2g0?oc=5",
+      "date": "Tue, 15 Dec 2026 12:00:00 GMT",
       "sentiment": "BULLISH"
     }
   ]
