@@ -1,26 +1,26 @@
 {
-  "updated_at": "15.12.2026 14:26 SEČ",
+  "updated_at": "15.12.2026 16:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.912,
-  "change_pct": -0.69,
+  "price": 3.914,
+  "change_pct": -0.63,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 47,
+  "score": 53,
   "plan": {
-    "entry": 3.912,
-    "sl": 3.847,
-    "tp1": 3.998,
-    "tp2": 4.063,
+    "entry": 3.914,
+    "sl": 3.843,
+    "tp1": 4.009,
+    "tp2": 4.081,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.894)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.901)."
   },
   "indicators": {
-    "ema20": 3.894,
-    "ema50": 3.894,
-    "ema200": 3.749,
-    "rsi": 53.6,
-    "macd": -0.0053,
-    "atr": 0.043
+    "ema20": 3.901,
+    "ema50": 3.898,
+    "ema200": 3.752,
+    "rsi": 52.5,
+    "macd": 0.0012,
+    "atr": 0.048
   },
   "levels": {
     "r2": 4.086,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.912) je nad D1 EMA50 (3.327)."
+      "text": "Denní trend (D1) je býčí: cena (3.914) je nad D1 EMA50 (3.327)."
+    },
+    {
+      "type": "bull",
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.901) > EMA50 (3.898)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.752)."
+    },
+    {
+      "type": "bull",
+      "text": "RSI (14) na H1 je 52.5 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
-    },
-    {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.749)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 53.6 – zdravé nákupní momentum."
-    },
-    {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -94,6 +94,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "In the Know: Natural gas debate, new childcare opportunities and holiday fun in Northeast Wisconsin - NBC26",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVm9uUTRyNWNyeWlFQ0hfeWxVa0IwWkgxTHlrbjZjR1ZMVElKSDBxRXJEUF85UWFxMFM1ZWVTZEpKSXdtR2JaY3BfRHpXMXdvX3BrdFlBaFhUdC1fT0R0VUE3OW1LLW1tdVZqMTZwQ1d2MmFMWk1MaUowdnFtcklhbmZRTV9kOFZta3oxMV8wcjZ4QUdSRThEMkxtWW8wOW16TTNYekZBZkNHN1djVDQ1UW1BbElnd0pneGJiMmlwZmtmeTdJb3BfRENqOWFNVmV5?oc=5",
+      "date": "Tue, 15 Dec 2026 12:09:49 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Hundreds of Peninsula mobile home residents left without natural gas for nearly two weeks - KTVU",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlFhRlZtbF9yN0JkaVF3bVpFQTF3MUJnMnZDYTEzMTg5NUs2SFdiazFXTGxRcTNwUDBXek4tOUQ4ZExuWk9MTmZEOEw4ZHdlX2pHbjBJclBYVHNneXFrclQ5VHRIMlVmNVpRZ0tabUdTay03a1RUVzRNMms5TW8zWVlDV2E5YUxFck83SVNWR3hsSm5xVzQ5X0lkOUdfcGgzX1g5eUJ1QVN5WFVn0gGyAUFVX3lxTE41b09kd2tnWGNKbS1udjUyWWthN0tQYlY4LUJkYjZjTGJ3a25GV0JQMkpvMG5zaEg0bjBBWHlBU1AxNzFTNWdhb3F5ZC1GRDB1akpPa2VUSmcyWjBFTklVZU5Pak13aDZmSFNsblpGYjUtT2VMckNXM09fT1ZIeW1jY09sVVlQT3l0ZnR6U0lBY2FJeUZVOFBmSy1MUnVkdGZhQ2lHZHFpN3ZyTXRIcFp5T0E?oc=5",
       "date": "Tue, 15 Dec 2026 06:43:30 GMT",
@@ -106,16 +112,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Pullback Tests Strength of Bullish Breakout - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdS1MZHlQVHR6VWdMRjhvYTVVSlBscVZvcW45aDZCcDJMdGtRdnBMcFg0Y0dxZ2c3VkdnZXFxMDNFVFNkQ1JzQjBEYldLdFRmZVl2cHVRSFl4WDc1YlJya2c0MDNKVzlfaE9keXpTUzA3RHlvTFktc0I0cWVtZlZJR1ZZRFFzRHBHOTBJTXd6aTQ3UTdKZEFpbkVycUkteVhhYVVzTUhZOGhSU183dEFLQ2dLN0VXR0plaF9yT3Bn?oc=5",
-      "date": "Tue, 15 Dec 2026 06:07:00 GMT",
+      "title": "Natural Gas Corrects as Heating Demand Outlook Softens - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLTZ6bzZadzdHalNlUnR2R0lLUDVjYjRUcHR0aUJkRmZHWUgtelVTTFRfLUdxVkszVFZiVUc1T2UxWHJnUFdyeDJLQkdES3NZTV9uLXpkazZZSGNwdzNZRXR1UGZTUmI3LTZHeHYzQm5mS3lkaXJhT3hDWGpUSzJ3emJuSHNfT3NaR1ZhdU5fS0RVV2pLRWVFU2VpeDFhV1NpZjlKcm1tVHM?oc=5",
+      "date": "Tue, 15 Dec 2026 14:59:53 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Are Demand Pressures Straining U.S. Natural Gas? - Industrial Info Resources",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjgwczJYeFNRZVh3LTRzbWlNaDdGaU9ycEV6c05OT013Zlc1RTBlSlI3Qjhseml0dzNsS1lpRXgzREVraWM3OGROOUI0TjItbEpSVk5UWlIxaGhRdk91TWdTVDJkclJySDNfUDM3YjJ4dDVGdWhDOHhnTnJoc0x4NW50MkltM1p0cFNVTzJOZjNEem1iNFlYR2otSmE1UQ?oc=5",
-      "date": "Tue, 15 Dec 2026 08:21:48 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Pressurized 1-kL trial produced PHB from pipeline natural gas - Bioengineer.org",
