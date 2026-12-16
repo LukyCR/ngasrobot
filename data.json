@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 14:49 SEČ",
+  "updated_at": "16.12.2026 15:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 4.006,
-  "change_pct": 4.0,
+  "price": 3.942,
+  "change_pct": 2.34,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 65,
+  "score": 53,
   "plan": {
-    "entry": 4.006,
-    "sl": 3.94,
-    "tp1": 4.094,
-    "tp2": 4.16,
+    "entry": 3.942,
+    "sl": 3.872,
+    "tp1": 4.035,
+    "tp2": 4.105,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.923)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.924)."
   },
   "indicators": {
-    "ema20": 3.923,
-    "ema50": 3.907,
-    "ema200": 3.781,
-    "rsi": 64.0,
-    "macd": 0.0186,
-    "atr": 0.044
+    "ema20": 3.924,
+    "ema50": 3.908,
+    "ema200": 3.783,
+    "rsi": 53.6,
+    "macd": 0.0171,
+    "atr": 0.047
   },
   "levels": {
     "r2": 4.023,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (4.006) je nad D1 EMA50 (3.352)."
+      "text": "Denní trend (D1) je býčí: cena (3.942) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.923) > EMA50 (3.907)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.924) > EMA50 (3.908)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.781)."
+      "text": "Cena se drží nad H1 EMA200 (3.783)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 64.0 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 53.6 – zdravé nákupní momentum."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -106,9 +106,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnplcER1ZXlsRXNyWXB5ODlXQmNMeXdVejltNXBTZzkxaDJ4S3hUTkI3UTM1eWpFWGFXMnZoVG5oWFdWSS1HcjQ3MWJRU3EwNm5wODRuOVh0d0JHNktJQjlKZm9UYzdUaGl0eTZBZWxkSWV1emloLTZ4eG1zZHQzUDFzZHJvenZTOTZnTlRtdW42VkNIZWFfM0FEUGRxWGYwMTBXb3h1OFlheEFZWlh3WC1qZ1JwUdIBuwFBVV95cUxOLUxLX0toR1JwTGl6LTRrdXU2VjRLRnlJbEZEQkl2bXZvNUNSUndsNWVpdU1IS0xJcGVLWEpCQXhMX296a1p5c203WUZqbFpBbUhwUDdaYzlXQXM2dHRFZEVkT1dzM3BGQXN0alk4Z3pjazNwdGhsN29heWpodXVYakt4ZjU5ZGR5NUpNUllzVWhXOXZfTTJtMDN5a09KTGNqdm9jOHhQT2JlSElxd2hESnVzOWhwZzd4cWZV?oc=5",
-      "date": "Tue, 15 Dec 2026 23:00:00 GMT",
+      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
+      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Morgan Stanley Expects the Global Liquefied Natural Gas (LNG) Market to Loosen Through 2027 - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFuVlNaMXR5d0pCcGFCcks4ZE93VUk3c1BzbktfczZKZkw5ak5tdDRSYlh0Rl9JS3pkOWRoQWZZSVktbEtjdXhGMW1URVI3aWh1OW9YYVJOX0FpLWFUV0d1bTNpQWUzSGo0TDNKOFMxTXh0N2lDenRfZkRITkZWQktwNy15RF93akZJRFpiQnpYdWxNOEFZVmhqeFNQY29Hd0xLN0tuTW9qNV9RV3N4NXFQcWpFbTZoNzdRRg?oc=5",
+      "date": "Wed, 16 Dec 2026 13:56:03 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,12 +122,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
       "date": "Wed, 16 Dec 2026 01:24:37 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
-      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
-      "sentiment": "BULLISH"
     },
     {
       "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
