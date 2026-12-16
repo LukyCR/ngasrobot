@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 15:43 SEČ",
+  "updated_at": "16.12.2026 16:36 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.942,
-  "change_pct": 2.34,
+  "price": 3.925,
+  "change_pct": 1.9,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 53,
+  "score": 38,
   "plan": {
-    "entry": 3.942,
-    "sl": 3.872,
-    "tp1": 4.035,
-    "tp2": 4.105,
+    "entry": 3.925,
+    "sl": 3.856,
+    "tp1": 4.017,
+    "tp2": 4.085,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.924)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.922)."
   },
   "indicators": {
-    "ema20": 3.924,
-    "ema50": 3.908,
-    "ema200": 3.783,
-    "rsi": 53.6,
-    "macd": 0.0171,
-    "atr": 0.047
+    "ema20": 3.922,
+    "ema50": 3.907,
+    "ema200": 3.784,
+    "rsi": 51.2,
+    "macd": 0.0135,
+    "atr": 0.046
   },
   "levels": {
     "r2": 4.023,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.942) je nad D1 EMA50 (3.349)."
+      "text": "Denní trend (D1) je býčí: cena (3.925) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.924) > EMA50 (3.908)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.922) > EMA50 (3.907)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.783)."
+      "text": "Cena se drží nad H1 EMA200 (3.784)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 53.6 – zdravé nákupní momentum."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (51.2)."
     },
     {
       "type": "neutral",
@@ -82,6 +82,12 @@
   ],
   "news": [
     {
+      "title": "Despite Storage Overhang, Natural Gas Futures Show Signs of Life - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZU5iemZTb2NtRTRzU0ctM1Vqa1dDcmxOTmhsV3dmbDg2dHg1UGZjN2ZqaE9TeVZNQy04U1g5VEJJSXRDZHdEeDUtYmdGNVhKYkMydlFBZ01mbExrbFIwMDBucHVaYVhtd3BPWnpSQXB2U19kQ0tJeUJtdHMza1lLdmE5V2k4bmVRVFlMbGRrVHRfdy1Sdm44ZUdWS244UQ?oc=5",
+      "date": "Wed, 16 Dec 2026 13:40:58 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
       "date": "Wed, 16 Dec 2026 09:02:08 GMT",
@@ -94,15 +100,21 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "CNX Resources (NYSE:CNX) Is a GARP Candidate Worth Examining Despite Natural Gas Cyclicality - ChartMill",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa041clA4RFZhdHp0Q3pzVXFSQ2JhR2JJM3VKTHlmUV9tUkdSSnU3R2pMNFJXcFdmZFBaY0Rxb2lUNXNqRzVtVENILV9yc0x3bGo3UWVTY0Uyam1TZHBJWlZKZ2U4NlBLYTBQWklWRHNaYkRTSUVxVG9lYjF4N05SNDNOenRwYlBybEpTVVZjTXNTbDA5T3pJcjlES21MN3puS2FfbDN3NUVYTS1mejBQX3dtS0hHdGpRRUVCd253cktfalUtMThEZHhMdktuMFJoaFhSLW5mQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 10:10:48 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
       "date": "Wed, 16 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "CNX Resources (NYSE:CNX) Is a GARP Candidate Worth Examining Despite Natural Gas Cyclicality - ChartMill",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa041clA4RFZhdHp0Q3pzVXFSQ2JhR2JJM3VKTHlmUV9tUkdSSnU3R2pMNFJXcFdmZFBaY0Rxb2lUNXNqRzVtVENILV9yc0x3bGo3UWVTY0Uyam1TZHBJWlZKZ2U4NlBLYTBQWklWRHNaYkRTSUVxVG9lYjF4N05SNDNOenRwYlBybEpTVVZjTXNTbDA5T3pJcjlES21MN3puS2FfbDN3NUVYTS1mejBQX3dtS0hHdGpRRUVCd253cktfalUtMThEZHhMdktuMFJoaFhSLW5mQQ?oc=5",
-      "date": "Wed, 16 Dec 2026 10:10:48 GMT",
+      "title": "Morgan Stanley Expects the Global Liquefied Natural Gas (LNG) Market to Loosen Through 2027 - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFuVlNaMXR5d0pCcGFCcks4ZE93VUk3c1BzbktfczZKZkw5ak5tdDRSYlh0Rl9JS3pkOWRoQWZZSVktbEtjdXhGMW1URVI3aWh1OW9YYVJOX0FpLWFUV0d1bTNpQWUzSGo0TDNKOFMxTXh0N2lDenRfZkRITkZWQktwNy15RF93akZJRFpiQnpYdWxNOEFZVmhqeFNQY29Hd0xLN0tuTW9qNV9RV3N4NXFQcWpFbTZoNzdRRg?oc=5",
+      "date": "Wed, 16 Dec 2026 13:56:03 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -112,22 +124,10 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Morgan Stanley Expects the Global Liquefied Natural Gas (LNG) Market to Loosen Through 2027 - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFuVlNaMXR5d0pCcGFCcks4ZE93VUk3c1BzbktfczZKZkw5ak5tdDRSYlh0Rl9JS3pkOWRoQWZZSVktbEtjdXhGMW1URVI3aWh1OW9YYVJOX0FpLWFUV0d1bTNpQWUzSGo0TDNKOFMxTXh0N2lDenRfZkRITkZWQktwNy15RF93akZJRFpiQnpYdWxNOEFZVmhqeFNQY29Hd0xLN0tuTW9qNV9RV3N4NXFQcWpFbTZoNzdRRg?oc=5",
-      "date": "Wed, 16 Dec 2026 13:56:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
       "date": "Wed, 16 Dec 2026 01:24:37 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
-      "date": "Tue, 15 Dec 2026 19:50:00 GMT",
-      "sentiment": "BULLISH"
     }
   ]
 }
