@@ -1,16 +1,16 @@
 {
-  "updated_at": "16.12.2026 22:31 SEČ",
+  "updated_at": "16.12.2026 23:28 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.927,
-  "change_pct": 1.95,
+  "price": 3.924,
+  "change_pct": 1.87,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 35,
+  "score": 41,
   "plan": {
-    "entry": 3.927,
-    "sl": 3.863,
-    "tp1": 4.012,
-    "tp2": 4.076,
+    "entry": 3.924,
+    "sl": 3.86,
+    "tp1": 4.009,
+    "tp2": 4.073,
     "rrr": 1.33,
     "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.920)."
   },
@@ -18,8 +18,8 @@
     "ema20": 3.92,
     "ema50": 3.909,
     "ema200": 3.792,
-    "rsi": 51.8,
-    "macd": 0.0055,
+    "rsi": 51.3,
+    "macd": 0.0053,
     "atr": 0.043
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.927) je nad D1 EMA50 (3.349)."
+      "text": "Denní trend (D1) je býčí: cena (3.924) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
@@ -66,7 +66,7 @@
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (51.8)."
+      "text": "RSI (14) na H1 je neutrální (51.3)."
     },
     {
       "type": "neutral",
@@ -92,6 +92,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Price Forecast: Bullish Trend Faces Critical Support Test - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2VfY1h3cGEwSDl4X2JPTmFNdmZpVzNnRjJtcFJOUzNtMnFFWkRWM2d3dGl3Y3VmdjZIUV9fVXIxSUtXUzFIaEVzczdwZXlUTTlBR0FZRFdMTXd3WWpPRUVrQXdCMmQ0aWdPU1BTSWVkWVRnTlFTS1dwZmthc0dHMlE0LWJueTZxTHkzQnZIUVZJX3Zid2ZIbUZHTWllTVJYR3ZIYVlRa0hEeUhUOWZBcnRTNlpENkZjT0lV?oc=5",
+      "date": "Wed, 16 Dec 2026 21:44:25 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
       "date": "Wed, 16 Dec 2026 15:49:15 GMT",
@@ -114,12 +120,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFuVlNaMXR5d0pCcGFCcks4ZE93VUk3c1BzbktfczZKZkw5ak5tdDRSYlh0Rl9JS3pkOWRoQWZZSVktbEtjdXhGMW1URVI3aWh1OW9YYVJOX0FpLWFUV0d1bTNpQWUzSGo0TDNKOFMxTXh0N2lDenRfZkRITkZWQktwNy15RF93akZJRFpiQnpYdWxNOEFZVmhqeFNQY29Hd0xLN0tuTW9qNV9RV3N4NXFQcWpFbTZoNzdRRg?oc=5",
       "date": "Wed, 16 Dec 2026 13:57:05 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
-      "date": "Wed, 16 Dec 2026 09:02:08 GMT",
-      "sentiment": "BEARISH"
     },
     {
       "title": "Equinor and Eni agree to supply natural gas to France for 10 years - Inspenet",
