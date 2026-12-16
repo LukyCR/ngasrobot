@@ -1,25 +1,25 @@
 {
-  "updated_at": "16.12.2026 12:38 SEČ",
+  "updated_at": "16.12.2026 13:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.939,
-  "change_pct": 2.26,
-  "signal": "LONG",
-  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "price": 3.907,
+  "change_pct": 1.43,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": 23,
   "plan": {
-    "entry": 3.939,
-    "sl": 3.881,
-    "tp1": 4.017,
-    "tp2": 4.075,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.910)."
+    "entry": 3.907,
+    "sl": 3.787,
+    "tp1": 3.937,
+    "tp2": 4.023,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.937) pro Long nebo S1 (3.787) pro Short."
   },
   "indicators": {
-    "ema20": 3.91,
+    "ema20": 3.911,
     "ema50": 3.901,
-    "ema200": 3.778,
-    "rsi": 55.5,
-    "macd": 0.0116,
+    "ema200": 3.779,
+    "rsi": 49.9,
+    "macd": 0.0103,
     "atr": 0.039
   },
   "levels": {
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.939) je nad D1 EMA50 (3.349)."
+      "text": "Denní trend (D1) je býčí: cena (3.907) je nad D1 EMA50 (3.348)."
+    },
+    {
+      "type": "neutral",
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.910) > EMA50 (3.901)."
+      "text": "Cena se drží nad H1 EMA200 (3.779)."
     },
     {
-      "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.778)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) na H1 je 55.5 – zdravé nákupní momentum."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (49.9)."
     },
     {
       "type": "neutral",
@@ -80,10 +80,10 @@
   "warnings": [],
   "news": [
     {
-      "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
-      "date": "Wed, 16 Dec 2026 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
+      "date": "Wed, 16 Dec 2026 09:02:08 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Natural gas price on Dec 17, 2026 at 5:00 PM EST - Robinhood",
@@ -92,22 +92,28 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
-      "date": "Wed, 16 Dec 2026 09:02:08 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
-      "date": "Tue, 15 Dec 2026 19:50:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Stalled Winter Puts Northeast, Appalachian Natural Gas Prices on Pace for Record December Lows - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVFoeUF1RkdTaVdaNnFFbzRDMWtCQS02MUhPeUFZUUdYYmxUTFhxOTk3OUJaRXBMQ1c1R3lJTEFRZjJCdmtrbGZIOHRMZVFtR1NhdGJFM0tGZG5MMy1WZWtIbnJyYVVydzBQQUx5T2RwRF9ST0hYenhseElpeDZhcktWTGduQkxyMURLT0FaVHlXT2x0bmpxdVVHM0FtalFUbTBWRFlHUkl0ZXBqRGNJR2JqM1JpbkhXc2FZbVlnaFVWd3VYUmc?oc=5",
-      "date": "Tue, 15 Dec 2026 20:19:16 GMT",
+      "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
+      "date": "Wed, 16 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "CNX Resources (NYSE:CNX) Is a GARP Candidate Worth Examining Despite Natural Gas Cyclicality - ChartMill",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa041clA4RFZhdHp0Q3pzVXFSQ2JhR2JJM3VKTHlmUV9tUkdSSnU3R2pMNFJXcFdmZFBaY0Rxb2lUNXNqRzVtVENILV9yc0x3bGo3UWVTY0Uyam1TZHBJWlZKZ2U4NlBLYTBQWklWRHNaYkRTSUVxVG9lYjF4N05SNDNOenRwYlBybEpTVVZjTXNTbDA5T3pJcjlES21MN3puS2FfbDN3NUVYTS1mejBQX3dtS0hHdGpRRUVCd253cktfalUtMThEZHhMdktuMFJoaFhSLW5mQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 10:10:48 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnplcER1ZXlsRXNyWXB5ODlXQmNMeXdVejltNXBTZzkxaDJ4S3hUTkI3UTM1eWpFWGFXMnZoVG5oWFdWSS1HcjQ3MWJRU3EwNm5wODRuOVh0d0JHNktJQjlKZm9UYzdUaGl0eTZBZWxkSWV1emloLTZ4eG1zZHQzUDFzZHJvenZTOTZnTlRtdW42VkNIZWFfM0FEUGRxWGYwMTBXb3h1OFlheEFZWlh3WC1qZ1JwUdIBuwFBVV95cUxOLUxLX0toR1JwTGl6LTRrdXU2VjRLRnlJbEZEQkl2bXZvNUNSUndsNWVpdU1IS0xJcGVLWEpCQXhMX296a1p5c203WUZqbFpBbUhwUDdaYzlXQXM2dHRFZEVkT1dzM3BGQXN0alk4Z3pjazNwdGhsN29heWpodXVYakt4ZjU5ZGR5NUpNUllzVWhXOXZfTTJtMDN5a09KTGNqdm9jOHhQT2JlSElxd2hESnVzOWhwZzd4cWZV?oc=5",
+      "date": "Tue, 15 Dec 2026 23:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
+      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
@@ -116,15 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "U.S. natural gas futures ease to $3.91 on near-record output, mild weather - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkpxRzFXZmJQUDg5cXFRV3VPalVmT1h5MVg5MEIzb2NJNk0xeHVzN3Z2X0Z1SE5UaDd1LVZlYnJqLWFMSWwzcnozUTJialdPeTEwZkp2amtYVGY5U1VDZ2J3Y2licVB5LVRoY3lDT1FIWkFtN1FrdThaX2czX2VvbzZ2Sm5jU2wtX1FVa2tlM3duYjJtcnVDUWg3VXU5T2xuMm5ibjUyVHRZNjFpTGZnOXdGcmxpNVNnSTZZMA?oc=5",
-      "date": "Tue, 15 Dec 2026 20:14:18 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
-      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
+      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
+      "date": "Tue, 15 Dec 2026 19:50:00 GMT",
       "sentiment": "BULLISH"
     }
   ]
