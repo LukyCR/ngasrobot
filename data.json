@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 03:43 SEČ",
+  "updated_at": "16.12.2026 04:36 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.93,
-  "change_pct": -0.23,
+  "price": 3.906,
+  "change_pct": -0.84,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 44,
+  "score": 35,
   "plan": {
-    "entry": 3.93,
-    "sl": 3.871,
-    "tp1": 4.009,
-    "tp2": 4.068,
+    "entry": 3.906,
+    "sl": 3.848,
+    "tp1": 3.983,
+    "tp2": 4.041,
     "rrr": 1.33,
     "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.890)."
   },
   "indicators": {
     "ema20": 3.89,
     "ema50": 3.891,
-    "ema200": 3.764,
-    "rsi": 57.9,
-    "macd": 0.0003,
-    "atr": 0.039
+    "ema200": 3.765,
+    "rsi": 53.0,
+    "macd": 0.001,
+    "atr": 0.038
   },
   "levels": {
     "r2": 4.086,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.930) je nad D1 EMA50 (3.328)."
+      "text": "Denní trend (D1) je býčí: cena (3.906) je nad D1 EMA50 (3.327)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.764)."
+      "text": "Cena se drží nad H1 EMA200 (3.765)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 57.9 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 53.0 – zdravé nákupní momentum."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -116,16 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Price Forecast: Pullback Risks Deepen Despite Bullish Breakout - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmZiZnRXalZSOTRCWkpvV1JNbFRKelFQUEhVQk5NQkpnMEVTTW1sTzJlX0g3NU5obE9qd0RLLWV3cTFKUV8xSElmMEJTMmJ5cUpJOGpEaklOUzBqem5MNDBXTUQ0NGs0dnptM1JueVAzU0RyY3dEYXB6b1NNYzdRSm9NWlVaZ2ZYZnFUMElGZHhFV2UtZzdKZnBoZ3l1RnN2U3owWlBOR0JrbzRiWUVUMkdxaHpNeFhpTmZjY1F5eS0xdw?oc=5",
+      "date": "Wed, 16 Dec 2026 02:02:21 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "U.S. natural gas futures ease to $3.91 on near-record output, mild weather - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkpxRzFXZmJQUDg5cXFRV3VPalVmT1h5MVg5MEIzb2NJNk0xeHVzN3Z2X0Z1SE5UaDd1LVZlYnJqLWFMSWwzcnozUTJialdPeTEwZkp2amtYVGY5U1VDZ2J3Y2licVB5LVRoY3lDT1FIWkFtN1FrdThaX2czX2VvbzZ2Sm5jU2wtX1FVa2tlM3duYjJtcnVDUWg3VXU5T2xuMm5ibjUyVHRZNjFpTGZnOXdGcmxpNVNnSTZZMA?oc=5",
       "date": "Tue, 15 Dec 2026 20:14:18 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "Georgia's conservative Public Service Commission members hear from natural gas industry figures - Georgia Public Broadcasting",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmtIZ0drR2RJR0hlUTFDWkZNUElsaXdNU2pVZmkybkl1bExCYW00SUltanBEVXAzdzhLUnZYNFJCZElFUDZZdzNzTnNhX3Q2WExxTk5NbTFmX0ZKR2VORGo0bU5sOE1EZ3A3dEpnSDFaQlhPV0Vkd0dDZmZyRzBvUFBFZWppWU5lcGJzTlNXUE9GTkQ4X2pWbXZNT2RWMTdOUzdSN05OdDdfTzd6NmlKX1czYVZNRnVS?oc=5",
-      "date": "Tue, 15 Dec 2026 20:47:00 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
