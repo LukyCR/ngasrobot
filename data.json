@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 21:32 SEČ",
+  "updated_at": "16.12.2026 22:31 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.918,
-  "change_pct": 1.71,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 17,
+  "price": 3.927,
+  "change_pct": 1.95,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 35,
   "plan": {
-    "entry": 3.918,
-    "sl": 3.787,
-    "tp1": 3.937,
-    "tp2": 4.023,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.937) pro Long nebo S1 (3.787) pro Short."
+    "entry": 3.927,
+    "sl": 3.863,
+    "tp1": 4.012,
+    "tp2": 4.076,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.920)."
   },
   "indicators": {
-    "ema20": 3.918,
-    "ema50": 3.908,
-    "ema200": 3.79,
-    "rsi": 50.4,
-    "macd": 0.005,
-    "atr": 0.044
+    "ema20": 3.92,
+    "ema50": 3.909,
+    "ema200": 3.792,
+    "rsi": 51.8,
+    "macd": 0.0055,
+    "atr": 0.043
   },
   "levels": {
     "r2": 4.023,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.918) je nad D1 EMA50 (3.348)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.927) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.790)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.920) > EMA50 (3.909)."
+    },
+    {
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.792)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.4)."
+      "text": "RSI (14) na H1 je neutrální (51.8)."
     },
     {
       "type": "neutral",
@@ -80,21 +80,27 @@
   "warnings": [],
   "news": [
     {
-      "title": "Despite Storage Overhang, Natural Gas Futures Show Signs of Life - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZU5iemZTb2NtRTRzU0ctM1Vqa1dDcmxOTmhsV3dmbDg2dHg1UGZjN2ZqaE9TeVZNQy04U1g5VEJJSXRDZHdEeDUtYmdGNVhKYkMydlFBZ01mbExrbFIwMDBucHVaYVhtd3BPWnpSQXB2U19kQ0tJeUJtdHMza1lLdmE5V2k4bmVRVFlMbGRrVHRfdy1Sdm44ZUdWS244UQ?oc=5",
-      "date": "Wed, 16 Dec 2026 13:40:58 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "BAAJA: What Interstate Natural Gas Pipeline Developers Need to Know - JD Supra",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYWZoazAtU21WbTBBX2I5eHBrb2Y1SlhzV0wzdFNJZV9xYjFGOTBqNkFQdWM1bF9VSkdmMWN0ZEoyeFVMMXNQMVViRW9IZ0xYUEh5dWtyQnBVWXJuazRva2J6MEJWc2tPUmU3WGJVRjhzNFg3QlQxNFpmWVFmX2p2TWJ3?oc=5",
       "date": "Wed, 16 Dec 2026 20:05:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Despite Storage Overhang, Natural Gas Futures Show Signs of Life - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZU5iemZTb2NtRTRzU0ctM1Vqa1dDcmxOTmhsV3dmbDg2dHg1UGZjN2ZqaE9TeVZNQy04U1g5VEJJSXRDZHdEeDUtYmdGNVhKYkMydlFBZ01mbExrbFIwMDBucHVaYVhtd3BPWnpSQXB2U19kQ0tJeUJtdHMza1lLdmE5V2k4bmVRVFlMbGRrVHRfdy1Sdm44ZUdWS244UQ?oc=5",
+      "date": "Wed, 16 Dec 2026 13:40:58 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
       "date": "Wed, 16 Dec 2026 15:49:15 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Upgrades to Natural Gas Facility Sought by WPS - WHBL News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmxOV3ducmhqS0ZvMWdwekIyUEdCanFWcGNrcW5nX09SZjlpRXdNRGdXdlZ3ak90d0Y1TjdTS3hxNWs4QkpPODZLeXFQdzVsVWtPdUZVVlJtQi0xZmF5LWVoV085X3JOLVdzRDluMjJycUo4Si0zTjVlZWtyRXBWYQ?oc=5",
+      "date": "Wed, 16 Dec 2026 20:46:17 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -119,12 +125,6 @@
       "title": "Equinor and Eni agree to supply natural gas to France for 10 years - Inspenet",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxZ1c0RHdQWG85QkdIMDZkTEFyZ1M0cGVVcjByWjhSNFdjb1RNS3M3c3RtcGlrUWptNzBXU2tGWlhiNlpXZlFhM29pYWl2Yy1JTnl4YkZFTTlhcG94UmtCMFNBZU5aMWtnM2doR2hKRTJlbmFZdUZFaTZB?oc=5",
       "date": "Wed, 16 Dec 2026 15:01:43 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
-      "date": "Wed, 16 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
