@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 09:49 SEČ",
+  "updated_at": "16.12.2026 10:45 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.937,
-  "change_pct": 2.21,
+  "price": 3.929,
+  "change_pct": 2.0,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 56,
+  "score": 50,
   "plan": {
-    "entry": 3.937,
-    "sl": 3.881,
-    "tp1": 4.012,
-    "tp2": 4.069,
+    "entry": 3.929,
+    "sl": 3.875,
+    "tp1": 4.001,
+    "tp2": 4.056,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.903)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.905)."
   },
   "indicators": {
-    "ema20": 3.903,
-    "ema50": 3.897,
-    "ema200": 3.773,
-    "rsi": 57.2,
-    "macd": 0.0099,
-    "atr": 0.038
+    "ema20": 3.905,
+    "ema50": 3.898,
+    "ema200": 3.774,
+    "rsi": 55.5,
+    "macd": 0.0103,
+    "atr": 0.036
   },
   "levels": {
     "r2": 4.023,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.937) je nad D1 EMA50 (3.349)."
+      "text": "Denní trend (D1) je býčí: cena (3.929) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.903) > EMA50 (3.897)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.905) > EMA50 (3.898)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.773)."
+      "text": "Cena se drží nad H1 EMA200 (3.774)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 57.2 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 55.5 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -86,7 +86,13 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg",
+      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
+      "date": "Wed, 16 Dec 2026 08:54:39 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
       "date": "Tue, 15 Dec 2026 19:50:00 GMT",
       "sentiment": "BULLISH"
@@ -120,12 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnplcER1ZXlsRXNyWXB5ODlXQmNMeXdVejltNXBTZzkxaDJ4S3hUTkI3UTM1eWpFWGFXMnZoVG5oWFdWSS1HcjQ3MWJRU3EwNm5wODRuOVh0d0JHNktJQjlKZm9UYzdUaGl0eTZBZWxkSWV1emloLTZ4eG1zZHQzUDFzZHJvenZTOTZnTlRtdW42VkNIZWFfM0FEUGRxWGYwMTBXb3h1OFlheEFZWlh3WC1qZ1JwUdIBuwFBVV95cUxOLUxLX0toR1JwTGl6LTRrdXU2VjRLRnlJbEZEQkl2bXZvNUNSUndsNWVpdU1IS0xJcGVLWEpCQXhMX296a1p5c203WUZqbFpBbUhwUDdaYzlXQXM2dHRFZEVkT1dzM3BGQXN0alk4Z3pjazNwdGhsN29heWpodXVYakt4ZjU5ZGR5NUpNUllzVWhXOXZfTTJtMDN5a09KTGNqdm9jOHhQT2JlSElxd2hESnVzOWhwZzd4cWZV?oc=5",
       "date": "Tue, 15 Dec 2026 23:00:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Pullback Risks Deepen Despite Bullish Breakout - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmZiZnRXalZSOTRCWkpvV1JNbFRKelFQUEhVQk5NQkpnMEVTTW1sTzJlX0g3NU5obE9qd0RLLWV3cTFKUV8xSElmMEJTMmJ5cUpJOGpEaklOUzBqem5MNDBXTUQ0NGs0dnptM1JueVAzU0RyY3dEYXB6b1NNYzdRSm9NWlVaZ2ZYZnFUMElGZHhFV2UtZzdKZnBoZ3l1RnN2U3owWlBOR0JrbzRiWUVUMkdxaHpNeFhpTmZjY1F5eS0xdw?oc=5",
-      "date": "Wed, 16 Dec 2026 06:04:00 GMT",
-      "sentiment": "BULLISH"
     }
   ]
 }
