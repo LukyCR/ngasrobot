@@ -1,13 +1,13 @@
 {
-  "updated_at": "16.12.2026 20:32 SEČ",
+  "updated_at": "16.12.2026 21:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.909,
-  "change_pct": 1.48,
+  "price": 3.918,
+  "change_pct": 1.71,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 5,
+  "score": 17,
   "plan": {
-    "entry": 3.909,
+    "entry": 3.918,
     "sl": 3.787,
     "tp1": 3.937,
     "tp2": 4.023,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.937) pro Long nebo S1 (3.787) pro Short."
   },
   "indicators": {
-    "ema20": 3.919,
+    "ema20": 3.918,
     "ema50": 3.908,
-    "ema200": 3.789,
-    "rsi": 48.9,
-    "macd": 0.0058,
-    "atr": 0.046
+    "ema200": 3.79,
+    "rsi": 50.4,
+    "macd": 0.005,
+    "atr": 0.044
   },
   "levels": {
     "r2": 4.023,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.909) je nad D1 EMA50 (3.348)."
+      "text": "Denní trend (D1) je býčí: cena (3.918) je nad D1 EMA50 (3.348)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.789)."
+      "text": "Cena se drží nad H1 EMA200 (3.790)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (48.9)."
+      "text": "RSI (14) na H1 je neutrální (50.4)."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -86,15 +86,27 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas statistics - ec.europa.eu",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmtRdE03clNFaFhiSHlfX2JlMTJsYmhlRmpDMDNKb0RkQVFGbXU3Y3NOeWc2YnptN2huZmVEU3VUTGIwbU12ZFl5elVEWGpYbWxYanV1UkRqM29Deko2Z01QRG1iYTEzQzVBaEtPSXNqbVo2RzJ2VGdzeW1tUnBKVDc5WDhTdmoxc3kxWC12UWJWbms?oc=5",
-      "date": "Wed, 16 Dec 2026 13:45:27 GMT",
+      "title": "BAAJA: What Interstate Natural Gas Pipeline Developers Need to Know - JD Supra",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYWZoazAtU21WbTBBX2I5eHBrb2Y1SlhzV0wzdFNJZV9xYjFGOTBqNkFQdWM1bF9VSkdmMWN0ZEoyeFVMMXNQMVViRW9IZ0xYUEh5dWtyQnBVWXJuazRva2J6MEJWc2tPUmU3WGJVRjhzNFg3QlQxNFpmWVFmX2p2TWJ3?oc=5",
+      "date": "Wed, 16 Dec 2026 20:05:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
       "date": "Wed, 16 Dec 2026 15:49:15 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas statistics - ec.europa.eu",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmtRdE03clNFaFhiSHlfX2JlMTJsYmhlRmpDMDNKb0RkQVFGbXU3Y3NOeWc2YnptN2huZmVEU3VUTGIwbU12ZFl5elVEWGpYbWxYanV1UkRqM29Deko2Z01QRG1iYTEzQzVBaEtPSXNqbVo2RzJ2VGdzeW1tUnBKVDc5WDhTdmoxc3kxWC12UWJWbms?oc=5",
+      "date": "Wed, 16 Dec 2026 13:45:27 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Morgan Stanley Expects the Global Liquefied Natural Gas (LNG) Market to Loosen Through 2027 - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFuVlNaMXR5d0pCcGFCcks4ZE93VUk3c1BzbktfczZKZkw5ak5tdDRSYlh0Rl9JS3pkOWRoQWZZSVktbEtjdXhGMW1URVI3aWh1OW9YYVJOX0FpLWFUV0d1bTNpQWUzSGo0TDNKOFMxTXh0N2lDenRfZkRITkZWQktwNy15RF93akZJRFpiQnpYdWxNOEFZVmhqeFNQY29Hd0xLN0tuTW9qNV9RV3N4NXFQcWpFbTZoNzdRRg?oc=5",
+      "date": "Wed, 16 Dec 2026 13:57:05 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -113,18 +125,6 @@
       "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
       "date": "Wed, 16 Dec 2026 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Kinder Morgan: Every New Data Center Needs Natural Gas, And The Backlog Just Grew To $14.4 Billion - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEJ6UmtlRVBlTWZUYlBZT1dMdjc1WU9WWHhWR3QyY3hvYzFwN1Z5T0ZfbG5KRDFDeVg1UnJpNFhuZTlKWFh3VVVEVU5EamlpbG9DYUFrTzFiRmJYRDBsZmZ4ZUtuVDVKcE5DeXFMeFVVTlpzSnN6T3ZaTGpIM3VyY0xLUFJPckMzSkZzZ2JDVk90Y3N0b1pzdzlRVm0tNjdyWVNmRElRNFg0T3VtcWlIXzE1VGZIME92Q3FtNzFsTzJra1FSRFl3d0hJazNhOGNQTkE?oc=5",
-      "date": "Wed, 16 Dec 2026 13:30:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas price on Dec 17, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEZsUWdNZkVCSE5MZGVwY2NxZFlrWGptMldCRW5qdUJfOWlXOFgwWjVnbVg2R21YNmV0MHlDQndfdHQ2Qkd3MUtCQU1qVmNJc24wTllWSnNfNjI5S1JhbUp0TTB2eS1CbGFMS3RFTkZFSnRIT2dMUzRROHJBblRkTW1qNVVWUGt3RFlOa09WVlhsb0pGeFNfd0kwN2Nid3I2S1lZa3AyaWJGS2FCQ0dfN25VcGR0V1VBMWkzMk5JSkhhbVdq?oc=5",
-      "date": "Wed, 16 Dec 2026 10:11:20 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
