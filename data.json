@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 06:35 SEČ",
+  "updated_at": "16.12.2026 07:46 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.874,
-  "change_pct": 0.57,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -7,
+  "price": 3.933,
+  "change_pct": 2.1,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 65,
   "plan": {
-    "entry": 3.874,
-    "sl": 3.787,
-    "tp1": 3.937,
-    "tp2": 4.023,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.937) pro Long nebo S1 (3.787) pro Short."
+    "entry": 3.933,
+    "sl": 3.876,
+    "tp1": 4.009,
+    "tp2": 4.066,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.894)."
   },
   "indicators": {
-    "ema20": 3.887,
-    "ema50": 3.89,
-    "ema200": 3.767,
-    "rsi": 47.0,
-    "macd": -0.0022,
-    "atr": 0.036
+    "ema20": 3.894,
+    "ema50": 3.893,
+    "ema200": 3.769,
+    "rsi": 57.7,
+    "macd": 0.0037,
+    "atr": 0.038
   },
   "levels": {
     "r2": 4.023,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.874) je nad D1 EMA50 (3.347)."
-    },
-    {
-      "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.887) < EMA50 (3.890)."
+      "text": "Denní trend (D1) je býčí: cena (3.933) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.767)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.894) > EMA50 (3.893)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 47.0 – převládá prodejní tlak."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.769)."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 57.7 – zdravé nákupní momentum."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -80,21 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
-      "date": "Wed, 16 Dec 2026 01:24:37 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Stalled Winter Puts Northeast, Appalachian Natural Gas Prices on Pace for Record December Lows - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVFoeUF1RkdTaVdaNnFFbzRDMWtCQS02MUhPeUFZUUdYYmxUTFhxOTk3OUJaRXBMQ1c1R3lJTEFRZjJCdmtrbGZIOHRMZVFtR1NhdGJFM0tGZG5MMy1WZWtIbnJyYVVydzBQQUx5T2RwRF9ST0hYenhseElpeDZhcktWTGduQkxyMURLT0FaVHlXT2x0bmpxdVVHM0FtalFUbTBWRFlHUkl0ZXBqRGNJR2JqM1JpbkhXc2FZbVlnaFVWd3VYUmc?oc=5",
       "date": "Tue, 15 Dec 2026 20:19:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
-      "date": "Wed, 16 Dec 2026 02:01:37 GMT",
+      "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
+      "date": "Wed, 16 Dec 2026 01:24:37 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,16 +98,16 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
+      "date": "Wed, 16 Dec 2026 02:01:37 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "U.S. natural gas futures ease to $3.91 on near-record output, mild weather - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkpxRzFXZmJQUDg5cXFRV3VPalVmT1h5MVg5MEIzb2NJNk0xeHVzN3Z2X0Z1SE5UaDd1LVZlYnJqLWFMSWwzcnozUTJialdPeTEwZkp2amtYVGY5U1VDZ2J3Y2licVB5LVRoY3lDT1FIWkFtN1FrdThaX2czX2VvbzZ2Sm5jU2wtX1FVa2tlM3duYjJtcnVDUWg3VXU5T2xuMm5ibjUyVHRZNjFpTGZnOXdGcmxpNVNnSTZZMA?oc=5",
       "date": "Tue, 15 Dec 2026 20:14:18 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnplcER1ZXlsRXNyWXB5ODlXQmNMeXdVejltNXBTZzkxaDJ4S3hUTkI3UTM1eWpFWGFXMnZoVG5oWFdWSS1HcjQ3MWJRU3EwNm5wODRuOVh0d0JHNktJQjlKZm9UYzdUaGl0eTZBZWxkSWV1emloLTZ4eG1zZHQzUDFzZHJvenZTOTZnTlRtdW42VkNIZWFfM0FEUGRxWGYwMTBXb3h1OFlheEFZWlh3WC1qZ1JwUdIBuwFBVV95cUxOLUxLX0toR1JwTGl6LTRrdXU2VjRLRnlJbEZEQkl2bXZvNUNSUndsNWVpdU1IS0xJcGVLWEpCQXhMX296a1p5c203WUZqbFpBbUhwUDdaYzlXQXM2dHRFZEVkT1dzM3BGQXN0alk4Z3pjazNwdGhsN29heWpodXVYakt4ZjU5ZGR5NUpNUllzVWhXOXZfTTJtMDN5a09KTGNqdm9jOHhQT2JlSElxd2hESnVzOWhwZzd4cWZV?oc=5",
-      "date": "Tue, 15 Dec 2026 23:00:00 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Price Forecast: Pullback Risks Deepen Despite Bullish Breakout - FXEmpire",
@@ -122,9 +116,15 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Mapping the Market: US natural gas prices may be set to rise further - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTG1uc0I2OE00cXEwZl9Ccnh6MjRsaWExZlAzT1FSendTeUpra1lSdDBzcHh2blQxNVROemhVVDYzN2cxQzg3eEJQY05KX1pDQzV0MEZNR1JDcnV2cjZGaHhjcGtHWGlpeC1vQ05DQnBTd1ZuSnljdE1aRU1sOWR2SWhNTQ?oc=5",
-      "date": "Tue, 15 Dec 2026 11:04:02 GMT",
+      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnplcER1ZXlsRXNyWXB5ODlXQmNMeXdVejltNXBTZzkxaDJ4S3hUTkI3UTM1eWpFWGFXMnZoVG5oWFdWSS1HcjQ3MWJRU3EwNm5wODRuOVh0d0JHNktJQjlKZm9UYzdUaGl0eTZBZWxkSWV1emloLTZ4eG1zZHQzUDFzZHJvenZTOTZnTlRtdW42VkNIZWFfM0FEUGRxWGYwMTBXb3h1OFlheEFZWlh3WC1qZ1JwUdIBuwFBVV95cUxOLUxLX0toR1JwTGl6LTRrdXU2VjRLRnlJbEZEQkl2bXZvNUNSUndsNWVpdU1IS0xJcGVLWEpCQXhMX296a1p5c203WUZqbFpBbUhwUDdaYzlXQXM2dHRFZEVkT1dzM3BGQXN0alk4Z3pjazNwdGhsN29heWpodXVYakt4ZjU5ZGR5NUpNUllzVWhXOXZfTTJtMDN5a09KTGNqdm9jOHhQT2JlSElxd2hESnVzOWhwZzd4cWZV?oc=5",
+      "date": "Tue, 15 Dec 2026 23:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Residents unite against proposed natural gas pipeline threatening Alabama, Georgia communities - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPcGFlV09FcExrZ0ZOaUJmYktLZTF1T09EX0otUFdGVGs4VkJrTW9xMlI5MVZsVm5Ocy14OTlSelFqd3UxcXJaSG9QSG81SnZfOEZLUkE2RGZQZmdja2NFZHNqR29JaGRPeVktSDh6YldoU2xWYnJKZWsweXBSRk5GY09hVk5kZVhoTEota3RQYWlMck5SNlNYUjJUMWtuQUFEcXAzODdUeWpZb2tvNHZNSzRSRWZ5UG9Rb1UzdEYwUHRsbWd3MUxzNzdqUHlFdno1MVVzY3ZzZHRIbnhKalp1Tk5XbmVMeWV3VW9PSlVEZE9PM1FiMzFKTFY4VnVMQjdLVWIxUXV2V1RuUTd3VVJlSldNNFEyZlhFdlVFSFdhZzhpNFJFSzV1RFlKT3ZBbXFna0M3WmY1Tk83T0xGb0psbQ?oc=5",
+      "date": "Wed, 16 Dec 2026 03:17:42 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
