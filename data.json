@@ -1,25 +1,25 @@
 {
-  "updated_at": "16.12.2026 10:45 SEČ",
+  "updated_at": "16.12.2026 11:42 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.929,
-  "change_pct": 2.0,
+  "price": 3.942,
+  "change_pct": 2.34,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 50,
+  "score": 47,
   "plan": {
-    "entry": 3.929,
-    "sl": 3.875,
-    "tp1": 4.001,
-    "tp2": 4.056,
+    "entry": 3.942,
+    "sl": 3.888,
+    "tp1": 4.015,
+    "tp2": 4.069,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.905)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.911)."
   },
   "indicators": {
-    "ema20": 3.905,
-    "ema50": 3.898,
-    "ema200": 3.774,
-    "rsi": 55.5,
-    "macd": 0.0103,
+    "ema20": 3.911,
+    "ema50": 3.9,
+    "ema200": 3.776,
+    "rsi": 57.1,
+    "macd": 0.0132,
     "atr": 0.036
   },
   "levels": {
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.929) je nad D1 EMA50 (3.349)."
+      "text": "Denní trend (D1) je býčí: cena (3.942) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.905) > EMA50 (3.898)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.911) > EMA50 (3.900)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.774)."
+      "text": "Cena se drží nad H1 EMA200 (3.776)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 55.5 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 57.1 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,16 +80,22 @@
   "warnings": [],
   "news": [
     {
+      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
+      "date": "Wed, 16 Dec 2026 09:02:08 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa011UkFIV244VkRXc3Rqb21kcWdacGhFZUdnYVNfVTZqRnNVYzFmZHhqalQ3ZnFCLXl6WGswcUtPMUxvRUlOT0p0bUdjMXB2OERyVTc0TzRNeGE2RlU5T091SnZtMnI2bW1WZ0NYcW1KY1ZzWmZfNF81bHFUY0Q4OHBOZ2pPMW56cUl2dFctQmp5ZXM?oc=5",
       "date": "Wed, 16 Dec 2026 06:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
-      "date": "Wed, 16 Dec 2026 08:54:39 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural gas price on Dec 17, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEZsUWdNZkVCSE5MZGVwY2NxZFlrWGptMldCRW5qdUJfOWlXOFgwWjVnbVg2R21YNmV0MHlDQndfdHQ2Qkd3MUtCQU1qVmNJc24wTllWSnNfNjI5S1JhbUp0TTB2eS1CbGFMS3RFTkZFSnRIT2dMUzRROHJBblRkTW1qNVVWUGt3RFlOa09WVlhsb0pGeFNfd0kwN2Nid3I2S1lZa3AyaWJGS2FCQ0dfN25VcGR0V1VBMWkzMk5JSkhhbVdq?oc=5",
+      "date": "Wed, 16 Dec 2026 10:11:20 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
@@ -104,22 +110,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "U.S. natural gas futures ease to $3.91 on near-record output, mild weather - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkpxRzFXZmJQUDg5cXFRV3VPalVmT1h5MVg5MEIzb2NJNk0xeHVzN3Z2X0Z1SE5UaDd1LVZlYnJqLWFMSWwzcnozUTJialdPeTEwZkp2amtYVGY5U1VDZ2J3Y2licVB5LVRoY3lDT1FIWkFtN1FrdThaX2czX2VvbzZ2Sm5jU2wtX1FVa2tlM3duYjJtcnVDUWg3VXU5T2xuMm5ibjUyVHRZNjFpTGZnOXdGcmxpNVNnSTZZMA?oc=5",
-      "date": "Tue, 15 Dec 2026 20:14:18 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
       "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
       "date": "Wed, 16 Dec 2026 01:24:37 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
-      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
-      "sentiment": "BULLISH"
+      "title": "U.S. natural gas futures ease to $3.91 on near-record output, mild weather - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkpxRzFXZmJQUDg5cXFRV3VPalVmT1h5MVg5MEIzb2NJNk0xeHVzN3Z2X0Z1SE5UaDd1LVZlYnJqLWFMSWwzcnozUTJialdPeTEwZkp2amtYVGY5U1VDZ2J3Y2licVB5LVRoY3lDT1FIWkFtN1FrdThaX2czX2VvbzZ2Sm5jU2wtX1FVa2tlM3duYjJtcnVDUWg3VXU5T2xuMm5ibjUyVHRZNjFpTGZnOXdGcmxpNVNnSTZZMA?oc=5",
+      "date": "Tue, 15 Dec 2026 20:14:18 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter - Crude Oil Prices Today | OilPrice.com",
