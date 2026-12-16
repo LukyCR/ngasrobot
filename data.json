@@ -1,13 +1,13 @@
 {
-  "updated_at": "16.12.2026 19:35 SEČ",
+  "updated_at": "16.12.2026 20:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.913,
-  "change_pct": 1.58,
+  "price": 3.909,
+  "change_pct": 1.48,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 8,
+  "score": 5,
   "plan": {
-    "entry": 3.913,
+    "entry": 3.909,
     "sl": 3.787,
     "tp1": 3.937,
     "tp2": 4.023,
@@ -17,10 +17,10 @@
   "indicators": {
     "ema20": 3.919,
     "ema50": 3.908,
-    "ema200": 3.788,
-    "rsi": 49.5,
-    "macd": 0.0074,
-    "atr": 0.047
+    "ema200": 3.789,
+    "rsi": 48.9,
+    "macd": 0.0058,
+    "atr": 0.046
   },
   "levels": {
     "r2": 4.023,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.913) je nad D1 EMA50 (3.348)."
+      "text": "Denní trend (D1) je býčí: cena (3.909) je nad D1 EMA50 (3.348)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.788)."
+      "text": "Cena se drží nad H1 EMA200 (3.789)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.5)."
+      "text": "RSI (14) na H1 je neutrální (48.9)."
     },
     {
       "type": "bear",
@@ -86,16 +86,22 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural gas statistics - ec.europa.eu",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmtRdE03clNFaFhiSHlfX2JlMTJsYmhlRmpDMDNKb0RkQVFGbXU3Y3NOeWc2YnptN2huZmVEU3VUTGIwbU12ZFl5elVEWGpYbWxYanV1UkRqM29Deko2Z01QRG1iYTEzQzVBaEtPSXNqbVo2RzJ2VGdzeW1tUnBKVDc5WDhTdmoxc3kxWC12UWJWbms?oc=5",
+      "date": "Wed, 16 Dec 2026 13:45:27 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
       "date": "Wed, 16 Dec 2026 15:49:15 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas statistics - ec.europa.eu",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmtRdE03clNFaFhiSHlfX2JlMTJsYmhlRmpDMDNKb0RkQVFGbXU3Y3NOeWc2YnptN2huZmVEU3VUTGIwbU12ZFl5elVEWGpYbWxYanV1UkRqM29Deko2Z01QRG1iYTEzQzVBaEtPSXNqbVo2RzJ2VGdzeW1tUnBKVDc5WDhTdmoxc3kxWC12UWJWbms?oc=5",
-      "date": "Wed, 16 Dec 2026 13:45:27 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1VjVlZpckVKbFpIeG05OU55RGphdUMwX1ltNldPUTBOZy1ia3VSNDhIZUhEMmlaSnZZZWZadkZUeFRZdENFSWZMYk1kWTMxLXktcWVfdG1nUlJFTXpRTWhXczR4RWhUQnMwQmQwR2ItVGtWMXR0bUFGdUhSRDQ2cThNVlNSak1XM2lZaXZZOC1uZ0dnWk0wV3QxYTJpMWNvSXE0QkpUM3Mwa0Q0OHR0NWp6QVRVcDc3YzJhTA?oc=5",
+      "date": "Wed, 16 Dec 2026 09:02:08 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Equinor and Eni agree to supply natural gas to France for 10 years - Inspenet",
@@ -110,15 +116,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "CNX Resources (NYSE:CNX) Is a GARP Candidate Worth Examining Despite Natural Gas Cyclicality - ChartMill",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa041clA4RFZhdHp0Q3pzVXFSQ2JhR2JJM3VKTHlmUV9tUkdSSnU3R2pMNFJXcFdmZFBaY0Rxb2lUNXNqRzVtVENILV9yc0x3bGo3UWVTY0Uyam1TZHBJWlZKZ2U4NlBLYTBQWklWRHNaYkRTSUVxVG9lYjF4N05SNDNOenRwYlBybEpTVVZjTXNTbDA5T3pJcjlES21MN3puS2FfbDN3NUVYTS1mejBQX3dtS0hHdGpRRUVCd253cktfalUtMThEZHhMdktuMFJoaFhSLW5mQQ?oc=5",
-      "date": "Wed, 16 Dec 2026 10:10:48 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Morgan Stanley Expects the Global Liquefied Natural Gas (LNG) Market to Loosen Through 2027 - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXFuVlNaMXR5d0pCcGFCcks4ZE93VUk3c1BzbktfczZKZkw5ak5tdDRSYlh0Rl9JS3pkOWRoQWZZSVktbEtjdXhGMW1URVI3aWh1OW9YYVJOX0FpLWFUV0d1bTNpQWUzSGo0TDNKOFMxTXh0N2lDenRfZkRITkZWQktwNy15RF93akZJRFpiQnpYdWxNOEFZVmhqeFNQY29Hd0xLN0tuTW9qNV9RV3N4NXFQcWpFbTZoNzdRRg?oc=5",
-      "date": "Wed, 16 Dec 2026 13:56:03 GMT",
+      "title": "Kinder Morgan: Every New Data Center Needs Natural Gas, And The Backlog Just Grew To $14.4 Billion - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEJ6UmtlRVBlTWZUYlBZT1dMdjc1WU9WWHhWR3QyY3hvYzFwN1Z5T0ZfbG5KRDFDeVg1UnJpNFhuZTlKWFh3VVVEVU5EamlpbG9DYUFrTzFiRmJYRDBsZmZ4ZUtuVDVKcE5DeXFMeFVVTlpzSnN6T3ZaTGpIM3VyY0xLUFJPckMzSkZzZ2JDVk90Y3N0b1pzdzlRVm0tNjdyWVNmRElRNFg0T3VtcWlIXzE1VGZIME92Q3FtNzFsTzJra1FSRFl3d0hJazNhOGNQTkE?oc=5",
+      "date": "Wed, 16 Dec 2026 13:30:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
