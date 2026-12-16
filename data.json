@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 13:43 SEČ",
+  "updated_at": "16.12.2026 14:49 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.907,
-  "change_pct": 1.43,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 23,
+  "price": 4.006,
+  "change_pct": 4.0,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 65,
   "plan": {
-    "entry": 3.907,
-    "sl": 3.787,
-    "tp1": 3.937,
-    "tp2": 4.023,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.937) pro Long nebo S1 (3.787) pro Short."
+    "entry": 4.006,
+    "sl": 3.94,
+    "tp1": 4.094,
+    "tp2": 4.16,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.923)."
   },
   "indicators": {
-    "ema20": 3.911,
-    "ema50": 3.901,
-    "ema200": 3.779,
-    "rsi": 49.9,
-    "macd": 0.0103,
-    "atr": 0.039
+    "ema20": 3.923,
+    "ema50": 3.907,
+    "ema200": 3.781,
+    "rsi": 64.0,
+    "macd": 0.0186,
+    "atr": 0.044
   },
   "levels": {
     "r2": 4.023,
@@ -54,30 +54,32 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.907) je nad D1 EMA50 (3.348)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (4.006) je nad D1 EMA50 (3.352)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.779)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.923) > EMA50 (3.907)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.9)."
+      "type": "bull",
+      "text": "Cena se drží nad H1 EMA200 (3.781)."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 64.0 – zdravé nákupní momentum."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
     {
       "title": "Natural Gas News: Warmer January Forecast Challenges Bullish Gas Trend - FXEmpire",
@@ -110,16 +112,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
-      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
       "date": "Wed, 16 Dec 2026 01:24:37 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Jumped 8x In 16 Days In 2021. What If A Cyberattack Took Down Power, Water And Banks At Once? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FyRGgyZWNhYklGTDhtZGNpZ2d3UEJ2SWxiV2s0VHV2bWpST0FHcW5yQk5JOXNLNWNOaVlZb3VRWWVoaGVldHNKbGpmM05SU0NpTWRJaGIyY0Z2SlJRM0UzMU5pOFI4V09zbGdjSEtGNGs4aXZjWEYzZ25YdFhtZWlQWFBrNzY5bDBSNElEYVdVVm1VYkRvaHJsNzF0T3VKVktXWW1YdXlacTNaLXJKckkwRnptcUlteHh0ajJaR3JtX3pBZjlXUUhacmZIUnFybXFUeVBaYzNjZ0RuUGVDQmxkMW8?oc=5",
+      "date": "Wed, 16 Dec 2026 07:19:47 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg.com",
