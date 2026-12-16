@@ -1,26 +1,26 @@
 {
-  "updated_at": "16.12.2026 07:46 SEČ",
+  "updated_at": "16.12.2026 08:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.933,
-  "change_pct": 2.1,
+  "price": 3.946,
+  "change_pct": 2.44,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
   "score": 65,
   "plan": {
-    "entry": 3.933,
-    "sl": 3.876,
-    "tp1": 4.009,
-    "tp2": 4.066,
+    "entry": 3.946,
+    "sl": 3.888,
+    "tp1": 4.023,
+    "tp2": 4.081,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.894)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.899)."
   },
   "indicators": {
-    "ema20": 3.894,
-    "ema50": 3.893,
-    "ema200": 3.769,
-    "rsi": 57.7,
-    "macd": 0.0037,
-    "atr": 0.038
+    "ema20": 3.899,
+    "ema50": 3.895,
+    "ema200": 3.771,
+    "rsi": 59.6,
+    "macd": 0.0076,
+    "atr": 0.039
   },
   "levels": {
     "r2": 4.023,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.933) je nad D1 EMA50 (3.349)."
+      "text": "Denní trend (D1) je býčí: cena (3.946) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.894) > EMA50 (3.893)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.899) > EMA50 (3.895)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.769)."
+      "text": "Cena se drží nad H1 EMA200 (3.771)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 57.7 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 59.6 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -80,6 +80,12 @@
   "warnings": [],
   "news": [
     {
+      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
+      "date": "Tue, 15 Dec 2026 19:50:00 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Stalled Winter Puts Northeast, Appalachian Natural Gas Prices on Pace for Record December Lows - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVFoeUF1RkdTaVdaNnFFbzRDMWtCQS02MUhPeUFZUUdYYmxUTFhxOTk3OUJaRXBMQ1c1R3lJTEFRZjJCdmtrbGZIOHRMZVFtR1NhdGJFM0tGZG5MMy1WZWtIbnJyYVVydzBQQUx5T2RwRF9ST0hYenhseElpeDZhcktWTGduQkxyMURLT0FaVHlXT2x0bmpxdVVHM0FtalFUbTBWRFlHUkl0ZXBqRGNJR2JqM1JpbkhXc2FZbVlnaFVWd3VYUmc?oc=5",
       "date": "Tue, 15 Dec 2026 20:19:16 GMT",
@@ -90,12 +96,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
       "date": "Wed, 16 Dec 2026 01:24:37 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US Natural Gas Wavers on Cold Outlook, Expected Storage Overhang - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzNSM3BpdjZKWkpRTjU3bDJnVEg5ZUd3aV9JZS1JRjVrdzFhYzk1N0FDR1Rwam02TDRLRXRtQllZZ3g2cmNPZG1JaXJJaFlaUi1sUWpkNEs4bnlfcThWTXd6c0JRb2Z4YTE4bExxX0JSaHdrRkxSaDFibVB3TXBiWUlXVFlDYXoxek85N1dpcDRCQUhmbE9TZUo4SVZ4WklFYXBmellwdThuSmMxN0tEZmJ4OVE?oc=5",
-      "date": "Tue, 15 Dec 2026 19:50:00 GMT",
-      "sentiment": "BULLISH"
     },
     {
       "title": "Can’t Get There From Here – Northeast Natural Gas Demand Outruns Its Pipelines - RBN Energy",
