@@ -1,25 +1,25 @@
 {
-  "updated_at": "16.12.2026 01:58 SEČ",
+  "updated_at": "16.12.2026 02:59 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.885,
-  "change_pct": -1.37,
+  "price": 3.919,
+  "change_pct": -0.51,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 32,
+  "score": 44,
   "plan": {
-    "entry": 3.885,
-    "sl": 3.824,
-    "tp1": 3.967,
-    "tp2": 4.028,
+    "entry": 3.919,
+    "sl": 3.857,
+    "tp1": 4.002,
+    "tp2": 4.064,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.881)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.885)."
   },
   "indicators": {
-    "ema20": 3.881,
-    "ema50": 3.888,
-    "ema200": 3.761,
-    "rsi": 50.0,
-    "macd": -0.0083,
+    "ema20": 3.885,
+    "ema50": 3.889,
+    "ema200": 3.762,
+    "rsi": 56.2,
+    "macd": -0.0041,
     "atr": 0.041
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.885) je nad D1 EMA50 (3.326)."
+      "text": "Denní trend (D1) je býčí: cena (3.919) je nad D1 EMA50 (3.328)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.761)."
+      "text": "Cena se drží nad H1 EMA200 (3.762)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.0)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 56.2 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -86,16 +86,22 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Natural Gas Bulls Lose Ground Despite Strengthening LNG Demand - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVmNOWE1zRmNKeUw4VUdGTkY0S1RNSlhRV2h5T2s1RC1RazlEdndZRUp2TmEtR0xVdWNCM1MzMlVvR2tzaFV3dXZmenV6ZEhocVZsNHdNaFJzUTNveTZCNXd3emFKZDdpcmFIdjdSS09kU0VkYVdDYWxTS2ZCd1ZYTE15MDJXUkhuQUZxV3dERlNtTW54dDRyUTN5Qjk?oc=5",
+      "date": "Tue, 15 Dec 2026 20:38:29 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "restructuring_mecs94 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0pTaG1hbTVhUE82OHoydEh6VFZMRE1qc1pzaEZiOWtyQ0pqWDZQMXBXYXlzRENPSjdHYTVEN3NzaUx3SndOUGxGR3lLejlKUk9HRk9icF9lSUJESTlIdEE0bEVVOXFMeGFtMVRYdFNaNTJhd0RHVWhtQzhyWDFZZ2tyekV0bERYaTZObV81djBQU1doNzFJSFNxRmVVSnBMelRF?oc=5",
+      "date": "Wed, 16 Dec 2026 01:24:37 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter - Crude Oil Prices Today | OilPrice.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnplcER1ZXlsRXNyWXB5ODlXQmNMeXdVejltNXBTZzkxaDJ4S3hUTkI3UTM1eWpFWGFXMnZoVG5oWFdWSS1HcjQ3MWJRU3EwNm5wODRuOVh0d0JHNktJQjlKZm9UYzdUaGl0eTZBZWxkSWV1emloLTZ4eG1zZHQzUDFzZHJvenZTOTZnTlRtdW42VkNIZWFfM0FEUGRxWGYwMTBXb3h1OFlheEFZWlh3WC1qZ1JwUdIBuwFBVV95cUxOLUxLX0toR1JwTGl6LTRrdXU2VjRLRnlJbEZEQkl2bXZvNUNSUndsNWVpdU1IS0xJcGVLWEpCQXhMX296a1p5c203WUZqbFpBbUhwUDdaYzlXQXM2dHRFZEVkT1dzM3BGQXN0alk4Z3pjazNwdGhsN29heWpodXVYakt4ZjU5ZGR5NUpNUllzVWhXOXZfTTJtMDN5a09KTGNqdm9jOHhQT2JlSElxd2hESnVzOWhwZzd4cWZV?oc=5",
       "date": "Tue, 15 Dec 2026 23:00:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Cold Threat Jolts New England Natural Gas Prices - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlNyY2tKSTRSWW9YNVdRak5DLVI1QTNLT2d3QkdWYzN3TUlsZnc4YzZrYjVYZU5NLTMyQ2pPWTVYenBManlPNkx0SmtjanNuZllfUDd5cGZyQUR0OUVqQ0FQSjY0Z29nZmZETjlpSjFJZC1ESk5UNi1zaEtkZHo4cGlZNDJYcEZiUHc?oc=5",
-      "date": "Tue, 15 Dec 2026 22:24:49 GMT",
-      "sentiment": "BULLISH"
     },
     {
       "title": "Mapping the Market: US natural gas prices may be set to rise further - Reuters",
@@ -120,12 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUpET3JKeGtRa2t4TmxseTMwUldNYjJkOVdxc054RjA4N3FQc0ZtdzJaYkQ5STJxTEpEZnlKbVAtemJkYVk3SGhYclk2VERRdUh3dE9vQUdWczkySmk2TDlhdEtnQmFqbDZUdkM3SkdEU29nQ3pCQ1pBQVdiMVdXWGlsREFWWTdTY0lUUERJblM?oc=5",
       "date": "Tue, 15 Dec 2026 23:00:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Mapped: Which U.S. States Have a Natural Gas Surplus? - Visual Capitalist",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVdkdjJOeDEwSnpBMnVZOUhkV1BMeDBDXy0zOHVhR09zT0xhY0RLOWFDUUprNnJOeFlocmN2NFBpbl9OSnZGMTYyUDFYVG0za09BN0Q1ZnhwenNJa3h4VG5tUUpSbksxRFpaM25DMmt4STVsTTd5b3hxUEZpbzlGUTAyZENudUM0Smphbk95aVV4MUZvOWtz?oc=5",
-      "date": "Tue, 15 Dec 2026 16:11:00 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
