@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 13:39 SEČ",
+  "updated_at": "17.12.2026 14:50 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.776,
-  "change_pct": -3.1,
+  "price": 3.716,
+  "change_pct": -4.64,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "score": -19,
   "plan": {
-    "entry": 3.776,
+    "entry": 3.716,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.898,
-    "ema50": 3.905,
-    "ema200": 3.807,
-    "rsi": 29.3,
-    "macd": -0.0173,
-    "atr": 0.043
+    "ema20": 3.879,
+    "ema50": 3.897,
+    "ema200": 3.805,
+    "rsi": 24.6,
+    "macd": -0.0308,
+    "atr": 0.046
   },
   "levels": {
     "r2": 4.098,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.776) je nad D1 EMA50 (3.364)."
+      "text": "Denní trend (D1) je býčí: cena (3.716) je nad D1 EMA50 (3.362)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.898) < EMA50 (3.905)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.879) < EMA50 (3.897)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.807)."
+      "text": "Cena je pod H1 EMA200 (3.805)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (29.3)."
+      "type": "bull",
+      "text": "RSI (14) je přeprodané (24.6) – šance na odraz nahoru."
     },
     {
       "type": "bear",
@@ -78,7 +78,8 @@
     }
   ],
   "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw).",
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
   ],
   "news": [
     {
@@ -88,27 +89,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Bullish Trend Faces Critical Support Test - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2VfY1h3cGEwSDl4X2JPTmFNdmZpVzNnRjJtcFJOUzNtMnFFWkRWM2d3dGl3Y3VmdjZIUV9fVXIxSUtXUzFIaEVzczdwZXlUTTlBR0FZRFdMTXd3WWpPRUVrQXdCMmQ0aWdPU1BTSWVkWVRnTlFTS1dwZmthc0dHMlE0LWJueTZxTHkzQnZIUVZJX3Zid2ZIbUZHTWllTVJYR3ZIYVlRa0hEeUhUOWZBcnRTNlpENkZjT0lV?oc=5",
-      "date": "Thu, 17 Dec 2026 05:38:00 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Daly City pressuring mobile home park operator to restore natural gas to residents - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlkzMm8zNTJMdmFPVTdfcENwZGR4MEZfMllBZmRSMXJvX2Y1Ymh0Y0l3R0pIU0QtMEV4Y1poWEpkQUt3T2hXWllsTWx3MHJ5dWlOeWNLWlVkVFZCdDZaTDAwa21FWHNVNUtfYmgxZG82WmJnVlM5SWxCcmhyeXk5UFM5cHdlZUJucVBNQUI5VkE?oc=5",
-      "date": "Thu, 17 Dec 2026 05:26:02 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Collision leads to natural gas leak in West Seattle; residents evacuating - KING5.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY05HZWV1UHlhUkNzazU5NjlVYndsX0x0cm8ySzhTNXE1eS02RTUzbXprLS1DNHdJVjFDSkZXSVVOVmw0OElsYWxnYTBRaTkxdE1uOWhhVDc5QjlJNDlfbzZvY3BpOVIxOFRVUkdTdVNrd1Z1NXRZdUstQmdqRzFmN1B2cWxtR1J1UUlidllxNWhJX0ZVek11Tlo1cjcxd2U2bmZ2WUpOTXBNM1lYbWZjeTM5TnZhbVRwanNZZWxHblJLQkxUeFMxd09iQlhvOElRRTd5WEZJR1pHeWJTMk83cE5ZekJNS2J2WjI1eFd3aw?oc=5",
-      "date": "Thu, 17 Dec 2026 07:34:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Bears Have Reason to Be Patient - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazUwaFFhdjNEUGRIdFJoMDdLQjJWVUdFeExONC0wTkdjZnU2NTc1a2gzcDZHOXJyYWVfNUo4YWZvQld0UHNQMmRiUDBubUVaOTJ1eXNHUjNqa1dGYVJPS3hiVllRLU5GS0JrbkYwUU5QVVBPa3B0RWFnb3FLMkJlZ2w3SQ?oc=5",
       "date": "Wed, 16 Dec 2026 20:01:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas: Traders Sell Heading into EIA Report - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHlJQkVmTGtYUUUyMUlyMllTR21QNUdZMzhFQnR1YnVjZjVsdUREZFNVUEw0QWh4SHY2NHAwWG1oMzhuaU5uREtTTkczMGtnZHBHSWw5OGl0cGxkZTJBcGM2WC02VUFvYkxMaEptcEYxcTk3czFESjNQZW1JMFBQTXZSNGNXZDh6ZFlDLXhrZmc3UlRTQmNHOUNDODZCMU1S?oc=5",
+      "date": "Thu, 17 Dec 2026 13:04:18 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -118,9 +107,21 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Just Hit A 10-Month High — Is There More To This Rally Than A Short Squeeze? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORFpBMUY5Y3RfMTBPX1JrNi1CdGNHWHBPTlBNbUZ3WHItRlBfcFlrMmdXdENISnNJcGJoTFh2alYyMjZoSjFaNi1XVmlhYXVnQllBeGgwYkVOWjROVXZ5MjRFUGZINHpjVDNUSDhLUHppRXRaMzA0c3hZUWltQ1lUYnZqckx5M1lKS1FaRWhBRHRaWG9yYXZxOV9LTF9DVEdRcVQzZkVBa0czUFJCR21OWkVKMnUta2NmS0lZc1NzOGlnLWdZRXlwU1cwZnlPUmhidlRYZnhaQnFyN1BWTmk5WURHYUd0dw?oc=5",
+      "date": "Thu, 17 Dec 2026 13:37:51 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
       "date": "Wed, 16 Dec 2026 15:49:15 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Daly City pressuring mobile home park operator to restore natural gas to residents - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlkzMm8zNTJMdmFPVTdfcENwZGR4MEZfMllBZmRSMXJvX2Y1Ymh0Y0l3R0pIU0QtMEV4Y1poWEpkQUt3T2hXWllsTWx3MHJ5dWlOeWNLWlVkVFZCdDZaTDAwa21FWHNVNUtfYmgxZG82WmJnVlM5SWxCcmhyeXk5UFM5cHdlZUJucVBNQUI5VkE?oc=5",
+      "date": "Thu, 17 Dec 2026 05:26:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
