@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 19:33 SEČ",
+  "updated_at": "17.12.2026 20:36 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.6,
-  "change_pct": -7.62,
+  "price": 3.611,
+  "change_pct": -7.34,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -10,
   "plan": {
-    "entry": 3.6,
+    "entry": 3.611,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.777,
-    "ema50": 3.847,
-    "ema200": 3.796,
-    "rsi": 19.3,
-    "macd": -0.08,
-    "atr": 0.051
+    "ema20": 3.762,
+    "ema50": 3.838,
+    "ema200": 3.795,
+    "rsi": 19.9,
+    "macd": -0.0822,
+    "atr": 0.05
   },
   "levels": {
     "r2": 4.098,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.600) je nad D1 EMA50 (3.357)."
+      "text": "Denní trend (D1) je býčí: cena (3.611) je nad D1 EMA50 (3.358)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.777) < EMA50 (3.847)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.762) < EMA50 (3.838)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.796)."
+      "text": "Cena je pod H1 EMA200 (3.795)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (19.3) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (19.9) – šance na odraz nahoru."
     },
     {
       "type": "neutral",
@@ -80,9 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "$1.4B financing secured for SWLA natural gas storage project - KPLC 7 News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3pEQ0JrM2ZZdXJYYTNFZnpmYk1INUktWFJPVVBfZTFCRFFiY2Q4dURRYzJZa2Z5N3JkTjN5VHY2Yi1oNEFJTFFGV29VYnhsNk1VUUYwUGRkSTdOeHZIbVhhbm9PODVxLVdiSjQwTnh5Z1B1X2oteVI2c3JJLWRfQlMzclF1UEowc1lvZVMwbm1BVzA?oc=5",
-      "date": "Thu, 17 Dec 2026 16:10:00 GMT",
+      "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover? - Kleinman Center for Energy Policy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
+      "date": "Thu, 17 Dec 2026 19:32:51 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Futures in Free Fall as Bullish Storage Surprise Fails to Impress - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEJNYVVqdlplVFlsbzk5OWM5bHREZnQ4bnpRM0xrM0pCY3h1TmZleWxWd2xRaEdEMk1qbkd0SzY4QzNpRFlyb2JFdWhHd2JxUk5rZ3kwdDV4NjFvWEtaRVVOY0k3WEk4eGtILU1KR25oaWJIazYtRlNtUElLcWVVQ3REY2dCWFpUTlZnX0VDbkM5N0FRTnMzS2NVNXdhbTRmNXBPMWZjLWFvTm9IR25mcQ?oc=5",
+      "date": "Thu, 17 Dec 2026 16:27:27 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -92,9 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Sell-off Accelerates Ahead of Storage Report - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTVFNXFPNEk1eHZUaEVUczgwb3I1Sms3d05ickJmTEwwaFBfeDM1Ykl0RTJSVGk1ZUt4LTFRMGN0Q0NMMTdQVTBzZ3JyOFVjV3lQMkw4b1pzN2prWHdnTVNhRy1QZVNOanBiNDdwUnhTc0ljcm1UdXpLemhNZ0JSZ0E0bWZkcU00ZUF6REttMGFPSG1D?oc=5",
-      "date": "Thu, 17 Dec 2026 13:44:46 GMT",
+      "title": "$1.4B financing secured for SWLA natural gas storage project - KPLC 7 News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3pEQ0JrM2ZZdXJYYTNFZnpmYk1INUktWFJPVVBfZTFCRFFiY2Q4dURRYzJZa2Z5N3JkTjN5VHY2Yi1oNEFJTFFGV29VYnhsNk1VUUYwUGRkSTdOeHZIbVhhbm9PODVxLVdiSjQwTnh5Z1B1X2oteVI2c3JJLWRfQlMzclF1UEowc1lvZVMwbm1BVzA?oc=5",
+      "date": "Thu, 17 Dec 2026 16:10:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
+      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -102,12 +114,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeV9ZdTJrcWVjZzVqV0VSdWFUUEVWV29FaEZKVjhFRmdzdzl3dkN1elFnWjlhbTFvLVc5STQ3TVlaYy1PaHBfQWdQdzhkSGJ5d1N3Q1lPQnM0a1ZnaEdranV4UXZGaFhQeVNYQko1QXIyZmQzQVkzaExuNlB4Z3RvU1hPNWJZS2l3TDM2eHI2X0dtT1hCQmJCNlZuRG4xdndOVEMxRUFIQjVyampkZHlUeWFfS1k0YUk?oc=5",
       "date": "Thu, 17 Dec 2026 15:10:57 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
-      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Just Hit A 10-Month High — Is There More To This Rally Than A Short Squeeze? - Benzinga",
@@ -119,12 +125,6 @@
       "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
       "date": "Thu, 17 Dec 2026 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas: Traders Sell Heading into EIA Report - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHlJQkVmTGtYUUUyMUlyMllTR21QNUdZMzhFQnR1YnVjZjVsdUREZFNVUEw0QWh4SHY2NHAwWG1oMzhuaU5uREtTTkczMGtnZHBHSWw5OGl0cGxkZTJBcGM2WC02VUFvYkxMaEptcEYxcTk3czFESjNQZW1JMFBQTXZSNGNXZDh6ZFlDLXhrZmc3UlRTQmNHOUNDODZCMU1S?oc=5",
-      "date": "Thu, 17 Dec 2026 13:04:18 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
