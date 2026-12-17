@@ -1,26 +1,26 @@
 {
-  "updated_at": "17.12.2026 04:33 SEČ",
+  "updated_at": "17.12.2026 05:38 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.98,
-  "change_pct": 3.32,
+  "price": 3.939,
+  "change_pct": 2.26,
   "signal": "LONG",
   "action_cz": "OTEVŘÍT LONG (KOUPIT)",
-  "score": 68,
+  "score": 56,
   "plan": {
-    "entry": 3.98,
-    "sl": 3.927,
-    "tp1": 4.05,
-    "tp2": 4.103,
+    "entry": 3.939,
+    "sl": 3.885,
+    "tp1": 4.01,
+    "tp2": 4.064,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.931)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.930)."
   },
   "indicators": {
-    "ema20": 3.931,
+    "ema20": 3.93,
     "ema50": 3.916,
-    "ema200": 3.799,
-    "rsi": 61.2,
-    "macd": 0.0114,
-    "atr": 0.035
+    "ema200": 3.801,
+    "rsi": 52.9,
+    "macd": 0.0094,
+    "atr": 0.036
   },
   "levels": {
     "r2": 4.023,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.980) je nad D1 EMA50 (3.351)."
+      "text": "Denní trend (D1) je býčí: cena (3.939) je nad D1 EMA50 (3.349)."
     },
     {
       "type": "bull",
-      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.931) > EMA50 (3.916)."
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.930) > EMA50 (3.916)."
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.799)."
+      "text": "Cena se drží nad H1 EMA200 (3.801)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 61.2 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 52.9 – zdravé nákupní momentum."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -79,6 +79,12 @@
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "Natural Gas Price Forecast: Bullish Trend Faces Critical Support Test - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2VfY1h3cGEwSDl4X2JPTmFNdmZpVzNnRjJtcFJOUzNtMnFFWkRWM2d3dGl3Y3VmdjZIUV9fVXIxSUtXUzFIaEVzczdwZXlUTTlBR0FZRFdMTXd3WWpPRUVrQXdCMmQ0aWdPU1BTSWVkWVRnTlFTS1dwZmthc0dHMlE0LWJueTZxTHkzQnZIUVZJX3Zid2ZIbUZHTWllTVJYR3ZIYVlRa0hEeUhUOWZBcnRTNlpENkZjT0lV?oc=5",
+      "date": "Thu, 17 Dec 2026 03:44:25 GMT",
+      "sentiment": "BULLISH"
+    },
     {
       "title": "January Futures Rebound as Natural Gas Market Faces Cold Snap - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeG1PVFF0bjJwb2VsZzZCbzlkazNIY1k4czFRMFR2RjdBNXdFNC1ONmNRbjBxdUNIN3NZeUlmQW96eXhxbW1iVkJaUGh6bkhXLUQwRFdzVmVEMEVZbk5BQkc0dXZ6eHdjem1ZYldxSmpBdUp5MFV2YlV2Q3NYV2hkRi1QYTlsa3J0UE9sTkVPR1NkOG5QcnUwM2FZQQ?oc=5",
@@ -98,27 +104,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Bullish Trend Faces Critical Support Test - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2VfY1h3cGEwSDl4X2JPTmFNdmZpVzNnRjJtcFJOUzNtMnFFWkRWM2d3dGl3Y3VmdjZIUV9fVXIxSUtXUzFIaEVzczdwZXlUTTlBR0FZRFdMTXd3WWpPRUVrQXdCMmQ0aWdPU1BTSWVkWVRnTlFTS1dwZmthc0dHMlE0LWJueTZxTHkzQnZIUVZJX3Zid2ZIbUZHTWllTVJYR3ZIYVlRa0hEeUhUOWZBcnRTNlpENkZjT0lV?oc=5",
-      "date": "Thu, 17 Dec 2026 01:44:12 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "12,000 acres: bpx energy, SOCAR sign agreements on Haynesville natural gas development - Pipeline and Gas Journal",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHNkeGsybjFsVnpPOFR4dzRRcmdoTWNnSGpaZXhucHpRMV9OOTBLWU9KaDR6c0lVSW5EZ0hJdzItT0tsV0k5V3dkczVlYkxrR2tFbTVIMlphazFyNVNQTmFLQ2ptbklFYm5qSGQ5T0lUVUdpV3NiTWRCOFBTVW1RSTRjU2lQMU1qYTJBa1F4X3ZBUGl6Y0hsbEo0QnpRc2stb2hCNGtoVVNEcXVHbUlHQV9uOGNEVGxENjhnX3pxSUU2OVU?oc=5",
       "date": "Wed, 16 Dec 2026 18:40:22 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Upgrades to Natural Gas Facility Sought by WPS - WHBL News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmxOV3ducmhqS0ZvMWdwekIyUEdCanFWcGNrcW5nX09SZjlpRXdNRGdXdlZ3ak90d0Y1TjdTS3hxNWs4QkpPODZLeXFQdzVsVWtPdUZVVlJtQi0xZmF5LWVoV085X3JOLVdzRDluMjJycUo4Si0zTjVlZWtyRXBWYQ?oc=5",
-      "date": "Wed, 16 Dec 2026 20:46:17 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural gas statistics - ec.europa.eu",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmtRdE03clNFaFhiSHlfX2JlMTJsYmhlRmpDMDNKb0RkQVFGbXU3Y3NOeWc2YnptN2huZmVEU3VUTGIwbU12ZFl5elVEWGpYbWxYanV1UkRqM29Deko2Z01QRG1iYTEzQzVBaEtPSXNqbVo2RzJ2VGdzeW1tUnBKVDc5WDhTdmoxc3kxWC12UWJWbms?oc=5",
       "date": "Wed, 16 Dec 2026 13:45:27 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Upgrades to Natural Gas Facility Sought by WPS - WHBL News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmxOV3ducmhqS0ZvMWdwekIyUEdCanFWcGNrcW5nX09SZjlpRXdNRGdXdlZ3ak90d0Y1TjdTS3hxNWs4QkpPODZLeXFQdzVsVWtPdUZVVlJtQi0xZmF5LWVoV085X3JOLVdzRDluMjJycUo4Si0zTjVlZWtyRXBWYQ?oc=5",
+      "date": "Wed, 16 Dec 2026 20:46:17 GMT",
       "sentiment": "NEUTRAL"
     },
     {
