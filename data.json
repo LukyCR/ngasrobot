@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 22:30 SEČ",
+  "updated_at": "17.12.2026 23:28 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.638,
-  "change_pct": -6.65,
+  "price": 3.63,
+  "change_pct": -6.85,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -13,
+  "score": -10,
   "plan": {
-    "entry": 3.638,
+    "entry": 3.63,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.741,
-    "ema50": 3.824,
-    "ema200": 3.792,
-    "rsi": 26.5,
-    "macd": -0.0791,
-    "atr": 0.044
+    "ema20": 3.73,
+    "ema50": 3.816,
+    "ema200": 3.79,
+    "rsi": 26.0,
+    "macd": -0.0785,
+    "atr": 0.042
   },
   "levels": {
     "r2": 4.098,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.638) je nad D1 EMA50 (3.359)."
+      "text": "Denní trend (D1) je býčí: cena (3.630) je nad D1 EMA50 (3.359)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.741) < EMA50 (3.824)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.730) < EMA50 (3.816)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.792)."
+      "text": "Cena je pod H1 EMA200 (3.790)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (26.5) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (26.0) – šance na odraz nahoru."
     },
     {
       "type": "neutral",
@@ -80,21 +80,9 @@
   "warnings": [],
   "news": [
     {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Tue, 15 Dec 2026 13:05:55 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover? - Kleinman Center for Energy Policy",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
       "date": "Thu, 17 Dec 2026 19:32:09 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Madison daycare evacuated after staff, parents smell natural gas - WMTV 15 NEWS",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWNKelJSSjMtYnNPWUdsRl9RTlVRYlVDdEJKWHp2OEpaekNUSmdRMk1MaVlmRnh4cF96aVZWczhxM2FlMmpMcFdPSURNVlRXSmtHbEUwQ0xmVnhPY2NzS1o0dzNNcDBlbmViRllHLWFWTnBndENYc2tvcVp2LXhnZlh2cWxkMXpVT2NrUWZTaHpIQURCLWZrZlpSejBPZ3o1OGE3WtIBuAFBVV95cUxPX0tTN0FCYjhMSG9uV0cyOEpoaHJ6MTV4UWJ1cTE4Yl9pOTZYUkJ4TTY1dml6Sk1wYWpjNXlESjBpTEhmek41SE8zY3F1V2JHS0lCdHRRVkJfRHZqWkltNTNYR1R4dDJuZllQMHBrUTN0SVpIb3NXWlJfQ3lhVkVrUGdYT2J4MWtvamNjSG1neDdzZ1JweFQzeGFnYUVSejdBRUt3RW9uRVNJUnFTMGZZT2RsQkM1aktf?oc=5",
-      "date": "Thu, 17 Dec 2026 20:42:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,9 +92,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Waterloo schools evacuated due to natural gas odor - Cleveland 19 News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemwxMDB1OVRFVlZUWjI1aEptbEROT1hidkN3OUw4R0pEUnBMUlFzZE0yNHVnbmpvdjVxT1FFaVBZdENRZTM2NmtpdWs5Y0NjZVhWb2F2TmNobXFwTE1RVV93YUNCSjJ5XzUwclhZNE55N2VzV2pHSENfRDJGN0FWbzF1N3hrU3B0MWo0N1BrZnA?oc=5",
-      "date": "Thu, 17 Dec 2026 18:24:00 GMT",
+      "title": "Madison daycare evacuated after staff, parents smell natural gas - WMTV 15 NEWS",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWNKelJSSjMtYnNPWUdsRl9RTlVRYlVDdEJKWHp2OEpaekNUSmdRMk1MaVlmRnh4cF96aVZWczhxM2FlMmpMcFdPSURNVlRXSmtHbEUwQ0xmVnhPY2NzS1o0dzNNcDBlbmViRllHLWFWTnBndENYc2tvcVp2LXhnZlh2cWxkMXpVT2NrUWZTaHpIQURCLWZrZlpSejBPZ3o1OGE3WtIBuAFBVV95cUxPX0tTN0FCYjhMSG9uV0cyOEpoaHJ6MTV4UWJ1cTE4Yl9pOTZYUkJ4TTY1dml6Sk1wYWpjNXlESjBpTEhmek41SE8zY3F1V2JHS0lCdHRRVkJfRHZqWkltNTNYR1R4dDJuZllQMHBrUTN0SVpIb3NXWlJfQ3lhVkVrUGdYT2J4MWtvamNjSG1neDdzZ1JweFQzeGFnYUVSejdBRUt3RW9uRVNJUnFTMGZZT2RsQkM1aktf?oc=5",
+      "date": "Thu, 17 Dec 2026 20:42:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,16 +104,28 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
+      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Waterloo schools evacuated due to natural gas odor - Cleveland 19 News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemwxMDB1OVRFVlZUWjI1aEptbEROT1hidkN3OUw4R0pEUnBMUlFzZE0yNHVnbmpvdjVxT1FFaVBZdENRZTM2NmtpdWs5Y0NjZVhWb2F2TmNobXFwTE1RVV93YUNCSjJ5XzUwclhZNE55N2VzV2pHSENfRDJGN0FWbzF1N3hrU3B0MWo0N1BrZnA?oc=5",
+      "date": "Thu, 17 Dec 2026 18:24:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
+      "date": "Thu, 17 Dec 2026 22:24:18 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas shortage drives record coal demand - Semafor",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkZZRGx4TnhPSW1qRkVGUF9ya3lOb1p5bG1iQ2V3VXhGaDU3SmdfTENDVFN4N2xhVE5FbUt2QkptRXpDcE9kc1ByLWxmbVgwVEt2c0JQeFQ5QkcyaVR1WnNLTWxTcW4zd2Zka09iMURSVDk4OUpOZHdvOHVfZC1mMlFRWTFxWENGZkQ2Q1VZNkd0WERESGJHYzBvbFlHaThT?oc=5",
       "date": "Thu, 17 Dec 2026 16:50:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "U.S. Natural Gas Futures Fall 6% to $3.68/MMBtu on Record Output - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeV9ZdTJrcWVjZzVqV0VSdWFUUEVWV29FaEZKVjhFRmdzdzl3dkN1elFnWjlhbTFvLVc5STQ3TVlaYy1PaHBfQWdQdzhkSGJ5d1N3Q1lPQnM0a1ZnaEdranV4UXZGaFhQeVNYQko1QXIyZmQzQVkzaExuNlB4Z3RvU1hPNWJZS2l3TDM2eHI2X0dtT1hCQmJCNlZuRG4xdndOVEMxRUFIQjVyampkZHlUeWFfS1k0YUk?oc=5",
-      "date": "Thu, 17 Dec 2026 15:10:57 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
