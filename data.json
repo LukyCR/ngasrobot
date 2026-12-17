@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 17:34 SEČ",
+  "updated_at": "17.12.2026 18:28 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.606,
-  "change_pct": -7.47,
+  "price": 3.624,
+  "change_pct": -7.01,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -19,
+  "score": -10,
   "plan": {
-    "entry": 3.606,
+    "entry": 3.624,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.812,
-    "ema50": 3.866,
-    "ema200": 3.8,
-    "rsi": 18.4,
-    "macd": -0.069,
-    "atr": 0.052
+    "ema20": 3.795,
+    "ema50": 3.857,
+    "ema200": 3.798,
+    "rsi": 20.4,
+    "macd": -0.0741,
+    "atr": 0.051
   },
   "levels": {
     "r2": 4.098,
@@ -54,32 +54,30 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.606) je nad D1 EMA50 (3.358)."
+      "text": "Denní trend (D1) je býčí: cena (3.624) je nad D1 EMA50 (3.358)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.812) < EMA50 (3.866)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.795) < EMA50 (3.857)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.800)."
+      "text": "Cena je pod H1 EMA200 (3.798)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (18.4) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (20.4) – šance na odraz nahoru."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +219 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
-  ],
+  "warnings": [],
   "news": [
     {
       "title": "$1.4B financing secured for SWLA natural gas storage project - KPLC 7 News",
@@ -94,6 +92,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "U.S. Natural Gas Futures Fall 6% to $3.68/MMBtu on Record Output - Pipeline and Gas Journal",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeV9ZdTJrcWVjZzVqV0VSdWFUUEVWV29FaEZKVjhFRmdzdzl3dkN1elFnWjlhbTFvLVc5STQ3TVlaYy1PaHBfQWdQdzhkSGJ5d1N3Q1lPQnM0a1ZnaEdranV4UXZGaFhQeVNYQko1QXIyZmQzQVkzaExuNlB4Z3RvU1hPNWJZS2l3TDM2eHI2X0dtT1hCQmJCNlZuRG4xdndOVEMxRUFIQjVyampkZHlUeWFfS1k0YUk?oc=5",
+      "date": "Thu, 17 Dec 2026 15:10:57 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
       "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
       "date": "Thu, 17 Dec 2026 15:30:00 GMT",
@@ -104,12 +108,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORFpBMUY5Y3RfMTBPX1JrNi1CdGNHWHBPTlBNbUZ3WHItRlBfcFlrMmdXdENISnNJcGJoTFh2alYyMjZoSjFaNi1XVmlhYXVnQllBeGgwYkVOWjROVXZ5MjRFUGZINHpjVDNUSDhLUHppRXRaMzA0c3hZUWltQ1lUYnZqckx5M1lKS1FaRWhBRHRaWG9yYXZxOV9LTF9DVEdRcVQzZkVBa0czUFJCR21OWkVKMnUta2NmS0lZc1NzOGlnLWdZRXlwU1cwZnlPUmhidlRYZnhaQnFyN1BWTmk5WURHYUd0dw?oc=5",
       "date": "Thu, 17 Dec 2026 13:37:51 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "U.S. Natural Gas Futures Fall 6% to $3.68/MMBtu on Record Output - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeV9ZdTJrcWVjZzVqV0VSdWFUUEVWV29FaEZKVjhFRmdzdzl3dkN1elFnWjlhbTFvLVc5STQ3TVlaYy1PaHBfQWdQdzhkSGJ5d1N3Q1lPQnM0a1ZnaEdranV4UXZGaFhQeVNYQko1QXIyZmQzQVkzaExuNlB4Z3RvU1hPNWJZS2l3TDM2eHI2X0dtT1hCQmJCNlZuRG4xdndOVEMxRUFIQjVyampkZHlUeWFfS1k0YUk?oc=5",
-      "date": "Thu, 17 Dec 2026 15:11:28 GMT",
-      "sentiment": "BEARISH"
     },
     {
       "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency",
@@ -124,10 +122,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Just Hit A 10-Month High — Is There More To This Rally Than A Short Squeeze? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVjRxVjZrTTROcGJhQWFBWUtHZWhsODRES09yd08yRVd1WjZBRXYtZWxDSFo3S0I0U2FHQW9JWjZhX2xOVkN1dXFNM1Y1NGxOZWxLakdycXMxRUR4MFpVR2thcTBjNnZORUVlR1dIZmNtSjUycjVILUVaaU56RzkyaWZ2djlIeU1BUE1uLXVOVlZLQ2xKOFdaaXh6MUVEcXMzYkU4T2MyMmJKSnpXZ29QRXRjRGFIbVNhZ25VMVRBNnJJcFJRT1RMM3p5TTA2ZC1WaU0wSGFJNWlyNUlD?oc=5",
-      "date": "Thu, 17 Dec 2026 13:37:51 GMT",
-      "sentiment": "BULLISH"
+      "title": "Natural gas shortage drives record coal demand - Semafor",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkZZRGx4TnhPSW1qRkVGUF9ya3lOb1p5bG1iQ2V3VXhGaDU3SmdfTENDVFN4N2xhVE5FbUt2QkptRXpDcE9kc1ByLWxmbVgwVEt2c0JQeFQ5QkcyaVR1WnNLTWxTcW4zd2Zka09iMURSVDk4OUpOZHdvOHVfZC1mMlFRWTFxWENGZkQ2Q1VZNkd0WERESGJHYzBvbFlHaThT?oc=5",
+      "date": "Thu, 17 Dec 2026 16:50:00 GMT",
+      "sentiment": "NEUTRAL"
     }
   ]
 }
