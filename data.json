@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 14:50 SEČ",
+  "updated_at": "17.12.2026 15:41 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.716,
-  "change_pct": -4.64,
+  "price": 3.675,
+  "change_pct": -5.7,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -19,
+  "score": -11,
   "plan": {
-    "entry": 3.716,
+    "entry": 3.675,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.879,
-    "ema50": 3.897,
-    "ema200": 3.805,
-    "rsi": 24.6,
-    "macd": -0.0308,
-    "atr": 0.046
+    "ema20": 3.859,
+    "ema50": 3.888,
+    "ema200": 3.804,
+    "rsi": 22.0,
+    "macd": -0.0432,
+    "atr": 0.048
   },
   "levels": {
     "r2": 4.098,
@@ -40,41 +40,37 @@
     "noaa_8_14_img": "https://www.cpc.ncep.noaa.gov/products/predictions/814day/814temp.new.gif"
   },
   "eia": {
-    "available": true,
-    "report_date": "December 4, 2026",
-    "total_bcf": 3811,
-    "weekly_change_text": "-23 Bcf (čerpání)",
-    "weekly_change_bcf": -23,
-    "vs_5y_text": "+169 Bcf nad 5Y průměrem (Přebytek)",
-    "vs_ly_text": "+40 Bcf oproti loňsku",
-    "bias": "BEARISH",
-    "score_impact": -8,
-    "summary": "Zásoby k December 4, 2026: 3811 Bcf | Týdenní změna: -23 Bcf (čerpání) | +169 Bcf nad 5Y průměrem (Přebytek)."
+    "available": false,
+    "report_date": "Nezjištěno",
+    "total_bcf": null,
+    "weekly_change_text": "Nezjištěno",
+    "weekly_change_bcf": null,
+    "vs_5y_text": "Nezjištěno",
+    "vs_ly_text": "Nezjištěno",
+    "bias": "NEUTRAL",
+    "score_impact": 0,
+    "summary": "Nepodařilo se načíst automatický text EIA – zkontroluj přímý odkaz níže."
   },
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.716) je nad D1 EMA50 (3.362)."
+      "text": "Denní trend (D1) je býčí: cena (3.675) je nad D1 EMA50 (3.360)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.879) < EMA50 (3.897)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.859) < EMA50 (3.888)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.805)."
+      "text": "Cena je pod H1 EMA200 (3.804)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (24.6) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (22.0) – šance na odraz nahoru."
     },
     {
       "type": "bear",
       "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
-    },
-    {
-      "type": "bear",
-      "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
   "warnings": [
@@ -89,21 +85,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Bears Have Reason to Be Patient - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazUwaFFhdjNEUGRIdFJoMDdLQjJWVUdFeExONC0wTkdjZnU2NTc1a2gzcDZHOXJyYWVfNUo4YWZvQld0UHNQMmRiUDBubUVaOTJ1eXNHUjNqa1dGYVJPS3hiVllRLU5GS0JrbkYwUU5QVVBPa3B0RWFnb3FLMkJlZ2w3SQ?oc=5",
-      "date": "Wed, 16 Dec 2026 20:01:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas: Traders Sell Heading into EIA Report - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHlJQkVmTGtYUUUyMUlyMllTR21QNUdZMzhFQnR1YnVjZjVsdUREZFNVUEw0QWh4SHY2NHAwWG1oMzhuaU5uREtTTkczMGtnZHBHSWw5OGl0cGxkZTJBcGM2WC02VUFvYkxMaEptcEYxcTk3czFESjNQZW1JMFBQTXZSNGNXZDh6ZFlDLXhrZmc3UlRTQmNHOUNDODZCMU1S?oc=5",
       "date": "Thu, 17 Dec 2026 13:04:18 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "BAAJA: What Interstate Natural Gas Pipeline Developers Need to Know - JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYWZoazAtU21WbTBBX2I5eHBrb2Y1SlhzV0wzdFNJZV9xYjFGOTBqNkFQdWM1bF9VSkdmMWN0ZEoyeFVMMXNQMVViRW9IZ0xYUEh5dWtyQnBVWXJuazRva2J6MEJWc2tPUmU3WGJVRjhzNFg3QlQxNFpmWVFmX2p2TWJ3?oc=5",
-      "date": "Wed, 16 Dec 2026 20:05:23 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -113,21 +97,33 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
-      "date": "Wed, 16 Dec 2026 15:49:15 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Daly City pressuring mobile home park operator to restore natural gas to residents - CBS News",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlkzMm8zNTJMdmFPVTdfcENwZGR4MEZfMllBZmRSMXJvX2Y1Ymh0Y0l3R0pIU0QtMEV4Y1poWEpkQUt3T2hXWllsTWx3MHJ5dWlOeWNLWlVkVFZCdDZaTDAwa21FWHNVNUtfYmgxZG82WmJnVlM5SWxCcmhyeXk5UFM5cHdlZUJucVBNQUI5VkE?oc=5",
       "date": "Thu, 17 Dec 2026 05:26:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Bears Have Reason to Be Patient - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazUwaFFhdjNEUGRIdFJoMDdLQjJWVUdFeExONC0wTkdjZnU2NTc1a2gzcDZHOXJyYWVfNUo4YWZvQld0UHNQMmRiUDBubUVaOTJ1eXNHUjNqa1dGYVJPS3hiVllRLU5GS0JrbkYwUU5QVVBPa3B0RWFnb3FLMkJlZ2w3SQ?oc=5",
+      "date": "Wed, 16 Dec 2026 20:01:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "BAAJA: What Interstate Natural Gas Pipeline Developers Need to Know - JD Supra",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYWZoazAtU21WbTBBX2I5eHBrb2Y1SlhzV0wzdFNJZV9xYjFGOTBqNkFQdWM1bF9VSkdmMWN0ZEoyeFVMMXNQMVViRW9IZ0xYUEh5dWtyQnBVWXJuazRva2J6MEJWc2tPUmU3WGJVRjhzNFg3QlQxNFpmWVFmX2p2TWJ3?oc=5",
+      "date": "Wed, 16 Dec 2026 20:05:23 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas reaches fresh weekly lows below $3.30 - FXStreet",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMkFvRHBjZ2Y0ZHJmTU1uOW5zZkhxQ005Qmphcm1ZR1o3LXBjVnNfTHV2dHZWZnBGS1Z1TllMX3Nod0VqLWc0eFRsaVhJbFR5Njd3N3FmUUlNWHVLTVZjYmpWTVlIV3NILUhSc2FWd3gzVkRqSVlNaktsX2NfZzVvTXgtUEpnTUE0bnVUT2JvZ0ZFQ212?oc=5",
       "date": "Thu, 17 Dec 2026 12:30:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "US natural gas stockpiles likely fell by 42 billion cubic feet last week - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYlVHOGFXZHFVcDNCZ2VJUTNpOC1ZYmxTQ09kZTlFNEtaVm1hSFhRRXRJZEdmMTFnQWI2NU44dkNuVzVqZzBBYnVkc1dHbEgtSVdIcmFuVVhWMXJLV0xCdW90SzFkeDBaMW1kS3FwNnJ3ZWtPUHNIT1Z5ZVRaZ3dvTDliUHRFTmxBeHRXZ2kyaGJCQzBKTzM5aXE3YWhua3NFeXZkeFg4WThIS0VHd25TY2kyTld1NjR4cEQtemJKSGJob1VMMF9fd1plckY0VGlnVEUtLUJSMERsQQ?oc=5",
+      "date": "Thu, 17 Dec 2026 13:45:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
