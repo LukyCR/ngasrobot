@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 08:52 SEČ",
+  "updated_at": "17.12.2026 09:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.89,
-  "change_pct": -0.18,
+  "price": 3.872,
+  "change_pct": -0.64,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 2,
   "plan": {
-    "entry": 3.89,
+    "entry": 3.872,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,11 +15,11 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.922,
-    "ema50": 3.914,
-    "ema200": 3.802,
-    "rsi": 43.4,
-    "macd": 0.0016,
+    "ema20": 3.918,
+    "ema50": 3.913,
+    "ema200": 3.804,
+    "rsi": 39.8,
+    "macd": -0.0035,
     "atr": 0.037
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.890) je nad D1 EMA50 (3.369)."
+      "text": "Denní trend (D1) je býčí: cena (3.872) je nad D1 EMA50 (3.368)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.802)."
+      "text": "Cena se drží nad H1 EMA200 (3.804)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 43.4 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 39.8 – převládá prodejní tlak."
     },
     {
       "type": "bear",
@@ -92,16 +92,16 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "January Futures Rebound as Natural Gas Market Faces Cold Snap - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeG1PVFF0bjJwb2VsZzZCbzlkazNIY1k4czFRMFR2RjdBNXdFNC1ONmNRbjBxdUNIN3NZeUlmQW96eXhxbW1iVkJaUGh6bkhXLUQwRFdzVmVEMEVZbk5BQkc0dXZ6eHdjem1ZYldxSmpBdUp5MFV2YlV2Q3NYV2hkRi1QYTlsa3J0UE9sTkVPR1NkOG5QcnUwM2FZQQ?oc=5",
-      "date": "Wed, 16 Dec 2026 17:04:52 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "Collision leads to natural gas leak in West Seattle; residents evacuating - KING5.com",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY05HZWV1UHlhUkNzazU5NjlVYndsX0x0cm8ySzhTNXE1eS02RTUzbXprLS1DNHdJVjFDSkZXSVVOVmw0OElsYWxnYTBRaTkxdE1uOWhhVDc5QjlJNDlfbzZvY3BpOVIxOFRVUkdTdVNrd1Z1NXRZdUstQmdqRzFmN1B2cWxtR1J1UUlidllxNWhJX0ZVek11Tlo1cjcxd2U2bmZ2WUpOTXBNM1lYbWZjeTM5TnZhbVRwanNZZWxHblJLQkxUeFMxd09iQlhvOElRRTd5WEZJR1pHeWJTMk83cE5ZekJNS2J2WjI1eFd3aw?oc=5",
       "date": "Thu, 17 Dec 2026 07:34:00 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "January Futures Rebound as Natural Gas Market Faces Cold Snap - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeG1PVFF0bjJwb2VsZzZCbzlkazNIY1k4czFRMFR2RjdBNXdFNC1ONmNRbjBxdUNIN3NZeUlmQW96eXhxbW1iVkJaUGh6bkhXLUQwRFdzVmVEMEVZbk5BQkc0dXZ6eHdjem1ZYldxSmpBdUp5MFV2YlV2Q3NYV2hkRi1QYTlsa3J0UE9sTkVPR1NkOG5QcnUwM2FZQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 17:04:52 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "BAAJA: What Interstate Natural Gas Pipeline Developers Need to Know - JD Supra",
