@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 11:36 SEČ",
+  "updated_at": "17.12.2026 12:30 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.916,
-  "change_pct": 0.49,
+  "price": 3.896,
+  "change_pct": -0.03,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 26,
+  "score": 11,
   "plan": {
-    "entry": 3.916,
+    "entry": 3.896,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.917,
-    "ema50": 3.913,
-    "ema200": 3.806,
-    "rsi": 49.8,
-    "macd": -0.0034,
-    "atr": 0.037
+    "ema20": 3.914,
+    "ema50": 3.912,
+    "ema200": 3.807,
+    "rsi": 45.6,
+    "macd": -0.0051,
+    "atr": 0.036
   },
   "levels": {
     "r2": 4.098,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.916) je nad D1 EMA50 (3.370)."
+      "text": "Denní trend (D1) je býčí: cena (3.896) je nad D1 EMA50 (3.369)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bull",
-      "text": "Cena se drží nad H1 EMA200 (3.806)."
+      "text": "Cena se drží nad H1 EMA200 (3.807)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.8)."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 45.6 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -77,12 +77,26 @@
       "text": "Zásoby EIA: +169 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
+  ],
   "news": [
     {
       "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
       "date": "Thu, 17 Dec 2026 06:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Daly City pressuring mobile home park operator to restore natural gas to residents - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlkzMm8zNTJMdmFPVTdfcENwZGR4MEZfMllBZmRSMXJvX2Y1Ymh0Y0l3R0pIU0QtMEV4Y1poWEpkQUt3T2hXWllsTWx3MHJ5dWlOeWNLWlVkVFZCdDZaTDAwa21FWHNVNUtfYmgxZG82WmJnVlM5SWxCcmhyeXk5UFM5cHdlZUJucVBNQUI5VkE?oc=5",
+      "date": "Thu, 17 Dec 2026 05:26:02 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Collision leads to natural gas leak in West Seattle; residents evacuating - KING5.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY05HZWV1UHlhUkNzazU5NjlVYndsX0x0cm8ySzhTNXE1eS02RTUzbXprLS1DNHdJVjFDSkZXSVVOVmw0OElsYWxnYTBRaTkxdE1uOWhhVDc5QjlJNDlfbzZvY3BpOVIxOFRVUkdTdVNrd1Z1NXRZdUstQmdqRzFmN1B2cWxtR1J1UUlidllxNWhJX0ZVek11Tlo1cjcxd2U2bmZ2WUpOTXBNM1lYbWZjeTM5TnZhbVRwanNZZWxHblJLQkxUeFMxd09iQlhvOElRRTd5WEZJR1pHeWJTMk83cE5ZekJNS2J2WjI1eFd3aw?oc=5",
+      "date": "Thu, 17 Dec 2026 07:34:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -92,16 +106,10 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Collision leads to natural gas leak in West Seattle; residents evacuating - KING5.com",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY05HZWV1UHlhUkNzazU5NjlVYndsX0x0cm8ySzhTNXE1eS02RTUzbXprLS1DNHdJVjFDSkZXSVVOVmw0OElsYWxnYTBRaTkxdE1uOWhhVDc5QjlJNDlfbzZvY3BpOVIxOFRVUkdTdVNrd1Z1NXRZdUstQmdqRzFmN1B2cWxtR1J1UUlidllxNWhJX0ZVek11Tlo1cjcxd2U2bmZ2WUpOTXBNM1lYbWZjeTM5TnZhbVRwanNZZWxHblJLQkxUeFMxd09iQlhvOElRRTd5WEZJR1pHeWJTMk83cE5ZekJNS2J2WjI1eFd3aw?oc=5",
-      "date": "Thu, 17 Dec 2026 07:34:00 GMT",
+      "title": "Natural Gas Bears Have Reason to Be Patient - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazUwaFFhdjNEUGRIdFJoMDdLQjJWVUdFeExONC0wTkdjZnU2NTc1a2gzcDZHOXJyYWVfNUo4YWZvQld0UHNQMmRiUDBubUVaOTJ1eXNHUjNqa1dGYVJPS3hiVllRLU5GS0JrbkYwUU5QVVBPa3B0RWFnb3FLMkJlZ2w3SQ?oc=5",
+      "date": "Wed, 16 Dec 2026 20:01:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "January Futures Rebound as Natural Gas Market Faces Cold Snap - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeG1PVFF0bjJwb2VsZzZCbzlkazNIY1k4czFRMFR2RjdBNXdFNC1ONmNRbjBxdUNIN3NZeUlmQW96eXhxbW1iVkJaUGh6bkhXLUQwRFdzVmVEMEVZbk5BQkc0dXZ6eHdjem1ZYldxSmpBdUp5MFV2YlV2Q3NYV2hkRi1QYTlsa3J0UE9sTkVPR1NkOG5QcnUwM2FZQQ?oc=5",
-      "date": "Wed, 16 Dec 2026 17:04:52 GMT",
-      "sentiment": "BULLISH"
     },
     {
       "title": "BAAJA: What Interstate Natural Gas Pipeline Developers Need to Know - JD Supra",
@@ -113,12 +121,6 @@
       "title": "Natural Gas Bans and CO2 Emissions - Cato Institute",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13QVNCbW9relliM21UeS1seUxJd1JEQ3k0X21LUVMxZ2VKWlpvejFxM0FabXY1U1FZQXNOSWdFYjFNVnV2WGVWVUU5cGhPS3pWMlNGYmdhSUMxMVo3ZFF3VFhKWkNYYkU?oc=5",
       "date": "Wed, 16 Dec 2026 15:49:15 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Daly City pressuring mobile home park operator to restore natural gas to residents - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlkzMm8zNTJMdmFPVTdfcENwZGR4MEZfMllBZmRSMXJvX2Y1Ymh0Y0l3R0pIU0QtMEV4Y1poWEpkQUt3T2hXWllsTWx3MHJ5dWlOeWNLWlVkVFZCdDZaTDAwa21FWHNVNUtfYmgxZG82WmJnVlM5SWxCcmhyeXk5UFM5cHdlZUJucVBNQUI5VkE?oc=5",
-      "date": "Thu, 17 Dec 2026 05:26:02 GMT",
       "sentiment": "NEUTRAL"
     },
     {
