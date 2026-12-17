@@ -1,13 +1,13 @@
 {
-  "updated_at": "17.12.2026 16:34 SEČ",
+  "updated_at": "17.12.2026 17:34 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.641,
-  "change_pct": -6.57,
+  "price": 3.606,
+  "change_pct": -7.47,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -19,
   "plan": {
-    "entry": 3.641,
+    "entry": 3.606,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.836,
-    "ema50": 3.878,
-    "ema200": 3.802,
-    "rsi": 20.2,
-    "macd": -0.0566,
-    "atr": 0.049
+    "ema20": 3.812,
+    "ema50": 3.866,
+    "ema200": 3.8,
+    "rsi": 18.4,
+    "macd": -0.069,
+    "atr": 0.052
   },
   "levels": {
     "r2": 4.098,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.641) je nad D1 EMA50 (3.359)."
+      "text": "Denní trend (D1) je býčí: cena (3.606) je nad D1 EMA50 (3.358)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.836) < EMA50 (3.878)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.812) < EMA50 (3.866)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.802)."
+      "text": "Cena je pod H1 EMA200 (3.800)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (20.2) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (18.4) – šance na odraz nahoru."
     },
     {
       "type": "bear",
@@ -78,15 +78,32 @@
     }
   ],
   "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw).",
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
   ],
   "news": [
+    {
+      "title": "$1.4B financing secured for SWLA natural gas storage project - KPLC 7 News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3pEQ0JrM2ZZdXJYYTNFZnpmYk1INUktWFJPVVBfZTFCRFFiY2Q4dURRYzJZa2Z5N3JkTjN5VHY2Yi1oNEFJTFFGV29VYnhsNk1VUUYwUGRkSTdOeHZIbVhhbm9PODVxLVdiSjQwTnh5Z1B1X2oteVI2c3JJLWRfQlMzclF1UEowc1lvZVMwbm1BVzA?oc=5",
+      "date": "Thu, 17 Dec 2026 16:10:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Natural Gas Sell-off Accelerates Ahead of Storage Report - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTVFNXFPNEk1eHZUaEVUczgwb3I1Sms3d05ickJmTEwwaFBfeDM1Ykl0RTJSVGk1ZUt4LTFRMGN0Q0NMMTdQVTBzZ3JyOFVjV3lQMkw4b1pzN2prWHdnTVNhRy1QZVNOanBiNDdwUnhTc0ljcm1UdXpLemhNZ0JSZ0E0bWZkcU00ZUF6REttMGFPSG1D?oc=5",
       "date": "Thu, 17 Dec 2026 13:44:46 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
+      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Just Hit A 10-Month High — Is There More To This Rally Than A Short Squeeze? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORFpBMUY5Y3RfMTBPX1JrNi1CdGNHWHBPTlBNbUZ3WHItRlBfcFlrMmdXdENISnNJcGJoTFh2alYyMjZoSjFaNi1XVmlhYXVnQllBeGgwYkVOWjROVXZ5MjRFUGZINHpjVDNUSDhLUHppRXRaMzA0c3hZUWltQ1lUYnZqckx5M1lKS1FaRWhBRHRaWG9yYXZxOV9LTF9DVEdRcVQzZkVBa0czUFJCR21OWkVKMnUta2NmS0lZc1NzOGlnLWdZRXlwU1cwZnlPUmhidlRYZnhaQnFyN1BWTmk5WURHYUd0dw?oc=5",
+      "date": "Thu, 17 Dec 2026 13:37:51 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "U.S. Natural Gas Futures Fall 6% to $3.68/MMBtu on Record Output - Pipeline and Gas Journal",
@@ -101,34 +118,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
-      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas: Traders Sell Heading into EIA Report - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMHlJQkVmTGtYUUUyMUlyMllTR21QNUdZMzhFQnR1YnVjZjVsdUREZFNVUEw0QWh4SHY2NHAwWG1oMzhuaU5uREtTTkczMGtnZHBHSWw5OGl0cGxkZTJBcGM2WC02VUFvYkxMaEptcEYxcTk3czFESjNQZW1JMFBQTXZSNGNXZDh6ZFlDLXhrZmc3UlRTQmNHOUNDODZCMU1S?oc=5",
       "date": "Thu, 17 Dec 2026 13:04:18 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Just Hit A 10-Month High — Is There More To This Rally Than A Short Squeeze? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORFpBMUY5Y3RfMTBPX1JrNi1CdGNHWHBPTlBNbUZ3WHItRlBfcFlrMmdXdENISnNJcGJoTFh2alYyMjZoSjFaNi1XVmlhYXVnQllBeGgwYkVOWjROVXZ5MjRFUGZINHpjVDNUSDhLUHppRXRaMzA0c3hZUWltQ1lUYnZqckx5M1lKS1FaRWhBRHRaWG9yYXZxOV9LTF9DVEdRcVQzZkVBa0czUFJCR21OWkVKMnUta2NmS0lZc1NzOGlnLWdZRXlwU1cwZnlPUmhidlRYZnhaQnFyN1BWTmk5WURHYUd0dw?oc=5",
-      "date": "Thu, 17 Dec 2026 13:37:51 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "Natural Gas Just Hit A 10-Month High — Is There More To This Rally Than A Short Squeeze? - TradingView",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVjRxVjZrTTROcGJhQWFBWUtHZWhsODRES09yd08yRVd1WjZBRXYtZWxDSFo3S0I0U2FHQW9JWjZhX2xOVkN1dXFNM1Y1NGxOZWxLakdycXMxRUR4MFpVR2thcTBjNnZORUVlR1dIZmNtSjUycjVILUVaaU56RzkyaWZ2djlIeU1BUE1uLXVOVlZLQ2xKOFdaaXh6MUVEcXMzYkU4T2MyMmJKSnpXZ29QRXRjRGFIbVNhZ25VMVRBNnJJcFJRT1RMM3p5TTA2ZC1WaU0wSGFJNWlyNUlD?oc=5",
       "date": "Thu, 17 Dec 2026 13:37:51 GMT",
       "sentiment": "BULLISH"
-    },
-    {
-      "title": "Daly City pressuring mobile home park operator to restore natural gas to residents - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlkzMm8zNTJMdmFPVTdfcENwZGR4MEZfMllBZmRSMXJvX2Y1Ymh0Y0l3R0pIU0QtMEV4Y1poWEpkQUt3T2hXWllsTWx3MHJ5dWlOeWNLWlVkVFZCdDZaTDAwa21FWHNVNUtfYmgxZG82WmJnVlM5SWxCcmhyeXk5UFM5cHdlZUJucVBNQUI5VkE?oc=5",
-      "date": "Thu, 17 Dec 2026 05:26:02 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
