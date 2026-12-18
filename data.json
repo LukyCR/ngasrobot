@@ -1,26 +1,26 @@
 {
-  "updated_at": "18.12.2026 22:28 SEČ",
+  "updated_at": "18.12.2026 23:27 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.581,
-  "change_pct": -0.72,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -21,
+  "price": 3.571,
+  "change_pct": -1.0,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -33,
   "plan": {
-    "entry": 3.581,
-    "sl": 3.464,
-    "tp1": 3.872,
-    "tp2": 4.136,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
+    "entry": 3.571,
+    "sl": 3.623,
+    "tp1": 3.502,
+    "tp2": 3.45,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.594)."
   },
   "indicators": {
-    "ema20": 3.595,
+    "ema20": 3.594,
     "ema50": 3.676,
     "ema200": 3.748,
-    "rsi": 41.0,
-    "macd": -0.0311,
-    "atr": 0.034
+    "rsi": 38.3,
+    "macd": -0.0319,
+    "atr": 0.035
   },
   "levels": {
     "r2": 4.136,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.581) je nad D1 EMA50 (3.366)."
+      "text": "Denní trend (D1) je býčí: cena (3.571) je nad D1 EMA50 (3.366)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.595) < EMA50 (3.676)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.594) < EMA50 (3.676)."
     },
     {
       "type": "bear",
@@ -66,11 +66,11 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 41.0 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 38.3 – převládá prodejní tlak."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -90,7 +90,13 @@
     {
       "title": "How natural gas is gaining ground among Democrats - Axios",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 10:40:27 GMT",
+      "date": "Fri, 18 Dec 2026 10:17:08 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Consumers Energy files request for $216 million natural gas rate hike - WILX",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRE9VY09qT3NRNXlsLXZYUGdjaURVWEZhd1kyeXU3WWozTzlORmE4Qm5UM2VfTmZGLXZpRDdQR3l6QXlNWmZQbUg5bjBEa0tVNXR6dHUwVDdZSkNxem5Wa3c4TTFrXzlvRXpjcHk5dHM4NVV2MDFqbWdfQWVpMWtXQm9DWDlHUktKa19kRmExM0F1WjVPX1pFaF9ac01yUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 21:30:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -118,15 +124,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5",
-      "date": "Fri, 18 Dec 2026 18:08:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas leak closes SE 6th Street in Des Moines - weareiowa.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0FyNmY3V18zSEsyR3ZicXcwVUZrOFkyUXRfdDUwanI2dUNvZS15RTZIbGNYbko1b092Y0M5ejZfZTVpS1daOWpDUHFDb082aTlIOHNhR05JSUZfc05PSTluaWJCWFAzalZmMVhZdWtwTnVTajdrTnVqenN6NVFsQm1vMk5KZllXcmVjY3hZUmw0N3NmbTZ2Q2ticnJieUd1dE41dTZ1cmpVem5JWXV5dnVScUhZWHpUa2dWTDduYndQYmlDZk8yc2x1SjY4dWNoR29nVDJHQ3JoZDF2?oc=5",
-      "date": "Fri, 18 Dec 2026 20:24:00 GMT",
+      "title": "Natural Gas Price Forecast: Breakdown Puts Uptrend at Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHd0bHktN2VfWGlQdVhCRHR6dE5kYWVQZXdFbHVFMTRnSUwxek9NT1hNQ2tQVFItMjVCQkRjSmp2ZUtZN0M1X3dQTWVGc2hodENhMTRrb00zSmFBOERkazlMNHkwbUM0emM1clFfNDBZT0EwSlRHWldrWkZWTUVvYWh3UUw5VG1UbDJMQUtzWmN3UnNfMVlXWW50NUhETVZrWHBRQ2IzaFNRV3hZ?oc=5",
+      "date": "Fri, 18 Dec 2026 22:01:33 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
