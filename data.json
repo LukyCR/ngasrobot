@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 14:45 SEČ",
+  "updated_at": "18.12.2026 15:39 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.548,
-  "change_pct": -1.64,
+  "price": 3.596,
+  "change_pct": -0.3,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 2,
+  "score": -15,
   "plan": {
-    "entry": 3.548,
+    "entry": 3.596,
     "sl": 3.464,
     "tp1": 3.872,
     "tp2": 4.136,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.615,
-    "ema50": 3.713,
-    "ema200": 3.763,
-    "rsi": 25.7,
-    "macd": -0.0558,
-    "atr": 0.035
+    "ema20": 3.612,
+    "ema50": 3.708,
+    "ema200": 3.761,
+    "rsi": 40.6,
+    "macd": -0.0512,
+    "atr": 0.038
   },
   "levels": {
     "r2": 4.136,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.548) je nad D1 EMA50 (3.365)."
+      "text": "Denní trend (D1) je býčí: cena (3.596) je nad D1 EMA50 (3.367)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.615) < EMA50 (3.713)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.612) < EMA50 (3.708)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.763)."
+      "text": "Cena je pod H1 EMA200 (3.761)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) je přeprodané (25.7) – šance na odraz nahoru."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 40.6 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -88,9 +88,27 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "U.S. Natural Gas Futures Extend Selling - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdElwOXh1X0JUX3BsY3prdU1WelJMMGl2LTNqeVRCOUtiZFBVdEx2cjI1UDJNUWFQb2pNOXdERUhRYWNOUVNGcEk2Y1RJaGktSHlBYXhqeG5VV1FCU3ZJeVA1VVJfRVlhWVZDLVphRVdtMEtmdmJRMG9ja0FDdmFIU0lrRkxsN2lOSnZocGpITTlSNGJhLW9jdnJkdw?oc=5",
+      "date": "Fri, 18 Dec 2026 13:52:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
       "date": "Fri, 18 Dec 2026 10:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Slumps Despite 55 Bcf EIA Storage Draw - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQU1jUjhhVG9WSEd5VDVVMkF2YjJtVVZjdGRCYklaTGNwMFFyRk04NndaVWplMVR2MXNYQU1JaUM4ZktfRFBJTnhYZzNjVFNmOE9oOG1JWVI1Z1gxa0paYVBCU0VkTjBLWHJlLXBDUWltbGdJdjhCTWVLRlBuM1I5eFJNR0pRc1ZTZmk1dHE3MzdwQWpBVndaU1RYbjFDVm9KSjVN?oc=5",
+      "date": "Fri, 18 Dec 2026 13:35:20 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - Bozeman Daily Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVjlkMWJJdVdIbWI1OERrN25RUGNzZUstamNad2NjdzQ1UG9UcFlJcUtwNTdqMjBrMTNacC0xQTZJeU9NVENxMUFvRHdBSlM3UXdwVm5NaVdxcDZxMGlrckoxb3NpYk9NanRKcU5EOUliLTB1cVhCSjhNNmZfdkpVR1NSNEFXRFBLUTdZWi1feERtTHl4V3ZybEJGLV9CdjVDT0xNcEtqcmxkLV9JdThkVGhmSmZTLVBRNnh0eDBqVmtZMWlPYTg1X3dsdUVfODlvQmtHbEVQVUFyeHAtcElNTXBNMXZ1UUduaUlFZjJaMkdQaW84UFZhT0xhNm5OWU1IRk1RLWNHYnREQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 13:00:06 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -100,33 +118,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
-      "date": "Fri, 18 Dec 2026 06:18:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Ohio Power Siting Board OKs natural gas projects in Licking, Franklin counties - The Columbus Dispatch",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaThsVV9zRDBhZVA5U0w3MFU4Y0hqa2pVSml6Y2FXb1JWVmpVcVN5TTFsTjdzRGQxUXNBTFVTbDVXdlRIbW4tMmVYcFhvY1prUmtFN3AxMUhoUlRwR0lZSDZoRW9nc01rdWtOdnhtVTJqUFZiZ3BvcGhIeWk5cFo3eDhaWXd4ZWVhbnozUDg1eE8zdTVJX3plakNTLU1qbmxDcTNkVW5lZk4wU0NQWVZOUkhJeXlybDRCOGdQLXB1VjRfV21MV1cwZG9FbUJKOG8?oc=5",
       "date": "Fri, 18 Dec 2026 10:07:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - Stamford Advocate",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOElHTVliTXdpc2tld1hpYVVLQWQxUC01bjFYandaX0c4a0NKY05QdzBPaDUwRlh3RE5JUjJMNWJKT1Y4bzU5Rk9JeG1hbFVuVUJ3TnVDWThDREh2WS0xX3BLTFhlNU4wbS1rQTBjZDlHZGhud1FheHoweFNQWkhfTUlyeVVxdFo1WU9sS3JSRFpFVm9TRlBqaDREYVhEWFlLTGlPYzRtbHAyUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 13:17:48 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover? - Kleinman Center for Energy Policy",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
       "date": "Thu, 17 Dec 2026 19:32:09 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Professor discusses role of natural gas as New York expands heating assistance - WBNG",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9CS0dEb2ZVRlZrRXhBTkNsTEJSRlgwU0ZuaXJRTzVXVUY3Zm1kMk5IanloM2hWT3NLcXZ0LU5hMWdxWHNfeEE5TTVPdUFVOWM4VUNERmdzdTlGMzFMN1NxUjM0LUxUUDE4ZlRPbDZkYzVTX2Z5a0M4RTFzQnJyRlRicG9qalVWa2FYVTRHLU5mWjUzYVgyQ215Nmc0TjRVYXB1RGZjOUPSAbwBQVVfeXFMUFZsU1BsSjR2QTd4Wnh4aXFla0hwMmVHRXJ5VjlUeGwxa1FGWldzRGRNdVMwVlZiWkxkbFFrc3NxV3pfd2RIODY3SWJLcXI2Y29CLXNZS3NaU1I5NS0wajFOMnF0M0JKSkZyekN2Tk5rMGk2Mms5Vy0wbEtiQWlBZ1piMUF3MHNhSm5SY08yVnhTX0tLZ1JNSzdhT21lbkplVXZFazlKa1BHMkFBR2JJOVRWN1JtUDdraWRySFo?oc=5",
-      "date": "Thu, 17 Dec 2026 20:45:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
