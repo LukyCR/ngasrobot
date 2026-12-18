@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 03:39 SEČ",
+  "updated_at": "18.12.2026 04:39 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.618,
-  "change_pct": -7.16,
+  "price": 3.617,
+  "change_pct": -7.19,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 2,
   "plan": {
-    "entry": 3.618,
+    "entry": 3.617,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.695,
-    "ema50": 3.787,
-    "ema200": 3.784,
-    "rsi": 26.0,
-    "macd": -0.0701,
-    "atr": 0.036
+    "ema20": 3.688,
+    "ema50": 3.781,
+    "ema200": 3.782,
+    "rsi": 25.8,
+    "macd": -0.0674,
+    "atr": 0.034
   },
   "levels": {
     "r2": 4.098,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.618) je nad D1 EMA50 (3.358)."
+      "text": "Denní trend (D1) je býčí: cena (3.617) je nad D1 EMA50 (3.358)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.695) < EMA50 (3.787)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.688) < EMA50 (3.781)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.784)."
+      "text": "Cena je pod H1 EMA200 (3.782)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (26.0) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (25.8) – šance na odraz nahoru."
     },
     {
       "type": "bull",
@@ -80,15 +80,15 @@
   "warnings": [],
   "news": [
     {
-      "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover? - Kleinman Center for Energy Policy",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
-      "date": "Thu, 17 Dec 2026 19:32:09 GMT",
+      "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
+      "date": "Fri, 18 Dec 2026 02:58:13 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
-      "date": "Fri, 18 Dec 2026 01:55:54 GMT",
+      "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover? - Kleinman Center for Energy Policy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
+      "date": "Thu, 17 Dec 2026 19:32:09 GMT",
       "sentiment": "NEUTRAL"
     },
     {
