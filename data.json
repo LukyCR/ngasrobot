@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 17:29 SEČ",
+  "updated_at": "18.12.2026 18:29 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.59,
-  "change_pct": -0.47,
+  "price": 3.573,
+  "change_pct": -0.94,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -18,
   "plan": {
-    "entry": 3.59,
+    "entry": 3.573,
     "sl": 3.464,
     "tp1": 3.872,
     "tp2": 4.136,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.607,
-    "ema50": 3.699,
-    "ema200": 3.757,
-    "rsi": 40.2,
-    "macd": -0.0438,
-    "atr": 0.037
+    "ema20": 3.603,
+    "ema50": 3.693,
+    "ema200": 3.755,
+    "rsi": 37.2,
+    "macd": -0.0422,
+    "atr": 0.038
   },
   "levels": {
     "r2": 4.136,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.590) je nad D1 EMA50 (3.367)."
+      "text": "Denní trend (D1) je býčí: cena (3.573) je nad D1 EMA50 (3.366)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.607) < EMA50 (3.699)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.603) < EMA50 (3.693)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.757)."
+      "text": "Cena je pod H1 EMA200 (3.755)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 40.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 37.2 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -88,11 +88,11 @@
     {
       "title": "How natural gas is gaining ground among Democrats - Axios",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 10:17:07 GMT",
+      "date": "Fri, 18 Dec 2026 10:38:51 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus - Bloomberg.com",
+      "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFZaeHBiNXBaQXg4Qnh0OVZURDFwX1RhVk8xV0VYTmNLX1NMNlZacVNpN3lHVUtyYW1JS19ob01aSDJleWx2ZlMzWGJZZ1gzSmxyWm0xX0JkR0kyUTd3R0lFeVZYXy1KbmtkcUI3eVczQ193ZGNsVFZ0Z1I5SG5ZOHNxUUpuZTRJVW9QVTJJcll0QnB1bE01Y3BNRV9GTnEwbDhOcDI4RUVxYmc0d2JhRkNXSDE?oc=5",
       "date": "Fri, 18 Dec 2026 14:42:58 GMT",
       "sentiment": "BEARISH"
@@ -118,7 +118,7 @@
     {
       "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5",
-      "date": "Fri, 18 Dec 2026 13:21:56 GMT",
+      "date": "Fri, 18 Dec 2026 13:08:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
