@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 10:40 SEČ",
+  "updated_at": "18.12.2026 11:37 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.579,
-  "change_pct": -0.78,
+  "price": 3.575,
+  "change_pct": -0.89,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 2,
   "plan": {
-    "entry": 3.579,
+    "entry": 3.575,
     "sl": 3.464,
     "tp1": 3.872,
     "tp2": 4.136,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.644,
-    "ema50": 3.74,
-    "ema200": 3.771,
-    "rsi": 24.0,
-    "macd": -0.0583,
-    "atr": 0.032
+    "ema20": 3.638,
+    "ema50": 3.734,
+    "ema200": 3.769,
+    "rsi": 25.1,
+    "macd": -0.0565,
+    "atr": 0.031
   },
   "levels": {
     "r2": 4.136,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.579) je nad D1 EMA50 (3.366)."
+      "text": "Denní trend (D1) je býčí: cena (3.575) je nad D1 EMA50 (3.366)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.644) < EMA50 (3.740)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.638) < EMA50 (3.734)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.771)."
+      "text": "Cena je pod H1 EMA200 (3.769)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (24.0) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (25.1) – šance na odraz nahoru."
     },
     {
       "type": "bull",
@@ -79,6 +79,24 @@
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
+      "date": "Fri, 18 Dec 2026 10:00:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "How natural gas is gaining ground among Democrats - Axios",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:15:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Dec 21, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnlOZ2hkaEp4ekpKSDEtRkUwWDVaaV9tTVBNQ1ZvS2RDX2ExRXB3c25zRzBrRTJETFBJV0FDdzVuQ3NHektmaHU1TjlEbTlFblpDYkw2VkpFdG1lWkFIejUzdkU2Z0Ezd0RDSE1YbU1ReUhsVDZMVk9ONkczV0FTM1F6NXpkbUQ5UHRlTEtDRmJtR1VzSXd3RUVtZm9xbmdmTC1YQ2NPUEVkd25kdUhtRUNXdzRkM0Q2SWNHUVRMQ2NtOENt?oc=5",
+      "date": "Fri, 18 Dec 2026 10:07:23 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
@@ -107,24 +125,6 @@
       "title": "Natural gas shortage drives record coal demand - Semafor",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkZZRGx4TnhPSW1qRkVGUF9ya3lOb1p5bG1iQ2V3VXhGaDU3SmdfTENDVFN4N2xhVE5FbUt2QkptRXpDcE9kc1ByLWxmbVgwVEt2c0JQeFQ5QkcyaVR1WnNLTWxTcW4zd2Zka09iMURSVDk4OUpOZHdvOHVfZC1mMlFRWTFxWENGZkQ2Q1VZNkd0WERESGJHYzBvbFlHaThT?oc=5",
       "date": "Thu, 17 Dec 2026 16:50:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Madison daycare evacuated after staff, parents smell natural gas - WMTV 15 NEWS",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWNKelJSSjMtYnNPWUdsRl9RTlVRYlVDdEJKWHp2OEpaekNUSmdRMk1MaVlmRnh4cF96aVZWczhxM2FlMmpMcFdPSURNVlRXSmtHbEUwQ0xmVnhPY2NzS1o0dzNNcDBlbmViRllHLWFWTnBndENYc2tvcVp2LXhnZlh2cWxkMXpVT2NrUWZTaHpIQURCLWZrZlpSejBPZ3o1OGE3WtIBuAFBVV95cUxPX0tTN0FCYjhMSG9uV0cyOEpoaHJ6MTV4UWJ1cTE4Yl9pOTZYUkJ4TTY1dml6Sk1wYWpjNXlESjBpTEhmek41SE8zY3F1V2JHS0lCdHRRVkJfRHZqWkltNTNYR1R4dDJuZllQMHBrUTN0SVpIb3NXWlJfQ3lhVkVrUGdYT2J4MWtvamNjSG1neDdzZ1JweFQzeGFnYUVSejdBRUt3RW9uRVNJUnFTMGZZT2RsQkM1aktf?oc=5",
-      "date": "Thu, 17 Dec 2026 20:42:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "$1.4B financing secured for SWLA natural gas storage project - KPLC 7 News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3pEQ0JrM2ZZdXJYYTNFZnpmYk1INUktWFJPVVBfZTFCRFFiY2Q4dURRYzJZa2Z5N3JkTjN5VHY2Yi1oNEFJTFFGV29VYnhsNk1VUUYwUGRkSTdOeHZIbVhhbm9PODVxLVdiSjQwTnh5Z1B1X2oteVI2c3JJLWRfQlMzclF1UEowc1lvZVMwbm1BVzDSAacBQVVfeXFMTWlHYmduYmtXSjJyWmt5bDlXMnZXc1dlUXBGSWR4eWw5Q0pzd2o0eFJMQjlnbUczR3k1NThVd3lhWlNfbFlsWW5IdDk4dlJLZktIWFBXVUc5MUsteTlaRWNUS3hYQ2lsNEI5YWFocy1sV0l4Z3M0WHRNZ3F4ZHZCVlUyNE9fbENQcDlWbmZRUmlPVGVtXzJ6ZUJXcmtOcHBEdHZXV2hxVTQ?oc=5",
-      "date": "Thu, 17 Dec 2026 16:10:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
-      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
