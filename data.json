@@ -1,33 +1,33 @@
 {
-  "updated_at": "18.12.2026 05:40 SEČ",
+  "updated_at": "18.12.2026 06:36 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.604,
-  "change_pct": -7.52,
+  "price": 3.623,
+  "change_pct": 0.44,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 2,
+  "score": -6,
   "plan": {
-    "entry": 3.604,
-    "sl": 3.831,
-    "tp1": 3.997,
-    "tp2": 4.098,
+    "entry": 3.623,
+    "sl": 3.464,
+    "tp1": 3.872,
+    "tp2": 4.136,
     "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.679,
-    "ema50": 3.774,
-    "ema200": 3.78,
-    "rsi": 24.4,
-    "macd": -0.0663,
-    "atr": 0.034
+    "ema20": 3.674,
+    "ema50": 3.768,
+    "ema200": 3.779,
+    "rsi": 30.5,
+    "macd": -0.0627,
+    "atr": 0.033
   },
   "levels": {
-    "r2": 4.098,
-    "r1": 3.997,
-    "pivot": 3.932,
-    "s1": 3.831,
-    "s2": 3.766
+    "r2": 4.136,
+    "r1": 3.872,
+    "pivot": 3.728,
+    "s1": 3.464,
+    "s2": 3.32
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.604) je nad D1 EMA50 (3.358)."
+      "text": "Denní trend (D1) je býčí: cena (3.623) je nad D1 EMA50 (3.368)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.679) < EMA50 (3.774)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.674) < EMA50 (3.768)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.780)."
+      "text": "Cena je pod H1 EMA200 (3.779)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) je přeprodané (24.4) – šance na odraz nahoru."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (30.5)."
     },
     {
       "type": "bull",
@@ -82,7 +82,7 @@
     {
       "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
-      "date": "Fri, 18 Dec 2026 04:24:18 GMT",
+      "date": "Fri, 18 Dec 2026 04:56:37 GMT",
       "sentiment": "NEUTRAL"
     },
     {
