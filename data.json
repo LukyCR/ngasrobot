@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 21:28 SEČ",
+  "updated_at": "18.12.2026 22:28 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.581,
   "change_pct": -0.72,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.597,
-    "ema50": 3.681,
-    "ema200": 3.75,
-    "rsi": 40.2,
-    "macd": -0.0332,
-    "atr": 0.036
+    "ema20": 3.595,
+    "ema50": 3.676,
+    "ema200": 3.748,
+    "rsi": 41.0,
+    "macd": -0.0311,
+    "atr": 0.034
   },
   "levels": {
     "r2": 4.136,
@@ -58,15 +58,15 @@
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.597) < EMA50 (3.681)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.595) < EMA50 (3.676)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.750)."
+      "text": "Cena je pod H1 EMA200 (3.748)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 40.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 41.0 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -82,21 +82,15 @@
   ],
   "news": [
     {
-      "title": "How natural gas is gaining ground among Democrats - Axios",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 10:40:27 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus - Bloomberg",
+      "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFZaeHBiNXBaQXg4Qnh0OVZURDFwX1RhVk8xV0VYTmNLX1NMNlZacVNpN3lHVUtyYW1JS19ob01aSDJleWx2ZlMzWGJZZ1gzSmxyWm0xX0JkR0kyUTd3R0lFeVZYXy1KbmtkcUI3eVczQ193ZGNsVFZ0Z1I5SG5ZOHNxUUpuZTRJVW9QVTJJcll0QnB1bE01Y3BNRV9GTnEwbDhOcDI4RUVxYmc0d2JhRkNXSDE?oc=5",
-      "date": "Fri, 18 Dec 2026 14:42:58 GMT",
+      "date": "Fri, 18 Dec 2026 19:58:59 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWw3bHNBQ0FiVDN0ZjNsYVc3bFpsRzNXM294NWg3bDBBeGZ3cFhHZ245MENDSTA5ZUlOM0JtaGd5YVR6T2VaQ2xkdjRiRFZCaEkwSmUtbFg5bmswTS1xVkVGUXpZSVNDR3o2bWpISUhZNXluTVJ0M3pUYUtyNkQtclZzeXl2TTd1THBqRQ?oc=5",
-      "date": "Fri, 18 Dec 2026 16:09:00 GMT",
+      "title": "How natural gas is gaining ground among Democrats - Axios",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:40:27 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -112,6 +106,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWw3bHNBQ0FiVDN0ZjNsYVc3bFpsRzNXM294NWg3bDBBeGZ3cFhHZ245MENDSTA5ZUlOM0JtaGd5YVR6T2VaQ2xkdjRiRFZCaEkwSmUtbFg5bmswTS1xVkVGUXpZSVNDR3o2bWpISUhZNXluTVJ0M3pUYUtyNkQtclZzeXl2TTd1THBqRQ?oc=5",
+      "date": "Fri, 18 Dec 2026 16:09:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
       "date": "Fri, 18 Dec 2026 10:00:00 GMT",
@@ -124,9 +124,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - The Press Democrat",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfOVdSTzMtR05XQVN4VVlNT3ltaUlyNnNROW9hNUYwc0xsM0NXYmVCNjEyc3N5ZlBGUS1NZTFTcUpucFpDT0h2NERBNkdtSXd1d1pRMkUxbDNJU2FOVHpubUdJRi1EMnNJaEZpNEpubFNkdlk?oc=5",
-      "date": "Fri, 18 Dec 2026 17:06:33 GMT",
+      "title": "Natural gas leak closes SE 6th Street in Des Moines - weareiowa.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0FyNmY3V18zSEsyR3ZicXcwVUZrOFkyUXRfdDUwanI2dUNvZS15RTZIbGNYbko1b092Y0M5ejZfZTVpS1daOWpDUHFDb082aTlIOHNhR05JSUZfc05PSTluaWJCWFAzalZmMVhZdWtwTnVTajdrTnVqenN6NVFsQm1vMk5KZllXcmVjY3hZUmw0N3NmbTZ2Q2ticnJieUd1dE41dTZ1cmpVem5JWXV5dnVScUhZWHpUa2dWTDduYndQYmlDZk8yc2x1SjY4dWNoR29nVDJHQ3JoZDF2?oc=5",
+      "date": "Fri, 18 Dec 2026 20:24:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
