@@ -1,26 +1,26 @@
 {
-  "updated_at": "18.12.2026 19:37 SEČ",
+  "updated_at": "18.12.2026 20:38 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.563,
-  "change_pct": -1.22,
+  "price": 3.571,
+  "change_pct": -1.0,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -30,
+  "score": -33,
   "plan": {
-    "entry": 3.563,
-    "sl": 3.619,
-    "tp1": 3.488,
-    "tp2": 3.432,
+    "entry": 3.571,
+    "sl": 3.626,
+    "tp1": 3.497,
+    "tp2": 3.442,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.599)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.597)."
   },
   "indicators": {
-    "ema20": 3.599,
-    "ema50": 3.688,
-    "ema200": 3.753,
-    "rsi": 35.9,
-    "macd": -0.0402,
-    "atr": 0.038
+    "ema20": 3.597,
+    "ema50": 3.684,
+    "ema200": 3.752,
+    "rsi": 37.0,
+    "macd": -0.0371,
+    "atr": 0.037
   },
   "levels": {
     "r2": 4.136,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.563) je nad D1 EMA50 (3.366)."
+      "text": "Denní trend (D1) je býčí: cena (3.571) je nad D1 EMA50 (3.366)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.599) < EMA50 (3.688)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.597) < EMA50 (3.684)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.753)."
+      "text": "Cena je pod H1 EMA200 (3.752)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 35.9 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 37.0 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -106,27 +106,27 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
-      "date": "Fri, 18 Dec 2026 10:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Nigeria turns on natural gas pipeline - Semafor",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDllZG53c25ERzRST1Y0bTdQd1VuUXdiaHVUc2dVU2EzODFoaUEtWDAyWTV6RlR4OE40U3lQeEJnc19xTkZQQUQxYUdyTkRsWFhtSkJqM1ZYZlFucW5vOC1XRWdRckw2MUY1LV8xeHFiTGRSNHg2bzA0cHMzR09lbndxY3pfNV9CdW04Rno3WlY5MkxFVFVwOVFPbkhNd2YzWEhQTThpVy1IbWRnalRzZTNzajFUQ0JCaEYxVERB?oc=5",
       "date": "Fri, 18 Dec 2026 14:57:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Slumps Despite 55 Bcf EIA Storage Draw - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQU1jUjhhVG9WSEd5VDVVMkF2YjJtVVZjdGRCYklaTGNwMFFyRk04NndaVWplMVR2MXNYQU1JaUM4ZktfRFBJTnhYZzNjVFNmOE9oOG1JWVI1Z1gxa0paYVBCU0VkTjBLWHJlLXBDUWltbGdJdjhCTWVLRlBuM1I5eFJNR0pRc1ZTZmk1dHE3MzdwQWpBVndaU1RYbjFDVm9KSjVN?oc=5",
-      "date": "Fri, 18 Dec 2026 13:35:20 GMT",
-      "sentiment": "BULLISH"
+      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
+      "date": "Fri, 18 Dec 2026 10:00:00 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
-      "title": "Shale Drillers See Lifeline for US Natural Gas in Texas Data Centers - Insurance Journal",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Lekhtb21scnB0YXUzcm1Sa3JTUmJDcDNvNWdjWnpIay1fNDA2bjhrT2hWcUYwNzdoSjdOcVBkSWFXcUhCLWpSU3JSRFgteWtIenpHdFZabzJwcUltV2xidDVjZ2VrVEd3Q0E5c2JBeXVsNTFHaTM5aWozSlU?oc=5",
-      "date": "Fri, 18 Dec 2026 13:16:19 GMT",
+      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5",
+      "date": "Fri, 18 Dec 2026 18:08:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - The Press Democrat",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfOVdSTzMtR05XQVN4VVlNT3ltaUlyNnNROW9hNUYwc0xsM0NXYmVCNjEyc3N5ZlBGUS1NZTFTcUpucFpDT0h2NERBNkdtSXd1d1pRMkUxbDNJU2FOVHpubUdJRi1EMnNJaEZpNEpubFNkdlk?oc=5",
+      "date": "Fri, 18 Dec 2026 17:06:33 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
