@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 04:39 SEČ",
+  "updated_at": "18.12.2026 05:40 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.617,
-  "change_pct": -7.19,
+  "price": 3.604,
+  "change_pct": -7.52,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 2,
   "plan": {
-    "entry": 3.617,
+    "entry": 3.604,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,11 +15,11 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.688,
-    "ema50": 3.781,
-    "ema200": 3.782,
-    "rsi": 25.8,
-    "macd": -0.0674,
+    "ema20": 3.679,
+    "ema50": 3.774,
+    "ema200": 3.78,
+    "rsi": 24.4,
+    "macd": -0.0663,
     "atr": 0.034
   },
   "levels": {
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.617) je nad D1 EMA50 (3.358)."
+      "text": "Denní trend (D1) je býčí: cena (3.604) je nad D1 EMA50 (3.358)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.688) < EMA50 (3.781)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.679) < EMA50 (3.774)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.782)."
+      "text": "Cena je pod H1 EMA200 (3.780)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (25.8) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (24.4) – šance na odraz nahoru."
     },
     {
       "type": "bull",
@@ -82,7 +82,7 @@
     {
       "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
-      "date": "Fri, 18 Dec 2026 02:58:13 GMT",
+      "date": "Fri, 18 Dec 2026 04:24:18 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,15 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Professor discusses role of natural gas as New York expands heating assistance - WBNG",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9CS0dEb2ZVRlZrRXhBTkNsTEJSRlgwU0ZuaXJRTzVXVUY3Zm1kMk5IanloM2hWT3NLcXZ0LU5hMWdxWHNfeEE5TTVPdUFVOWM4VUNERmdzdTlGMzFMN1NxUjM0LUxUUDE4ZlRPbDZkYzVTX2Z5a0M4RTFzQnJyRlRicG9qalVWa2FYVTRHLU5mWjUzYVgyQ215Nmc0TjRVYXB1RGZjOUPSAbwBQVVfeXFMUFZsU1BsSjR2QTd4Wnh4aXFla0hwMmVHRXJ5VjlUeGwxa1FGWldzRGRNdVMwVlZiWkxkbFFrc3NxV3pfd2RIODY3SWJLcXI2Y29CLXNZS3NaU1I5NS0wajFOMnF0M0JKSkZyekN2Tk5rMGk2Mms5Vy0wbEtiQWlBZ1piMUF3MHNhSm5SY08yVnhTX0tLZ1JNSzdhT21lbkplVXZFazlKa1BHMkFBR2JJOVRWN1JtUDdraWRySFo?oc=5",
-      "date": "Thu, 17 Dec 2026 20:45:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural gas shortage drives record coal demand - Semafor",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkZZRGx4TnhPSW1qRkVGUF9ya3lOb1p5bG1iQ2V3VXhGaDU3SmdfTENDVFN4N2xhVE5FbUt2QkptRXpDcE9kc1ByLWxmbVgwVEt2c0JQeFQ5QkcyaVR1WnNLTWxTcW4zd2Zka09iMURSVDk4OUpOZHdvOHVfZC1mMlFRWTFxWENGZkQ2Q1VZNkd0WERESGJHYzBvbFlHaThT?oc=5",
       "date": "Thu, 17 Dec 2026 16:50:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Professor discusses role of natural gas as New York expands heating assistance - WBNG",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9CS0dEb2ZVRlZrRXhBTkNsTEJSRlgwU0ZuaXJRTzVXVUY3Zm1kMk5IanloM2hWT3NLcXZ0LU5hMWdxWHNfeEE5TTVPdUFVOWM4VUNERmdzdTlGMzFMN1NxUjM0LUxUUDE4ZlRPbDZkYzVTX2Z5a0M4RTFzQnJyRlRicG9qalVWa2FYVTRHLU5mWjUzYVgyQ215Nmc0TjRVYXB1RGZjOUPSAbwBQVVfeXFMUFZsU1BsSjR2QTd4Wnh4aXFla0hwMmVHRXJ5VjlUeGwxa1FGWldzRGRNdVMwVlZiWkxkbFFrc3NxV3pfd2RIODY3SWJLcXI2Y29CLXNZS3NaU1I5NS0wajFOMnF0M0JKSkZyekN2Tk5rMGk2Mms5Vy0wbEtiQWlBZ1piMUF3MHNhSm5SY08yVnhTX0tLZ1JNSzdhT21lbkplVXZFazlKa1BHMkFBR2JJOVRWN1JtUDdraWRySFo?oc=5",
+      "date": "Thu, 17 Dec 2026 20:45:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
