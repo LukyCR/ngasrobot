@@ -1,25 +1,25 @@
 {
-  "updated_at": "18.12.2026 18:29 SEČ",
+  "updated_at": "18.12.2026 19:37 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.573,
-  "change_pct": -0.94,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -18,
+  "price": 3.563,
+  "change_pct": -1.22,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -30,
   "plan": {
-    "entry": 3.573,
-    "sl": 3.464,
-    "tp1": 3.872,
-    "tp2": 4.136,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
+    "entry": 3.563,
+    "sl": 3.619,
+    "tp1": 3.488,
+    "tp2": 3.432,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.599)."
   },
   "indicators": {
-    "ema20": 3.603,
-    "ema50": 3.693,
-    "ema200": 3.755,
-    "rsi": 37.2,
-    "macd": -0.0422,
+    "ema20": 3.599,
+    "ema50": 3.688,
+    "ema200": 3.753,
+    "rsi": 35.9,
+    "macd": -0.0402,
     "atr": 0.038
   },
   "levels": {
@@ -54,30 +54,32 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.573) je nad D1 EMA50 (3.366)."
+      "text": "Denní trend (D1) je býčí: cena (3.563) je nad D1 EMA50 (3.366)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.603) < EMA50 (3.693)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.599) < EMA50 (3.688)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.755)."
+      "text": "Cena je pod H1 EMA200 (3.753)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 37.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 35.9 – převládá prodejní tlak."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +219 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+  ],
   "news": [
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
@@ -98,15 +100,21 @@
       "sentiment": "BEARISH"
     },
     {
+      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWw3bHNBQ0FiVDN0ZjNsYVc3bFpsRzNXM294NWg3bDBBeGZ3cFhHZ245MENDSTA5ZUlOM0JtaGd5YVR6T2VaQ2xkdjRiRFZCaEkwSmUtbFg5bmswTS1xVkVGUXpZSVNDR3o2bWpISUhZNXluTVJ0M3pUYUtyNkQtclZzeXl2TTd1THBqRQ?oc=5",
+      "date": "Fri, 18 Dec 2026 16:09:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
       "date": "Fri, 18 Dec 2026 10:00:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Dismal Demand Signals Send Natural Gas Futures Downward - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVFhaUhmdVNCWEZwSDNYTDVCbk53VEhHOEdTQUtmaTBRYzZVdGZid3ZfUkRzc2hhQmt1NVBkSDZBTmdOZTlTTVdmaHd3cm12ZE1IREYwb09IY3hZYzhid25rOEQ1bUVVZnNaMVE3VU01YTQtZFZiRUN5cXlseFA0NWc4R1BEbGtnN09vRFdUR1dpTXM?oc=5",
-      "date": "Fri, 18 Dec 2026 13:41:51 GMT",
+      "title": "Nigeria turns on natural gas pipeline - Semafor",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDllZG53c25ERzRST1Y0bTdQd1VuUXdiaHVUc2dVU2EzODFoaUEtWDAyWTV6RlR4OE40U3lQeEJnc19xTkZQQUQxYUdyTkRsWFhtSkJqM1ZYZlFucW5vOC1XRWdRckw2MUY1LV8xeHFiTGRSNHg2bzA0cHMzR09lbndxY3pfNV9CdW04Rno3WlY5MkxFVFVwOVFPbkhNd2YzWEhQTThpVy1IbWRnalRzZTNzajFUQ0JCaEYxVERB?oc=5",
+      "date": "Fri, 18 Dec 2026 14:57:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +124,9 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5",
-      "date": "Fri, 18 Dec 2026 13:08:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas price on Dec 21, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnlOZ2hkaEp4ekpKSDEtRkUwWDVaaV9tTVBNQ1ZvS2RDX2ExRXB3c25zRzBrRTJETFBJV0FDdzVuQ3NHektmaHU1TjlEbTlFblpDYkw2VkpFdG1lWkFIejUzdkU2Z0Ezd0RDSE1YbU1ReUhsVDZMVk9ONkczV0FTM1F6NXpkbUQ5UHRlTEtDRmJtR1VzSXd3RUVtZm9xbmdmTC1YQ2NPUEVkd25kdUhtRUNXdzRkM0Q2SWNHUVRMQ2NtOENt?oc=5",
-      "date": "Fri, 18 Dec 2026 10:07:23 GMT",
+      "title": "Shale Drillers See Lifeline for US Natural Gas in Texas Data Centers - Insurance Journal",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Lekhtb21scnB0YXUzcm1Sa3JTUmJDcDNvNWdjWnpIay1fNDA2bjhrT2hWcUYwNzdoSjdOcVBkSWFXcUhCLWpSU3JSRFgteWtIenpHdFZabzJwcUltV2xidDVjZ2VrVEd3Q0E5c2JBeXVsNTFHaTM5aWozSlU?oc=5",
+      "date": "Fri, 18 Dec 2026 13:16:19 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
