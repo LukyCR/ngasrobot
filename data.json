@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12.2026 23:27 SEČ",
+  "updated_at": "19.12.2026 00:23 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.571,
   "change_pct": -1.0,
@@ -18,8 +18,8 @@
     "ema20": 3.594,
     "ema50": 3.676,
     "ema200": 3.748,
-    "rsi": 38.3,
-    "macd": -0.0319,
+    "rsi": 38.2,
+    "macd": -0.032,
     "atr": 0.035
   },
   "levels": {
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 38.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 38.2 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -78,9 +78,15 @@
     }
   ],
   "warnings": [
-    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+    "Trh je o víkendu zavřený – zobrazují se poslední páteční data."
   ],
   "news": [
+    {
+      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - PBS",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGVwdVBXbWFwb2JyRkNSZlNjUUdlaE5MSHZLSGdCT3ZBcU5KU1Q3YzRzSzJ2NDNpaVFMWXQ0T0NlaXUyZmt2SV9zWXh3XzE1cWROMVMtOUJ3a0F5U0w5Nkg3YTIzUE9ENjAwbE4wb0xJa1B6VGlFaHdEUmpUQXpNS0UyaGpYZFZKWmxFTUZhTTNnWmRfcS03QzY5OTdYZk51X2xVWVBoUnJhSm1Rb1VtbkQteDV1cEhacFF6MVJVYkx6d2lGQzUwaS0yZHk?oc=5",
+      "date": "Fri, 18 Dec 2026 16:31:05 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFZaeHBiNXBaQXg4Qnh0OVZURDFwX1RhVk8xV0VYTmNLX1NMNlZacVNpN3lHVUtyYW1JS19ob01aSDJleWx2ZlMzWGJZZ1gzSmxyWm0xX0JkR0kyUTd3R0lFeVZYXy1KbmtkcUI3eVczQ193ZGNsVFZ0Z1I5SG5ZOHNxUUpuZTRJVW9QVTJJcll0QnB1bE01Y3BNRV9GTnEwbDhOcDI4RUVxYmc0d2JhRkNXSDE?oc=5",
@@ -90,7 +96,7 @@
     {
       "title": "How natural gas is gaining ground among Democrats - Axios",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 10:17:08 GMT",
+      "date": "Fri, 18 Dec 2026 10:41:18 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -100,21 +106,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "ETFs in Focus as EIA Data Error Could Ease U.S. Natural Gas Prices - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXJESmxMengzNlJ6S2xsQlV6Z0NpanQ3SnhmYmxLdmNBWXNzWTVBQ3ZPbmx6QTZZTDAteFhocmxaTGtWeWVtVlctY3U1ZWE1N3I5RG5zTXdReV81MTRhSk5rX1d3blZFR1JDRjQyT0t3M3pDeEIyLTdIUVdmVHNZNmt6dXU3c1FXT1RBNTUtNmRoYjBY?oc=5",
-      "date": "Fri, 18 Dec 2026 16:33:00 GMT",
+      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWw3bHNBQ0FiVDN0ZjNsYVc3bFpsRzNXM294NWg3bDBBeGZ3cFhHZ245MENDSTA5ZUlOM0JtaGd5YVR6T2VaQ2xkdjRiRFZCaEkwSmUtbFg5bmswTS1xVkVGUXpZSVNDR3o2bWpISUhZNXluTVJ0M3pUYUtyNkQtclZzeXl2TTd1THBqRQ?oc=5",
+      "date": "Fri, 18 Dec 2026 16:09:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Nigeria turns on natural gas pipeline - Semafor",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDllZG53c25ERzRST1Y0bTdQd1VuUXdiaHVUc2dVU2EzODFoaUEtWDAyWTV6RlR4OE40U3lQeEJnc19xTkZQQUQxYUdyTkRsWFhtSkJqM1ZYZlFucW5vOC1XRWdRckw2MUY1LV8xeHFiTGRSNHg2bzA0cHMzR09lbndxY3pfNV9CdW04Rno3WlY5MkxFVFVwOVFPbkhNd2YzWEhQTThpVy1IbWRnalRzZTNzajFUQ0JCaEYxVERB?oc=5",
       "date": "Fri, 18 Dec 2026 14:57:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWw3bHNBQ0FiVDN0ZjNsYVc3bFpsRzNXM294NWg3bDBBeGZ3cFhHZ245MENDSTA5ZUlOM0JtaGd5YVR6T2VaQ2xkdjRiRFZCaEkwSmUtbFg5bmswTS1xVkVGUXpZSVNDR3o2bWpISUhZNXluTVJ0M3pUYUtyNkQtclZzeXl2TTd1THBqRQ?oc=5",
-      "date": "Fri, 18 Dec 2026 16:09:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
