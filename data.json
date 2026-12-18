@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 12:30 SEČ",
+  "updated_at": "18.12.2026 13:41 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.593,
-  "change_pct": -0.39,
+  "price": 3.552,
+  "change_pct": -1.52,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -6,
+  "score": -10,
   "plan": {
-    "entry": 3.593,
+    "entry": 3.552,
     "sl": 3.464,
     "tp1": 3.872,
     "tp2": 4.136,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.634,
-    "ema50": 3.729,
-    "ema200": 3.767,
-    "rsi": 30.8,
-    "macd": -0.053,
-    "atr": 0.031
+    "ema20": 3.624,
+    "ema50": 3.721,
+    "ema200": 3.765,
+    "rsi": 22.0,
+    "macd": -0.0552,
+    "atr": 0.034
   },
   "levels": {
     "r2": 4.136,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.593) je nad D1 EMA50 (3.367)."
+      "text": "Denní trend (D1) je býčí: cena (3.552) je nad D1 EMA50 (3.365)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.634) < EMA50 (3.729)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.624) < EMA50 (3.721)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.767)."
-    },
-    {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (30.8)."
+      "text": "Cena je pod H1 EMA200 (3.765)."
     },
     {
       "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "text": "RSI (14) je přeprodané (22.0) – šance na odraz nahoru."
+    },
+    {
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Forwards Diverge as South Central Demand Bucks National Winter Slump - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTNDN3NNRGxvZ216bW44S0kzSUF3SGg5aFhldHRpSmQwNGJ4N3Z4RGszbDduNXhDNEE0SGNYZHJET2diSnVYVHhMclBEaUxHRk8yX2JhM21ZYWYwM3pLS1puYnV2ODlmMGhEdEFEQ2FNd2NfWTFDck5SaGQwLUlMX2lXNXdOSmt3UXJtTnowMUdiNTZ3aU9sLUN1QTB4ZndXODVuOEF6U04tazJGb2k0Z055UkI?oc=5",
-      "date": "Thu, 17 Dec 2026 20:10:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Professor discusses role of natural gas as New York expands heating assistance - WBNG",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9CS0dEb2ZVRlZrRXhBTkNsTEJSRlgwU0ZuaXJRTzVXVUY3Zm1kMk5IanloM2hWT3NLcXZ0LU5hMWdxWHNfeEE5TTVPdUFVOWM4VUNERmdzdTlGMzFMN1NxUjM0LUxUUDE4ZlRPbDZkYzVTX2Z5a0M4RTFzQnJyRlRicG9qalVWa2FYVTRHLU5mWjUzYVgyQ215Nmc0TjRVYXB1RGZjOUPSAbwBQVVfeXFMUFZsU1BsSjR2QTd4Wnh4aXFla0hwMmVHRXJ5VjlUeGwxa1FGWldzRGRNdVMwVlZiWkxkbFFrc3NxV3pfd2RIODY3SWJLcXI2Y29CLXNZS3NaU1I5NS0wajFOMnF0M0JKSkZyekN2Tk5rMGk2Mms5Vy0wbEtiQWlBZ1piMUF3MHNhSm5SY08yVnhTX0tLZ1JNSzdhT21lbkplVXZFazlKa1BHMkFBR2JJOVRWN1JtUDdraWRySFo?oc=5",
       "date": "Thu, 17 Dec 2026 20:45:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Forwards Diverge as South Central Demand Bucks National Winter Slump - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTNDN3NNRGxvZ216bW44S0kzSUF3SGg5aFhldHRpSmQwNGJ4N3Z4RGszbDduNXhDNEE0SGNYZHJET2diSnVYVHhMclBEaUxHRk8yX2JhM21ZYWYwM3pLS1puYnV2ODlmMGhEdEFEQ2FNd2NfWTFDck5SaGQwLUlMX2lXNXdOSmt3UXJtTnowMUdiNTZ3aU9sLUN1QTB4ZndXODVuOEF6U04tazJGb2k0Z055UkI?oc=5",
+      "date": "Thu, 17 Dec 2026 20:10:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
