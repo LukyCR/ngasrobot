@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 00:27 SEČ",
+  "updated_at": "18.12.2026 01:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.648,
-  "change_pct": -6.39,
+  "price": 3.634,
+  "change_pct": -6.75,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -18,
+  "score": -15,
   "plan": {
-    "entry": 3.648,
+    "entry": 3.634,
     "sl": 3.831,
     "tp1": 3.997,
     "tp2": 4.098,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.997) pro Long nebo S1 (3.831) pro Short."
   },
   "indicators": {
-    "ema20": 3.722,
-    "ema50": 3.809,
-    "ema200": 3.789,
-    "rsi": 30.5,
-    "macd": -0.0752,
-    "atr": 0.04
+    "ema20": 3.712,
+    "ema50": 3.801,
+    "ema200": 3.787,
+    "rsi": 28.0,
+    "macd": -0.0742,
+    "atr": 0.039
   },
   "levels": {
     "r2": 4.098,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.648) je nad D1 EMA50 (3.359)."
+      "text": "Denní trend (D1) je býčí: cena (3.634) je nad D1 EMA50 (3.359)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.722) < EMA50 (3.809)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.712) < EMA50 (3.801)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.789)."
+      "text": "Cena je pod H1 EMA200 (3.787)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (30.5)."
+      "text": "RSI (14) na H1 je neutrální (28.0)."
     },
     {
       "type": "neutral",
@@ -80,9 +80,51 @@
   "warnings": [],
   "news": [
     {
-      "title": "Nepodařilo se načíst zprávy: HTTP Error 429: Too Many Requests",
-      "link": "#",
-      "date": "",
+      "title": "Can the EU avoid New Year’s Russian Natural Gas Hangover? - Kleinman Center for Energy Policy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcl8tU0NFanJsdXFOY2VlVHd0MTlneEdXZjNWOW10cmlDblp1RUs1aWdSVXhWZVhjVEpuQThCVGIwNm9YMmtBSkgwV2l0SERLRVJ6RV9hN1ZrWjVhOUc0NFZhZGhtMW1ERGtfZkE4Uk5saUF2UjBTODluTmZPUW9ucS1kMjdSb2pLUnlqUmdTbFVFZmE4bXpYVG5oQll3RG92c1FMSHJNS3g?oc=5",
+      "date": "Thu, 17 Dec 2026 19:32:09 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Professor discusses role of natural gas as New York expands heating assistance - WBNG",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9CS0dEb2ZVRlZrRXhBTkNsTEJSRlgwU0ZuaXJRTzVXVUY3Zm1kMk5IanloM2hWT3NLcXZ0LU5hMWdxWHNfeEE5TTVPdUFVOWM4VUNERmdzdTlGMzFMN1NxUjM0LUxUUDE4ZlRPbDZkYzVTX2Z5a0M4RTFzQnJyRlRicG9qalVWa2FYVTRHLU5mWjUzYVgyQ215Nmc0TjRVYXB1RGZjOUPSAbwBQVVfeXFMUFZsU1BsSjR2QTd4Wnh4aXFla0hwMmVHRXJ5VjlUeGwxa1FGWldzRGRNdVMwVlZiWkxkbFFrc3NxV3pfd2RIODY3SWJLcXI2Y29CLXNZS3NaU1I5NS0wajFOMnF0M0JKSkZyekN2Tk5rMGk2Mms5Vy0wbEtiQWlBZ1piMUF3MHNhSm5SY08yVnhTX0tLZ1JNSzdhT21lbkplVXZFazlKa1BHMkFBR2JJOVRWN1JtUDdraWRySFo?oc=5",
+      "date": "Thu, 17 Dec 2026 20:45:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Madison daycare evacuated after staff, parents smell natural gas - WMTV 15 NEWS",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWNKelJSSjMtYnNPWUdsRl9RTlVRYlVDdEJKWHp2OEpaekNUSmdRMk1MaVlmRnh4cF96aVZWczhxM2FlMmpMcFdPSURNVlRXSmtHbEUwQ0xmVnhPY2NzS1o0dzNNcDBlbmViRllHLWFWTnBndENYc2tvcVp2LXhnZlh2cWxkMXpVT2NrUWZTaHpIQURCLWZrZlpSejBPZ3o1OGE3WtIBuAFBVV95cUxPX0tTN0FCYjhMSG9uV0cyOEpoaHJ6MTV4UWJ1cTE4Yl9pOTZYUkJ4TTY1dml6Sk1wYWpjNXlESjBpTEhmek41SE8zY3F1V2JHS0lCdHRRVkJfRHZqWkltNTNYR1R4dDJuZllQMHBrUTN0SVpIb3NXWlJfQ3lhVkVrUGdYT2J4MWtvamNjSG1neDdzZ1JweFQzeGFnYUVSejdBRUt3RW9uRVNJUnFTMGZZT2RsQkM1aktf?oc=5",
+      "date": "Thu, 17 Dec 2026 20:42:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Southeast Natural Gas Premiums Unravel Despite Returning Cold - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEFyVHFMZGw5bHA4S3pCcWcxVWJRTG1hdUJYUWJ5WFc1T25YalBBNU1BdTN4bTk3QXR0UHdhV2lINGY5SU1wY2MxNlAzb3RyTWoyNmxNb25iSmU4NEtJUWcyRWVybnlkMUZZVDFtdkgtLTFJeUxKU3B5NWhadUxITnlJMFBRYUNpOE9fYUlpZUNMbUxJdlg5YW5hVQ?oc=5",
+      "date": "Thu, 17 Dec 2026 22:45:52 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Bulls Defend 20-Day Average - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3czUkxLQW9MOEQzUkxLMTVKUm1OYzEwSk1fTlo4bk4wNGhZa2p6LWVYQkVFYXpvVVdpNVAyb2lJV096VkxsS19oUEtvRnk1OERGOHBKb18wNVROZkhTRmpBNTNscVExeXVYTXdTWDJLankwdVVRQjhPdVNGZFFOZktNcHJkRG5nU2hUN2k4OU1kQV9SamZ4V1lKRlBqZURHVllOX3g5ZU8?oc=5",
+      "date": "Thu, 17 Dec 2026 22:24:18 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "$1.4B financing secured for SWLA natural gas storage project - KPLC 7 News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3pEQ0JrM2ZZdXJYYTNFZnpmYk1INUktWFJPVVBfZTFCRFFiY2Q4dURRYzJZa2Z5N3JkTjN5VHY2Yi1oNEFJTFFGV29VYnhsNk1VUUYwUGRkSTdOeHZIbVhhbm9PODVxLVdiSjQwTnh5Z1B1X2oteVI2c3JJLWRfQlMzclF1UEowc1lvZVMwbm1BVzA?oc=5",
+      "date": "Thu, 17 Dec 2026 16:10:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas shortage drives record coal demand - Semafor",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkZZRGx4TnhPSW1qRkVGUF9ya3lOb1p5bG1iQ2V3VXhGaDU3SmdfTENDVFN4N2xhVE5FbUt2QkptRXpDcE9kc1ByLWxmbVgwVEt2c0JQeFQ5QkcyaVR1WnNLTWxTcW4zd2Zka09iMURSVDk4OUpOZHdvOHVfZC1mMlFRWTFxWENGZkQ2Q1VZNkd0WERESGJHYzBvbFlHaThT?oc=5",
+      "date": "Thu, 17 Dec 2026 16:50:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "EIA: US natural gas inventories down by 55 Bcf - Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQllUUjRsdzh1WEpqSGRBTE1KdHpsUVJyU05CUVFiM2NhZmtlR193eTRjS0ItczM2VTFTMko3cnNJOWVCTlZFRnlmckNMX1Z0eVNkX3RWRUVSM2ZuUHRuRndEbE5ielpMY1hVUFV0YXNjdEFzUjZ3ZjM4b2xId1pzN29UNkZsVmFEdWNiNlJkNUFrRkttM1E?oc=5",
+      "date": "Thu, 17 Dec 2026 15:30:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
