@@ -1,13 +1,13 @@
 {
-  "updated_at": "18.12.2026 07:45 SEČ",
+  "updated_at": "18.12.2026 08:54 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.607,
-  "change_pct": 0.0,
+  "price": 3.584,
+  "change_pct": -0.64,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 2,
   "plan": {
-    "entry": 3.607,
+    "entry": 3.584,
     "sl": 3.464,
     "tp1": 3.872,
     "tp2": 4.136,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.872) pro Long nebo S1 (3.464) pro Short."
   },
   "indicators": {
-    "ema20": 3.667,
-    "ema50": 3.761,
-    "ema200": 3.777,
-    "rsi": 26.7,
-    "macd": -0.061,
-    "atr": 0.033
+    "ema20": 3.657,
+    "ema50": 3.753,
+    "ema200": 3.775,
+    "rsi": 24.0,
+    "macd": -0.0616,
+    "atr": 0.035
   },
   "levels": {
     "r2": 4.136,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.607) je nad D1 EMA50 (3.367)."
+      "text": "Denní trend (D1) je býčí: cena (3.584) je nad D1 EMA50 (3.367)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.667) < EMA50 (3.761)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.657) < EMA50 (3.753)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.777)."
+      "text": "Cena je pod H1 EMA200 (3.775)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (26.7) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (24.0) – šance na odraz nahoru."
     },
     {
       "type": "bull",
