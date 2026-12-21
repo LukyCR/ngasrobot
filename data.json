@@ -1,33 +1,33 @@
 {
-  "updated_at": "19.12.2026 00:23 SEČ",
+  "updated_at": "21.12.2026 02:03 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.571,
-  "change_pct": -1.0,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -33,
+  "price": 3.526,
+  "change_pct": -1.26,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -21,
   "plan": {
-    "entry": 3.571,
-    "sl": 3.623,
-    "tp1": 3.502,
-    "tp2": 3.45,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.594)."
+    "entry": 3.526,
+    "sl": 3.512,
+    "tp1": 3.642,
+    "tp2": 3.712,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
-    "ema20": 3.594,
-    "ema50": 3.676,
-    "ema200": 3.748,
-    "rsi": 38.2,
-    "macd": -0.032,
+    "ema20": 3.581,
+    "ema50": 3.664,
+    "ema200": 3.744,
+    "rsi": 31.9,
+    "macd": -0.0353,
     "atr": 0.035
   },
   "levels": {
-    "r2": 4.136,
-    "r1": 3.872,
-    "pivot": 3.728,
-    "s1": 3.464,
-    "s2": 3.32
+    "r2": 3.712,
+    "r1": 3.642,
+    "pivot": 3.582,
+    "s1": 3.512,
+    "s2": 3.452
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.571) je nad D1 EMA50 (3.366)."
+      "text": "Denní trend (D1) je býčí: cena (3.526) je nad D1 EMA50 (3.372)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.594) < EMA50 (3.676)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.581) < EMA50 (3.664)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.748)."
+      "text": "Cena je pod H1 EMA200 (3.744)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 38.2 – převládá prodejní tlak."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (31.9)."
     },
     {
       "type": "neutral",
@@ -77,14 +77,36 @@
       "text": "Zásoby EIA: +219 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Trh je o víkendu zavřený – zobrazují se poslední páteční data."
-  ],
+  "warnings": [],
   "news": [
     {
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - PBS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGVwdVBXbWFwb2JyRkNSZlNjUUdlaE5MSHZLSGdCT3ZBcU5KU1Q3YzRzSzJ2NDNpaVFMWXQ0T0NlaXUyZmt2SV9zWXh3XzE1cWROMVMtOUJ3a0F5U0w5Nkg3YTIzUE9ENjAwbE4wb0xJa1B6VGlFaHdEUmpUQXpNS0UyaGpYZFZKWmxFTUZhTTNnWmRfcS03QzY5OTdYZk51X2xVWVBoUnJhSm1Rb1VtbkQteDV1cEhacFF6MVJVYkx6d2lGQzUwaS0yZHk?oc=5",
-      "date": "Fri, 18 Dec 2026 16:31:05 GMT",
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Fri, 18 Dec 2026 13:05:59 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "The AI Boom’s Next Bottleneck Is Natural Gas. These 3 High-Yield Stocks Sit in the Middle. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHlWOHV4Z1h1TVpVQnZ6WmlFQ2ZjTWRoa3c1cVVrNDFVTGhQaVg2VkFvZ2Q3YUVWQmdlT1R3SFRJXzctRmpBaDhiMFJrSkZ3QmZJdlFwR1pIclpYRUtIWU5UVlpJWmIzTE4yc2pWZmJqeGJrNVQzSkpCWkd3R1ZIVkJYOWM5ZkN4dExqU2NYRUxBX01sdEF3cHhEUXczcjNQRkxsX3FDcVJ0bUhtVTdWWWpDZzNBaFp1aHZleHQ3MEsxa0dDSUduVHNTVQ?oc=5",
+      "date": "Sun, 20 Dec 2026 19:45:01 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Consumers Energy requests $216M natural gas rate increase - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbU1UM3ZpN1hvdkhXUVR2Qi1vS3VHTGRzNVBXOEphU2N4el91MVV2NmM0S0tBWWZNNWxRUHdVYkUwTFNHeS1iUXg1WmhwcjBwa1UzcE1seWV2ZUhPSjBSQ0FSbldZcWVEdnVjdXNSdlFuYUVtakRuQkdLbkJHVTlzQi00OXc1dFJYMmRfdk1OWFI1WGc?oc=5",
+      "date": "Sun, 20 Dec 2026 20:12:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "OPINION: Rep. David Mckinley in Charleston Daily Mail: Encourage natural gas markets here and abroad - House.gov",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JTE9rY1BKN3VSLVVNUXFhUGU0Z0FhSkNIbXdsZk9rZF9STXY2cDNKdjl6al9RUDYzMGY4VEl4TDlxajl5WEZsMjNLTm1wSVUxUGJYQnVTZ3FPNDlrZWQwdzRqYjhFLVhDQnh2NlFEWk5HR2ktXzNPellkdUxSa0U?oc=5",
+      "date": "Sat, 19 Dec 2026 07:24:26 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "How natural gas is gaining ground among Democrats - Axios",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:16:13 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -94,39 +116,15 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "How natural gas is gaining ground among Democrats - Axios",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 10:41:18 GMT",
+      "title": "The AI Boom’s Next Bottleneck Is Natural Gas. These 3 High-Yield Stocks Sit in the Middle. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ0hzYXZNdmVpbE40Z0RRUmdjYmhCZWFfMUprYUw0dlZpLVNaaEVkY2lXOXlwTG9ZNmFhcGh3aGVGemxRcDl1YlF3dU9CNVpBSVNlbnZ0dHU0dVZNMGNhaUV2enBIV0xYXzFKWTV5WXhyajYwUWdfa2ZKTVBVYXRWTUFobmNXOE52NHhJbEpqZFFiVzBLX0xrTTh4aE50MTYzc0w1M1VXeDh5LWpBUXg3eVAzR2Vzb1FtMUR2cWtfd2ZGVEdqMVJtdnNLWXRWUzlRdDc0Xy15c1ItWUQydDlCbWYzb0phWGk3SjJMR3lwY1kwbnJESUlCSlNkeWdrandW?oc=5",
+      "date": "Sun, 20 Dec 2026 20:10:26 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Consumers Energy files request for $216 million natural gas rate hike - WILX",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRE9VY09qT3NRNXlsLXZYUGdjaURVWEZhd1kyeXU3WWozTzlORmE4Qm5UM2VfTmZGLXZpRDdQR3l6QXlNWmZQbUg5bjBEa0tVNXR6dHUwVDdZSkNxem5Wa3c4TTFrXzlvRXpjcHk5dHM4NVV2MDFqbWdfQWVpMWtXQm9DWDlHUktKa19kRmExM0F1WjVPX1pFaF9ac01yUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 21:30:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Southwest, SoCal Natural Gas Spot Prices Outperform - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWw3bHNBQ0FiVDN0ZjNsYVc3bFpsRzNXM294NWg3bDBBeGZ3cFhHZ245MENDSTA5ZUlOM0JtaGd5YVR6T2VaQ2xkdjRiRFZCaEkwSmUtbFg5bmswTS1xVkVGUXpZSVNDR3o2bWpISUhZNXluTVJ0M3pUYUtyNkQtclZzeXl2TTd1THBqRQ?oc=5",
-      "date": "Fri, 18 Dec 2026 16:09:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Nigeria turns on natural gas pipeline - Semafor",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDllZG53c25ERzRST1Y0bTdQd1VuUXdiaHVUc2dVU2EzODFoaUEtWDAyWTV6RlR4OE40U3lQeEJnc19xTkZQQUQxYUdyTkRsWFhtSkJqM1ZYZlFucW5vOC1XRWdRckw2MUY1LV8xeHFiTGRSNHg2bzA0cHMzR09lbndxY3pfNV9CdW04Rno3WlY5MkxFVFVwOVFPbkhNd2YzWEhQTThpVy1IbWRnalRzZTNzajFUQ0JCaEYxVERB?oc=5",
-      "date": "Fri, 18 Dec 2026 14:57:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts - NPR",
+      "title": "Data centers are booming in Brazil. A climate fight is brewing - NPR",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuVGRRbkdLMGRwWU5hWXJON29yc3U1Tl9SMHpzRTdsS3Zob0E2dFNYZTNCMFZ4WGhfdVNDZzgyMXZHaENXbGVhYXBzeXZta2FuaFZ0SUpxY3dmdDZVZ09yYS0yRjBUYVNvYmFSQlNYR2I1UVViNVVBWFdsZ01YbFJCa25rbVozZnk1dw?oc=5",
       "date": "Fri, 18 Dec 2026 10:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Breakdown Puts Uptrend at Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHd0bHktN2VfWGlQdVhCRHR6dE5kYWVQZXdFbHVFMTRnSUwxek9NT1hNQ2tQVFItMjVCQkRjSmp2ZUtZN0M1X3dQTWVGc2hodENhMTRrb00zSmFBOERkazlMNHkwbUM0emM1clFfNDBZT0EwSlRHWldrWkZWTUVvYWh3UUw5VG1UbDJMQUtzWmN3UnNfMVlXWW50NUhETVZrWHBRQ2IzaFNRV3hZ?oc=5",
-      "date": "Fri, 18 Dec 2026 22:01:33 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
