@@ -1,13 +1,13 @@
 {
-  "updated_at": "21.12.2026 05:54 SEČ",
+  "updated_at": "21.12.2026 06:53 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.514,
-  "change_pct": -1.6,
+  "price": 3.507,
+  "change_pct": -1.79,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -21,
   "plan": {
-    "entry": 3.514,
+    "entry": 3.507,
     "sl": 3.512,
     "tp1": 3.642,
     "tp2": 3.712,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
-    "ema20": 3.558,
-    "ema50": 3.642,
-    "ema200": 3.735,
-    "rsi": 32.1,
-    "macd": -0.0374,
-    "atr": 0.031
+    "ema20": 3.553,
+    "ema50": 3.636,
+    "ema200": 3.733,
+    "rsi": 31.7,
+    "macd": -0.0368,
+    "atr": 0.03
   },
   "levels": {
     "r2": 3.712,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.514) je nad D1 EMA50 (3.372)."
+      "text": "Denní trend (D1) je býčí: cena (3.507) je nad D1 EMA50 (3.372)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.558) < EMA50 (3.642)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.553) < EMA50 (3.636)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.735)."
+      "text": "Cena je pod H1 EMA200 (3.733)."
     },
     {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 32.1 – převládá prodejní tlak."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (31.7)."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -86,6 +86,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Northeast Alabama landowners, cavers push back against proposed 470-mile natural gas pipeline - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVG43LWVhOU9XWlB4bzZxUkdXelNkZjI5d1RJdGxQWXY2NUZJMUJ6bzhfOE55OElSa3BWblBVdTNoWktTSHpNMVg2TTgwbDZKaUpZNm5mR2tCZ19VaVNHeHJpX19WaXlVMjlmVTJlSEp6dE5fUGVYSTFILVE0S0wxRHQwRUVRX3FTYkdVUHkxcG1SZlBWWnZ1TXFCZXpkWUY5UjBSS2xuSmE3LTlaM0lxRzlnc3RpeXdac0drLXFLR3NZWmxUZTBTbmlfX3ZDd0trNF9QMExNaUlfOXduLVNfb2lLNkJZUDhGdEtULTA5bWF6bzd6anFfZFV2YVdlYm1GRDgwdjRaMF9ELVB6YVFWQTNQRi1ldTRuV01TcFVWcDZ0eGtyMzIxTDQyWGlNY0FXcHdqTG93?oc=5",
+      "date": "Mon, 21 Dec 2026 01:21:06 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "The AI Boom’s Next Bottleneck Is Natural Gas. These 3 High-Yield Stocks Sit in the Middle. - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHlWOHV4Z1h1TVpVQnZ6WmlFQ2ZjTWRoa3c1cVVrNDFVTGhQaVg2VkFvZ2Q3YUVWQmdlT1R3SFRJXzctRmpBaDhiMFJrSkZ3QmZJdlFwR1pIclpYRUtIWU5UVlpJWmIzTE4yc2pWZmJqeGJrNVQzSkpCWkd3R1ZIVkJYOWM5ZkN4dExqU2NYRUxBX01sdEF3cHhEUXczcjNQRkxsX3FDcVJ0bUhtVTdWWWpDZzNBaFp1aHZleHQ3MEsxa0dDSUduVHNTVQ?oc=5",
       "date": "Sun, 20 Dec 2026 19:45:01 GMT",
@@ -95,12 +101,6 @@
       "title": "Consumers Energy requests $216M natural gas rate increase - CBS News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbU1UM3ZpN1hvdkhXUVR2Qi1vS3VHTGRzNVBXOEphU2N4el91MVV2NmM0S0tBWWZNNWxRUHdVYkUwTFNHeS1iUXg1WmhwcjBwa1UzcE1seWV2ZUhPSjBSQ0FSbldZcWVEdnVjdXNSdlFuYUVtakRuQkdLbkJHVTlzQi00OXc1dFJYMmRfdk1OWFI1WGc?oc=5",
       "date": "Sun, 20 Dec 2026 20:12:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Northeast Alabama landowners, cavers push back against proposed 470-mile natural gas pipeline - rocketcitynow.com",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVG43LWVhOU9XWlB4bzZxUkdXelNkZjI5d1RJdGxQWXY2NUZJMUJ6bzhfOE55OElSa3BWblBVdTNoWktTSHpNMVg2TTgwbDZKaUpZNm5mR2tCZ19VaVNHeHJpX19WaXlVMjlmVTJlSEp6dE5fUGVYSTFILVE0S0wxRHQwRUVRX3FTYkdVUHkxcG1SZlBWWnZ1TXFCZXpkWUY5UjBSS2xuSmE3LTlaM0lxRzlnc3RpeXdac0drLXFLR3NZWmxUZTBTbmlfX3ZDd0trNF9QMExNaUlfOXduLVNfb2lLNkJZUDhGdEtULTA5bWF6bzd6anFfZFV2YVdlYm1GRDgwdjRaMF9ELVB6YVFWQTNQRi1ldTRuV01TcFVWcDZ0eGtyMzIxTDQyWGlNY0FXcHdqTG93?oc=5",
-      "date": "Mon, 21 Dec 2026 01:22:29 GMT",
       "sentiment": "NEUTRAL"
     },
     {
