@@ -1,26 +1,26 @@
 {
-  "updated_at": "21.12.2026 23:32 SEČ",
+  "updated_at": "22.12.2026 00:28 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.484,
-  "change_pct": -2.44,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -30,
+  "price": 3.505,
+  "change_pct": -1.85,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -18,
   "plan": {
-    "entry": 3.484,
-    "sl": 3.539,
-    "tp1": 3.411,
-    "tp2": 3.357,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.505)."
+    "entry": 3.505,
+    "sl": 3.512,
+    "tp1": 3.642,
+    "tp2": 3.712,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
     "ema20": 3.505,
-    "ema50": 3.569,
-    "ema200": 3.697,
-    "rsi": 41.4,
-    "macd": -0.0213,
-    "atr": 0.036
+    "ema50": 3.566,
+    "ema200": 3.695,
+    "rsi": 47.1,
+    "macd": -0.0189,
+    "atr": 0.035
   },
   "levels": {
     "r2": 3.712,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.484) je nad D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je býčí: cena (3.505) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.505) < EMA50 (3.569)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.505) < EMA50 (3.566)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.697)."
+      "text": "Cena je pod H1 EMA200 (3.695)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 41.4 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 47.1 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -94,7 +94,7 @@
     {
       "title": "Natural Gas Price Forecast: November Breakout Faces First Real Test - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3ltXzFsYzlIN3ZJZE1tbG05aW5Id0pKeWt0TGJhZWYyV2ZLTUhtUUgtQ3RCeEd1UHRfdDVxRVVoNVVtQVVkdEgxVDBhdVR5NEZhdGJ0UWpPOXByLTZQVzRiQ3o0VVhESGdSejdIaTkzOGJDaG9yazRzVEc1UGFGd2ZBUE5GNW53ZXZ5LVhlckRReXE4d3F4LXhqdEJKUVl3OGF3enMyLWdJak9qT0VoazRuSzZUNklD?oc=5",
-      "date": "Mon, 21 Dec 2026 21:48:12 GMT",
+      "date": "Mon, 21 Dec 2026 21:41:15 GMT",
       "sentiment": "NEUTRAL"
     },
     {
