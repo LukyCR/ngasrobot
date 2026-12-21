@@ -1,26 +1,26 @@
 {
-  "updated_at": "21.12.2026 16:42 SEČ",
+  "updated_at": "21.12.2026 17:40 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.479,
-  "change_pct": -2.58,
+  "price": 3.445,
+  "change_pct": -3.53,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -36,
   "plan": {
-    "entry": 3.479,
-    "sl": 3.538,
-    "tp1": 3.401,
-    "tp2": 3.342,
+    "entry": 3.445,
+    "sl": 3.506,
+    "tp1": 3.364,
+    "tp2": 3.303,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.518)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.511)."
   },
   "indicators": {
-    "ema20": 3.518,
-    "ema50": 3.591,
-    "ema200": 3.71,
-    "rsi": 38.8,
-    "macd": -0.0265,
-    "atr": 0.039
+    "ema20": 3.511,
+    "ema50": 3.585,
+    "ema200": 3.707,
+    "rsi": 34.1,
+    "macd": -0.0296,
+    "atr": 0.041
   },
   "levels": {
     "r2": 3.712,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.479) je nad D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je býčí: cena (3.445) je nad D1 EMA50 (3.369)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.518) < EMA50 (3.591)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.511) < EMA50 (3.585)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.710)."
+      "text": "Cena je pod H1 EMA200 (3.707)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 38.8 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 34.1 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -77,10 +77,14 @@
       "text": "Zásoby EIA: +219 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
+    {
+      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
+      "date": "Mon, 21 Dec 2026 15:31:21 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
@@ -88,15 +92,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
-      "date": "Mon, 21 Dec 2026 15:28:03 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "U.S. Natural Gas Futures Start Week Lower - WSJ",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU0taG5qRU5uQ3l5VzBGakVQRXZkRVhlNzMzVXlYbE82S0wxNzRwcWk1dE80ZEs1MGdDUlhhR0w4ZURodWdleWdqbXgxVHdnQTVreE05c3p3NUJSZUxLdlVCUVIyd2p4YkZ5Z3lfaVh6SXR1TEQ2OTdmZ094ODdiVk91MHc?oc=5",
       "date": "Mon, 21 Dec 2026 14:31:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Futures Slide Below $3.50 as Lower 48 Output Hits Three-Month High - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0I4LW42VnpjMVBPcWZFbW11cm5XakIwTXNqdlJ4OVVXWkhRbTdFaW43eHlfN09KTVJKMmp4SG85MHVBZ3IwYzQtelJWNU80MGViamJEX3NGNFRmR2ttUC11VzEzbkVjM01DVnlsQjI2UGVfVUVWemZMQ19XSmJYcWcwLS1tdGd4c1pneWhtcVZDbXpocmdDYlM0REpQZ0N1QlN6dkJ6XzBPRkp2WTdn?oc=5",
+      "date": "Mon, 21 Dec 2026 13:39:59 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -112,21 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
-      "date": "Mon, 21 Dec 2026 10:35:01 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "European natural gas prices drop as mild weather eases storage drawdown worries - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUFsTk80dlB3eHA3MVQwOUIxb0ZqLVlCOUhqWkU2S01PdFR0QjFVSFliVFZnWUN4SV9aZnJJX21kZmpraGZkcjZSekJ2dzRwY2lSRUNLbGkxWktWTUZtTmpsWFh3RlhPMlhmWFl3QzVhSmdqRDFfTjhQYS1rRUVPQjM5RGxiaXZPVm9RWUYzZ2RsY1JvZkhRUVVNZ3ZkU3FPVFVPMVhZa0pqaHpmU2VXd2FmandURDVsend5Sl9VNG1FSkRqSFRyTlB2TEZQcUh3?oc=5",
       "date": "Mon, 21 Dec 2026 12:12:47 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural Gas Futures Slide Below $3.50 as Lower 48 Output Hits Three-Month High - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0I4LW42VnpjMVBPcWZFbW11cm5XakIwTXNqdlJ4OVVXWkhRbTdFaW43eHlfN09KTVJKMmp4SG85MHVBZ3IwYzQtelJWNU80MGViamJEX3NGNFRmR2ttUC11VzEzbkVjM01DVnlsQjI2UGVfVUVWemZMQ19XSmJYcWcwLS1tdGd4c1pneWhtcVZDbXpocmdDYlM0REpQZ0N1QlN6dkJ6XzBPRkp2WTdn?oc=5",
-      "date": "Mon, 21 Dec 2026 13:39:59 GMT",
+      "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
+      "date": "Mon, 21 Dec 2026 10:35:01 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
