@@ -1,26 +1,26 @@
 {
-  "updated_at": "21.12.2026 15:46 SEČ",
+  "updated_at": "21.12.2026 16:42 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.488,
-  "change_pct": -2.32,
+  "price": 3.479,
+  "change_pct": -2.58,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -36,
   "plan": {
-    "entry": 3.488,
-    "sl": 3.548,
-    "tp1": 3.408,
-    "tp2": 3.349,
+    "entry": 3.479,
+    "sl": 3.538,
+    "tp1": 3.401,
+    "tp2": 3.342,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.522)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.518)."
   },
   "indicators": {
-    "ema20": 3.522,
-    "ema50": 3.595,
-    "ema200": 3.712,
-    "rsi": 40.2,
-    "macd": -0.0262,
-    "atr": 0.04
+    "ema20": 3.518,
+    "ema50": 3.591,
+    "ema200": 3.71,
+    "rsi": 38.8,
+    "macd": -0.0265,
+    "atr": 0.039
   },
   "levels": {
     "r2": 3.712,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.488) je nad D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je býčí: cena (3.479) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.522) < EMA50 (3.595)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.518) < EMA50 (3.591)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.712)."
+      "text": "Cena je pod H1 EMA200 (3.710)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 40.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 38.8 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -88,6 +88,18 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
+      "date": "Mon, 21 Dec 2026 15:28:03 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "U.S. Natural Gas Futures Start Week Lower - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU0taG5qRU5uQ3l5VzBGakVQRXZkRVhlNzMzVXlYbE82S0wxNzRwcWk1dE80ZEs1MGdDUlhhR0w4ZURodWdleWdqbXgxVHdnQTVreE05c3p3NUJSZUxLdlVCUVIyd2p4YkZ5Z3lfaVh6SXR1TEQ2OTdmZ094ODdiVk91MHc?oc=5",
+      "date": "Mon, 21 Dec 2026 14:31:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas News: Warm Forecasts and Storage Surplus Keep Pressure on Prices - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkkzU19EYzV3aFk3VkFsR0h4VzZ6bFJhQTNDZ0JqUUI5bm5XLUxGcDdNX2RZWENfdjdiRDdLUDhPNnhWSFI2RnpUZlVXNmFVcVVZXzd2THV5bUxFTnpGZ1VGSGVwQTlFaHh1cDNDMUJvZ2U1b1pHMFkwRTdtajZULWYxQkIxeTh2RVo0NzZHYS1yMXY5QThKMlhvLTc5TUxDUDBZdk4zb0dncmM4bnRJWlAxQ1lDZklhSTFHMERaclY0MnBq?oc=5",
       "date": "Mon, 21 Dec 2026 11:17:38 GMT",
@@ -100,27 +112,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Falls 10% Weekly, but Multi-Month Rally Offers Hope - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPanRVNmpEVTN5NmNBOFQzeHRMM2NwYV8xTGlybWFqMGJ3RDBubjAtQVpLcXdLblRVSkZuQzZWVUVWTVFiNDJ3V3RORGxtTTIweFR6b1BZWE1RS0wxMTRDV2xKNUZiR3dsUG1jaWROWW8tWF9kSmF6Z1JFVWtLR3lPS0dpWFBuYnJhWGJRSFZRQW50RmZjTC1HbWZDbUMwdw?oc=5",
-      "date": "Mon, 21 Dec 2026 12:26:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
       "date": "Mon, 21 Dec 2026 10:35:01 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Futures Slide Below $3.50 as Lower 48 Output Hits Three-Month High - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0I4LW42VnpjMVBPcWZFbW11cm5XakIwTXNqdlJ4OVVXWkhRbTdFaW43eHlfN09KTVJKMmp4SG85MHVBZ3IwYzQtelJWNU80MGViamJEX3NGNFRmR2ttUC11VzEzbkVjM01DVnlsQjI2UGVfVUVWemZMQ19XSmJYcWcwLS1tdGd4c1pneWhtcVZDbXpocmdDYlM0REpQZ0N1QlN6dkJ6XzBPRkp2WTdn?oc=5",
-      "date": "Mon, 21 Dec 2026 13:39:59 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "European natural gas prices plunge over 7% as LNG supplies surge - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5",
-      "date": "Mon, 21 Dec 2026 14:07:54 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -128,6 +122,12 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUFsTk80dlB3eHA3MVQwOUIxb0ZqLVlCOUhqWkU2S01PdFR0QjFVSFliVFZnWUN4SV9aZnJJX21kZmpraGZkcjZSekJ2dzRwY2lSRUNLbGkxWktWTUZtTmpsWFh3RlhPMlhmWFl3QzVhSmdqRDFfTjhQYS1rRUVPQjM5RGxiaXZPVm9RWUYzZ2RsY1JvZkhRUVVNZ3ZkU3FPVFVPMVhZa0pqaHpmU2VXd2FmandURDVsend5Sl9VNG1FSkRqSFRyTlB2TEZQcUh3?oc=5",
       "date": "Mon, 21 Dec 2026 12:12:47 GMT",
       "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas Futures Slide Below $3.50 as Lower 48 Output Hits Three-Month High - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0I4LW42VnpjMVBPcWZFbW11cm5XakIwTXNqdlJ4OVVXWkhRbTdFaW43eHlfN09KTVJKMmp4SG85MHVBZ3IwYzQtelJWNU80MGViamJEX3NGNFRmR2ttUC11VzEzbkVjM01DVnlsQjI2UGVfVUVWemZMQ19XSmJYcWcwLS1tdGd4c1pneWhtcVZDbXpocmdDYlM0REpQZ0N1QlN6dkJ6XzBPRkp2WTdn?oc=5",
+      "date": "Mon, 21 Dec 2026 13:39:59 GMT",
+      "sentiment": "NEUTRAL"
     }
   ]
 }
