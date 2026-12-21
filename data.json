@@ -1,26 +1,26 @@
 {
-  "updated_at": "21.12.2026 14:54 SEČ",
+  "updated_at": "21.12.2026 15:46 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.533,
-  "change_pct": -1.06,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 6,
+  "price": 3.488,
+  "change_pct": -2.32,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -36,
   "plan": {
-    "entry": 3.533,
-    "sl": 3.512,
-    "tp1": 3.642,
-    "tp2": 3.712,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
+    "entry": 3.488,
+    "sl": 3.548,
+    "tp1": 3.408,
+    "tp2": 3.349,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.522)."
   },
   "indicators": {
-    "ema20": 3.527,
-    "ema50": 3.6,
-    "ema200": 3.715,
-    "rsi": 48.1,
-    "macd": -0.0255,
-    "atr": 0.037
+    "ema20": 3.522,
+    "ema50": 3.595,
+    "ema200": 3.712,
+    "rsi": 40.2,
+    "macd": -0.0262,
+    "atr": 0.04
   },
   "levels": {
     "r2": 3.712,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.533) je nad D1 EMA50 (3.373)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je býčí: cena (3.488) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.715)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.522) < EMA50 (3.595)."
+    },
+    {
+      "type": "bear",
+      "text": "Cena je pod H1 EMA200 (3.712)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 40.2 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (48.1)."
-    },
-    {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -100,15 +100,27 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Falls 10% Weekly, but Multi-Month Rally Offers Hope - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPanRVNmpEVTN5NmNBOFQzeHRMM2NwYV8xTGlybWFqMGJ3RDBubjAtQVpLcXdLblRVSkZuQzZWVUVWTVFiNDJ3V3RORGxtTTIweFR6b1BZWE1RS0wxMTRDV2xKNUZiR3dsUG1jaWROWW8tWF9kSmF6Z1JFVWtLR3lPS0dpWFBuYnJhWGJRSFZRQW50RmZjTC1HbWZDbUMwdw?oc=5",
+      "date": "Mon, 21 Dec 2026 12:26:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
       "date": "Mon, 21 Dec 2026 10:35:01 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US households using natural gas expected to spend less on heat this winter, government forecasts - WFLX",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUNBbU1fcUlVZVBYNkpEU1FWODhxUEt5WEd1Uk9hY1JHTFlLdGFCRjFkVzh5ZU5JV1F6SExGS1RCQ2pWNkNIUW1wVENIOGE1emMyN3FiTG9uS0Y1dUtUdy1kYTRXcEtLbHFJNU1vLWhadVl4MGhDd0Y3Z3NzOVZEVTFoTWIwMWZZUEJvMjJkXzc0RXhtQ0VBOWdjQUJvQnpVczB4ZGxuVGQ2ZHVBOXZDMDhGbno3TWo5dU8zTUVwY9IB0wFBVV95cUxQV0hzZnd5cm11dXkwN3FJN1Nrc1k3amFXbnpJNllWZDFQanpCLUxCOC1pRW4wTllGUVhoWWpDUkdtWjBCeHNVR0lpQ3RNSnlrazFyTHd5UGNRUktqcEx4SEQxaGtPVWtFT01lWGt4MGo4YV9WdXdISGxZMXl6WVdNd2hGb2U2TzU4TVlLbkNYSnZNeW5zdFpXTXUzNjczcnRvaG9wZjBtRUI3bDdVWHoxX01Eal9FT3pnUEp5Zm5Kd3NaY182bUNJZGljbmIwTmtCcWFv?oc=5",
-      "date": "Mon, 21 Dec 2026 08:41:47 GMT",
+      "title": "Natural Gas Futures Slide Below $3.50 as Lower 48 Output Hits Three-Month High - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0I4LW42VnpjMVBPcWZFbW11cm5XakIwTXNqdlJ4OVVXWkhRbTdFaW43eHlfN09KTVJKMmp4SG85MHVBZ3IwYzQtelJWNU80MGViamJEX3NGNFRmR2ttUC11VzEzbkVjM01DVnlsQjI2UGVfVUVWemZMQ19XSmJYcWcwLS1tdGd4c1pneWhtcVZDbXpocmdDYlM0REpQZ0N1QlN6dkJ6XzBPRkp2WTdn?oc=5",
+      "date": "Mon, 21 Dec 2026 13:39:59 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "European natural gas prices plunge over 7% as LNG supplies surge - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5",
+      "date": "Mon, 21 Dec 2026 14:07:54 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,18 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUFsTk80dlB3eHA3MVQwOUIxb0ZqLVlCOUhqWkU2S01PdFR0QjFVSFliVFZnWUN4SV9aZnJJX21kZmpraGZkcjZSekJ2dzRwY2lSRUNLbGkxWktWTUZtTmpsWFh3RlhPMlhmWFl3QzVhSmdqRDFfTjhQYS1rRUVPQjM5RGxiaXZPVm9RWUYzZ2RsY1JvZkhRUVVNZ3ZkU3FPVFVPMVhZa0pqaHpmU2VXd2FmandURDVsend5Sl9VNG1FSkRqSFRyTlB2TEZQcUh3?oc=5",
       "date": "Mon, 21 Dec 2026 12:12:47 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "Natural Gas Futures Slide Below $3.50 as Lower 48 Output Hits Three-Month High - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDFnVkJQLWJXS3hLZ2RUXzF1d213MjFHc2o2NUVzV0dNUFkwb2hDX3prV0dMMWx1UTlMa1V5Sm53LUJaSGliZ0dGTlhHcEtST054QzdmcExCZEZIbXV0bnBDRlJRdU9BVEpYd0lNUThCWEE5TThtakxDREtLZVlrOC1MNGlNaDRDRFR4WTFfOVVxVHgwdXZzUUhXVEo1T2tHVjJMQnpISVREYXFjekp0N1JBdw?oc=5",
-      "date": "Mon, 21 Dec 2026 13:41:38 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "The AI Boom’s Next Bottleneck Is Natural Gas. These 3 High-Yield Stocks Sit in the Middle. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHlWOHV4Z1h1TVpVQnZ6WmlFQ2ZjTWRoa3c1cVVrNDFVTGhQaVg2VkFvZ2Q3YUVWQmdlT1R3SFRJXzctRmpBaDhiMFJrSkZ3QmZJdlFwR1pIclpYRUtIWU5UVlpJWmIzTE4yc2pWZmJqeGJrNVQzSkpCWkd3R1ZIVkJYOWM5ZkN4dExqU2NYRUxBX01sdEF3cHhEUXczcjNQRkxsX3FDcVJ0bUhtVTdWWWpDZzNBaFp1aHZleHQ3MEsxa0dDSUduVHNTVQ?oc=5",
-      "date": "Sun, 20 Dec 2026 19:45:01 GMT",
-      "sentiment": "NEUTRAL"
     }
   ]
 }
