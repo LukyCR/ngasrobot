@@ -1,26 +1,26 @@
 {
-  "updated_at": "21.12.2026 17:40 SEČ",
+  "updated_at": "21.12.2026 18:34 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.445,
-  "change_pct": -3.53,
-  "signal": "SHORT",
-  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -36,
+  "price": 3.493,
+  "change_pct": -2.18,
+  "signal": "NEUTRAL",
+  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
+  "score": -24,
   "plan": {
-    "entry": 3.445,
-    "sl": 3.506,
-    "tp1": 3.364,
-    "tp2": 3.303,
-    "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.511)."
+    "entry": 3.493,
+    "sl": 3.512,
+    "tp1": 3.642,
+    "tp2": 3.712,
+    "rrr": 0,
+    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
-    "ema20": 3.511,
-    "ema50": 3.585,
-    "ema200": 3.707,
-    "rsi": 34.1,
-    "macd": -0.0296,
-    "atr": 0.041
+    "ema20": 3.514,
+    "ema50": 3.583,
+    "ema200": 3.706,
+    "rsi": 42.4,
+    "macd": -0.0246,
+    "atr": 0.042
   },
   "levels": {
     "r2": 3.712,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.445) je nad D1 EMA50 (3.369)."
+      "text": "Denní trend (D1) je býčí: cena (3.493) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.511) < EMA50 (3.585)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.514) < EMA50 (3.583)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.707)."
+      "text": "Cena je pod H1 EMA200 (3.706)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 34.1 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 42.4 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -88,7 +88,7 @@
     {
       "title": "Henry Hub Natural Gas Futures - CME Group",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Fri, 18 Dec 2026 16:05:59 GMT",
+      "date": "Fri, 18 Dec 2026 21:44:45 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +110,21 @@
       "sentiment": "BEARISH"
     },
     {
-      "title": "Consumers files for another natural gas rate hike - WTVB",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzFpaFR6Z0x3czdJdnY0LW1IajVoc3NNdUhUTjJMbDBYay10QVZ4U3ZmU3BoS3lfblg4cFM1TE1BZkxxOU1vZUNyX2cwZDJRWG1sM0Q4em5BQUFVUkJ0c1pWRHVBQzRvXzltSk51NEt6eTdDODJHMUZoWFVhUUQ1OW8yQmtZLU0?oc=5",
-      "date": "Mon, 21 Dec 2026 09:10:48 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "European natural gas prices drop as mild weather eases storage drawdown worries - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUFsTk80dlB3eHA3MVQwOUIxb0ZqLVlCOUhqWkU2S01PdFR0QjFVSFliVFZnWUN4SV9aZnJJX21kZmpraGZkcjZSekJ2dzRwY2lSRUNLbGkxWktWTUZtTmpsWFh3RlhPMlhmWFl3QzVhSmdqRDFfTjhQYS1rRUVPQjM5RGxiaXZPVm9RWUYzZ2RsY1JvZkhRUVVNZ3ZkU3FPVFVPMVhZa0pqaHpmU2VXd2FmandURDVsend5Sl9VNG1FSkRqSFRyTlB2TEZQcUh3?oc=5",
       "date": "Mon, 21 Dec 2026 12:12:47 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
-      "date": "Mon, 21 Dec 2026 10:35:01 GMT",
+      "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
+      "date": "Mon, 21 Dec 2026 16:44:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Consumers files for another natural gas rate hike - WTVB",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzFpaFR6Z0x3czdJdnY0LW1IajVoc3NNdUhUTjJMbDBYay10QVZ4U3ZmU3BoS3lfblg4cFM1TE1BZkxxOU1vZUNyX2cwZDJRWG1sM0Q4em5BQUFVUkJ0c1pWRHVBQzRvXzltSk51NEt6eTdDODJHMUZoWFVhUUQ1OW8yQmtZLU0?oc=5",
+      "date": "Mon, 21 Dec 2026 09:10:48 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
