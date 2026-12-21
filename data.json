@@ -1,13 +1,13 @@
 {
-  "updated_at": "21.12.2026 18:34 SEČ",
+  "updated_at": "21.12.2026 19:38 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.493,
-  "change_pct": -2.18,
+  "price": 3.505,
+  "change_pct": -1.85,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -24,
+  "score": -21,
   "plan": {
-    "entry": 3.493,
+    "entry": 3.505,
     "sl": 3.512,
     "tp1": 3.642,
     "tp2": 3.712,
@@ -16,11 +16,11 @@
   },
   "indicators": {
     "ema20": 3.514,
-    "ema50": 3.583,
-    "ema200": 3.706,
-    "rsi": 42.4,
-    "macd": -0.0246,
-    "atr": 0.042
+    "ema50": 3.58,
+    "ema200": 3.704,
+    "rsi": 45.1,
+    "macd": -0.0217,
+    "atr": 0.04
   },
   "levels": {
     "r2": 3.712,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.493) je nad D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je býčí: cena (3.505) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.514) < EMA50 (3.583)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.514) < EMA50 (3.580)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.706)."
+      "text": "Cena je pod H1 EMA200 (3.704)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 42.4 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 45.1 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -104,15 +104,15 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Consumers Energy requests natural gas rate hike - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd09MMXc1QTVtcWFOUXo4RHEyel9DcExQN1RiZHJqOXFHTlM4QWFFd1pWdzk2RkcwRWd0Q28tem9ITjYtU2ZaQUVRMi1aNHNTUUZMZzdLTU15NnREaUk5S2hmOW9TVHczcl9iaFJSdklnUE9BWURfVmR6XzZmeFpUVnQ1emZKd2hyX0FHWHplbw?oc=5",
+      "date": "Mon, 21 Dec 2026 17:58:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas News: Warm Forecasts and Storage Surplus Keep Pressure on Prices - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkkzU19EYzV3aFk3VkFsR0h4VzZ6bFJhQTNDZ0JqUUI5bm5XLUxGcDdNX2RZWENfdjdiRDdLUDhPNnhWSFI2RnpUZlVXNmFVcVVZXzd2THV5bUxFTnpGZ1VGSGVwQTlFaHh1cDNDMUJvZ2U1b1pHMFkwRTdtajZULWYxQkIxeTh2RVo0NzZHYS1yMXY5QThKMlhvLTc5TUxDUDBZdk4zb0dncmM4bnRJWlAxQ1lDZklhSTFHMERaclY0MnBq?oc=5",
       "date": "Mon, 21 Dec 2026 11:17:38 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "European natural gas prices drop as mild weather eases storage drawdown worries - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZUFsTk80dlB3eHA3MVQwOUIxb0ZqLVlCOUhqWkU2S01PdFR0QjFVSFliVFZnWUN4SV9aZnJJX21kZmpraGZkcjZSekJ2dzRwY2lSRUNLbGkxWktWTUZtTmpsWFh3RlhPMlhmWFl3QzVhSmdqRDFfTjhQYS1rRUVPQjM5RGxiaXZPVm9RWUYzZ2RsY1JvZkhRUVVNZ3ZkU3FPVFVPMVhZa0pqaHpmU2VXd2FmandURDVsend5Sl9VNG1FSkRqSFRyTlB2TEZQcUh3?oc=5",
-      "date": "Mon, 21 Dec 2026 12:12:47 GMT",
       "sentiment": "BEARISH"
     },
     {
