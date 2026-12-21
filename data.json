@@ -1,13 +1,13 @@
 {
-  "updated_at": "21.12.2026 08:06 SEČ",
+  "updated_at": "21.12.2026 09:52 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.448,
-  "change_pct": -3.44,
+  "price": 3.507,
+  "change_pct": -1.79,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -22,
+  "score": -18,
   "plan": {
-    "entry": 3.448,
+    "entry": 3.507,
     "sl": 3.512,
     "tp1": 3.642,
     "tp2": 3.712,
@@ -15,11 +15,11 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
-    "ema20": 3.551,
-    "ema50": 3.639,
-    "ema200": 3.734,
-    "rsi": 23.4,
-    "macd": -0.0428,
+    "ema20": 3.535,
+    "ema50": 3.619,
+    "ema200": 3.725,
+    "rsi": 40.6,
+    "macd": -0.0384,
     "atr": 0.034
   },
   "levels": {
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.448) je nad D1 EMA50 (3.369)."
+      "text": "Denní trend (D1) je býčí: cena (3.507) je nad D1 EMA50 (3.372)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.551) < EMA50 (3.639)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.535) < EMA50 (3.619)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.734)."
+      "text": "Cena je pod H1 EMA200 (3.725)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 40.6 – převládá prodejní tlak."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (23.4) – šance na odraz nahoru."
-    },
-    {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -92,15 +92,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Northeast Alabama landowners, cavers push back against proposed 470-mile natural gas pipeline - rocketcitynow.com",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVG43LWVhOU9XWlB4bzZxUkdXelNkZjI5d1RJdGxQWXY2NUZJMUJ6bzhfOE55OElSa3BWblBVdTNoWktTSHpNMVg2TTgwbDZKaUpZNm5mR2tCZ19VaVNHeHJpX19WaXlVMjlmVTJlSEp6dE5fUGVYSTFILVE0S0wxRHQwRUVRX3FTYkdVUHkxcG1SZlBWWnZ1TXFCZXpkWUY5UjBSS2xuSmE3LTlaM0lxRzlnc3RpeXdac0drLXFLR3NZWmxUZTBTbmlfX3ZDd0trNF9QMExNaUlfOXduLVNfb2lLNkJZUDhGdEtULTA5bWF6bzd6anFfZFV2YVdlYm1GRDgwdjRaMF9ELVB6YVFWQTNQRi1ldTRuV01TcFVWcDZ0eGtyMzIxTDQyWGlNY0FXcHdqTG93?oc=5",
-      "date": "Mon, 21 Dec 2026 01:21:06 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Consumers Energy requests $216M natural gas rate increase - CBS News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbU1UM3ZpN1hvdkhXUVR2Qi1vS3VHTGRzNVBXOEphU2N4el91MVV2NmM0S0tBWWZNNWxRUHdVYkUwTFNHeS1iUXg1WmhwcjBwa1UzcE1seWV2ZUhPSjBSQ0FSbldZcWVEdnVjdXNSdlFuYUVtakRuQkdLbkJHVTlzQi00OXc1dFJYMmRfdk1OWFI1WGc?oc=5",
       "date": "Sun, 20 Dec 2026 20:12:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Northeast Alabama landowners, cavers push back against proposed 470-mile natural gas pipeline - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVG43LWVhOU9XWlB4bzZxUkdXelNkZjI5d1RJdGxQWXY2NUZJMUJ6bzhfOE55OElSa3BWblBVdTNoWktTSHpNMVg2TTgwbDZKaUpZNm5mR2tCZ19VaVNHeHJpX19WaXlVMjlmVTJlSEp6dE5fUGVYSTFILVE0S0wxRHQwRUVRX3FTYkdVUHkxcG1SZlBWWnZ1TXFCZXpkWUY5UjBSS2xuSmE3LTlaM0lxRzlnc3RpeXdac0drLXFLR3NZWmxUZTBTbmlfX3ZDd0trNF9QMExNaUlfOXduLVNfb2lLNkJZUDhGdEtULTA5bWF6bzd6anFfZFV2YVdlYm1GRDgwdjRaMF9ELVB6YVFWQTNQRi1ldTRuV01TcFVWcDZ0eGtyMzIxTDQyWGlNY0FXcHdqTG93?oc=5",
+      "date": "Mon, 21 Dec 2026 01:22:29 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "How natural gas is gaining ground among Democrats - Axios",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 10:16:13 GMT",
+      "title": "MCX launches 500 MMBtu Natural Gas Lite futures - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1paaG11UFRtNUlTVG54VEVxR1p5U1VHUExkQ0tlaU9oVERVVl84c193Sm9YekgwMURacThjdGZpRjllMF9NZEtyM0hHODZaUl9jNldYbWtDU3pMdkphTVU0ZjBlcmV6M1AyVmY0dGFLcUdpa2d1OTltVnBpMEpzbFJ1T1V4Yll3RHBmd19MaXBiOFlfOXppMi1RMDhCQWlCRW1yS3Nndw?oc=5",
+      "date": "Mon, 21 Dec 2026 06:54:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US households using natural gas expected to spend less on heat this winter, government forecasts - Live 5 News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1VJb1cxYUF5NWhiZUhvbmFRQjg5S3ZLcHd1NDNrU1dSUUdlc3ZaVHZ4WVBoMUFYQWUxeHpQSnJvMnZtbGZRcnlnSXljRkc2b0kwVk95a1N2Y1UtV1NwUEpoMlZ0czR5WThOdUpGVkJleXNOTUhhMXJ2SDRsNllUY2RON2Q0RmZXSWhiV3RUdTJtOXRENmFBWHRJa0V3SGIyaV9xQ1Q4RDVWN2N0X1pheWlvaFdJN2wzbWhsVTk1NXdOTEZnbWfSAdoBQVVfeXFMT3pMZi1pV1gwT3NnQ3RsV2poNzVOcEJ3ZENHYVZYV1Q2MXluZnlRVm9SNEcxNmhvdkV2U3FrM21tcWZ0M0QtSXYxdXBqa3lCNG91ZnBTNUotaHNiYmxsTzVjTXVGVDd6NkFmZnk2c01fbEJJSHZFMy1jTWViUEV0RlQ1OS1FOFJTUTlINmkxd1lQamQzb3NYeFllNlkyUERoa1pqQm0tS3VSRlU1YWdCVV9faE9WeWowTS1qTGs3bVcxa19RZWkwVkxrV3JhSkRXYl9fdzRYdkhPY2c?oc=5",
-      "date": "Mon, 21 Dec 2026 02:10:39 GMT",
+      "title": "How natural gas is gaining ground among Democrats - Axios",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wZ0gxbGVja3JTVTh2M3hDRGZ6WV9nRHB0VjQtcmY0alpqdWpZLVVLRGVqa3hLRmhNUEp6VXp2WkJGNGtiRzZKYUlBQ2MzM1BrelpFZVdwV0x1RlUyVWM5MWFueDhLRjhsRm04aHQzSzgtVXU1bjFrUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:16:13 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
