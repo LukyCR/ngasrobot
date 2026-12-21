@@ -1,16 +1,16 @@
 {
-  "updated_at": "21.12.2026 22:32 SEČ",
+  "updated_at": "21.12.2026 23:32 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.483,
-  "change_pct": -2.46,
+  "price": 3.484,
+  "change_pct": -2.44,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -33,
+  "score": -30,
   "plan": {
-    "entry": 3.483,
-    "sl": 3.537,
+    "entry": 3.484,
+    "sl": 3.539,
     "tp1": 3.411,
-    "tp2": 3.358,
+    "tp2": 3.357,
     "rrr": 1.33,
     "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.505)."
   },
@@ -18,8 +18,8 @@
     "ema20": 3.505,
     "ema50": 3.569,
     "ema200": 3.697,
-    "rsi": 41.2,
-    "macd": -0.0214,
+    "rsi": 41.4,
+    "macd": -0.0213,
     "atr": 0.036
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.483) je nad D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je býčí: cena (3.484) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 41.2 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 41.4 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -86,21 +86,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Fri, 18 Dec 2026 21:44:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "U.S. Natural Gas Futures Start Week Lower - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVU0taG5qRU5uQ3l5VzBGakVQRXZkRVhlNzMzVXlYbE82S0wxNzRwcWk1dE80ZEs1MGdDUlhhR0w4ZURodWdleWdqbXgxVHdnQTVreE05c3p3NUJSZUxLdlVCUVIyd2p4YkZ5Z3lfaVh6SXR1TEQ2OTdmZ094ODdiVk91MHc?oc=5",
-      "date": "Mon, 21 Dec 2026 14:31:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Weekly Natural Gas Prices Advance Even as Momentum Slows - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXNnS0ZwTzhxLWw2UGJvdHJ0Zlo3WTlHQl9KUks1aHBkZVFvTjZsaHJ6OUotSG14eUVFTGtBNHhNQllZbmYwYnNfU2lMaXBsQVAwUDZZRzhiakZ0ZVRockx6ZERxLTZlcVB3Qnd0UGRVakdEeWJRMVRGYnlia0pNZUN5UzVSckJhaHkwQm5YWXo1RUZU?oc=5",
       "date": "Mon, 21 Dec 2026 15:03:11 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: November Breakout Faces First Real Test - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3ltXzFsYzlIN3ZJZE1tbG05aW5Id0pKeWt0TGJhZWYyV2ZLTUhtUUgtQ3RCeEd1UHRfdDVxRVVoNVVtQVVkdEgxVDBhdVR5NEZhdGJ0UWpPOXByLTZQVzRiQ3o0VVhESGdSejdIaTkzOGJDaG9yazRzVEc1UGFGd2ZBUE5GNW53ZXZ5LVhlckRReXE4d3F4LXhqdEJKUVl3OGF3enMyLWdJak9qT0VoazRuSzZUNklD?oc=5",
+      "date": "Mon, 21 Dec 2026 21:48:12 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Hearing on \"Modernizing the Natural Gas Act to Ensure it Works for Everyone\" - House.gov",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XZ3poLTlFelVvdTlaQTFiV191QlZiWDZ2ZU5Wc2RhVHVkeFdTR3BwSVM3eHI2ckRLVHRYdmIyTHRZTW1mTl9iMHZDdGVIbEhQRlBjODNFaEU3MlpFOExxbkI3SjAzZ21Od25TQW9CUUZoUnV2Y2xuN3ZIdjc?oc=5",
+      "date": "Mon, 21 Dec 2026 12:09:59 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -108,12 +108,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd09MMXc1QTVtcWFOUXo4RHEyel9DcExQN1RiZHJqOXFHTlM4QWFFd1pWdzk2RkcwRWd0Q28tem9ITjYtU2ZaQUVRMi1aNHNTUUZMZzdLTU15NnREaUk5S2hmOW9TVHczcl9iaFJSdklnUE9BWURfVmR6XzZmeFpUVnQ1emZKd2hyX0FHWHplbw?oc=5",
       "date": "Mon, 21 Dec 2026 17:58:00 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: Warm Forecasts and Storage Surplus Keep Pressure on Prices - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkkzU19EYzV3aFk3VkFsR0h4VzZ6bFJhQTNDZ0JqUUI5bm5XLUxGcDdNX2RZWENfdjdiRDdLUDhPNnhWSFI2RnpUZlVXNmFVcVVZXzd2THV5bUxFTnpGZ1VGSGVwQTlFaHh1cDNDMUJvZ2U1b1pHMFkwRTdtajZULWYxQkIxeTh2RVo0NzZHYS1yMXY5QThKMlhvLTc5TUxDUDBZdk4zb0dncmM4bnRJWlAxQ1lDZklhSTFHMERaclY0MnBq?oc=5",
-      "date": "Mon, 21 Dec 2026 11:17:38 GMT",
-      "sentiment": "BEARISH"
     },
     {
       "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
@@ -125,6 +119,12 @@
       "title": "Crews working to address natural gas leak in Altoona - weareiowa.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYW1aVWFVU3dOaVNCdXBxbHI2Wllaak10Q1FZdVp1UlFxMnFCYURNcGFwdlVkN3h6aWp1TVI4MEFDWmQ1cXlqV2hMbXJtWjNZMi1felRVREp3T2ZmUjRrRGZ2b3M3VWJNYzBSelB3OERFS3hyT2ZQd2NsSFptbnQ1VFVhY0xUR19IQWdMZHdCaW1RNGdzVHlXNnVZbXFqNXBUZ1E3QUs1QUhCb3lmSWhWbzJLY0hYdF9QOHlVamZsX09nZw?oc=5",
       "date": "Mon, 21 Dec 2026 20:46:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Consumers Energy files yet another natural gas rate hike request - The Alpena News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVNvcTdVZ2tNdmNJS2ZNQmRjS05fOVg4cjE2V3IyMVNraHhjSjJaRzFvUVV0RXVLd3R5bDZ4bmFoLVdoUThtTE1tOWFFQ2laa3pRWVdpSmpQczZLdFBqaVNiSkhtb3pBeDNyc3k1QVIwMzNOS29jTXdlSlF4ZGVBNW1sWlNIenE3enNMZnpnOXgxXzA0dVhIeFAzN2p3VTBQVkR3bDluQjcwUHN6?oc=5",
+      "date": "Mon, 21 Dec 2026 16:11:13 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
