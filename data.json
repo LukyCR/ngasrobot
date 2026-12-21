@@ -1,13 +1,13 @@
 {
-  "updated_at": "21.12.2026 11:45 SEČ",
+  "updated_at": "21.12.2026 12:40 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.513,
-  "change_pct": -1.62,
+  "price": 3.532,
+  "change_pct": -1.09,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -18,
+  "score": -3,
   "plan": {
-    "entry": 3.513,
+    "entry": 3.532,
     "sl": 3.512,
     "tp1": 3.642,
     "tp2": 3.712,
@@ -16,10 +16,10 @@
   },
   "indicators": {
     "ema20": 3.531,
-    "ema50": 3.61,
-    "ema200": 3.721,
-    "rsi": 42.3,
-    "macd": -0.0328,
+    "ema50": 3.608,
+    "ema200": 3.719,
+    "rsi": 46.3,
+    "macd": -0.0285,
     "atr": 0.032
   },
   "levels": {
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.513) je nad D1 EMA50 (3.372)."
+      "text": "Denní trend (D1) je býčí: cena (3.532) je nad D1 EMA50 (3.373)."
+    },
+    {
+      "type": "neutral",
+      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.531) < EMA50 (3.610)."
+      "text": "Cena je pod H1 EMA200 (3.719)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.721)."
-    },
-    {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 42.3 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 46.3 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -86,15 +86,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US households using natural gas expected to spend less on heat this winter, government forecasts - WFLX",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUNBbU1fcUlVZVBYNkpEU1FWODhxUEt5WEd1Uk9hY1JHTFlLdGFCRjFkVzh5ZU5JV1F6SExGS1RCQ2pWNkNIUW1wVENIOGE1emMyN3FiTG9uS0Y1dUtUdy1kYTRXcEtLbHFJNU1vLWhadVl4MGhDd0Y3Z3NzOVZEVTFoTWIwMWZZUEJvMjJkXzc0RXhtQ0VBOWdjQUJvQnpVczB4ZGxuVGQ2ZHVBOXZDMDhGbno3TWo5dU8zTUVwY9IB0wFBVV95cUxQV0hzZnd5cm11dXkwN3FJN1Nrc1k3amFXbnpJNllWZDFQanpCLUxCOC1pRW4wTllGUVhoWWpDUkdtWjBCeHNVR0lpQ3RNSnlrazFyTHd5UGNRUktqcEx4SEQxaGtPVWtFT01lWGt4MGo4YV9WdXdISGxZMXl6WVdNd2hGb2U2TzU4TVlLbkNYSnZNeW5zdFpXTXUzNjczcnRvaG9wZjBtRUI3bDdVWHoxX01Eal9FT3pnUEp5Zm5Kd3NaY182bUNJZGljbmIwTmtCcWFv?oc=5",
-      "date": "Mon, 21 Dec 2026 08:41:47 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: Warm Forecasts and Storage Surplus Keep Pressure on Prices - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZkkzU19EYzV3aFk3VkFsR0h4VzZ6bFJhQTNDZ0JqUUI5bm5XLUxGcDdNX2RZWENfdjdiRDdLUDhPNnhWSFI2RnpUZlVXNmFVcVVZXzd2THV5bUxFTnpGZ1VGSGVwQTlFaHh1cDNDMUJvZ2U1b1pHMFkwRTdtajZULWYxQkIxeTh2RVo0NzZHYS1yMXY5QThKMlhvLTc5TUxDUDBZdk4zb0dncmM4bnRJWlAxQ1lDZklhSTFHMERaclY0MnBq?oc=5",
+      "date": "Mon, 21 Dec 2026 11:17:38 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
       "date": "Mon, 21 Dec 2026 10:35:01 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "US households using natural gas expected to spend less on heat this winter, government forecasts - WFLX",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUNBbU1fcUlVZVBYNkpEU1FWODhxUEt5WEd1Uk9hY1JHTFlLdGFCRjFkVzh5ZU5JV1F6SExGS1RCQ2pWNkNIUW1wVENIOGE1emMyN3FiTG9uS0Y1dUtUdy1kYTRXcEtLbHFJNU1vLWhadVl4MGhDd0Y3Z3NzOVZEVTFoTWIwMWZZUEJvMjJkXzc0RXhtQ0VBOWdjQUJvQnpVczB4ZGxuVGQ2ZHVBOXZDMDhGbno3TWo5dU8zTUVwY9IB0wFBVV95cUxQV0hzZnd5cm11dXkwN3FJN1Nrc1k3amFXbnpJNllWZDFQanpCLUxCOC1pRW4wTllGUVhoWWpDUkdtWjBCeHNVR0lpQ3RNSnlrazFyTHd5UGNRUktqcEx4SEQxaGtPVWtFT01lWGt4MGo4YV9WdXdISGxZMXl6WVdNd2hGb2U2TzU4TVlLbkNYSnZNeW5zdFpXTXUzNjczcnRvaG9wZjBtRUI3bDdVWHoxX01Eal9FT3pnUEp5Zm5Kd3NaY182bUNJZGljbmIwTmtCcWFv?oc=5",
+      "date": "Mon, 21 Dec 2026 08:41:47 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -113,12 +119,6 @@
       "title": "Consumers Energy requests $216M natural gas rate increase - CBS News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbU1UM3ZpN1hvdkhXUVR2Qi1vS3VHTGRzNVBXOEphU2N4el91MVV2NmM0S0tBWWZNNWxRUHdVYkUwTFNHeS1iUXg1WmhwcjBwa1UzcE1seWV2ZUhPSjBSQ0FSbldZcWVEdnVjdXNSdlFuYUVtakRuQkdLbkJHVTlzQi00OXc1dFJYMmRfdk1OWFI1WGc?oc=5",
       "date": "Sun, 20 Dec 2026 20:12:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas and Oil Forecast: Brent Holds $88.68 as Goldman Ties WTI Gap to Freight - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjh2elh3NGtXLXlwZTJrZXFDMlUyYy1Fb3JOamlnaVF6Rm1fUUVVR3J1OWJ0S3dfN3I0SlE2MmxBeXBCM1h2TjYyNm5jd0w0dWFSb3dJaWdUV0pyWlJGVy10SmNTclNzemVuWUQ3RFVtZFNWeUxSX2N6aWR4Z3RxTkh3WVkwR2ttQ2VyU2tTaVgzbWZhTkRVZWU3Nkt4UEJTYUhsQ1V5RnJWc29MNGlVTTlRZFpYWG9KMGRwQ3NWbUg5SV9RTWd3S1piN2k?oc=5",
-      "date": "Mon, 21 Dec 2026 06:46:53 GMT",
       "sentiment": "NEUTRAL"
     },
     {
