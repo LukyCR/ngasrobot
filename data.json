@@ -1,13 +1,13 @@
 {
-  "updated_at": "21.12.2026 02:03 SEČ",
+  "updated_at": "21.12.2026 03:48 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.526,
-  "change_pct": -1.26,
+  "price": 3.511,
+  "change_pct": -1.68,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -21,
   "plan": {
-    "entry": 3.526,
+    "entry": 3.511,
     "sl": 3.512,
     "tp1": 3.642,
     "tp2": 3.712,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
-    "ema20": 3.581,
-    "ema50": 3.664,
-    "ema200": 3.744,
-    "rsi": 31.9,
-    "macd": -0.0353,
-    "atr": 0.035
+    "ema20": 3.568,
+    "ema50": 3.652,
+    "ema200": 3.739,
+    "rsi": 30.5,
+    "macd": -0.038,
+    "atr": 0.033
   },
   "levels": {
     "r2": 3.712,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.526) je nad D1 EMA50 (3.372)."
+      "text": "Denní trend (D1) je býčí: cena (3.511) je nad D1 EMA50 (3.372)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.581) < EMA50 (3.664)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.568) < EMA50 (3.652)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.744)."
+      "text": "Cena je pod H1 EMA200 (3.739)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (31.9)."
+      "text": "RSI (14) na H1 je neutrální (30.5)."
     },
     {
       "type": "neutral",
@@ -98,6 +98,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Northeast Alabama landowners, cavers push back against proposed 470-mile natural gas pipeline - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVG43LWVhOU9XWlB4bzZxUkdXelNkZjI5d1RJdGxQWXY2NUZJMUJ6bzhfOE55OElSa3BWblBVdTNoWktTSHpNMVg2TTgwbDZKaUpZNm5mR2tCZ19VaVNHeHJpX19WaXlVMjlmVTJlSEp6dE5fUGVYSTFILVE0S0wxRHQwRUVRX3FTYkdVUHkxcG1SZlBWWnZ1TXFCZXpkWUY5UjBSS2xuSmE3LTlaM0lxRzlnc3RpeXdac0drLXFLR3NZWmxUZTBTbmlfX3ZDd0trNF9QMExNaUlfOXduLVNfb2lLNkJZUDhGdEtULTA5bWF6bzd6anFfZFV2YVdlYm1GRDgwdjRaMF9ELVB6YVFWQTNQRi1ldTRuV01TcFVWcDZ0eGtyMzIxTDQyWGlNY0FXcHdqTG93?oc=5",
+      "date": "Mon, 21 Dec 2026 01:22:29 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "OPINION: Rep. David Mckinley in Charleston Daily Mail: Encourage natural gas markets here and abroad - House.gov",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JTE9rY1BKN3VSLVVNUXFhUGU0Z0FhSkNIbXdsZk9rZF9STXY2cDNKdjl6al9RUDYzMGY4VEl4TDlxajl5WEZsMjNLTm1wSVUxUGJYQnVTZ3FPNDlrZWQwdzRqYjhFLVhDQnh2NlFEWk5HR2ktXzNPellkdUxSa0U?oc=5",
       "date": "Sat, 19 Dec 2026 07:24:26 GMT",
@@ -114,12 +120,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFZaeHBiNXBaQXg4Qnh0OVZURDFwX1RhVk8xV0VYTmNLX1NMNlZacVNpN3lHVUtyYW1JS19ob01aSDJleWx2ZlMzWGJZZ1gzSmxyWm0xX0JkR0kyUTd3R0lFeVZYXy1KbmtkcUI3eVczQ193ZGNsVFZ0Z1I5SG5ZOHNxUUpuZTRJVW9QVTJJcll0QnB1bE01Y3BNRV9GTnEwbDhOcDI4RUVxYmc0d2JhRkNXSDE?oc=5",
       "date": "Fri, 18 Dec 2026 19:58:59 GMT",
       "sentiment": "BEARISH"
-    },
-    {
-      "title": "The AI Boom’s Next Bottleneck Is Natural Gas. These 3 High-Yield Stocks Sit in the Middle. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ0hzYXZNdmVpbE40Z0RRUmdjYmhCZWFfMUprYUw0dlZpLVNaaEVkY2lXOXlwTG9ZNmFhcGh3aGVGemxRcDl1YlF3dU9CNVpBSVNlbnZ0dHU0dVZNMGNhaUV2enBIV0xYXzFKWTV5WXhyajYwUWdfa2ZKTVBVYXRWTUFobmNXOE52NHhJbEpqZFFiVzBLX0xrTTh4aE50MTYzc0w1M1VXeDh5LWpBUXg3eVAzR2Vzb1FtMUR2cWtfd2ZGVEdqMVJtdnNLWXRWUzlRdDc0Xy15c1ItWUQydDlCbWYzb0phWGk3SjJMR3lwY1kwbnJESUlCSlNkeWdrandW?oc=5",
-      "date": "Sun, 20 Dec 2026 20:10:26 GMT",
-      "sentiment": "NEUTRAL"
     },
     {
       "title": "Data centers are booming in Brazil. A climate fight is brewing - NPR",
