@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 06:43 SEČ",
+  "updated_at": "22.12.2026 07:51 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.519,
-  "change_pct": 0.57,
+  "price": 3.589,
+  "change_pct": 2.57,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 15,
+  "score": 27,
   "plan": {
-    "entry": 3.519,
+    "entry": 3.589,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
   },
   "indicators": {
-    "ema20": 3.508,
-    "ema50": 3.557,
-    "ema200": 3.686,
-    "rsi": 51.2,
-    "macd": -0.0082,
-    "atr": 0.032
+    "ema20": 3.516,
+    "ema50": 3.556,
+    "ema200": 3.684,
+    "rsi": 64.6,
+    "macd": 0.0003,
+    "atr": 0.035
   },
   "levels": {
     "r2": 3.621,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.519) je nad D1 EMA50 (3.377)."
+      "text": "Denní trend (D1) je býčí: cena (3.589) je nad D1 EMA50 (3.380)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.686)."
+      "text": "Cena je pod H1 EMA200 (3.684)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (51.2)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 64.6 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -110,9 +110,9 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Hearing on \"Modernizing the Natural Gas Act to Ensure it Works for Everyone\" - House.gov",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XZ3poLTlFelVvdTlaQTFiV191QlZiWDZ2ZU5Wc2RhVHVkeFdTR3BwSVM3eHI2ckRLVHRYdmIyTHRZTW1mTl9iMHZDdGVIbEhQRlBjODNFaEU3MlpFOExxbkI3SjAzZ21Od25TQW9CUUZoUnV2Y2xuN3ZIdjc?oc=5",
-      "date": "Mon, 21 Dec 2026 12:09:59 GMT",
+      "title": "Consumers Energy asks for $216M natural gas rate increase, two months after last request OK'd - Michigan Public",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVJYR1dXNTctQmVRUWp2WXJmNGcyWmNaZ0U0UXNmZG5iUlBLWTVRTGRjR0k4RXZZTTM4eFl4MHJNTGNBU2t0RzBtYkJZckZUZV93T09VUUZoMjRfSFlFQ1RNRXllSXBmbTRZcnN5YV9NWkZnTTVVY2U2V0tEOWpXZjBhblVPMmpCbHlUZVk1Skc5THJqdE9EMUV0Rkc2NUZ1TlRkdGdtQU5xOXBZWXpIb3ZfTzBObE9DdWZmRzFHMUFkaGZHbXZoR2FWMHRHQjYzMmFVUnNtRjN3UFpXSTN5ZFNqWVRDaGpnYmE1aHNzQmd4RTNT?oc=5",
+      "date": "Mon, 21 Dec 2026 23:31:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Consumers Energy asks for $216M natural gas rate increase, two months after last request OK'd - Michigan Public",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVJYR1dXNTctQmVRUWp2WXJmNGcyWmNaZ0U0UXNmZG5iUlBLWTVRTGRjR0k4RXZZTTM4eFl4MHJNTGNBU2t0RzBtYkJZckZUZV93T09VUUZoMjRfSFlFQ1RNRXllSXBmbTRZcnN5YV9NWkZnTTVVY2U2V0tEOWpXZjBhblVPMmpCbHlUZVk1Skc5THJqdE9EMUV0Rkc2NUZ1TlRkdGdtQU5xOXBZWXpIb3ZfTzBObE9DdWZmRzFHMUFkaGZHbXZoR2FWMHRHQjYzMmFVUnNtRjN3UFpXSTN5ZFNqWVRDaGpnYmE1aHNzQmd4RTNT?oc=5",
-      "date": "Mon, 21 Dec 2026 23:31:00 GMT",
+      "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
+      "date": "Mon, 21 Dec 2026 16:44:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
