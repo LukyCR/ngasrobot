@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 00:28 SEČ",
+  "updated_at": "22.12.2026 01:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.505,
-  "change_pct": -1.85,
+  "price": 3.495,
+  "change_pct": -2.13,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": -18,
   "plan": {
-    "entry": 3.505,
+    "entry": 3.495,
     "sl": 3.512,
     "tp1": 3.642,
     "tp2": 3.712,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.642) pro Long nebo S1 (3.512) pro Short."
   },
   "indicators": {
-    "ema20": 3.505,
-    "ema50": 3.566,
-    "ema200": 3.695,
-    "rsi": 47.1,
-    "macd": -0.0189,
-    "atr": 0.035
+    "ema20": 3.503,
+    "ema50": 3.563,
+    "ema200": 3.693,
+    "rsi": 44.5,
+    "macd": -0.0182,
+    "atr": 0.034
   },
   "levels": {
     "r2": 3.712,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.505) je nad D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je býčí: cena (3.495) je nad D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.505) < EMA50 (3.566)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.503) < EMA50 (3.563)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.695)."
+      "text": "Cena je pod H1 EMA200 (3.693)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 47.1 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 44.5 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -86,21 +86,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Weekly Natural Gas Prices Advance Even as Momentum Slows - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXNnS0ZwTzhxLWw2UGJvdHJ0Zlo3WTlHQl9KUks1aHBkZVFvTjZsaHJ6OUotSG14eUVFTGtBNHhNQllZbmYwYnNfU2lMaXBsQVAwUDZZRzhiakZ0ZVRockx6ZERxLTZlcVB3Qnd0UGRVakdEeWJRMVRGYnlia0pNZUN5UzVSckJhaHkwQm5YWXo1RUZU?oc=5",
-      "date": "Mon, 21 Dec 2026 15:03:11 GMT",
+      "title": "Global LNG Supply Hits Wartime High, Pressuring Global Natural Gas Prices - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk9Kbm01dlRqOGtZaHBJQnpUQ09ONmhSamJHWWUtUGVHNTIyVFhSbHgyVjVvN2RRTzBrMHFpSy1BZEpDWHpDdjZ0akJHcDdpclF0STJBaVR4M0dhenZZYkpwc3Y5TFBEY3QtWDV0S1BHT2x4ZWJLT3E5eEhSLTY0S1hGWTU0SVhvZlJ6dmswYXdxX3BwRmxoeGN4WmoxOHB1RXRLTF80Qi1PZw?oc=5",
+      "date": "Mon, 21 Dec 2026 18:49:14 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural Gas Price Forecast: November Breakout Faces First Real Test - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3ltXzFsYzlIN3ZJZE1tbG05aW5Id0pKeWt0TGJhZWYyV2ZLTUhtUUgtQ3RCeEd1UHRfdDVxRVVoNVVtQVVkdEgxVDBhdVR5NEZhdGJ0UWpPOXByLTZQVzRiQ3o0VVhESGdSejdIaTkzOGJDaG9yazRzVEc1UGFGd2ZBUE5GNW53ZXZ5LVhlckRReXE4d3F4LXhqdEJKUVl3OGF3enMyLWdJak9qT0VoazRuSzZUNklD?oc=5",
-      "date": "Mon, 21 Dec 2026 21:41:15 GMT",
+      "date": "Mon, 21 Dec 2026 22:18:53 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Hearing on \"Modernizing the Natural Gas Act to Ensure it Works for Everyone\" - House.gov",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XZ3poLTlFelVvdTlaQTFiV191QlZiWDZ2ZU5Wc2RhVHVkeFdTR3BwSVM3eHI2ckRLVHRYdmIyTHRZTW1mTl9iMHZDdGVIbEhQRlBjODNFaEU3MlpFOExxbkI3SjAzZ21Od25TQW9CUUZoUnV2Y2xuN3ZIdjc?oc=5",
-      "date": "Mon, 21 Dec 2026 12:09:59 GMT",
+      "title": "Consumers Energy asks for $216M natural gas rate increase, two months after last request OK'd - Michigan Public",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVJYR1dXNTctQmVRUWp2WXJmNGcyWmNaZ0U0UXNmZG5iUlBLWTVRTGRjR0k4RXZZTTM4eFl4MHJNTGNBU2t0RzBtYkJZckZUZV93T09VUUZoMjRfSFlFQ1RNRXllSXBmbTRZcnN5YV9NWkZnTTVVY2U2V0tEOWpXZjBhblVPMmpCbHlUZVk1Skc5THJqdE9EMUV0Rkc2NUZ1TlRkdGdtQU5xOXBZWXpIb3ZfTzBObE9DdWZmRzFHMUFkaGZHbXZoR2FWMHRHQjYzMmFVUnNtRjN3UFpXSTN5ZFNqWVRDaGpnYmE1aHNzQmd4RTNT?oc=5",
+      "date": "Mon, 21 Dec 2026 23:31:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,21 +110,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
-      "date": "Mon, 21 Dec 2026 16:44:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Crews working to address natural gas leak in Altoona - weareiowa.com",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYW1aVWFVU3dOaVNCdXBxbHI2Wllaak10Q1FZdVp1UlFxMnFCYURNcGFwdlVkN3h6aWp1TVI4MEFDWmQ1cXlqV2hMbXJtWjNZMi1felRVREp3T2ZmUjRrRGZ2b3M3VWJNYzBSelB3OERFS3hyT2ZQd2NsSFptbnQ1VFVhY0xUR19IQWdMZHdCaW1RNGdzVHlXNnVZbXFqNXBUZ1E3QUs1QUhCb3lmSWhWbzJLY0hYdF9QOHlVamZsX09nZw?oc=5",
       "date": "Mon, 21 Dec 2026 20:46:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Consumers Energy files yet another natural gas rate hike request - The Alpena News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVNvcTdVZ2tNdmNJS2ZNQmRjS05fOVg4cjE2V3IyMVNraHhjSjJaRzFvUVV0RXVLd3R5bDZ4bmFoLVdoUThtTE1tOWFFQ2laa3pRWVdpSmpQczZLdFBqaVNiSkhtb3pBeDNyc3k1QVIwMzNOS29jTXdlSlF4ZGVBNW1sWlNIenE3enNMZnpnOXgxXzA0dVhIeFAzN2p3VTBQVkR3bDluQjcwUHN6?oc=5",
-      "date": "Mon, 21 Dec 2026 16:11:13 GMT",
+      "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
+      "date": "Mon, 21 Dec 2026 16:44:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico - Data Center Dynamics",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPajNFdmZyNzBjQUZ5Y1pYdFJad2ZEZDlhbkdPS1FkQzhZOG94ajRhMjBFRUJvWl91ZERnYlFFdnFRZjBkZlBZZWFfMG83SXMzOF9ad1pHMG1wb2VQUWo4blQ2cmdJWTUxRzJCSjhwd1RCVGxVVUJFOHRtYzRCdk5CUmJUS0xCZ1p1ZnkwbUxrelk0OURsektEbWVydXkwN1JyWEMxWWYzX3VQbnJpbm5TdG8zZDRIYk9oY2tOaVVZVFRRaGQwMzdudEZwbGJmUFRCOXp5Y0x3OWpoNDhrVXBn?oc=5",
+      "date": "Mon, 21 Dec 2026 15:49:02 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
