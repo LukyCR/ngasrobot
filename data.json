@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 12:36 SEČ",
+  "updated_at": "22.12.2026 13:45 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.598,
-  "change_pct": 2.83,
+  "price": 3.583,
+  "change_pct": 2.4,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 15,
+  "score": 12,
   "plan": {
-    "entry": 3.598,
+    "entry": 3.583,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
   },
   "indicators": {
-    "ema20": 3.552,
-    "ema50": 3.566,
-    "ema200": 3.68,
-    "rsi": 61.6,
-    "macd": 0.021,
-    "atr": 0.037
+    "ema20": 3.556,
+    "ema50": 3.567,
+    "ema200": 3.679,
+    "rsi": 56.8,
+    "macd": 0.0213,
+    "atr": 0.039
   },
   "levels": {
     "r2": 3.621,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.598) je nad D1 EMA50 (3.380)."
+      "text": "Denní trend (D1) je býčí: cena (3.583) je nad D1 EMA50 (3.380)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.680)."
+      "text": "Cena je pod H1 EMA200 (3.679)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 61.6 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 56.8 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -80,16 +80,16 @@
   "warnings": [],
   "news": [
     {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Fri, 18 Dec 2026 21:44:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
       "date": "Mon, 21 Dec 2026 15:31:21 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas News: February Reversal, January 50-Day Test Defy Warm Forecast - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaW1kdDlBTGxKU3JObWNzazNzeG80ejhRNFZvczlYZlZKdThIYUh4LUU1MGNmZ3cxVTBmNU4yRlFyaTFydVVLRmpUSDljQkhoMFphSl9NUHVIUVM1THM1azUyQ1oyUmF0R0NuQllhaThjNG9aWW8wUXRBNzZRbUFicTlVRWFvUzJEcmFhcXpRanUwLV9aajJBZy1NNHhoOW45S0dZS1FIbXpXZ0cyY2dDTWFLX3dsdWNEQTJnZVc4MEFTdw?oc=5",
+      "date": "Tue, 22 Dec 2026 12:34:44 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Natural gas price on Dec 23, 2026 at 5:00 PM EST - Robinhood",
@@ -110,21 +110,21 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Natural Gas Price Forecast: November Breakout Faces First Real Test - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3ltXzFsYzlIN3ZJZE1tbG05aW5Id0pKeWt0TGJhZWYyV2ZLTUhtUUgtQ3RCeEd1UHRfdDVxRVVoNVVtQVVkdEgxVDBhdVR5NEZhdGJ0UWpPOXByLTZQVzRiQ3o0VVhESGdSejdIaTkzOGJDaG9yazRzVEc1UGFGd2ZBUE5GNW53ZXZ5LVhlckRReXE4d3F4LXhqdEJKUVl3OGF3enMyLWdJak9qT0VoazRuSzZUNklD?oc=5",
-      "date": "Tue, 22 Dec 2026 05:37:00 GMT",
+      "title": "Holiday Natural Gas Safety Starts With a Call to 811 - SanTanValley.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTQ1QXVwM2xhbkx1X0k4QzhLblBUY0JoSmVZRHpVRVh1VTA1aGlrbmJDOHlMNU9ZMUQ2WnpZT2JwdG1HNFpRU0ZDNFFnWDBueThKU1UyNE9LaGdPeUszSHNLMUFuOWVkd1doeHcwZWxvNVh5Um40ZHVualdMLS1mZ2VvaWdTVzI1ajZXLWk4S0JjWmM?oc=5",
+      "date": "Tue, 22 Dec 2026 12:00:43 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "OPINION: Rep. David Mckinley in Charleston Daily Mail: Encourage natural gas markets here and abroad - House.gov",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JTE9rY1BKN3VSLVVNUXFhUGU0Z0FhSkNIbXdsZk9rZF9STXY2cDNKdjl6al9RUDYzMGY4VEl4TDlxajl5WEZsMjNLTm1wSVUxUGJYQnVTZ3FPNDlrZWQwdzRqYjhFLVhDQnh2NlFEWk5HR2ktXzNPellkdUxSa0U?oc=5",
-      "date": "Sat, 19 Dec 2026 07:24:26 GMT",
+      "title": "Energy101: Natural Gas - Department of Energy (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SDFhUG12MldjNy1RdUZyYjNQZUl4bHFIM280Q21Ud1JUb0Y3YkVIc0lVeXdQTG9admFZN0c3Nll6dzJxSmZKTG9KZnYxN3lfOGxGOXF2MngzWUtfN1g2dDUzNElCR2tENUE?oc=5",
+      "date": "Sat, 19 Dec 2026 15:08:34 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - PBS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGVwdVBXbWFwb2JyRkNSZlNjUUdlaE5MSHZLSGdCT3ZBcU5KU1Q3YzRzSzJ2NDNpaVFMWXQ0T0NlaXUyZmt2SV9zWXh3XzE1cWROMVMtOUJ3a0F5U0w5Nkg3YTIzUE9ENjAwbE4wb0xJa1B6VGlFaHdEUmpUQXpNS0UyaGpYZFZKWmxFTUZhTTNnWmRfcS03QzY5OTdYZk51X2xVWVBoUnJhSm1Rb1VtbkQteDV1cEhacFF6MVJVYkx6d2lGQzUwaS0yZHk?oc=5",
-      "date": "Fri, 18 Dec 2026 16:31:05 GMT",
+      "title": "Natural gas safety reminders as winter arrives - CoastTV",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdWI2UFB1QVpCbjljamloTEZJUVdZcExfRzRBWGhrTXgzbG5oWUlxVTRPOS1yQjdET0d2UmtVMGVKZW1QY3hKa2I5T1UzQlloazhVUUNVamF4MHM5OUdsNHpUcjl1c19ZcldQY3hrNVVCWXpMbmtJX2FybXI3aVczcEZNS19PamNRcmZVU0RBNy11WUhwaTdjLWd6dUN3M2VEMmhGV1lrVlpPRFFkU3UwNWd1cXNJNnAzQ3NQc3BsUFhESU0?oc=5",
+      "date": "Tue, 22 Dec 2026 11:45:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
