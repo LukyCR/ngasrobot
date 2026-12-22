@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 08:58 SEČ",
+  "updated_at": "22.12.2026 09:52 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.604,
-  "change_pct": 3.0,
+  "price": 3.603,
+  "change_pct": 2.97,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 27,
   "plan": {
-    "entry": 3.604,
+    "entry": 3.603,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
   },
   "indicators": {
-    "ema20": 3.528,
+    "ema20": 3.535,
     "ema50": 3.561,
-    "ema200": 3.685,
-    "rsi": 66.4,
-    "macd": 0.0083,
-    "atr": 0.039
+    "ema200": 3.682,
+    "rsi": 64.5,
+    "macd": 0.0138,
+    "atr": 0.038
   },
   "levels": {
     "r2": 3.621,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.604) je nad D1 EMA50 (3.380)."
+      "text": "Denní trend (D1) je býčí: cena (3.603) je nad D1 EMA50 (3.380)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.685)."
+      "text": "Cena je pod H1 EMA200 (3.682)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 66.4 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 64.5 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -92,12 +92,6 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: November Breakout Faces First Real Test - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3ltXzFsYzlIN3ZJZE1tbG05aW5Id0pKeWt0TGJhZWYyV2ZLTUhtUUgtQ3RCeEd1UHRfdDVxRVVoNVVtQVVkdEgxVDBhdVR5NEZhdGJ0UWpPOXByLTZQVzRiQ3o0VVhESGdSejdIaTkzOGJDaG9yazRzVEc1UGFGd2ZBUE5GNW53ZXZ5LVhlckRReXE4d3F4LXhqdEJKUVl3OGF3enMyLWdJak9qT0VoazRuSzZUNklD?oc=5",
-      "date": "Tue, 22 Dec 2026 05:37:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural gas price on Dec 22, 2026 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3FhcHdHSmpGSVI2UkZuYVRvaU1TUlNuSHZRMmh5SWtXdHpBbFhLMU96V1d0THZNdkVOdVFkME8tSlJuajdESERrVm41Q3ltVkVYNW15Z1JrZEJTMkdfRDRDU05XOVBxNl9Nc09FRERKWS04ZkNSQXlNV0ZPRTVQWGpVSGNvbGNORFpXNHF1emY0ZkhHTFdzNURiRDZrSkRUZVNNSTVzRVFBd1BNRV8xajg2OHF6OGdNbFNyUEJjN0FIODl5?oc=5",
       "date": "Tue, 22 Dec 2026 04:18:05 GMT",
@@ -110,21 +104,27 @@
       "sentiment": "BULLISH"
     },
     {
-      "title": "Hearing on \"Modernizing the Natural Gas Act to Ensure it Works for Everyone\" - House.gov",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XZ3poLTlFelVvdTlaQTFiV191QlZiWDZ2ZU5Wc2RhVHVkeFdTR3BwSVM3eHI2ckRLVHRYdmIyTHRZTW1mTl9iMHZDdGVIbEhQRlBjODNFaEU3MlpFOExxbkI3SjAzZ21Od25TQW9CUUZoUnV2Y2xuN3ZIdjc?oc=5",
-      "date": "Mon, 21 Dec 2026 12:09:59 GMT",
+      "title": "Natural Gas Price Forecast: November Breakout Faces First Real Test - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3ltXzFsYzlIN3ZJZE1tbG05aW5Id0pKeWt0TGJhZWYyV2ZLTUhtUUgtQ3RCeEd1UHRfdDVxRVVoNVVtQVVkdEgxVDBhdVR5NEZhdGJ0UWpPOXByLTZQVzRiQ3o0VVhESGdSejdIaTkzOGJDaG9yazRzVEc1UGFGd2ZBUE5GNW53ZXZ5LVhlckRReXE4d3F4LXhqdEJKUVl3OGF3enMyLWdJak9qT0VoazRuSzZUNklD?oc=5",
+      "date": "Tue, 22 Dec 2026 05:37:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Consumers Energy asks for $216M natural gas rate increase, two months after last request OK'd - Michigan Public",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVJYR1dXNTctQmVRUWp2WXJmNGcyWmNaZ0U0UXNmZG5iUlBLWTVRTGRjR0k4RXZZTTM4eFl4MHJNTGNBU2t0RzBtYkJZckZUZV93T09VUUZoMjRfSFlFQ1RNRXllSXBmbTRZcnN5YV9NWkZnTTVVY2U2V0tEOWpXZjBhblVPMmpCbHlUZVk1Skc5THJqdE9EMUV0Rkc2NUZ1TlRkdGdtQU5xOXBZWXpIb3ZfTzBObE9DdWZmRzFHMUFkaGZHbXZoR2FWMHRHQjYzMmFVUnNtRjN3UFpXSTN5ZFNqWVRDaGpnYmE1aHNzQmd4RTNT?oc=5",
-      "date": "Mon, 21 Dec 2026 23:31:00 GMT",
+      "title": "OPINION: Rep. David Mckinley in Charleston Daily Mail: Encourage natural gas markets here and abroad - House.gov",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JTE9rY1BKN3VSLVVNUXFhUGU0Z0FhSkNIbXdsZk9rZF9STXY2cDNKdjl6al9RUDYzMGY4VEl4TDlxajl5WEZsMjNLTm1wSVUxUGJYQnVTZ3FPNDlrZWQwdzRqYjhFLVhDQnh2NlFEWk5HR2ktXzNPellkdUxSa0U?oc=5",
+      "date": "Sat, 19 Dec 2026 07:24:26 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "US Investment Fund to Acquire Colombia’s Largest Natural Gas Distributor - ColombiaOne.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmFTa3FWYnd6a2RDd2VpLTZRVXFqWTUxZ2pQN1lvZ0tiem9uTkdJZkFhUDllYzVVWVluaWtMMFJhOHY5YVlEVHUzN25sdXdZX1lrdjBNX0pEbWZoVVEzREIxYUdNSzFkR1BJekt3YnFmcllDSm83UHNuNy13aTJiRk1XUHZVRnR3bkZGLXhRYWdUVzFVeEhmU05Xa2VfMUNiazdRWERlS2NnRFk?oc=5",
       "date": "Mon, 21 Dec 2026 22:44:19 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Consumers Energy asks for $216M natural gas rate increase, two months after last request OK'd - Michigan Public",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVJYR1dXNTctQmVRUWp2WXJmNGcyWmNaZ0U0UXNmZG5iUlBLWTVRTGRjR0k4RXZZTTM4eFl4MHJNTGNBU2t0RzBtYkJZckZUZV93T09VUUZoMjRfSFlFQ1RNRXllSXBmbTRZcnN5YV9NWkZnTTVVY2U2V0tEOWpXZjBhblVPMmpCbHlUZVk1Skc5THJqdE9EMUV0Rkc2NUZ1TlRkdGdtQU5xOXBZWXpIb3ZfTzBObE9DdWZmRzFHMUFkaGZHbXZoR2FWMHRHQjYzMmFVUnNtRjN3UFpXSTN5ZFNqWVRDaGpnYmE1aHNzQmd4RTNT?oc=5",
+      "date": "Mon, 21 Dec 2026 23:31:00 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
