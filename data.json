@@ -1,26 +1,26 @@
 {
-  "updated_at": "22.12.2026 22:28 SEČ",
+  "updated_at": "22.12.2026 23:33 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.562,
-  "change_pct": 1.8,
+  "price": 3.539,
+  "change_pct": 1.14,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -30,
+  "score": -42,
   "plan": {
-    "entry": 3.562,
-    "sl": 3.622,
-    "tp1": 3.482,
-    "tp2": 3.422,
+    "entry": 3.539,
+    "sl": 3.602,
+    "tp1": 3.455,
+    "tp2": 3.392,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.570)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.568)."
   },
   "indicators": {
-    "ema20": 3.57,
-    "ema50": 3.571,
-    "ema200": 3.671,
-    "rsi": 49.3,
-    "macd": 0.0117,
-    "atr": 0.04
+    "ema20": 3.568,
+    "ema50": 3.57,
+    "ema200": 3.67,
+    "rsi": 44.7,
+    "macd": 0.0099,
+    "atr": 0.042
   },
   "levels": {
     "r2": 3.621,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.562) je nad D1 EMA50 (3.379)."
+      "text": "Denní trend (D1) je býčí: cena (3.539) je nad D1 EMA50 (3.378)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.570) < EMA50 (3.571)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.568) < EMA50 (3.570)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.671)."
+      "text": "Cena je pod H1 EMA200 (3.670)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (49.3)."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 44.7 – převládá prodejní tlak."
     },
     {
       "type": "bear",
@@ -80,9 +80,9 @@
   "warnings": [],
   "news": [
     {
-      "title": "U.S. Natural Gas Futures Recover Some Ground - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0xiVlZnQnZDSXhkWGhQSE91WXNQdzhGTzh1RW1taTBSeTkxS2JpeURLZWFNRTRhNm1zdmM5cy1HN21zVk8yZFN2R2RSYmJCeWdKMDhjV2tESEhtWGR0S085cXFPRlRfUGdHWGRiZDN6NWhfVW1lYWR4dnN6ckxyeWgtdkVTZl9NcDlPSUVvRmhibFRURmxfQk42em1UczVZS1E?oc=5",
-      "date": "Tue, 22 Dec 2026 14:40:00 GMT",
+      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
+      "date": "Mon, 21 Dec 2026 15:31:21 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,16 +98,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
-      "date": "Mon, 21 Dec 2026 15:31:21 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas Prices Fall as Warmer Forecasts Cut Demand Expectations - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1MxZ2Y3SzdBTm1jYXppVVFGSzdVMWRlQ1BRZUNEMndEdW1ESXRkVGNwVEJqaGdKX2cwdi1uYW1kMkp1WktnZFdJdTVuTWk2bGZ3bDQ5a3BSM2RiV3IzWGR5TDhkLTFhTnBxTENhRXBIcmRpRkI5RC1TSnR5ZXBVMHRJLUw0N0xiVzdwbk9fbWN2ZXNWUGlqeW8xdVVoYU94SXo3VWlTSGJyTDZsVXdCbHlTOThTVkJ4cWc?oc=5",
-      "date": "Tue, 22 Dec 2026 19:46:43 GMT",
+      "date": "Tue, 22 Dec 2026 22:06:05 GMT",
       "sentiment": "BEARISH"
+    },
+    {
+      "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5",
+      "date": "Tue, 22 Dec 2026 12:26:40 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "AG Nessel critical of Consumers Energy's proposed natural gas rate hike - WEMU",
@@ -122,9 +122,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5",
-      "date": "Tue, 22 Dec 2026 12:26:40 GMT",
+      "title": "Natural gas price on Dec 23, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUNDc19DVk9oVVFyNjJiOUpTcHhtRC1zbmlCdFFvb1hleHFTN29fTzl4UUZKYXNIdHIweGdHTUF3QkpVYnNCM2JzSEdkS190TWhrVV94MXY0WmtPcGNHWGp1Z2d3ZzVPWjN2MGVQeFkxZHlITVJkbkR4SkpJUjU2WGlQQ0FHaXZVSkhfbkZFRjlYX3hsb1lMSTMybkhYU0tqVEZlLWtqRzl6US05Wjgyd1VXb2ZZVW1fX1N1MGpJaVNJVWVE?oc=5",
+      "date": "Tue, 22 Dec 2026 10:11:52 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
