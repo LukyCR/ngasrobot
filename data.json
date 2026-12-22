@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 09:52 SEČ",
+  "updated_at": "22.12.2026 10:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.603,
-  "change_pct": 2.97,
+  "price": 3.619,
+  "change_pct": 3.43,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 27,
   "plan": {
-    "entry": 3.603,
+    "entry": 3.619,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
   },
   "indicators": {
-    "ema20": 3.535,
-    "ema50": 3.561,
+    "ema20": 3.543,
+    "ema50": 3.564,
     "ema200": 3.682,
-    "rsi": 64.5,
-    "macd": 0.0138,
-    "atr": 0.038
+    "rsi": 67.3,
+    "macd": 0.0188,
+    "atr": 0.037
   },
   "levels": {
     "r2": 3.621,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.603) je nad D1 EMA50 (3.380)."
+      "text": "Denní trend (D1) je býčí: cena (3.619) je nad D1 EMA50 (3.381)."
     },
     {
       "type": "neutral",
@@ -66,7 +66,7 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 64.5 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 67.3 – zdravé nákupní momentum."
     },
     {
       "type": "bull",
@@ -110,15 +110,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "OPINION: Rep. David Mckinley in Charleston Daily Mail: Encourage natural gas markets here and abroad - House.gov",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JTE9rY1BKN3VSLVVNUXFhUGU0Z0FhSkNIbXdsZk9rZF9STXY2cDNKdjl6al9RUDYzMGY4VEl4TDlxajl5WEZsMjNLTm1wSVUxUGJYQnVTZ3FPNDlrZWQwdzRqYjhFLVhDQnh2NlFEWk5HR2ktXzNPellkdUxSa0U?oc=5",
-      "date": "Sat, 19 Dec 2026 07:24:26 GMT",
+      "title": "Natural Gas Falls 10% Weekly, but Multi-Month Rally Offers Hope - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2VudzNWZ2NZcjMxbTRHdzJEUW1xdll6bHc0dlZWT0F2VWN0dFAxWGxIVngybW93bnRCTjE0cWFrS3pselc1TER3b1ZYN21JdjZhSk0zTGxXZEJJNU5oX3lnYlJ6U05PZEFaNkFQbjB2ZmpZdzFUT2szdmxmYlVLTGdkbU1QR0I1ME50VGd6aDhwRzA?oc=5",
+      "date": "Mon, 21 Dec 2026 12:26:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US Investment Fund to Acquire Colombia’s Largest Natural Gas Distributor - ColombiaOne.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmFTa3FWYnd6a2RDd2VpLTZRVXFqWTUxZ2pQN1lvZ0tiem9uTkdJZkFhUDllYzVVWVluaWtMMFJhOHY5YVlEVHUzN25sdXdZX1lrdjBNX0pEbWZoVVEzREIxYUdNSzFkR1BJekt3YnFmcllDSm83UHNuNy13aTJiRk1XUHZVRnR3bkZGLXhRYWdUVzFVeEhmU05Xa2VfMUNiazdRWERlS2NnRFk?oc=5",
-      "date": "Mon, 21 Dec 2026 22:44:19 GMT",
+      "title": "OPINION: Rep. David Mckinley in Charleston Daily Mail: Encourage natural gas markets here and abroad - House.gov",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JTE9rY1BKN3VSLVVNUXFhUGU0Z0FhSkNIbXdsZk9rZF9STXY2cDNKdjl6al9RUDYzMGY4VEl4TDlxajl5WEZsMjNLTm1wSVUxUGJYQnVTZ3FPNDlrZWQwdzRqYjhFLVhDQnh2NlFEWk5HR2ktXzNPellkdUxSa0U?oc=5",
+      "date": "Sat, 19 Dec 2026 07:24:26 GMT",
       "sentiment": "NEUTRAL"
     },
     {
