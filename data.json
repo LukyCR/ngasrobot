@@ -1,26 +1,26 @@
 {
-  "updated_at": "22.12.2026 19:39 SEČ",
+  "updated_at": "22.12.2026 20:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.578,
-  "change_pct": 2.26,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 0,
+  "price": 3.609,
+  "change_pct": 3.14,
+  "signal": "LONG",
+  "action_cz": "OTEVŘÍT LONG (KOUPIT)",
+  "score": 42,
   "plan": {
-    "entry": 3.578,
-    "sl": 3.438,
-    "tp1": 3.56,
-    "tp2": 3.621,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
+    "entry": 3.609,
+    "sl": 3.545,
+    "tp1": 3.694,
+    "tp2": 3.758,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při retestu EMA20 (3.572)."
   },
   "indicators": {
-    "ema20": 3.566,
-    "ema50": 3.569,
+    "ema20": 3.572,
+    "ema50": 3.572,
     "ema200": 3.673,
-    "rsi": 54.4,
-    "macd": 0.0147,
-    "atr": 0.042
+    "rsi": 60.5,
+    "macd": 0.0171,
+    "atr": 0.043
   },
   "levels": {
     "r2": 3.621,
@@ -54,11 +54,11 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.578) je nad D1 EMA50 (3.379)."
+      "text": "Denní trend (D1) je býčí: cena (3.609) je nad D1 EMA50 (3.381)."
     },
     {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "type": "bull",
+      "text": "Býčí intradenní struktura H1: cena > EMA20 (3.572) > EMA50 (3.572)."
     },
     {
       "type": "bear",
@@ -66,11 +66,11 @@
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 54.4 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 60.5 – zdravé nákupní momentum."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -106,7 +106,7 @@
     {
       "title": "Natural Gas Prices Fall as Warmer Forecasts Cut Demand Expectations - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1MxZ2Y3SzdBTm1jYXppVVFGSzdVMWRlQ1BRZUNEMndEdW1ESXRkVGNwVEJqaGdKX2cwdi1uYW1kMkp1WktnZFdJdTVuTWk2bGZ3bDQ5a3BSM2RiV3IzWGR5TDhkLTFhTnBxTENhRXBIcmRpRkI5RC1TSnR5ZXBVMHRJLUw0N0xiVzdwbk9fbWN2ZXNWUGlqeW8xdVVoYU94SXo3VWlTSGJyTDZsVXdCbHlTOThTVkJ4cWc?oc=5",
-      "date": "Tue, 22 Dec 2026 17:20:37 GMT",
+      "date": "Tue, 22 Dec 2026 16:18:04 GMT",
       "sentiment": "BEARISH"
     },
     {
@@ -116,15 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5",
-      "date": "Tue, 22 Dec 2026 12:26:40 GMT",
+      "title": "Hiawatha Elementary students, staff return after natural gas odor prompts relocation - KGAN",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1lhMFRYZ2l5THlLMGNpMmZFWDRteXlxdEwxbDRVejlqbkZnLXVUZTc2V1FhWENMNUs2UUNYaUxrZXl4U0xoOXlHZ2dLTzZ4SHNMWUxyeHhrY210LVRPWFBXdzU3UkhBUTh3c3JLMTNuZ1p4aWhMZDdHTE5yaEowVVQyZGk2dlFHUkJKWm1fOXd3WnJDTVN1blJ2Y3FSWnBHMmdQOEx6c1hkLTNJa3p0VDhzanJKdw?oc=5",
+      "date": "Tue, 22 Dec 2026 18:56:13 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Dec 23, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUNDc19DVk9oVVFyNjJiOUpTcHhtRC1zbmlCdFFvb1hleHFTN29fTzl4UUZKYXNIdHIweGdHTUF3QkpVYnNCM2JzSEdkS190TWhrVV94MXY0WmtPcGNHWGp1Z2d3ZzVPWjN2MGVQeFkxZHlITVJkbkR4SkpJUjU2WGlQQ0FHaXZVSkhfbkZFRjlYX3hsb1lMSTMybkhYU0tqVEZlLWtqRzl6US05Wjgyd1VXb2ZZVW1fX1N1MGpJaVNJVWVE?oc=5",
-      "date": "Tue, 22 Dec 2026 10:11:52 GMT",
+      "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5",
+      "date": "Tue, 22 Dec 2026 12:26:40 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
