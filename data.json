@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 14:53 SEČ",
+  "updated_at": "22.12.2026 15:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.558,
-  "change_pct": 1.69,
+  "price": 3.577,
+  "change_pct": 2.23,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 0,
+  "score": 15,
   "plan": {
-    "entry": 3.558,
+    "entry": 3.577,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -15,12 +15,12 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
   },
   "indicators": {
-    "ema20": 3.557,
-    "ema50": 3.567,
-    "ema200": 3.678,
-    "rsi": 51.2,
-    "macd": 0.019,
-    "atr": 0.044
+    "ema20": 3.561,
+    "ema50": 3.568,
+    "ema200": 3.677,
+    "rsi": 55.2,
+    "macd": 0.0193,
+    "atr": 0.045
   },
   "levels": {
     "r2": 3.621,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.558) je nad D1 EMA50 (3.379)."
+      "text": "Denní trend (D1) je býčí: cena (3.577) je nad D1 EMA50 (3.379)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.678)."
+      "text": "Cena je pod H1 EMA200 (3.677)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (51.2)."
+      "type": "bull",
+      "text": "RSI (14) na H1 je 55.2 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -88,16 +88,22 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "U.S. Natural Gas Futures Recover Some Ground - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0xiVlZnQnZDSXhkWGhQSE91WXNQdzhGTzh1RW1taTBSeTkxS2JpeURLZWFNRTRhNm1zdmM5cy1HN21zVk8yZFN2R2RSYmJCeWdKMDhjV2tESEhtWGR0S085cXFPRlRfUGdHWGRiZDN6NWhfVW1lYWR4dnN6ckxyeWgtdkVTZl9NcDlPSUVvRmhibFRURmxfQk42em1UczVZS1E?oc=5",
+      "date": "Tue, 22 Dec 2026 14:40:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "AG Nessel critical of Consumers Energy's proposed natural gas rate hike - WEMU",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSE9NTzNFRkdoT1pnQm5xbVNpLU1JNTRIUTQ3V29wRXBMY2ZKU3NtWVFUU3ZPWGl2SHU2aEcxaE42MG90dWsyRjNybUxmSEdDWEx4ZzczdTZNMmhnenVhcU55enZBa3BqUy1vRFlORERteGh5cjVXbmFsQ2dSU1pZSUE2TUU5a3ZlckhYQXdDZ0JrSFJZS0kwODNjYndKa3YwR3hjWWwwRnVEZUhNX0VHaHJaaDlWc28?oc=5",
       "date": "Tue, 22 Dec 2026 11:10:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: February Reversal, January 50-Day Test Defy Warm Forecast - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaW1kdDlBTGxKU3JObWNzazNzeG80ejhRNFZvczlYZlZKdThIYUh4LUU1MGNmZ3cxVTBmNU4yRlFyaTFydVVLRmpUSDljQkhoMFphSl9NUHVIUVM1THM1azUyQ1oyUmF0R0NuQllhaThjNG9aWW8wUXRBNzZRbUFicTlVRWFvUzJEcmFhcXpRanUwLV9aajJBZy1NNHhoOW45S0dZS1FIbXpXZ0cyY2dDTWFLX3dsdWNEQTJnZVc4MEFTdw?oc=5",
-      "date": "Tue, 22 Dec 2026 12:34:44 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural Gas Storage Is 219 Bcf Above the 5-Year Average - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWVoajU5enJqTnBZc3NVajFKcm40am9hQTJTU0JmVUJsTEZadFdFLUdVS3lqSHVqWlpxNEhUZFRNa0NvUWR4ZVZERENJazNTa05UQndfbDVodmpGUUdfWElLeGFSZFRYNkJGc1RueVBXQlc4S09OdHREeTN3bk82UDY2b3MyYW1nM2tocGRqMzFnQVJmLTJOOEc3djY5cEhjWDdaREtHbTg3dw?oc=5",
+      "date": "Tue, 22 Dec 2026 13:27:42 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Natural gas price on Dec 23, 2026 at 5:00 PM EST - Robinhood",
@@ -106,27 +112,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Bears Call Christmas Cold’s Bluff - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXJsRHFnaW9SU1VzWnF1dGJGRFBFaU1vTFJhY3hiaXIzcGRFaTJyRHd1R0p6V01NZ2pLZmQ5eWJoTXVMT2dtTzNXc3RidDc1bGVmSUN1bnNZb3VxanRVWlFsbnphbWg4UHN0Q0ZGbTE4RHUwTGRXMFFXOFp6ZG9KRWptM3Q?oc=5",
-      "date": "Mon, 21 Dec 2026 19:59:52 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
       "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5",
       "date": "Tue, 22 Dec 2026 12:22:30 GMT",
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Natural Gas Futures Bounce Back as Weather Models Turn Colder - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnJhbGxWdmNheGRfZnlTTXRlWmZwYkRjVW9RS2NrMjROaGhjTlZSS0xWdVVZVlhwSThEZHRJY0JyQ3RUaDZFQ1k4WF9vZkVtTFkyU2J6MVlzbXNYLVBKX3F1VTZiQWVOQkdzV3R0WnZ5b3M4T1gycXdVQlJQWU9PVVBZeE5WczQ4M1prMnZ3bXNoLU53czBpUC0wV2xnYl9x?oc=5",
+      "date": "Tue, 22 Dec 2026 13:43:46 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
       "title": "Holiday Natural Gas Safety Starts With a Call to 811 - SanTanValley.com",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcTQ1QXVwM2xhbkx1X0k4QzhLblBUY0JoSmVZRHpVRVh1VTA1aGlrbmJDOHlMNU9ZMUQ2WnpZT2JwdG1HNFpRU0ZDNFFnWDBueThKU1UyNE9LaGdPeUszSHNLMUFuOWVkd1doeHcwZWxvNVh5Um40ZHVualdMLS1mZ2VvaWdTVzI1ajZXLWk4S0JjWmM?oc=5",
       "date": "Tue, 22 Dec 2026 12:00:43 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Energy101: Natural Gas - Department of Energy (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SDFhUG12MldjNy1RdUZyYjNQZUl4bHFIM280Q21Ud1JUb0Y3YkVIc0lVeXdQTG9admFZN0c3Nll6dzJxSmZKTG9KZnYxN3lfOGxGOXF2MngzWUtfN1g2dDUzNElCR2tENUE?oc=5",
-      "date": "Sat, 19 Dec 2026 15:08:34 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
