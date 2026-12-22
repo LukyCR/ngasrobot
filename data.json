@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 11:41 SEČ",
+  "updated_at": "22.12.2026 12:36 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.595,
-  "change_pct": 2.74,
+  "price": 3.598,
+  "change_pct": 2.83,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
   "score": 15,
   "plan": {
-    "entry": 3.595,
+    "entry": 3.598,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -15,11 +15,11 @@
     "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.560) pro Long nebo S1 (3.438) pro Short."
   },
   "indicators": {
-    "ema20": 3.548,
-    "ema50": 3.565,
-    "ema200": 3.681,
-    "rsi": 61.4,
-    "macd": 0.02,
+    "ema20": 3.552,
+    "ema50": 3.566,
+    "ema200": 3.68,
+    "rsi": 61.6,
+    "macd": 0.021,
     "atr": 0.037
   },
   "levels": {
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.595) je nad D1 EMA50 (3.380)."
+      "text": "Denní trend (D1) je býčí: cena (3.598) je nad D1 EMA50 (3.380)."
     },
     {
       "type": "neutral",
@@ -62,11 +62,11 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.681)."
+      "text": "Cena je pod H1 EMA200 (3.680)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 61.4 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 61.6 – zdravé nákupní momentum."
     },
     {
       "type": "neutral",
@@ -98,6 +98,12 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "AG Nessel critical of Consumers Energy's proposed natural gas rate hike - WEMU",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSE9NTzNFRkdoT1pnQm5xbVNpLU1JNTRIUTQ3V29wRXBMY2ZKU3NtWVFUU3ZPWGl2SHU2aEcxaE42MG90dWsyRjNybUxmSEdDWEx4ZzczdTZNMmhnenVhcU55enZBa3BqUy1vRFlORERteGh5cjVXbmFsQ2dSU1pZSUE2TUU5a3ZlckhYQXdDZ0JrSFJZS0kwODNjYndKa3YwR3hjWWwwRnVEZUhNX0VHaHJaaDlWc28?oc=5",
+      "date": "Tue, 22 Dec 2026 11:10:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "Natural Gas Bears Call Christmas Cold’s Bluff - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXJsRHFnaW9SU1VzWnF1dGJGRFBFaU1vTFJhY3hiaXIzcGRFaTJyRHd1R0p6V01NZ2pLZmQ5eWJoTXVMT2dtTzNXc3RidDc1bGVmSUN1bnNZb3VxanRVWlFsbnphbWg4UHN0Q0ZGbTE4RHUwTGRXMFFXOFp6ZG9KRWptM3Q?oc=5",
       "date": "Mon, 21 Dec 2026 19:59:52 GMT",
@@ -119,12 +125,6 @@
       "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - PBS",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGVwdVBXbWFwb2JyRkNSZlNjUUdlaE5MSHZLSGdCT3ZBcU5KU1Q3YzRzSzJ2NDNpaVFMWXQ0T0NlaXUyZmt2SV9zWXh3XzE1cWROMVMtOUJ3a0F5U0w5Nkg3YTIzUE9ENjAwbE4wb0xJa1B6VGlFaHdEUmpUQXpNS0UyaGpYZFZKWmxFTUZhTTNnWmRfcS03QzY5OTdYZk51X2xVWVBoUnJhSm1Rb1VtbkQteDV1cEhacFF6MVJVYkx6d2lGQzUwaS0yZHk?oc=5",
       "date": "Fri, 18 Dec 2026 16:31:05 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US Investment Fund to Acquire Colombia’s Largest Natural Gas Distributor - ColombiaOne.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmFTa3FWYnd6a2RDd2VpLTZRVXFqWTUxZ2pQN1lvZ0tiem9uTkdJZkFhUDllYzVVWVluaWtMMFJhOHY5YVlEVHUzN25sdXdZX1lrdjBNX0pEbWZoVVEzREIxYUdNSzFkR1BJekt3YnFmcllDSm83UHNuNy13aTJiRk1XUHZVRnR3bkZGLXhRYWdUVzFVeEhmU05Xa2VfMUNiazdRWERlS2NnRFk?oc=5",
-      "date": "Mon, 21 Dec 2026 22:44:19 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
