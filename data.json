@@ -1,13 +1,13 @@
 {
-  "updated_at": "22.12.2026 18:37 SEČ",
+  "updated_at": "22.12.2026 19:39 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.591,
-  "change_pct": 2.63,
+  "price": 3.578,
+  "change_pct": 2.26,
   "signal": "NEUTRAL",
   "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": 12,
+  "score": 0,
   "plan": {
-    "entry": 3.591,
+    "entry": 3.578,
     "sl": 3.438,
     "tp1": 3.56,
     "tp2": 3.621,
@@ -16,11 +16,11 @@
   },
   "indicators": {
     "ema20": 3.566,
-    "ema50": 3.57,
-    "ema200": 3.674,
-    "rsi": 56.9,
-    "macd": 0.0169,
-    "atr": 0.043
+    "ema50": 3.569,
+    "ema200": 3.673,
+    "rsi": 54.4,
+    "macd": 0.0147,
+    "atr": 0.042
   },
   "levels": {
     "r2": 3.621,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.591) je nad D1 EMA50 (3.380)."
+      "text": "Denní trend (D1) je býčí: cena (3.578) je nad D1 EMA50 (3.379)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.674)."
+      "text": "Cena je pod H1 EMA200 (3.673)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) na H1 je 56.9 – zdravé nákupní momentum."
+      "text": "RSI (14) na H1 je 54.4 – zdravé nákupní momentum."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -92,6 +92,12 @@
       "sentiment": "BULLISH"
     },
     {
+      "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant - Inside Climate News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkJOWGFHamJtdkhDcmc3YzFBM1JJTWRvYlBKZ3FraWJCZk42MThhcHNVYTFiTGgwei05dlhFT2s3ZVczbWVJS09HMGxhdGFzLTYzSm11TVo3T0hKR1RwbUc4QTFueUdEOFRRZzlEWWVQdVczbmtiVkxIOG95YzVKZ1NYSFZTbEJiV2lYSw?oc=5",
+      "date": "Tue, 22 Dec 2026 16:35:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
       "date": "Mon, 21 Dec 2026 15:31:21 GMT",
@@ -107,12 +113,6 @@
       "title": "AG Nessel critical of Consumers Energy's proposed natural gas rate hike - WEMU",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSE9NTzNFRkdoT1pnQm5xbVNpLU1JNTRIUTQ3V29wRXBMY2ZKU3NtWVFUU3ZPWGl2SHU2aEcxaE42MG90dWsyRjNybUxmSEdDWEx4ZzczdTZNMmhnenVhcU55enZBa3BqUy1vRFlORERteGh5cjVXbmFsQ2dSU1pZSUE2TUU5a3ZlckhYQXdDZ0JrSFJZS0kwODNjYndKa3YwR3hjWWwwRnVEZUhNX0VHaHJaaDlWc28?oc=5",
       "date": "Tue, 22 Dec 2026 11:10:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant - Inside Climate News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkJOWGFHamJtdkhDcmc3YzFBM1JJTWRvYlBKZ3FraWJCZk42MThhcHNVYTFiTGgwei05dlhFT2s3ZVczbWVJS09HMGxhdGFzLTYzSm11TVo3T0hKR1RwbUc4QTFueUdEOFRRZzlEWWVQdVczbmtiVkxIOG95YzVKZ1NYSFZTbEJiV2lYSw?oc=5",
-      "date": "Tue, 22 Dec 2026 16:35:45 GMT",
       "sentiment": "NEUTRAL"
     },
     {
