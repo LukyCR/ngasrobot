@@ -1,26 +1,26 @@
 {
-  "updated_at": "23.12.2026 19:45 SEČ",
+  "updated_at": "24.12.2026 00:40 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.156,
-  "change_pct": -11.82,
+  "price": 3.19,
+  "change_pct": -10.87,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -52,
+  "score": -42,
   "plan": {
-    "entry": 3.156,
-    "sl": 3.226,
-    "tp1": 3.063,
-    "tp2": 2.993,
+    "entry": 3.19,
+    "sl": 3.249,
+    "tp1": 3.111,
+    "tp2": 3.051,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.297)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.261)."
   },
   "indicators": {
-    "ema20": 3.297,
-    "ema50": 3.421,
-    "ema200": 3.608,
-    "rsi": 20.6,
-    "macd": -0.1014,
-    "atr": 0.047
+    "ema20": 3.261,
+    "ema50": 3.386,
+    "ema200": 3.591,
+    "rsi": 29.6,
+    "macd": -0.0846,
+    "atr": 0.04
   },
   "levels": {
     "r2": 3.742,
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (3.156) je pod D1 EMA50 (3.371)."
+      "text": "Denní trend (D1) je medvědí: cena (3.190) je pod D1 EMA50 (3.372)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.297) < EMA50 (3.421)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.261) < EMA50 (3.386)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.608)."
-    },
-    {
-      "type": "bull",
-      "text": "RSI (14) je přeprodané (20.6) – šance na odraz nahoru."
+      "text": "Cena je pod H1 EMA200 (3.591)."
     },
     {
       "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "text": "RSI (14) na H1 je neutrální (29.6)."
+    },
+    {
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -80,9 +80,21 @@
   "warnings": [],
   "news": [
     {
-      "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVNPTWpqNzMycWhZZFZoX2I2NXN5YTllOGVxaHBtM1djNWdCV01uMndWdEduMTlxTFpuVHhvd1AxeFFjSzhtUGZYcVhzcDZTNWx3eUo2elM5bi1oVGVoMTNSb3dDclN5SzJXaEF4N0FrYlFwQjBrQmp0Mmg3SjhlX1pCWHRxZXdMbGEyWVBPU3Zzb3Zqc09Mb0E2S0dEdnFqT045WHdDWklLbEdx?oc=5",
-      "date": "Wed, 23 Dec 2026 14:20:00 GMT",
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Mon, 21 Dec 2026 13:05:56 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Traders Ride Brakes After In-Line Storage Print, Keep Natural Gas Futures in Check - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0Q5RlRjb1UyVDNNUTNVbGwyYlFKc2UxTUN4bmRrLUlQQjR4QTVvSVVKb0huYkdSbm05SVdNNEt6S1lrZm1wUVNVRGpyaGtQN05lbHBjbTFNck9IdHZZdzJwWmhNa3dnZE9INTBOd3g2WnFMYXU4QXJMUjZvUU5UdU5hSkxHN29YMlVnTC1ydmFwWmxOYmtwUUJXN2szV1Y3RzJpQTlpZGtsRVVhRVV1MkVCZno1QQ?oc=5",
+      "date": "Wed, 23 Dec 2026 18:17:29 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "First Hill residents asked to shelter-in-place due to natural gas leak - FOX 13 Seattle",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zdXZZOG80cENjb282dHQ3cnYwUmUybmNYRFJCMnFPajU1YXkwSFVqU0JIU1Y2SEtFUmZHa29jR2tqTzVtaTI1alNxZ0VHdG1YMW9zTVIzRkVtVTJZYTBMQlBxSU1fN3h2T0RVX1l3?oc=5",
+      "date": "Wed, 23 Dec 2026 18:53:01 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -98,33 +110,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWlDVzRXQ0RqTUlPdlcyaFMzOGJ1S3NXUFBwd3l6WVQtbFVPVG5VMENzZmxxWFRKY3hyNnVtM040MW1IOFphbktPaDdSaEt6ZUdFMFQyVnlPRkJiRkd3TVlqRHZETlRkRVVjMDZ6TkVWNXEzeDlYSmQ2QlZQUXhKT0JuTHRucnk1MjJIYkg4cXdSTFpqLUNOWW5VeURNeXBad1VsYVNkUkM?oc=5",
-      "date": "Wed, 23 Dec 2026 16:54:51 GMT",
+      "title": "Major natural gas leak in the First Hill neighborhood - Seattle.gov",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGRJMFUtdFF5dkZNUFFPSVdYQURjcjV0RXFXZnFycXJ6Zktna1FBZENfeDF3OGh6TTFMMEtKcU9IWWJpbzFzLTRTMmdKdjdZWW9TbDhJeGJkdUp1N1ZZZEpQekc2TWNyT19UTWptdi0zbWRSd3ZRTEtnSmV4SXViOXpIUkhETlBmRko3SXFZTWN5ODZ6RksxQ1Z3?oc=5",
+      "date": "Wed, 23 Dec 2026 22:03:40 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Seattle Fire evacuates buildings after natural gas leak near First Hill hospital - KIRO 7 News Seattle",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbVRqajY4QzR0SHlMeHY0cUZsaDBBN0s5LVcwVTNWUkM0dE9UX01hZEJLWk55VkJYVW1LYklnazZBSU9RS01GbDBZZm5ZR2VsREhMLWVndGtxZFVSTDJmQXZ1NHVRYVNFM0xjb0lEdHZzSGxnUGVRM05WcC1jV0J0bVNUNTNiNmtKTGxHOHh6NV9FdG5MWHVJa3RmbFNsMVhyLWRXUThxNmVsT1M0UDFiRXBzUGRGMTdhTnF5QlZrMHJCRGhIclBBZGlTUnBZNzNzcldSeW1VZmHSAewBQVVfeXFMUFhWa1U1TFhOMHRWTWw4Z0FYcHZLVVZuX0ZzQkpyaGxfMlA1bm5mWHJZYktWbV9zM2lVSjhzdUQtQmstRF9PUjhMTWZqUTRsb0dzZnVpQThmWWZNUzlfZ2xFX2tiYUxZVlhTUkxHazYyNDFMbXlpUFJUNmJZQ1RIQmt1Z3Q2cmJwTFhJME5BVGdOTFRvUUNWWWJ1ZnQ4eHRJR3lGSVQwZXFkUDR2b1llVkg1ZmpvcnI0TklIaTFKd1B0Wk04cmJOdlpQVGRyclYwQUYyMlh2dC1QRi16UERrdGlfZ3EzTVRvM2FSZFM?oc=5",
-      "date": "Wed, 23 Dec 2026 18:14:32 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Natural Gas: EIA Report Due as 219 Bcf Surplus Looms - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa01ONjVuRkdROGVsYVRQcGk5SkhKMlBRQ2tFVVRkX0J1ZUtYV3VmNmI5QmNRQlJqbG9BMThwQWFHTUFjOFQzRV9sYWVjSHVVVmdISEFEdURQcGxNMGdyU1RYRXZHZkduTUJTOHl4bTlYQmpZd0h4Y1hSX3BuVy1WWGhtNHFPZ3BLZk9JakUyTFd2NWJvS1RyTFlUY2RVcDNZNThwXw?oc=5",
-      "date": "Wed, 23 Dec 2026 13:52:35 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Seattle Fire responds to natural gas leak near Swedish First Hill construction site - CHS Capitol Hill Seattle",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkk5cGx3bTFCSy1SVGRja2RvLU5ZRjd6M0ZFejk4ZE9OZVkxWDg5N29CME1lYjVvRFJBa0VQMlRpWXRtUS1odld6eDN2N1F5d01QVG4yUTcyQ2gzTXRoYjBZMjZZeTFDbmowOUc4LXMyZVg3bW1vRVkwMHdtVVNQVG9WZUtIR0F5X1RhWTVNeEp6Ui1vS09zTmJQRjNiWFZQdk9XQl9aUHZrLXRCckxSaUlUX3kxV3ZvMWh0OVhPSUFFUkExTWdHaDMyVHI?oc=5",
-      "date": "Wed, 23 Dec 2026 18:23:01 GMT",
+      "title": "Natural Gas Price Forecast: Key Support Holds as Recovery Takes Shape - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmVlcmRsTUJROWl4cWNRT0IzYm1lZ0tsZ3NwV1dfLTZiN29RMnFqZGsxbm1BanFkeDRPVjM4bU92dHBwVEpSanh6SWlyMXd6Q0hvLWxRWjZYWVBfTS1oMVBTY3dGc0RNdGg0Z0dBSlpHSWtGc1RweHotSFdyelVKQ3hlVEVRSlpBczltOFM1TGVQV1NMS0FiNFhoMWNUOGtTZS1DZ2dBdDlwdDdGZTZyeG5kSmJRUHdtQ2pz?oc=5",
+      "date": "Wed, 23 Dec 2026 22:01:41 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "GF Mayor Bochenski to lobby the Legislature for natural gas pipeline funding & more money for a Youth Assessment Center - The Mighty 790 KFGO",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTVVXTW9aT3VpSWVkdW9PblZXXzJZa1JSZXk2MF9fb013YjFRSGVMaXpfVVNnUUJYYTVTcDBQMDk4eG1fZ01XN3FFVlpyaWhaQXVTcVNWRUl4R1hWZFFoYnhWVGs3UVpCSGhjSGt6d0R4X3ktU21lWUl4SWE0TXcwQU5wNWQxaVpKUWp3QXd1Zzc4YkR0MXljdUJwTFFtVkhNVjdEbTVkVUg0S3I1TjZ3d3RmU3VRZENia2dSbkRqaXB5bUpJSnVKNHAxb2ZkUzNqb3MzUl9DcVJvcnM?oc=5",
-      "date": "Wed, 23 Dec 2026 17:32:44 GMT",
+      "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
+      "date": "Wed, 23 Dec 2026 23:18:45 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
