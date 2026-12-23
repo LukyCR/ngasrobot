@@ -1,26 +1,26 @@
 {
-  "updated_at": "23.12.2026 12:13 SEČ",
+  "updated_at": "23.12.2026 19:45 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.183,
-  "change_pct": -11.06,
+  "price": 3.156,
+  "change_pct": -11.82,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
   "score": -52,
   "plan": {
-    "entry": 3.183,
-    "sl": 3.26,
-    "tp1": 3.08,
-    "tp2": 3.003,
+    "entry": 3.156,
+    "sl": 3.226,
+    "tp1": 3.063,
+    "tp2": 2.993,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.422)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.297)."
   },
   "indicators": {
-    "ema20": 3.422,
-    "ema50": 3.5,
-    "ema200": 3.639,
-    "rsi": 18.9,
-    "macd": -0.0855,
-    "atr": 0.051
+    "ema20": 3.297,
+    "ema50": 3.421,
+    "ema200": 3.608,
+    "rsi": 20.6,
+    "macd": -0.1014,
+    "atr": 0.047
   },
   "levels": {
     "r2": 3.742,
@@ -41,44 +41,50 @@
   },
   "eia": {
     "available": true,
-    "report_date": "December 11, 2026",
-    "total_bcf": 3756,
-    "weekly_change_text": "-55 Bcf (čerpání)",
-    "weekly_change_bcf": -55,
-    "vs_5y_text": "+219 Bcf nad 5Y průměrem (Přebytek)",
-    "vs_ly_text": "+153 Bcf oproti loňsku",
+    "report_date": "December 18, 2026",
+    "total_bcf": 3655,
+    "weekly_change_text": "-101 Bcf (čerpání)",
+    "weekly_change_bcf": -101,
+    "vs_5y_text": "+227 Bcf nad 5Y průměrem (Přebytek)",
+    "vs_ly_text": "+218 Bcf oproti loňsku",
     "bias": "BEARISH",
     "score_impact": -8,
-    "summary": "Zásoby k December 11, 2026: 3756 Bcf | Týdenní změna: -55 Bcf (čerpání) | +219 Bcf nad 5Y průměrem (Přebytek)."
+    "summary": "Zásoby k December 18, 2026: 3655 Bcf | Týdenní změna: -101 Bcf (čerpání) | +227 Bcf nad 5Y průměrem (Přebytek)."
   },
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (3.183) je pod D1 EMA50 (3.372)."
+      "text": "Denní trend (D1) je medvědí: cena (3.156) je pod D1 EMA50 (3.371)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.422) < EMA50 (3.500)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.297) < EMA50 (3.421)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.639)."
+      "text": "Cena je pod H1 EMA200 (3.608)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (18.9) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (20.6) – šance na odraz nahoru."
+    },
+    {
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
-    },
-    {
-      "type": "bear",
-      "text": "Zásoby EIA: +219 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
+      "text": "Zásoby EIA: +227 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
   "warnings": [],
   "news": [
+    {
+      "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVNPTWpqNzMycWhZZFZoX2I2NXN5YTllOGVxaHBtM1djNWdCV01uMndWdEduMTlxTFpuVHhvd1AxeFFjSzhtUGZYcVhzcDZTNWx3eUo2elM5bi1oVGVoMTNSb3dDclN5SzJXaEF4N0FrYlFwQjBrQmp0Mmg3SjhlX1pCWHRxZXdMbGEyWVBPU3Zzb3Zqc09Mb0E2S0dEdnFqT045WHdDWklLbEdx?oc=5",
+      "date": "Wed, 23 Dec 2026 14:20:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "FERC taking public comments for Bakken East natural gas pipeline - North Dakota Monitor",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWZuSkJGZmtSdTlPTGtCYzZtaTc1bS1XSHVvTnhoRkU4R240S3FoenQzZFUtOWRVS3VCZEZybVFvXzlEeHhkUDB5allCeGlRdWNlYlNkR1hrbU9FMXJMbURTUWF5Mzl4b05EekZLYVRzWWo2bjJXOU40UWE0czRZMExHejdyX1lCU0F1YWR0WkhmU2F4TFo1MkxlZy1YZ2dEbFlUcHlxVHZSU3c?oc=5",
@@ -92,39 +98,33 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Colder Forecast Fails to Hold Buyers Ahead of EIA Report - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaWg4ak8xNHBuZ1cxLWdiMVhMOG5LN3pjSmlmVVg0OWlCWWhGd1pueEdBY19reTdxOE82OXpjLXplUXRUMTltcnRYaXF0RW85Mi1YVGFtdnc1dk9xRlFTVXZzNHNXc2t3a1NwWVZIUzhzLVNzRjhLUVhLZF9FMkcxcGhEcXl6eVpheWFSSVNHZDVFdDVTS3NpRE5kbnpQLUU3OWxVQWZwbTRsOXEzQUhSUzVfT0xzLUJ4MkxxSUhTQWo5QQ?oc=5",
-      "date": "Wed, 23 Dec 2026 10:04:50 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural gas price on Dec 24, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUhScU5KX3c0V0R6WTRFQlduNnJKSGV3dTE4WlRQVi1PbFd1ak5WRnE2T3lzTUJWQTUwVmItZmphT0t3YkZadDRwaTluU2c5WlBuNkRCUWJ3bi1xcHBfc1E0SUhNOE05aXdCbEstSlpVTjBlUHZXU1VhT0c1MzZMQldYQjBudmxDOXMtSUJyT3ZwRjZZQUZGTlVtZ3I0aFFOTXhUZ3FzdDBMTm80MnV3QTVPcFNRelRodllqWTNYYkJYc3JlY1dkRF92czVIeWZT?oc=5",
-      "date": "Wed, 23 Dec 2026 10:12:25 GMT",
+      "title": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWlDVzRXQ0RqTUlPdlcyaFMzOGJ1S3NXUFBwd3l6WVQtbFVPVG5VMENzZmxxWFRKY3hyNnVtM040MW1IOFphbktPaDdSaEt6ZUdFMFQyVnlPRkJiRkd3TVlqRHZETlRkRVVjMDZ6TkVWNXEzeDlYSmQ2QlZQUXhKT0JuTHRucnk1MjJIYkg4cXdSTFpqLUNOWW5VeURNeXBad1VsYVNkUkM?oc=5",
+      "date": "Wed, 23 Dec 2026 16:54:51 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "FERC approves natural gas pipeline projects - World Pipelines",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUno3eTNtTFFLVWtVVFFqX1VoX0ZZSmZ1RTZPZHRpdTlRb2dQUy1LMURoSFlpdW1DalZGOXhlb05wRzNnNDhReExEVXhRMDR2aDNxdXk4NFVvQmlRLURiMEhKY0lSTHdmcS1jSnVxSVdnZ0M5U3NUZnRJbDhZME5DZmpfS3RnYXlkTi1UZ045TFhES0diRUtBekpUemV6TmM?oc=5",
-      "date": "Wed, 23 Dec 2026 09:05:09 GMT",
+      "title": "Seattle Fire evacuates buildings after natural gas leak near First Hill hospital - KIRO 7 News Seattle",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbVRqajY4QzR0SHlMeHY0cUZsaDBBN0s5LVcwVTNWUkM0dE9UX01hZEJLWk55VkJYVW1LYklnazZBSU9RS01GbDBZZm5ZR2VsREhMLWVndGtxZFVSTDJmQXZ1NHVRYVNFM0xjb0lEdHZzSGxnUGVRM05WcC1jV0J0bVNUNTNiNmtKTGxHOHh6NV9FdG5MWHVJa3RmbFNsMVhyLWRXUThxNmVsT1M0UDFiRXBzUGRGMTdhTnF5QlZrMHJCRGhIclBBZGlTUnBZNzNzcldSeW1VZmHSAewBQVVfeXFMUFhWa1U1TFhOMHRWTWw4Z0FYcHZLVVZuX0ZzQkpyaGxfMlA1bm5mWHJZYktWbV9zM2lVSjhzdUQtQmstRF9PUjhMTWZqUTRsb0dzZnVpQThmWWZNUzlfZ2xFX2tiYUxZVlhTUkxHazYyNDFMbXlpUFJUNmJZQ1RIQmt1Z3Q2cmJwTFhJME5BVGdOTFRvUUNWWWJ1ZnQ4eHRJR3lGSVQwZXFkUDR2b1llVkg1ZmpvcnI0TklIaTFKd1B0Wk04cmJOdlpQVGRyclYwQUYyMlh2dC1QRi16UERrdGlfZ3EzTVRvM2FSZFM?oc=5",
+      "date": "Wed, 23 Dec 2026 18:14:32 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Natural Gas: EIA Report Due as 219 Bcf Surplus Looms - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa01ONjVuRkdROGVsYVRQcGk5SkhKMlBRQ2tFVVRkX0J1ZUtYV3VmNmI5QmNRQlJqbG9BMThwQWFHTUFjOFQzRV9sYWVjSHVVVmdISEFEdURQcGxNMGdyU1RYRXZHZkduTUJTOHl4bTlYQmpZd0h4Y1hSX3BuVy1WWGhtNHFPZ3BLZk9JakUyTFd2NWJvS1RyTFlUY2RVcDNZNThwXw?oc=5",
+      "date": "Wed, 23 Dec 2026 13:52:35 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Seattle Fire responds to natural gas leak near Swedish First Hill construction site - CHS Capitol Hill Seattle",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkk5cGx3bTFCSy1SVGRja2RvLU5ZRjd6M0ZFejk4ZE9OZVkxWDg5N29CME1lYjVvRFJBa0VQMlRpWXRtUS1odld6eDN2N1F5d01QVG4yUTcyQ2gzTXRoYjBZMjZZeTFDbmowOUc4LXMyZVg3bW1vRVkwMHdtVVNQVG9WZUtIR0F5X1RhWTVNeEp6Ui1vS09zTmJQRjNiWFZQdk9XQl9aUHZrLXRCckxSaUlUX3kxV3ZvMWh0OVhPSUFFUkExTWdHaDMyVHI?oc=5",
+      "date": "Wed, 23 Dec 2026 18:23:01 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Futures Bounce Back as Weather Models Turn Colder - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2FCWTZiRmxkNU5LaEVrV01qd0c2c0JHS0ptS3NfS2MwWDF3ZGZrMHo3RHltUWxwdGxPcFpZd2UyUlNVVDlWckYtQnBNWklyZE5PQmdTSGpOSTd0U2NLdnEwRF9HZFVQV1RFV2Q0Q2tJUFVpUnJOQ1FtdU4yNVVYci1ndW9BVFM3ZVNvVi15UXdSZkhSYTdXVndEWQ?oc=5",
-      "date": "Tue, 22 Dec 2026 13:43:46 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Muscatine's first natural gas power plant faces nearly $29 million budget increase - WQAD",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPU28yX0xCekhEVWk0bnc3V3Iyc2FQMVVSNVpvZmN5cDNjaE51WjZSQ21hVXZHX0dvWk1lOFc3eklBM0lXb2d0RjFQNDVpZFYzX1g1eTFWOGZUc2VOUW1iazVvQkZfTEw1S0s2RXItSVBJT1lxOTB3d2I4M21SZmJteVEyakdndmVnZHFtSWpWWXhBckFqZkJPMkRld1RVNjB1UkFZY09CVHRWanhIckdydHRvYUNlTlJ3dXA2Qk00UF9DRkcwVGgyRmNnc3hIdjkybTFHM0Z2MG9oV0x1X1RzMkY3RTBqSC15S2hUWWJyWVRUeGQ0NjlGWWJxUy1qblVqX05wdzBnRnhPN3RQVzA5a3Z6Rjg?oc=5",
-      "date": "Tue, 22 Dec 2026 21:06:13 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant - Inside Climate News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkJOWGFHamJtdkhDcmc3YzFBM1JJTWRvYlBKZ3FraWJCZk42MThhcHNVYTFiTGgwei05dlhFT2s3ZVczbWVJS09HMGxhdGFzLTYzSm11TVo3T0hKR1RwbUc4QTFueUdEOFRRZzlEWWVQdVczbmtiVkxIOG95YzVKZ1NYSFZTbEJiV2lYSw?oc=5",
-      "date": "Tue, 22 Dec 2026 16:35:45 GMT",
+      "title": "GF Mayor Bochenski to lobby the Legislature for natural gas pipeline funding & more money for a Youth Assessment Center - The Mighty 790 KFGO",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTVVXTW9aT3VpSWVkdW9PblZXXzJZa1JSZXk2MF9fb013YjFRSGVMaXpfVVNnUUJYYTVTcDBQMDk4eG1fZ01XN3FFVlpyaWhaQXVTcVNWRUl4R1hWZFFoYnhWVGs3UVpCSGhjSGt6d0R4X3ktU21lWUl4SWE0TXcwQU5wNWQxaVpKUWp3QXd1Zzc4YkR0MXljdUJwTFFtVkhNVjdEbTVkVUg0S3I1TjZ3d3RmU3VRZENia2dSbkRqaXB5bUpJSnVKNHAxb2ZkUzNqb3MzUl9DcVJvcnM?oc=5",
+      "date": "Wed, 23 Dec 2026 17:32:44 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
