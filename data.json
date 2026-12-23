@@ -1,33 +1,33 @@
 {
-  "updated_at": "23.12.2026 04:08 SEČ",
+  "updated_at": "23.12.2026 12:13 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.511,
-  "change_pct": 0.34,
+  "price": 3.183,
+  "change_pct": -11.06,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -39,
+  "score": -52,
   "plan": {
-    "entry": 3.511,
-    "sl": 3.572,
-    "tp1": 3.43,
-    "tp2": 3.369,
+    "entry": 3.183,
+    "sl": 3.26,
+    "tp1": 3.08,
+    "tp2": 3.003,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.549)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.422)."
   },
   "indicators": {
-    "ema20": 3.549,
-    "ema50": 3.561,
-    "ema200": 3.664,
-    "rsi": 41.9,
-    "macd": -0.0064,
-    "atr": 0.041
+    "ema20": 3.422,
+    "ema50": 3.5,
+    "ema200": 3.639,
+    "rsi": 18.9,
+    "macd": -0.0855,
+    "atr": 0.051
   },
   "levels": {
-    "r2": 3.621,
-    "r1": 3.56,
-    "pivot": 3.499,
-    "s1": 3.438,
-    "s2": 3.377
+    "r2": 3.742,
+    "r1": 3.661,
+    "pivot": 3.572,
+    "s1": 3.491,
+    "s2": 3.402
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -53,20 +53,20 @@
   },
   "reasons": [
     {
+      "type": "bear",
+      "text": "Denní trend (D1) je medvědí: cena (3.183) je pod D1 EMA50 (3.372)."
+    },
+    {
+      "type": "bear",
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.422) < EMA50 (3.500)."
+    },
+    {
+      "type": "bear",
+      "text": "Cena je pod H1 EMA200 (3.639)."
+    },
+    {
       "type": "bull",
-      "text": "Denní trend (D1) je býčí: cena (3.511) je nad D1 EMA50 (3.377)."
-    },
-    {
-      "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.549) < EMA50 (3.561)."
-    },
-    {
-      "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.664)."
-    },
-    {
-      "type": "bear",
-      "text": "RSI (14) na H1 je 41.9 – převládá prodejní tlak."
+      "text": "RSI (14) je přeprodané (18.9) – šance na odraz nahoru."
     },
     {
       "type": "bear",
@@ -80,15 +80,33 @@
   "warnings": [],
   "news": [
     {
+      "title": "FERC taking public comments for Bakken East natural gas pipeline - North Dakota Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWZuSkJGZmtSdTlPTGtCYzZtaTc1bS1XSHVvTnhoRkU4R240S3FoenQzZFUtOWRVS3VCZEZybVFvXzlEeHhkUDB5allCeGlRdWNlYlNkR1hrbU9FMXJMbURTUWF5Mzl4b05EekZLYVRzWWo2bjJXOU40UWE0czRZMExHejdyX1lCU0F1YWR0WkhmU2F4TFo1MkxlZy1YZ2dEbFlUcHlxVHZSU3c?oc=5",
+      "date": "Wed, 23 Dec 2026 11:07:15 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
       "date": "Mon, 21 Dec 2026 15:31:21 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: 200-Day Support Sparks Recovery - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEllVjIzZFp3VHlFOUd1SnR2VF84dEZwTFEwV0tRSHd5WXQ5cWFreUNXN1drTnZETkN1dk1tdTlqSjFmXzR2RzVBSlhzY1U1b0JFVlhlRmJYVUdvTGF4dU51ejllSHlxX0Q2dWFyWXhjOGZqdWhlZnFEUjkybk00eXBoZ2pLVDZBNDg2X0RyY0NVQmN3Mld0aVRWbHBxZnpRanRLSVR3T2wxdE01T3c?oc=5",
-      "date": "Wed, 23 Dec 2026 01:56:48 GMT",
+      "title": "Natural Gas News: Colder Forecast Fails to Hold Buyers Ahead of EIA Report - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaWg4ak8xNHBuZ1cxLWdiMVhMOG5LN3pjSmlmVVg0OWlCWWhGd1pueEdBY19reTdxOE82OXpjLXplUXRUMTltcnRYaXF0RW85Mi1YVGFtdnc1dk9xRlFTVXZzNHNXc2t3a1NwWVZIUzhzLVNzRjhLUVhLZF9FMkcxcGhEcXl6eVpheWFSSVNHZDVFdDVTS3NpRE5kbnpQLUU3OWxVQWZwbTRsOXEzQUhSUzVfT0xzLUJ4MkxxSUhTQWo5QQ?oc=5",
+      "date": "Wed, 23 Dec 2026 10:04:50 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural gas price on Dec 24, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUhScU5KX3c0V0R6WTRFQlduNnJKSGV3dTE4WlRQVi1PbFd1ak5WRnE2T3lzTUJWQTUwVmItZmphT0t3YkZadDRwaTluU2c5WlBuNkRCUWJ3bi1xcHBfc1E0SUhNOE05aXdCbEstSlpVTjBlUHZXU1VhT0c1MzZMQldYQjBudmxDOXMtSUJyT3ZwRjZZQUZGTlVtZ3I0aFFOTXhUZ3FzdDBMTm80MnV3QTVPcFNRelRodllqWTNYYkJYc3JlY1dkRF92czVIeWZT?oc=5",
+      "date": "Wed, 23 Dec 2026 10:12:25 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "FERC approves natural gas pipeline projects - World Pipelines",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUno3eTNtTFFLVWtVVFFqX1VoX0ZZSmZ1RTZPZHRpdTlRb2dQUy1LMURoSFlpdW1DalZGOXhlb05wRzNnNDhReExEVXhRMDR2aDNxdXk4NFVvQmlRLURiMEhKY0lSTHdmcS1jSnVxSVdnZ0M5U3NUZnRJbDhZME5DZmpfS3RnYXlkTi1UZ045TFhES0diRUtBekpUemV6TmM?oc=5",
+      "date": "Wed, 23 Dec 2026 09:05:09 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -107,24 +125,6 @@
       "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant - Inside Climate News",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkJOWGFHamJtdkhDcmc3YzFBM1JJTWRvYlBKZ3FraWJCZk42MThhcHNVYTFiTGgwei05dlhFT2s3ZVczbWVJS09HMGxhdGFzLTYzSm11TVo3T0hKR1RwbUc4QTFueUdEOFRRZzlEWWVQdVczbmtiVkxIOG95YzVKZ1NYSFZTbEJiV2lYSw?oc=5",
       "date": "Tue, 22 Dec 2026 16:35:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5",
-      "date": "Tue, 22 Dec 2026 12:26:40 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "AG Nessel critical of Consumers Energy's proposed natural gas rate hike - WEMU",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSE9NTzNFRkdoT1pnQm5xbVNpLU1JNTRIUTQ3V29wRXBMY2ZKU3NtWVFUU3ZPWGl2SHU2aEcxaE42MG90dWsyRjNybUxmSEdDWEx4ZzczdTZNMmhnenVhcU55enZBa3BqUy1vRFlORERteGh5cjVXbmFsQ2dSU1pZSUE2TUU5a3ZlckhYQXdDZ0JrSFJZS0kwODNjYndKa3YwR3hjWWwwRnVEZUhNX0VHaHJaaDlWc28?oc=5",
-      "date": "Tue, 22 Dec 2026 11:10:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Hiawatha Elementary students, staff return after natural gas odor prompts relocation - KGAN",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1lhMFRYZ2l5THlLMGNpMmZFWDRteXlxdEwxbDRVejlqbkZnLXVUZTc2V1FhWENMNUs2UUNYaUxrZXl4U0xoOXlHZ2dLTzZ4SHNMWUxyeHhrY210LVRPWFBXdzU3UkhBUTh3c3JLMTNuZ1p4aWhMZDdHTE5yaEowVVQyZGk2dlFHUkJKWm1fOXd3WnJDTVN1blJ2Y3FSWnBHMmdQOEx6c1hkLTNJa3p0VDhzanJKdw?oc=5",
-      "date": "Tue, 22 Dec 2026 18:56:13 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
