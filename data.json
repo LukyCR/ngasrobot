@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12.2026 20:48 SEČ",
+  "updated_at": "25.12.2026 00:56 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.121,
   "change_pct": -11.91,
@@ -80,22 +80,16 @@
   "warnings": [],
   "news": [
     {
-      "title": "U.S. Natural Gas Futures Lower on Weather Outlook - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMVk4em80cFNXLW1ueEk0Vi1CSnhHMEM3S0xOT1RtSXNzZXdZRGNZNXBPR1BqcWFtOFdQNEtsSWZXQk9RcUhiRTQ4WTFWRU9SVVFTZG5teUZpN2x0OFBxbmhLaC0yeXlXaDdpRGpveVBfdUg1QlljaUFHdGJLQ1JVTXJwMksxNHhvVGFNVE5qOTNjcjFNYlRvM0V1VlJVNDMxZGVQX1RzTUQ?oc=5",
-      "date": "Thu, 24 Dec 2026 13:50:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Stout Supply Suppresses Natural Gas Prices - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1VHRVgySTRrc0RSTHhyNXE4cnFocjJXT1UyNG1ZZTcyU3dCX2o4Wm5SY29Gam53a0d0WUxfU0Y5Z1I4WGNFem11aFhPQnhRU21jRDk0Yk9XUTkyWUZrRTQzaGRBZlRZRDRrc2pRNzBpcl9wdzZqaXRXdHNqdWtGaVJB?oc=5",
-      "date": "Thu, 24 Dec 2026 17:03:28 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "title": "Natural Gas News: January Outlook Turns Warmer as Inventory Surplus Grows - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFaS09CNXpzV0E4UVpsU1BOT0lZbzNxejV0Nmt4bW1GMEc3d1IxdThEbTc0a0l3dHZRelNTNWhuWlpzeENxUVhEdm9VOHJYRE1BM0kxY1hPTVhJc2k1bVp4RG5HOEMzajdxQW1nRTJROG9wSVV1M2RkbWNhcWVIRlVUYWxHblp1TFJLYTRIcHVRSEVuTlRwNGJmR0FPOGVVQ09Mbjg3T2tiZEJldzdkcklYNktVTXVhWXllZHkyVXQ?oc=5",
-      "date": "Thu, 24 Dec 2026 17:01:34 GMT",
+      "date": "Thu, 24 Dec 2026 22:51:41 GMT",
       "sentiment": "BEARISH"
+    },
+    {
+      "title": "Carthage Natural Gas Price Weakness Meets New Takeaway Commitments - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG1UMFpMVU9xVjlVNng2ck10MjhCQUZNV0N5T3Frc0lBYkFqRjBuWl9FTElpTVhwcmduS2ZyV0VnMmtEM2FEUkhjSnFpVjkzS2NIbGl1QkIxNzNzaWIxTk1ta0hMUC1OWkpuZHNMNnhWenlCMk5yOGR1Q1BHMnVxUkJiZUVYbXVVSDJhTlJxN0pFSzVIY05WOTh2ckVvZ2R2cUE?oc=5",
+      "date": "Thu, 24 Dec 2026 16:55:56 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
@@ -104,15 +98,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Major natural gas leak in the First Hill neighborhood - Seattle.gov",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGRJMFUtdFF5dkZNUFFPSVdYQURjcjV0RXFXZnFycXJ6Zktna1FBZENfeDF3OGh6TTFMMEtKcU9IWWJpbzFzLTRTMmdKdjdZWW9TbDhJeGJkdUp1N1ZZZEpQekc2TWNyT19UTWptdi0zbWRSd3ZRTEtnSmV4SXViOXpIUkhETlBmRko3SXFZTWN5ODZ6RksxQ1Z3?oc=5",
-      "date": "Wed, 23 Dec 2026 22:03:40 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Price Forecast — NGF27 ($3.41) $3.60 Upside Target on 227 Bcf Surplus and Warm January - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYk4tc0xwcXptenJZRWVPMnYzWUdydURDRVZLTXFlNE9GWmJQeUJSaWpLQ1IzdXlmLWtJYnVWSzVZVklPWVp1Nkl5NWZtV2VuOFZjUkg3bXdvTVZISjVYLWFFMld6Rm92R0JqVnUtZ1o5R2d4em5JeU5lSnRPZVJtU0ZmX1F1ZlV2aXA1UE45eVlxQkFpVHpGUkYxdlZocV9mamJMdW5EM3hlZjFvQ0Q3ZU5DQVk0blFucGhZc24yWGsycF9EWEQzNU5NQ1FrSDFuTUlpZFN3?oc=5",
+      "date": "Thu, 24 Dec 2026 21:03:43 GMT",
+      "sentiment": "BEARISH"
     },
     {
-      "title": "FERC taking public comments for Bakken East natural gas pipeline - North Dakota Monitor",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWZuSkJGZmtSdTlPTGtCYzZtaTc1bS1XSHVvTnhoRkU4R240S3FoenQzZFUtOWRVS3VCZEZybVFvXzlEeHhkUDB5allCeGlRdWNlYlNkR1hrbU9FMXJMbURTUWF5Mzl4b05EekZLYVRzWWo2bjJXOU40UWE0czRZMExHejdyX1lCU0F1YWR0WkhmU2F4TFo1MkxlZy1YZ2dEbFlUcHlxVHZSU3c?oc=5",
-      "date": "Wed, 23 Dec 2026 11:07:15 GMT",
+      "title": "Need Help Managing Your Natural Gas Bill? Here Are 8 Resources That Could Help - TahoeDailyTribune.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRkFqRFJZV0ZkaEdLN3ZMdVV4SlVncVpIU1hQTEg2UDNxc0Frc0d3cldqcEN4Zm5qSDZNNmwxSl9mVU1RYTZ3VFExT1R6bEZsQVdrU3puTXdaOTZKUEFHVFZRZzEyTFBwM19DWGRfUHY5Mk1IMGNEc2tQa195b0RhbDJ1VHI0dDEyR3JGRVNxdGxTcGVZT1BOd1dNamxveGJWZ1F1TXZpU1lLVnJjSVZBdXJtb29sU3BL?oc=5",
+      "date": "Thu, 24 Dec 2026 18:54:56 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -122,9 +116,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Contractor struck an underground natural gas line in SW Kansas - JC Post",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ScmxBTkN2M1RlelVCVUhGTTZUOHBnVXpfQmJkb2VEellIX0RfYUZwTjZtQXlPazhTOW9XbGFoejVVZTE0UF9vWXFMR3NVZGRKUXo2TFZkbjZubDhpVlN1MHpJSVBYX2kyUGxjbmFB?oc=5",
-      "date": "Thu, 24 Dec 2026 10:09:25 GMT",
+      "title": "National Grid crews restore power to majority of customers impacted by Upstate New York storm - National Grid Group",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0N4OVNPNUd2dXNfQ2NhRUhqdnpDZE5YU2tWQWZVOF9UTkxvLW9jOC16MnJWS1RPVjRKYUNrTVQ0LUxCRmd6MzRzZ25kOFctXzBhY055aWN3enVnc0dibm1uRUFrbE84eEFnQzlod1lUbXZlQlZuOEpMeHU1RWJKS1FKVllBYW5yLTR3RVBTOFhieHBTM1V5T2I4cEtvLTRoMnM1eF85cGZQODZPdGJuWG5FblItRG82OEE?oc=5",
+      "date": "Thu, 24 Dec 2026 23:04:41 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
+      "date": "Thu, 24 Dec 2026 22:14:55 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
