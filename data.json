@@ -1,26 +1,26 @@
 {
-  "updated_at": "24.12.2026 14:23 SEČ",
+  "updated_at": "24.12.2026 20:48 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 3.154,
-  "change_pct": -10.98,
+  "price": 3.121,
+  "change_pct": -11.91,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -31,
+  "score": -45,
   "plan": {
-    "entry": 3.154,
-    "sl": 3.202,
-    "tp1": 3.089,
-    "tp2": 3.041,
+    "entry": 3.121,
+    "sl": 3.173,
+    "tp1": 3.051,
+    "tp2": 2.999,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.219)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.182)."
   },
   "indicators": {
-    "ema20": 3.219,
-    "ema50": 3.344,
-    "ema200": 3.57,
-    "rsi": 27.7,
-    "macd": -0.0714,
-    "atr": 0.032
+    "ema20": 3.182,
+    "ema50": 3.309,
+    "ema200": 3.552,
+    "rsi": 31.7,
+    "macd": -0.0678,
+    "atr": 0.035
   },
   "levels": {
     "r2": 3.64,
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (3.154) je pod D1 EMA50 (3.375)."
+      "text": "Denní trend (D1) je medvědí: cena (3.121) je pod D1 EMA50 (3.376)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.219) < EMA50 (3.344)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.182) < EMA50 (3.309)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.570)."
+      "text": "Cena je pod H1 EMA200 (3.552)."
     },
     {
-      "type": "bull",
-      "text": "RSI (14) je přeprodané (27.7) – šance na odraz nahoru."
+      "type": "neutral",
+      "text": "RSI (14) na H1 je neutrální (31.7)."
     },
     {
       "type": "bull",
@@ -77,27 +77,30 @@
       "text": "Zásoby EIA: +227 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw).",
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
     {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Mon, 21 Dec 2026 16:38:45 GMT",
+      "title": "U.S. Natural Gas Futures Lower on Weather Outlook - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMVk4em80cFNXLW1ueEk0Vi1CSnhHMEM3S0xOT1RtSXNzZXdZRGNZNXBPR1BqcWFtOFdQNEtsSWZXQk9RcUhiRTQ4WTFWRU9SVVFTZG5teUZpN2x0OFBxbmhLaC0yeXlXaDdpRGpveVBfdUg1QlljaUFHdGJLQ1JVTXJwMksxNHhvVGFNVE5qOTNjcjFNYlRvM0V1VlJVNDMxZGVQX1RzTUQ?oc=5",
+      "date": "Thu, 24 Dec 2026 13:50:00 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Stout Supply Suppresses Natural Gas Prices - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1VHRVgySTRrc0RSTHhyNXE4cnFocjJXT1UyNG1ZZTcyU3dCX2o4Wm5SY29Gam53a0d0WUxfU0Y5Z1I4WGNFem11aFhPQnhRU21jRDk0Yk9XUTkyWUZrRTQzaGRBZlRZRDRrc2pRNzBpcl9wdzZqaXRXdHNqdWtGaVJB?oc=5",
+      "date": "Thu, 24 Dec 2026 17:03:28 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas News: January Outlook Turns Warmer as Inventory Surplus Grows - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFaS09CNXpzV0E4UVpsU1BOT0lZbzNxejV0Nmt4bW1GMEc3d1IxdThEbTc0a0l3dHZRelNTNWhuWlpzeENxUVhEdm9VOHJYRE1BM0kxY1hPTVhJc2k1bVp4RG5HOEMzajdxQW1nRTJROG9wSVV1M2RkbWNhcWVIRlVUYWxHblp1TFJLYTRIcHVRSEVuTlRwNGJmR0FPOGVVQ09Mbjg3T2tiZEJldzdkcklYNktVTXVhWXllZHkyVXQ?oc=5",
+      "date": "Thu, 24 Dec 2026 17:01:34 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
       "date": "Mon, 21 Dec 2026 15:31:21 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Key Support Holds as Recovery Takes Shape - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmVlcmRsTUJROWl4cWNRT0IzYm1lZ0tsZ3NwV1dfLTZiN29RMnFqZGsxbm1BanFkeDRPVjM4bU92dHBwVEpSanh6SWlyMXd6Q0hvLWxRWjZYWVBfTS1oMVBTY3dGc0RNdGg0Z0dBSlpHSWtGc1RweHotSFdyelVKQ3hlVEVRSlpBczltOFM1TGVQV1NMS0FiNFhoMWNUOGtTZS1DZ2dBdDlwdDdGZTZyeG5kSmJRUHdtQ2pz?oc=5",
-      "date": "Thu, 24 Dec 2026 05:59:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -107,21 +110,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Consumers Energy files for a natural gas rate hike - WJRT ABC12",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
-      "date": "Thu, 24 Dec 2026 05:18:45 GMT",
+      "title": "FERC taking public comments for Bakken East natural gas pipeline - North Dakota Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWZuSkJGZmtSdTlPTGtCYzZtaTc1bS1XSHVvTnhoRkU4R240S3FoenQzZFUtOWRVS3VCZEZybVFvXzlEeHhkUDB5allCeGlRdWNlYlNkR1hrbU9FMXJMbURTUWF5Mzl4b05EekZLYVRzWWo2bjJXOU40UWE0czRZMExHejdyX1lCU0F1YWR0WkhmU2F4TFo1MkxlZy1YZ2dEbFlUcHlxVHZSU3c?oc=5",
+      "date": "Wed, 23 Dec 2026 11:07:15 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Bulls Find No Gift in Winter’s Biggest Storage Draw - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0NxM195czRKN2hKT1V1YzVxa3l1N1J1d1pIZUFtSzMwZmpTV1UxRjQ0ZFVtT0dkVmxwcU0zVms4S0toM0JJeFEwTHMxTDF3NTFJeFd2c0ExV0dFYkEtOTZqWm1VYWl0N0FyaHAyNTZQSlV6cFROa0RSZnNQeHpzSF9Hb25JbmFGdFVOR0tGLVBlMGItLVc1aGtrbHQ?oc=5",
-      "date": "Wed, 23 Dec 2026 20:04:26 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "First Hill natural gas leak deemed safe; crews repairing damaged line - FOX 13 Seattle",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zdXZZOG80cENjb282dHQ3cnYwUmUybmNYRFJCMnFPajU1YXkwSFVqU0JIU1Y2SEtFUmZHa29jR2tqTzVtaTI1alNxZ0VHdG1YMW9zTVIzRkVtVTJZYTBMQlBxSU1fN3h2T0RVX1l30gFzQVVfeXFMTlhsS3M0bHc3UHRpSW56YXdrc1M0WVpIUjluMkZ0dXlOVm9TWHdlU3E5LXBNRFI5QmNLUFNfT2ljd1NiZEw1T1BqS2tCb1BEUWJlVk9WR3N5SzRoSnR0Y3puQURxdVZTeDh4ckJ3MFBWYkxpSQ?oc=5",
-      "date": "Wed, 23 Dec 2026 18:53:01 GMT",
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Sat, 12 Dec 2026 17:10:54 GMT",
       "sentiment": "NEUTRAL"
     },
     {
