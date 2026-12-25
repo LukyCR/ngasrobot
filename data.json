@@ -1,11 +1,11 @@
 {
-  "updated_at": "25.12.2026 14:12 SEČ",
+  "updated_at": "25.12.2026 20:35 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.121,
   "change_pct": -11.91,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -54,
+  "score": -51,
   "plan": {
     "entry": 3.121,
     "sl": 3.174,
@@ -78,9 +78,15 @@
     }
   ],
   "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
   ],
   "news": [
+    {
+      "title": "Letters: Taxes; More natural gas; Enforce gun laws - bendbulletin.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkhsbmpUN2gtMFBvRm9vSjBvcVllNnMzYkpVenNXa2sxWXJELUZoS1hWZHZwcUxVbUUwdFQyS3hiUWNaeTRDTWc4MDcwRFVaSHd2WHFlWmF0eWxNck9uMWd0OXNDaWc2UDhHaG5GaWV6S3ZmdGtQTFlIc1JDZHhSLVZYenNwaDZtQWlNYQ?oc=5",
+      "date": "Fri, 25 Dec 2026 18:00:57 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
@@ -106,27 +112,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Carthage Natural Gas Price Weakness Meets New Takeaway Commitments - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG1UMFpMVU9xVjlVNng2ck10MjhCQUZNV0N5T3Frc0lBYkFqRjBuWl9FTElpTVhwcmduS2ZyV0VnMmtEM2FEUkhjSnFpVjkzS2NIbGl1QkIxNzNzaWIxTk1ta0hMUC1OWkpuZHNMNnhWenlCMk5yOGR1Q1BHMnVxUkJiZUVYbXVVSDJhTlJxN0pFSzVIY05WOTh2ckVvZ2R2cUE?oc=5",
-      "date": "Thu, 24 Dec 2026 16:55:56 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCR0pnaFZDRXdLRHdMTHV4eXd4M1JJUnE2SnVaVnBWcmU3dVJjSUtZNzl1VHVhRS1jTlNuTDlVbTFPOHdybm0zT1BiRjZNZU5KWDg4UHVEemx4ajFzdWNhNm1qczlJUXA0Snh2X2dOWGpJb3FzOThPd2Vn?oc=5",
-      "date": "Fri, 25 Dec 2026 10:00:50 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Sat, 12 Dec 2026 17:10:54 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Futures Bounce Back as Weather Models Turn Colder - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2FCWTZiRmxkNU5LaEVrV01qd0c2c0JHS0ptS3NfS2MwWDF3ZGZrMHo3RHltUWxwdGxPcFpZd2UyUlNVVDlWckYtQnBNWklyZE5PQmdTSGpOSTd0U2NLdnEwRF9HZFVQV1RFV2Q0Q2tJUFVpUnJOQ1FtdU4yNVVYci1ndW9BVFM3ZVNvVi15UXdSZkhSYTdXVndEWQ?oc=5",
+      "date": "Tue, 22 Dec 2026 13:43:46 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "Major natural gas leak in the First Hill neighborhood - Seattle.gov",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGRJMFUtdFF5dkZNUFFPSVdYQURjcjV0RXFXZnFycXJ6Zktna1FBZENfeDF3OGh6TTFMMEtKcU9IWWJpbzFzLTRTMmdKdjdZWW9TbDhJeGJkdUp1N1ZZZEpQekc2TWNyT19UTWptdi0zbWRSd3ZRTEtnSmV4SXViOXpIUkhETlBmRko3SXFZTWN5ODZ6RksxQ1Z3?oc=5",
       "date": "Wed, 23 Dec 2026 22:03:40 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant - Inside Climate News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkJOWGFHamJtdkhDcmc3YzFBM1JJTWRvYlBKZ3FraWJCZk42MThhcHNVYTFiTGgwei05dlhFT2s3ZVczbWVJS09HMGxhdGFzLTYzSm11TVo3T0hKR1RwbUc4QTFueUdEOFRRZzlEWWVQdVczbmtiVkxIOG95YzVKZ1NYSFZTbEJiV2lYSw?oc=5",
+      "date": "Tue, 22 Dec 2026 16:35:45 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
