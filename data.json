@@ -1,25 +1,25 @@
 {
-  "updated_at": "25.12.2026 00:56 SEČ",
+  "updated_at": "25.12.2026 06:17 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.121,
   "change_pct": -11.91,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -45,
+  "score": -60,
   "plan": {
     "entry": 3.121,
-    "sl": 3.173,
-    "tp1": 3.051,
-    "tp2": 2.999,
+    "sl": 3.174,
+    "tp1": 3.05,
+    "tp2": 2.997,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.182)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (3.178)."
   },
   "indicators": {
-    "ema20": 3.182,
-    "ema50": 3.309,
-    "ema200": 3.552,
-    "rsi": 31.7,
-    "macd": -0.0678,
+    "ema20": 3.178,
+    "ema50": 3.307,
+    "ema200": 3.551,
+    "rsi": 33.3,
+    "macd": -0.0704,
     "atr": 0.035
   },
   "levels": {
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (3.121) je pod D1 EMA50 (3.376)."
+      "text": "Denní trend (D1) je medvědí: cena (3.121) je pod D1 EMA50 (3.388)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.182) < EMA50 (3.309)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (3.178) < EMA50 (3.307)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.552)."
+      "text": "Cena je pod H1 EMA200 (3.551)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (31.7)."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 33.3 – převládá prodejní tlak."
     },
     {
       "type": "bull",
@@ -80,10 +80,16 @@
   "warnings": [],
   "news": [
     {
-      "title": "Natural Gas News: January Outlook Turns Warmer as Inventory Surplus Grows - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFaS09CNXpzV0E4UVpsU1BOT0lZbzNxejV0Nmt4bW1GMEc3d1IxdThEbTc0a0l3dHZRelNTNWhuWlpzeENxUVhEdm9VOHJYRE1BM0kxY1hPTVhJc2k1bVp4RG5HOEMzajdxQW1nRTJROG9wSVV1M2RkbWNhcWVIRlVUYWxHblp1TFJLYTRIcHVRSEVuTlRwNGJmR0FPOGVVQ09Mbjg3T2tiZEJldzdkcklYNktVTXVhWXllZHkyVXQ?oc=5",
-      "date": "Thu, 24 Dec 2026 22:51:41 GMT",
-      "sentiment": "BEARISH"
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Tue, 22 Dec 2026 09:36:45 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
+      "date": "Fri, 25 Dec 2026 04:06:44 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Carthage Natural Gas Price Weakness Meets New Takeaway Commitments - Natural Gas Intelligence",
@@ -110,22 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Sat, 12 Dec 2026 17:10:54 GMT",
+      "title": "Major natural gas leak in the First Hill neighborhood - Seattle.gov",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGRJMFUtdFF5dkZNUFFPSVdYQURjcjV0RXFXZnFycXJ6Zktna1FBZENfeDF3OGh6TTFMMEtKcU9IWWJpbzFzLTRTMmdKdjdZWW9TbDhJeGJkdUp1N1ZZZEpQekc2TWNyT19UTWptdi0zbWRSd3ZRTEtnSmV4SXViOXpIUkhETlBmRko3SXFZTWN5ODZ6RksxQ1Z3?oc=5",
+      "date": "Wed, 23 Dec 2026 22:03:40 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "National Grid crews restore power to majority of customers impacted by Upstate New York storm - National Grid Group",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0N4OVNPNUd2dXNfQ2NhRUhqdnpDZE5YU2tWQWZVOF9UTkxvLW9jOC16MnJWS1RPVjRKYUNrTVQ0LUxCRmd6MzRzZ25kOFctXzBhY055aWN3enVnc0dibm1uRUFrbE84eEFnQzlod1lUbXZlQlZuOEpMeHU1RWJKS1FKVllBYW5yLTR3RVBTOFhieHBTM1V5T2I4cEtvLTRoMnM1eF85cGZQODZPdGJuWG5FblItRG82OEE?oc=5",
-      "date": "Thu, 24 Dec 2026 23:04:41 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
-      "date": "Thu, 24 Dec 2026 22:14:55 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas News: January Outlook Turns Warmer as Inventory Surplus Grows - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFaS09CNXpzV0E4UVpsU1BOT0lZbzNxejV0Nmt4bW1GMEc3d1IxdThEbTc0a0l3dHZRelNTNWhuWlpzeENxUVhEdm9VOHJYRE1BM0kxY1hPTVhJc2k1bVp4RG5HOEMzajdxQW1nRTJROG9wSVV1M2RkbWNhcWVIRlVUYWxHblp1TFJLYTRIcHVRSEVuTlRwNGJmR0FPOGVVQ09Mbjg3T2tiZEJldzdkcklYNktVTXVhWXllZHkyVXQ?oc=5",
+      "date": "Fri, 25 Dec 2026 00:47:00 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
