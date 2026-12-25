@@ -1,11 +1,11 @@
 {
-  "updated_at": "25.12.2026 06:17 SEČ",
+  "updated_at": "25.12.2026 14:12 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.121,
   "change_pct": -11.91,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -60,
+  "score": -54,
   "plan": {
     "entry": 3.121,
     "sl": 3.174,
@@ -77,24 +77,26 @@
       "text": "Zásoby EIA: +227 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
+  ],
   "news": [
-    {
-      "title": "Henry Hub Natural Gas Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
-      "date": "Tue, 22 Dec 2026 09:36:45 GMT",
-      "sentiment": "NEUTRAL"
-    },
     {
       "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
-      "date": "Fri, 25 Dec 2026 04:06:44 GMT",
+      "date": "Fri, 25 Dec 2026 06:05:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Carthage Natural Gas Price Weakness Meets New Takeaway Commitments - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG1UMFpMVU9xVjlVNng2ck10MjhCQUZNV0N5T3Frc0lBYkFqRjBuWl9FTElpTVhwcmduS2ZyV0VnMmtEM2FEUkhjSnFpVjkzS2NIbGl1QkIxNzNzaWIxTk1ta0hMUC1OWkpuZHNMNnhWenlCMk5yOGR1Q1BHMnVxUkJiZUVYbXVVSDJhTlJxN0pFSzVIY05WOTh2ckVvZ2R2cUE?oc=5",
-      "date": "Thu, 24 Dec 2026 16:55:56 GMT",
+      "title": "Natural gas price on Dec 28, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzVyOE4tWlg1elNaaTN0NWNUdHNZcjBFamhNMVpHZVpiMGRpLTFZY0FyenFaMFNWZmVTX0pqNWVhUFpVZ2hTX1dqX09JWWo4cmRUUFhkMGgzQ19YSVRCdWczTmQ1YXJaaDN3RUtLVEsxMzM4WkNON25Sa25aXzhQSVJpaVRPdk02X0c2dVlTb0E3dVQtb0JwVWlKYVN3OG9EM2ZfWUZPZVVHelhtYXNKODlNWmFIc0J6dHpWMmtEM0hMMHNl?oc=5",
+      "date": "Fri, 25 Dec 2026 10:18:20 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "France Signs 10-Year Natural Gas Purchase Agreement - Gas Compression Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZJcVk2cEJ1aUdTRXJUNnFIblBDYm1VS0lVd0V5VU1vVHRlU2Y0bG9lUFZ2c2FnOFRBSzJUa3NhOUpTbUczbWtILXJmcWlOLUE2TnVRZGk0UkxoNkZ2WGlndS1OOHNLMU1fdEZaa2hOMmY5R3ItMzI4SG9mRkcxSVNuNTRDUV9hdkxPZmdNazA0WW9ySUdtTGNmTGd6WFU?oc=5",
+      "date": "Fri, 25 Dec 2026 07:05:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -104,15 +106,21 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast — NGF27 ($3.41) $3.60 Upside Target on 227 Bcf Surplus and Warm January - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYk4tc0xwcXptenJZRWVPMnYzWUdydURDRVZLTXFlNE9GWmJQeUJSaWpLQ1IzdXlmLWtJYnVWSzVZVklPWVp1Nkl5NWZtV2VuOFZjUkg3bXdvTVZISjVYLWFFMld6Rm92R0JqVnUtZ1o5R2d4em5JeU5lSnRPZVJtU0ZmX1F1ZlV2aXA1UE45eVlxQkFpVHpGUkYxdlZocV9mamJMdW5EM3hlZjFvQ0Q3ZU5DQVk0blFucGhZc24yWGsycF9EWEQzNU5NQ1FrSDFuTUlpZFN3?oc=5",
-      "date": "Thu, 24 Dec 2026 21:03:43 GMT",
-      "sentiment": "BEARISH"
+      "title": "Carthage Natural Gas Price Weakness Meets New Takeaway Commitments - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG1UMFpMVU9xVjlVNng2ck10MjhCQUZNV0N5T3Frc0lBYkFqRjBuWl9FTElpTVhwcmduS2ZyV0VnMmtEM2FEUkhjSnFpVjkzS2NIbGl1QkIxNzNzaWIxTk1ta0hMUC1OWkpuZHNMNnhWenlCMk5yOGR1Q1BHMnVxUkJiZUVYbXVVSDJhTlJxN0pFSzVIY05WOTh2ckVvZ2R2cUE?oc=5",
+      "date": "Thu, 24 Dec 2026 16:55:56 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
-      "title": "Need Help Managing Your Natural Gas Bill? Here Are 8 Resources That Could Help - TahoeDailyTribune.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRkFqRFJZV0ZkaEdLN3ZMdVV4SlVncVpIU1hQTEg2UDNxc0Frc0d3cldqcEN4Zm5qSDZNNmwxSl9mVU1RYTZ3VFExT1R6bEZsQVdrU3puTXdaOTZKUEFHVFZRZzEyTFBwM19DWGRfUHY5Mk1IMGNEc2tQa195b0RhbDJ1VHI0dDEyR3JGRVNxdGxTcGVZT1BOd1dNamxveGJWZ1F1TXZpU1lLVnJjSVZBdXJtb29sU3BL?oc=5",
-      "date": "Thu, 24 Dec 2026 18:54:56 GMT",
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCR0pnaFZDRXdLRHdMTHV4eXd4M1JJUnE2SnVaVnBWcmU3dVJjSUtZNzl1VHVhRS1jTlNuTDlVbTFPOHdybm0zT1BiRjZNZU5KWDg4UHVEemx4ajFzdWNhNm1qczlJUXA0Snh2X2dOWGpJb3FzOThPd2Vn?oc=5",
+      "date": "Fri, 25 Dec 2026 10:00:50 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Sat, 12 Dec 2026 17:10:54 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -120,12 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGRJMFUtdFF5dkZNUFFPSVdYQURjcjV0RXFXZnFycXJ6Zktna1FBZENfeDF3OGh6TTFMMEtKcU9IWWJpbzFzLTRTMmdKdjdZWW9TbDhJeGJkdUp1N1ZZZEpQekc2TWNyT19UTWptdi0zbWRSd3ZRTEtnSmV4SXViOXpIUkhETlBmRko3SXFZTWN5ODZ6RksxQ1Z3?oc=5",
       "date": "Wed, 23 Dec 2026 22:03:40 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas News: January Outlook Turns Warmer as Inventory Surplus Grows - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFaS09CNXpzV0E4UVpsU1BOT0lZbzNxejV0Nmt4bW1GMEc3d1IxdThEbTc0a0l3dHZRelNTNWhuWlpzeENxUVhEdm9VOHJYRE1BM0kxY1hPTVhJc2k1bVp4RG5HOEMzajdxQW1nRTJROG9wSVV1M2RkbWNhcWVIRlVUYWxHblp1TFJLYTRIcHVRSEVuTlRwNGJmR0FPOGVVQ09Mbjg3T2tiZEJldzdkcklYNktVTXVhWXllZHkyVXQ?oc=5",
-      "date": "Fri, 25 Dec 2026 00:47:00 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
