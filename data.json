@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12.2026 20:35 SEČ",
+  "updated_at": "26.12.2026 00:43 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 3.121,
   "change_pct": -11.91,
@@ -78,19 +78,19 @@
     }
   ],
   "warnings": [
-    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+    "Trh je o víkendu zavřený – zobrazují se poslední páteční data."
   ],
   "news": [
     {
-      "title": "Letters: Taxes; More natural gas; Enforce gun laws - bendbulletin.com",
+      "title": "Letters: Taxes; More natural gas; Enforce gun laws - Bend Bulletin",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkhsbmpUN2gtMFBvRm9vSjBvcVllNnMzYkpVenNXa2sxWXJELUZoS1hWZHZwcUxVbUUwdFQyS3hiUWNaeTRDTWc4MDcwRFVaSHd2WHFlWmF0eWxNck9uMWd0OXNDaWc2UDhHaG5GaWV6S3ZmdGtQTFlIc1JDZHhSLVZYenNwaDZtQWlNYQ?oc=5",
-      "date": "Fri, 25 Dec 2026 18:00:57 GMT",
+      "date": "Fri, 25 Dec 2026 18:02:26 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
-      "date": "Fri, 25 Dec 2026 06:05:00 GMT",
+      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
+      "date": "Mon, 21 Dec 2026 15:31:21 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -100,15 +100,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "France Signs 10-Year Natural Gas Purchase Agreement - Gas Compression Magazine",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZJcVk2cEJ1aUdTRXJUNnFIblBDYm1VS0lVd0V5VU1vVHRlU2Y0bG9lUFZ2c2FnOFRBSzJUa3NhOUpTbUczbWtILXJmcWlOLUE2TnVRZGk0UkxoNkZ2WGlndS1OOHNLMU1fdEZaa2hOMmY5R3ItMzI4SG9mRkcxSVNuNTRDUV9hdkxPZmdNazA0WW9ySUdtTGNmTGd6WFU?oc=5",
-      "date": "Fri, 25 Dec 2026 07:05:16 GMT",
+      "title": "Natural Gas Price Forecast: Critical Support Faces Breakdown Risk - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hKdDI3STNZbFlhaXFLVzVwQnNuYjZzSGZRajZPZDUxZFB2dDYyV0ppd1JnUzVTUmhuWlRRbWN2VUdnRVp0QmlGQVh3SVZGbi02dFlRMW1wMmdRcDVJSFVGaFkzdDNGMlRjaUl5Y1ZYT2pIbGhsbmEtYlFlT2RXcV9ZdlhTR2YtTDEtQnJ1U193UVJrOUJHaXpNaU9nRWs5U2dWdGxvaG9NRUtIOG9rekhnRU14Zw?oc=5",
+      "date": "Fri, 25 Dec 2026 06:05:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "EU natural gas storage levels are the lowest since 2012 - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3blJQZWU4VDY5Tk1vOEtyQnVxbndwcjRUcTNNU3Rfdndid3hLaDl6QTh3TWE1clZIcDhkTm1hRy03b3Z5dk1WbW5MdWtGbmVRbXJZTXZ2V0F3LTMxWGEyZW4ybw?oc=5",
-      "date": "Mon, 21 Dec 2026 15:31:21 GMT",
+      "title": "France Signs 10-Year Natural Gas Purchase Agreement - Gas Compression Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZJcVk2cEJ1aUdTRXJUNnFIblBDYm1VS0lVd0V5VU1vVHRlU2Y0bG9lUFZ2c2FnOFRBSzJUa3NhOUpTbUczbWtILXJmcWlOLUE2TnVRZGk0UkxoNkZ2WGlndS1OOHNLMU1fdEZaa2hOMmY5R3ItMzI4SG9mRkcxSVNuNTRDUV9hdkxPZmdNazA0WW9ySUdtTGNmTGd6WFU?oc=5",
+      "date": "Fri, 25 Dec 2026 07:05:16 GMT",
       "sentiment": "NEUTRAL"
     },
     {
