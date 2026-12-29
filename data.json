@@ -1,26 +1,26 @@
 {
-  "updated_at": "28.12.2026 16:45 SEČ",
+  "updated_at": "29.12.2026 01:29 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 2.766,
-  "change_pct": -19.69,
+  "price": 2.76,
+  "change_pct": -19.86,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -58,
+  "score": -43,
   "plan": {
-    "entry": 2.766,
-    "sl": 2.823,
-    "tp1": 2.69,
-    "tp2": 2.633,
+    "entry": 2.76,
+    "sl": 2.809,
+    "tp1": 2.695,
+    "tp2": 2.646,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.940)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.838)."
   },
   "indicators": {
-    "ema20": 2.94,
-    "ema50": 3.108,
-    "ema200": 3.451,
-    "rsi": 16.7,
-    "macd": -0.0936,
-    "atr": 0.038
+    "ema20": 2.838,
+    "ema50": 3.011,
+    "ema200": 3.398,
+    "rsi": 26.3,
+    "macd": -0.0856,
+    "atr": 0.033
   },
   "levels": {
     "r2": 3.633,
@@ -54,37 +54,59 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (2.766) je pod D1 EMA50 (3.364)."
+      "text": "Denní trend (D1) je medvědí: cena (2.760) je pod D1 EMA50 (3.363)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.940) < EMA50 (3.108)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.838) < EMA50 (3.011)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.451)."
+      "text": "Cena je pod H1 EMA200 (3.398)."
     },
     {
       "type": "bull",
-      "text": "RSI (14) je přeprodané (16.7) – šance na odraz nahoru."
+      "text": "RSI (14) je přeprodané (26.3) – šance na odraz nahoru."
     },
     {
-      "type": "bear",
-      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +227 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "Otevírá se hlavní US seance (14:30–16:00 SEČ) – očekávej vyšší volatilitu."
-  ],
+  "warnings": [],
   "news": [
+    {
+      "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT19SMVEzV2JRT3FsYy1YSTkxTGhGcnluMmRYZVJ5RFI1R2NiczcxS3hIaDVXMlJlSFBucjZlUWwzZ09PRV96QlVmaU5JUElEbEo0OUpQdEp2VXQzU000RDZlblBULVJVWXZPV3hHeG9CeUVLZ2NTbzlfOGtscXgxUDJxZkpZV1lOMmMyTl9MTjdHeXhMRFpPLXZhNC1EdVVxeGhUUWE3QXAyeTZheHNHSEJn?oc=5",
+      "date": "Mon, 28 Dec 2026 19:56:39 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Analysts Explain USA Natural Gas Price Drop - Rigzone",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1gzZmRPVHlnTnhLd1BPVTlrdTF0Q29DRHRlOVB6dVhveWlyTGs4NkEtUm44VTdFZEJUalZvSGtXWnNCb2JGVnc4emRnNVhLNWJWX0VJR1UyclliTUd3bGp4cWJBend3WFVoS1hNbndubzhXTnVPa3U3MHVHSjZSVWNCWlgwSzFkazltYVF6WEQydGNYZUx0M3JCaUhweFllNWc?oc=5",
+      "date": "Mon, 28 Dec 2026 12:58:00 GMT",
+      "sentiment": "BEARISH"
+    },
     {
       "title": "Israel to reassess natural gas export policy as local AI energy needs grow - Reuters",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5",
       "date": "Mon, 28 Dec 2026 12:33:07 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "US natural gas futures plunge 15%, marking biggest decline since February - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2hUR0FuazUwaUdvZkEycHNrcmlDMEdGalBOX2dUOXV2bEI1U2NDdmk3RG9KV1pUTjZqMkJ5V1JXV3ZYQ2lIQTRQeVFsT2F1VXM0bjRJWGltS1p4N0VoYWV0bEplZExwNDFUd0d1TUdPUnBmd2VDNWk0RXQ4Z1JrVkw4ZGdMa2o3N0RRYXZyblpJZTBJZVJUeklhRkd0M1dRU0lwajRnUi0yQTRU?oc=5",
+      "date": "Mon, 28 Dec 2026 19:27:51 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Appalachia Natural Gas Cash Rebounds After Christmas as Southeast Slides - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDlveEpaLWlPOGRtd21XUmFhQ2J2RWktRG13MVdsMGtTTnRiUUdSeGktWXRmYVM0aVZwbG1ZdGY3dnJtSjZuZVVhRnlDcTFnN3ZZS0JqcUFjUzdhUkhGdXk2X09HREZnekhBY0plbS1pRmZIR1JpV05XaWI5MjZPakhxN3F3ZmMxRmlVSV9lY2RtVmlMNVhINmphUWhKRTN0QUR2dWV5NnlTZw?oc=5",
+      "date": "Mon, 28 Dec 2026 21:54:15 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -94,40 +116,16 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Winter Premiums Crumble, February Sinks Below $3 - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUVxMWJfZXJsSlVlZnd3bmhhRFRRNkNYMmlEVHAycmljRFpIa1Z2UWpOVEEwRzJKOTZES2FFdEpJWTltMFRhcjhEOFZ5WV9GZWYyTEFpN1EyZ1BjNExmQXEwUEdkc0I4TGxva244Y0ZPVTVxc0lOYWVqdVp4MzR6bW1wWFFkc2hkWXVNaDhxQmJ3aWpYVHRz?oc=5",
-      "date": "Mon, 28 Dec 2026 13:45:04 GMT",
+      "title": "Central Kentucky high school evacuated after natural gas line hit - WKYT",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzBXa01qdVJzTzlwMWdVWDlPNjFTaHV0TzZRWXhRWnV0Wko0eGd1dmllZ1VacURFVHQ0MGtQRWtPbVF5bE9ONXlhSVM5NV9uR3RHQ01iNHNVNjhaVFcwdXVYNnAtYm1zVF9QdC1HUTd0NnJ1UmYyeGFVT3EwTmN0aG0zS3JKS0pOZDBfR2VFNG5yYjFQejMyMnJkTzY2SVE?oc=5",
+      "date": "Mon, 28 Dec 2026 20:37:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0lCU3pNWVY0aEt3aHZfNy0wamk4aHpjWVNLTGJXWk1MblVhRDd3eDUwTTFnVDRQWVB3TTBVUUQwcWVqTEU0RWxETUZTQTI1LUFtUXl0TWhPdHdxd3BlZ2Y4VkVoemhybGpJbDdVbDcwOXJBdTdTSGVvdlJhT0xJdUpPdmQ5b2xtYjlPNGVnY1ItM1lGZkN1SU96V0FMNjJlY2xjZ0h4UmJ2dVdoOW10R1Zmcw?oc=5",
-      "date": "Mon, 28 Dec 2026 08:38:28 GMT",
-      "sentiment": "BULLISH"
-    },
-    {
-      "title": "Natural Gas Forecast: $2.700 in Focus After February Futures Break Below $2.988 - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWjFRZkxRRFpYM0pBLXNXM1A2MjBZQ01nOVQ4WElMZG1FRHF5ZDBzcGNsYVlQUFNXV0VxY0FIWDRtRHVjakRHQjFaRnllSVloRnNQVFNhQVZ1ZGxZajZBbEJacnV0MmZsQVB6TmpHWlh4SE5RaVcwbGJrZmN6ZS15VEgybEN3RDJCWld4NDhydEk5bDA0Vmt0ME5MSHFrTzJac1RHbzMzTXlqb1NBWnZxMHFkWTFuOVpDSTlZZW1WMnBiTEFmY2c?oc=5",
-      "date": "Mon, 28 Dec 2026 12:06:00 GMT",
+      "title": "Natural Gas Price Forecast: Bears Reassert Themselves With Key Support Now Under Threat - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN3Z1ZWdQNVQ5MTJIc1pxaEdRMWVnME0tSFRhU1Y3Qzg1MkFMeVI2R3AxR3NkSG00dF9hRGNmRFVlMm5jRjF3T3ZEX3ZuV2lVbFlVbkloc0NHMElPTTFSYXNPaGdySFRXYnVmYXI3aUYtbjJVX1FwOU1EeGRtejZiZUN2Vl9EM3ByUnU0NGQ0Y0kyQjlGRDhoYm1tbWdqa09aSU82dEZvWHJXTWtMZHRNLWRGVXNycnRYQ0k4azNUbFUzSllVbmZjSmNKVWlWWTVVaUMw?oc=5",
+      "date": "Mon, 28 Dec 2026 21:57:18 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural gas price on Dec 29, 2026 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMF9iM3R3SEQ3aTdvZkVvNFFiUmpyck0yZUxZSE9uVzh6TkhIeDhVc3NQanFXN3Q1SXNvZUo1RGNPR0FZZi1pSnBnSnphWk8zS1o1a3RwRU5OR21tcGRRTEhDVDI0UFh5YngyeFFvdDkyRUFNSl84NktkUkVKcmlWSEdvQy1FLUUybkdPT050ZnEtTFZDSmtDM1MzYXZta0ZkY0lXWkk5V0hXMU82LWZUeEZObXQ0MDM5UkNRYXFLb0tTMjFk?oc=5",
-      "date": "Mon, 28 Dec 2026 10:22:56 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Evacuations Lifted In Chula Vista After Natural Gas Leak Repaired - Patch",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVR2LUlHcTIzb3NOLVNpLVNCUzIzdnJFYjVoLXRHUGpnc0ZUZmJWVUNhcDFNZ1l3MFdpMlptb2UwWXJDRVluQnlVeWJBQlNnZ3FEOHRpMFEzT2haY0R2T2xjMGN4ajB6bEZWRE5wei16YmRaZ1prem4wSFgyNHFoWmNkby1RT2xYQklqQjZmblNCRUtJZ2VrTzQ2cGFBYThqbTBV0gG4AUFVX3lxTFBBbWVfUWxCZlhLdnJNZEoxV0U0Z3ozQ0NzTWV6N3Nsak9GbkRLOGNRQUVndE1tMXprTUl2R1g4ZHVrX0RBekhnSmd5UlBzUTdrY3lWZU1uQ0hZNGwyeVdaaWtrT19zdmxhVzRBOXNuR1k3TVppQk03Y0h3T3ZtV1NVa1Z1TXBnMnFCRVVwTGxqQmpVY0VyZlFKeWtyTE5mOWVLVFlrSEtEYWo5THMxcWlXOVFfZ3RkTlQ?oc=5",
-      "date": "Mon, 28 Dec 2026 13:14:43 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Energy Stocks Rise As Natural Gas Futures Fall - Finimize",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcUJEQ2pQQ1hHY0ZrdFNIa0pDQ3EzZ1V0czNlWUpVQWRqcE5TcHhLT2txcjJjT0tQU0g0YkloQjJmSVZ2WEZqbkRWN1hJNFZaY1F2RWlzLXUxaFp1Zlg5NzdVTmVwR0F1RXZqaHpLRy1haFQ3cmdydUtCanpSLWgyOA?oc=5",
-      "date": "Mon, 28 Dec 2026 14:22:11 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
