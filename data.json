@@ -1,26 +1,26 @@
 {
-  "updated_at": "29.12.2026 23:35 SEČ",
+  "updated_at": "30.12.2026 04:16 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 2.793,
-  "change_pct": -6.49,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "price": 2.795,
+  "change_pct": -6.43,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -39,
   "plan": {
-    "entry": 2.793,
-    "sl": 2.835,
-    "tp1": 3.207,
-    "tp2": 3.428,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.207) pro Long nebo S1 (2.835) pro Short."
+    "entry": 2.795,
+    "sl": 2.828,
+    "tp1": 2.751,
+    "tp2": 2.718,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.785)."
   },
   "indicators": {
-    "ema20": 2.778,
-    "ema50": 2.872,
-    "ema200": 3.277,
-    "rsi": 50.3,
-    "macd": -0.0159,
-    "atr": 0.026
+    "ema20": 2.785,
+    "ema50": 2.858,
+    "ema200": 3.254,
+    "rsi": 50.7,
+    "macd": -0.0054,
+    "atr": 0.022
   },
   "levels": {
     "r2": 3.428,
@@ -54,7 +54,7 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (2.793) je pod D1 EMA50 (3.350)."
+      "text": "Denní trend (D1) je medvědí: cena (2.795) je pod D1 EMA50 (3.350)."
     },
     {
       "type": "neutral",
@@ -62,15 +62,15 @@
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.277)."
+      "text": "Cena je pod H1 EMA200 (3.254)."
     },
     {
       "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.3)."
+      "text": "RSI (14) na H1 je neutrální (50.7)."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "neutral",
+      "text": "MACD na H1 nedává jasné zrychlení."
     },
     {
       "type": "bear",
@@ -92,39 +92,39 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "title": "Bargain Buyers Send Off January Natural Gas Futures With $3 Handle - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3BTNml2MkhMaXA4TExLSnkwRVN1VXNMeHhuUnRxMDJTQkpaVDJSeWN1aks3Qm9BOHA4ejJnSkRTaG5nOEVxQ3NzRVgtM1hzbFhVRUY1akR0a3ZnUkZwOFpaVHpJZ2V1ajZGU3plTUItZWVNMzRja1VHNTVUcnhLYnQ3MVh0UXllTGtDTnpvMkZCcExhRGlhQkc0dm9nZENh?oc=5",
+      "date": "Tue, 29 Dec 2026 20:31:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
       "title": "2027 will be a transition year for U.S. natural gas, says Goldman Sachs' Daan Struyven - CNBC",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0gxMk93amRDVWRkSk5oeEtGMjJ0NGg5VTVpdXVnOUpEdTZ0M3VOZ2FheEhjdG4za24yM3AwT3ZXbTdCV2xTZ0hPRzRkYUZwQTIwZnczVW9nQUJBcm43eUs3Mjk1Q2diRGNQazZJam9jTnZNTS1qUS1HUVBCbHp2TlZLZVhYOEIzVS1yZHNpVEpRUy1jXzZ2eERvZTE5Z3JwcVpwSzJodjJWMGVQWG5ZU01MaFhNb2I1MlB3dzdNZnVkTlho?oc=5",
       "date": "Tue, 29 Dec 2026 19:39:48 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Power Burn Outpaces LNG Demand Growth in Winter Surprise - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3B4YWRUbXFMQ2xSQm9CSm8zREZFdTB4VmJjTkR5VEFTeHRMQTN0S1F5YUh6aGZHZDVLSUhVUlVhM0Fsb0NiQlhvZ25XQXoxTG5abGozSnk0a1djcDEtT1ZFZ3N2aTBPaktBZ1R5UmFOU0NFaU1NQ1ZYRDhNOFp1SXNzRm1Db09tZHItSUZVOW9FaUNaclkzX09CUGx1eUNHTG1QNQ?oc=5",
-      "date": "Tue, 29 Dec 2026 18:41:47 GMT",
+      "title": "Scottsboro mayor backs proposed natural gas pipeline - WAFF",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3k1VjBlTXF2aDRBNVRDWi0zWWRFTzJKemVVRWR3Y0tsXzlzeGFWOFZCYXp4bTNpWk84RE9VZFJyRGoxblR4TGdZUzFHMkFZZGwtdlUyZ2RBWE5CekZURC1rbkdjMWsySlZrX0Rvd1gtOVNIZFJVdlFVVUV6bW1yX0RzSVVIVGFpR0tzQXNn0gGiAUFVX3lxTFBXdmZUTmJPamR1NnljMjAwMWN3bk02c1ItWDlXTDdMXzZCWG5iN2oxcjlsYXJoTTRVVVlzMUt6N3VCemNOLVJYNHJGaGNCcDM0YlVDYV9KQUhLYzJ4SmN3OUNlN3Z1ZGdnQWpUd1RtWXdoY2dBdEVabWY5T01wTUtmZDc2VkNVUjVPT2ZCWXNGVVBrbTloSEp1WER0bzZBLXMxZw?oc=5",
+      "date": "Wed, 30 Dec 2026 02:23:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Price Forecast: Consolidation Holds as Downside Bias Builds - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM0h0WS1XSzF6THg3Tmp2Y0NGdXpEOUxBY3hvTHR5Mlg4eWpSckZNYWJ2Rmx4VUJZRGNjbC1RdXdIOUN3dnVfbkx5bjZHQWFsNkU0ZUlKb3hxdE0tSnFkRkFDWHFlRnA5NEVpSktiNk51bWNBYkc3Qml0UGRpcjI0V0s4VGZlSExpdHVuR1Z2S080TmNQSVBqTFJ0TG1PaDE0cWctT2ZPVkdJaFhiWFQ2cTJXQTV2SGdsRjZSd3R3?oc=5",
+      "date": "Wed, 30 Dec 2026 02:05:56 GMT",
+      "sentiment": "BEARISH"
+    },
+    {
+      "title": "Public Hearing Jan. 6 On NESE Natural Gas Pipeline Under Raritan Bay - Patch",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFlPTlJRdFBBUEhOMkNSdzVzTm9tSG1tS3ZrNlJUZ1NEOFRpYnotbU1Ick92VG5jSWs0SnRjdE5YRzBacW90MjN3cVd4WFQ2U3lFcFplcHJXekd2MUVrN0VkZG9nQ2FpM3U1V05aenZNSXViWk0xazBVT1I0TUlqWkljWkthU0YwWGJIMlIyTkFhYk5GTU9SNWRsTlliRTFMQmxvOUdxMVZ6T1BUdG9n0gHEAUFVX3lxTE82b2liQ2hFLUZJVlZ2cUZPdUYxVGdGRnVYZDFOcC15RDRuZGloMDF6M1kwRDFzUzROU1RGQVlKLVNnbFFmYjFHYUtrTVhZNWFaNnRqbFQ3XzdxZ2VxUDNBNVJDd0J6YXJtOWpqT3laZ3I0dkh4T0l2SzI1Xzc0ZTNTWmowSjV2UVVNTEJFTFNWZ2UzYXo3VWlWdlAzdFR1LU9NUlZCS1ZwY1d5cjVBRVh4cTRZMXkyRVZlN1pwT3F5N0ZYdWc?oc=5",
+      "date": "Wed, 30 Dec 2026 01:12:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
       "title": "JPM Launches USA Natural Gas Coverage - Rigzone",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmFVTUcyNXJhRnBBYnczNkdpQXE5VHFYTFNLYi16elBRbVhxa1VydVdjUjNNaTRvMmRYUmIyalIwTm53bWh0N1JRLXFEaGlBX0FVVUJIOEJfTE5xNmgyTVNPM0EzNDdYSDdMdjRZNU55NHZDQU5aNXJiUEQ4ZzYxRmRXd3V4bk5WMERmS3hjZlBrektEOFJzMnp3?oc=5",
       "date": "Tue, 29 Dec 2026 15:32:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "United States Natural Gas Fund, LP Issues Monthly Account Statement for November 30, 2026 - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTllnQ2NDRnJkNWpRbkdzXzB5ZVJZR1VnNmVGT3VZSkxIQlBOV0hNRnhDQkctM2dvb2FjQ2xzaTJWM1I3ZWRQemNPNm5WN1ZHNndSQVBidk9oclA5NkJoVXltUW5tSDVGV3k1VVVlc1JISjRueWF5Mm9FUWVWWmJXWTNvQmFvMW40QnVVN3JaMFM4SWE2Qm1ZdDA4SlpqSHlFNXc0VjhPWG0teFZmRHplYll5em9idw?oc=5",
-      "date": "Tue, 29 Dec 2026 16:58:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "What a Mild Winter Means for Natural Gas & Midstream - ETF Database",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1JKZE1lT2p1NFJpbHgwdVJYajZZeFc3alNNUUZNbTl0UDJpd29aYlhTcm1VUnlhNTRPS3BjcnBkWHd4NzY3RXNEaFR5ZGpRTm56VjZ2SjNoanR4WXZZV18wYjFWb09fOW0ySmNqc3R0QjV3SjRBSWhUSk44WTd0RkRHdnMtNnViRlJSdjFHUmpod0wtRm93?oc=5",
-      "date": "Tue, 29 Dec 2026 14:07:18 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "U.S. natural gas pipeline exports to Mexico hit record high in Q3 2026 - Pipeline and Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2p0T3FDQ3lucG1tdDVOc0RIbk5sSWx3ZWJ0ZjlJbk0xdzNhY2FXQXVSRGNGUUlfamFDNG5ZVTZjUEktZVdNcDNMQV94TnlxX2ZKRXFsbC01RW80Z3FLeTA3QWFpbThPWGF2Rl9jZFhQN3IxeFJ2U3VKeUNCcjJSOU1iLVZJZVVZZTBnSEREbTFvTkRmTlZsa2hkeUJFaVo0M202RGZHcFJlUWFZckE?oc=5",
-      "date": "Tue, 29 Dec 2026 17:31:34 GMT",
       "sentiment": "NEUTRAL"
     }
   ]
