@@ -1,33 +1,33 @@
 {
-  "updated_at": "30.12.2026 04:16 SEČ",
+  "updated_at": "30.12.2026 12:36 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 2.795,
-  "change_pct": -6.43,
+  "price": 2.742,
+  "change_pct": -10.97,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -39,
+  "score": -66,
   "plan": {
-    "entry": 2.795,
-    "sl": 2.828,
-    "tp1": 2.751,
-    "tp2": 2.718,
+    "entry": 2.742,
+    "sl": 2.78,
+    "tp1": 2.692,
+    "tp2": 2.654,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.785)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.757)."
   },
   "indicators": {
-    "ema20": 2.785,
-    "ema50": 2.858,
-    "ema200": 3.254,
-    "rsi": 50.7,
-    "macd": -0.0054,
-    "atr": 0.022
+    "ema20": 2.757,
+    "ema50": 2.824,
+    "ema200": 3.214,
+    "rsi": 41.6,
+    "macd": -0.0178,
+    "atr": 0.025
   },
   "levels": {
-    "r2": 3.428,
-    "r1": 3.207,
-    "pivot": 3.056,
-    "s1": 2.835,
-    "s2": 2.684
+    "r2": 3.3,
+    "r1": 3.19,
+    "pivot": 3.042,
+    "s1": 2.932,
+    "s2": 2.784
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,19 +54,19 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (2.795) je pod D1 EMA50 (3.350)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je medvědí: cena (2.742) je pod D1 EMA50 (3.337)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.254)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.757) < EMA50 (2.824)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (50.7)."
+      "type": "bear",
+      "text": "Cena je pod H1 EMA200 (3.214)."
+    },
+    {
+      "type": "bear",
+      "text": "RSI (14) na H1 je 41.6 – převládá prodejní tlak."
     },
     {
       "type": "neutral",
@@ -80,51 +80,9 @@
   "warnings": [],
   "news": [
     {
-      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026 - U.S. Energy Information Administration (EIA) (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tZWJJeEdWd0sxQ19iQ0VIdmwxRVNTcmo2c1Z5N2J3UG5waklMbGNVOGFaeHQtS0NUVVlBcEZvQ2hneUVZRC1fZk0wMDhzUEI2cEo0OXdHdFdsRWJYS1FiTlFtWQ?oc=5",
-      "date": "Tue, 29 Dec 2026 14:19:13 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "US natural gas pipeline exports to Mexico reach record high in third quarter - Oil & Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ2tPTmVKcTRXcW5VcUJ0THhTWGIxM0szTk50UXJYdGZrSy02eDNTVV8xREpUQUxscDd5Y1ZhZ0ZqZGV6bzBOUEVtNDJNMTc1UXA2Yl9Gci02R08xVmZRQnRKN19kbXMzUTZESTEtd18wR0JGQTdEWmtlak5LVEdPSjBBTUxONjN2eFVJUEMyQl85V3g1WGpnY05jTGY4YkZ6b2pqNFFLYk1KSERfQWxIVURJdnFTSnExX3Z0WENqQWhLdjZHeFh3NFNZVWJVYVN1RHFhLWEtbU5FdWFCRFE?oc=5",
-      "date": "Tue, 29 Dec 2026 19:37:26 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Bargain Buyers Send Off January Natural Gas Futures With $3 Handle - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3BTNml2MkhMaXA4TExLSnkwRVN1VXNMeHhuUnRxMDJTQkpaVDJSeWN1aks3Qm9BOHA4ejJnSkRTaG5nOEVxQ3NzRVgtM1hzbFhVRUY1akR0a3ZnUkZwOFpaVHpJZ2V1ajZGU3plTUItZWVNMzRja1VHNTVUcnhLYnQ3MVh0UXllTGtDTnpvMkZCcExhRGlhQkc0dm9nZENh?oc=5",
-      "date": "Tue, 29 Dec 2026 20:31:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "2027 will be a transition year for U.S. natural gas, says Goldman Sachs' Daan Struyven - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0gxMk93amRDVWRkSk5oeEtGMjJ0NGg5VTVpdXVnOUpEdTZ0M3VOZ2FheEhjdG4za24yM3AwT3ZXbTdCV2xTZ0hPRzRkYUZwQTIwZnczVW9nQUJBcm43eUs3Mjk1Q2diRGNQazZJam9jTnZNTS1qUS1HUVBCbHp2TlZLZVhYOEIzVS1yZHNpVEpRUy1jXzZ2eERvZTE5Z3JwcVpwSzJodjJWMGVQWG5ZU01MaFhNb2I1MlB3dzdNZnVkTlho?oc=5",
-      "date": "Tue, 29 Dec 2026 19:39:48 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Scottsboro mayor backs proposed natural gas pipeline - WAFF",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3k1VjBlTXF2aDRBNVRDWi0zWWRFTzJKemVVRWR3Y0tsXzlzeGFWOFZCYXp4bTNpWk84RE9VZFJyRGoxblR4TGdZUzFHMkFZZGwtdlUyZ2RBWE5CekZURC1rbkdjMWsySlZrX0Rvd1gtOVNIZFJVdlFVVUV6bW1yX0RzSVVIVGFpR0tzQXNn0gGiAUFVX3lxTFBXdmZUTmJPamR1NnljMjAwMWN3bk02c1ItWDlXTDdMXzZCWG5iN2oxcjlsYXJoTTRVVVlzMUt6N3VCemNOLVJYNHJGaGNCcDM0YlVDYV9KQUhLYzJ4SmN3OUNlN3Z1ZGdnQWpUd1RtWXdoY2dBdEVabWY5T01wTUtmZDc2VkNVUjVPT2ZCWXNGVVBrbTloSEp1WER0bzZBLXMxZw?oc=5",
-      "date": "Wed, 30 Dec 2026 02:23:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Consolidation Holds as Downside Bias Builds - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM0h0WS1XSzF6THg3Tmp2Y0NGdXpEOUxBY3hvTHR5Mlg4eWpSckZNYWJ2Rmx4VUJZRGNjbC1RdXdIOUN3dnVfbkx5bjZHQWFsNkU0ZUlKb3hxdE0tSnFkRkFDWHFlRnA5NEVpSktiNk51bWNBYkc3Qml0UGRpcjI0V0s4VGZlSExpdHVuR1Z2S080TmNQSVBqTFJ0TG1PaDE0cWctT2ZPVkdJaFhiWFQ2cTJXQTV2SGdsRjZSd3R3?oc=5",
-      "date": "Wed, 30 Dec 2026 02:05:56 GMT",
-      "sentiment": "BEARISH"
-    },
-    {
-      "title": "Public Hearing Jan. 6 On NESE Natural Gas Pipeline Under Raritan Bay - Patch",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFlPTlJRdFBBUEhOMkNSdzVzTm9tSG1tS3ZrNlJUZ1NEOFRpYnotbU1Ick92VG5jSWs0SnRjdE5YRzBacW90MjN3cVd4WFQ2U3lFcFplcHJXekd2MUVrN0VkZG9nQ2FpM3U1V05aenZNSXViWk0xazBVT1I0TUlqWkljWkthU0YwWGJIMlIyTkFhYk5GTU9SNWRsTlliRTFMQmxvOUdxMVZ6T1BUdG9n0gHEAUFVX3lxTE82b2liQ2hFLUZJVlZ2cUZPdUYxVGdGRnVYZDFOcC15RDRuZGloMDF6M1kwRDFzUzROU1RGQVlKLVNnbFFmYjFHYUtrTVhZNWFaNnRqbFQ3XzdxZ2VxUDNBNVJDd0J6YXJtOWpqT3laZ3I0dkh4T0l2SzI1Xzc0ZTNTWmowSjV2UVVNTEJFTFNWZ2UzYXo3VWlWdlAzdFR1LU9NUlZCS1ZwY1d5cjVBRVh4cTRZMXkyRVZlN1pwT3F5N0ZYdWc?oc=5",
-      "date": "Wed, 30 Dec 2026 01:12:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "JPM Launches USA Natural Gas Coverage - Rigzone",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmFVTUcyNXJhRnBBYnczNkdpQXE5VHFYTFNLYi16elBRbVhxa1VydVdjUjNNaTRvMmRYUmIyalIwTm53bWh0N1JRLXFEaGlBX0FVVUJIOEJfTE5xNmgyTVNPM0EzNDdYSDdMdjRZNU55NHZDQU5aNXJiUEQ4ZzYxRmRXd3V4bk5WMERmS3hjZlBrektEOFJzMnp3?oc=5",
-      "date": "Tue, 29 Dec 2026 15:32:00 GMT",
+      "title": "Nepodařilo se načíst zprávy: HTTP Error 429: Too Many Requests",
+      "link": "#",
+      "date": "",
       "sentiment": "NEUTRAL"
     }
   ]
