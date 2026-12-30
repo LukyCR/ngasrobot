@@ -1,26 +1,26 @@
 {
-  "updated_at": "30.12.2026 12:36 SEČ",
+  "updated_at": "30.12.2026 20:08 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 2.742,
   "change_pct": -10.97,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -66,
+  "score": -51,
   "plan": {
     "entry": 2.742,
-    "sl": 2.78,
-    "tp1": 2.692,
-    "tp2": 2.654,
+    "sl": 2.785,
+    "tp1": 2.684,
+    "tp2": 2.641,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.757)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.752)."
   },
   "indicators": {
-    "ema20": 2.757,
-    "ema50": 2.824,
-    "ema200": 3.214,
-    "rsi": 41.6,
-    "macd": -0.0178,
-    "atr": 0.025
+    "ema20": 2.752,
+    "ema50": 2.806,
+    "ema200": 3.183,
+    "rsi": 45.4,
+    "macd": -0.0118,
+    "atr": 0.029
   },
   "levels": {
     "r2": 3.3,
@@ -58,19 +58,19 @@
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.757) < EMA50 (2.824)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.752) < EMA50 (2.806)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.214)."
+      "text": "Cena je pod H1 EMA200 (3.183)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 41.6 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 45.4 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
@@ -80,10 +80,52 @@
   "warnings": [],
   "news": [
     {
-      "title": "Nepodařilo se načíst zprávy: HTTP Error 429: Too Many Requests",
-      "link": "#",
-      "date": "",
+      "title": "U.S. Natural Gas Futures Steady With February As Front Month - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDJnazlNeEJXX2QwUG0zZVppNUMwTy05M2pkejBuYjJ4WThHYlNpZFJ5NXJRYkZGd19ZYzJtNXR3RUNFcnhPd09jc096S19mbWFWLWRpNUxMc1EwM3N0T0FlNUEyeG5jc25FWXA1YlpVcUozbmJIV003TjJDZlp1RXdYOU9wUEdkMFZqc0dvMGR3RGRfUmZJY29acWxMek95Y2dGR3ZZYm9jbkFnSFFTY04tMXFSSmM?oc=5",
+      "date": "Wed, 30 Dec 2026 14:30:00 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "$3 US Natural Gas Gives AI Developers Edge as Global Energy Prices Soar - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnQzcnhvNlZ1ZTFUTjczRTI4ckZfQ1NMZnplRHMwdmVpYkUwWVl0cFNIaGF0d0FOLTV3dS1NSEZ3OXdOc3FNR0dxLVg1Q0plbU8weVdpaEc5ZTdDZ3pXZjRUSTRiMEFtaUhHcUUxWEdtWUNHODF4VmVNV0oyel9Pc2haSmllQXVkdjJQZ05ZanhnNldDMVBvemVnWldDWWFEY0hDdG5SMA?oc=5",
+      "date": "Wed, 30 Dec 2026 13:48:37 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026 - U.S. Energy Information Administration (EIA) (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tZWJJeEdWd0sxQ19iQ0VIdmwxRVNTcmo2c1Z5N2J3UG5waklMbGNVOGFaeHQtS0NUVVlBcEZvQ2hneUVZRC1fZk0wMDhzUEI2cEo0OXdHdFdsRWJYS1FiTlFtWQ?oc=5",
+      "date": "Tue, 29 Dec 2026 14:19:13 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Columbia Gas to replace natural gas pipelines in Chesapeake, potentially disrupting traffic - 13newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRXBzeEQtNEUza2dYX0g3YzZTSXZzTjZOdk5HNmotV21iUWFuZF81ZzU3UlFPMzZab0QwZEQ0QzY5SFJmcFpjY0pDT180UmM2cXZSZmRyRE9NT09HRTZPWExSZnVtRDJhQkN5OUpiS2JuRDFZNVA1YjhQX0lkRlZieHR3blV0Rm1GT2hWY1JuRVBZQlF4Z1YwcDZGaFVkcVJkallVWVd4d0owZ0ZfbThYdElWN2FBbDk2ZkROOFFySjBOYVdkekxzZzJKTnJLUXZGR0JDU2lmVFo5V1JSaXFad29UcGhvTUxjM0F5RDJ3NGdDOTZMOWQwcTNVVE5rQkRVU0xINGFTcm9jMGJIUGdwX1NxVUVmLTl5cEdNdFRROA?oc=5",
+      "date": "Wed, 30 Dec 2026 14:28:00 GMT",
+      "sentiment": "BULLISH"
+    },
+    {
+      "title": "Executives Predict Future Henry Hub NatGas Prices - Rigzone",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVNLNllNZ0VYSnNZOGFLVjJOQ2wtOVhCZWJLcUtuQkhQSWV5dEFDaUxCMWZhZ1VDUDhrbGRITzYzOHdvcXFEWnJleXFucTljTGlUOEc2ZDlISHBXc3RyTk5OcWZHTGljS3NmXzRQQVJncFpmaXZ1eVRWMjdsS3c3RlFJVjhsVUZ1U2VIQUY3NDZWR0tTMUFFTGZ6cjRkTm5JNmxvOHB5RkhVQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 12:45:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "National Grid proposes electricity and natural gas rate increases - WWNY",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFEtamg4Njg3dnF5Qjd3TS1sazF2UWNEWnkxelNvLXM0N3JUYlY4QmYzelRmbm03OG9oNENvSWQybnFtQm5tLWxtVk9qS200UE9NSFJHRmpHNmg2THFYcFNhSm5tTFhoV0pTd2MzdzRzdEJSeW92R3lqVE0yMHlycGtiUTBvMTFmeEo1c0hHaDhGTExZM2VzWEhSLXDSAbABQVVfeXFMT2cxbmJtQjRESldBWXhKWU9uaGpOQTM4WjNrMVRMN0lPdGlXdkF5eVhFQkZZNy1vZkNqTTRBcGpJNXhjcng0TU1YMkg3R0NlZjdGQjF0ZG1EUkdoUktSM1B0Z1M2aDc1MjMweXZ3aVVkbUlKblFuSWl6WjNQdjAzSUpmSkMxNGVNZ3gzODdXSmtUenVrT2UzMVJ3QUxYTU4zX3pTaUJfeUZSSWUtMGtsLU0?oc=5",
+      "date": "Wed, 30 Dec 2026 11:44:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Dec 31, 2026 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOenR6MXF5U3pRdVlCb08tem9ydFlhbVQ4bUkyTU4yTHBtV3d4M08wV3RQbWlKTDlvUGZFOWFXaHppZ3dHb3dUaE50UnNXNTVnakREbllmQnRPa3RhS25qMWhyWkJ0V2dTRmFPUlgzNm5WNmlpbklnZi1XdnMwekJYTTc5bVhfZzYyNXlNWXNNeXQ4TnZlN0pUOEczX2xZZ1RyeDd6QnkwVHhNODh4ZWFDVFhIeGRHTWR5amFmWWY3UlhrSzh2QVduaE1JdVliTVo4?oc=5",
+      "date": "Wed, 30 Dec 2026 11:56:56 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural Gas Faces Downside Pressure as Mild Weather Persists - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT01kWl9FQ1VfSldSVzAyRDA4ZUR0dVlGMWRuczZwc2FJckZqRWRxTXRXdUlQNVI3NE41UDdLVjJNQ2NFeXFYNll1amJBVkNWa1FvM0Rmd2drSXZqT2hsSUl3Smg5QzZ5eVhwcTREc2NXWjExeUt3ZDJqR2VLTFo2Y1NrTUpFdHFXWnEtSmM5anZYUE8tLXJZejdibUFDel8yZzBfRExuc1QzR3c4bUZLNA?oc=5",
+      "date": "Wed, 30 Dec 2026 14:22:07 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
