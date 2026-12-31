@@ -1,26 +1,26 @@
 {
-  "updated_at": "31.12.2026 17:01 SEČ",
+  "updated_at": "31.12.2026 23:29 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 2.66,
-  "change_pct": -3.2,
+  "price": 2.697,
+  "change_pct": -1.86,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -69,
+  "score": -54,
   "plan": {
-    "entry": 2.66,
-    "sl": 2.706,
-    "tp1": 2.599,
-    "tp2": 2.553,
+    "entry": 2.697,
+    "sl": 2.738,
+    "tp1": 2.643,
+    "tp2": 2.602,
     "rrr": 1.33,
-    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.715)."
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.705)."
   },
   "indicators": {
-    "ema20": 2.715,
-    "ema50": 2.76,
-    "ema200": 3.1,
-    "rsi": 34.5,
-    "macd": -0.0251,
-    "atr": 0.03
+    "ema20": 2.705,
+    "ema50": 2.745,
+    "ema200": 3.077,
+    "rsi": 45.2,
+    "macd": -0.0169,
+    "atr": 0.027
   },
   "levels": {
     "r2": 2.867,
@@ -54,50 +54,48 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (2.660) je pod D1 EMA50 (3.310)."
+      "text": "Denní trend (D1) je medvědí: cena (2.697) je pod D1 EMA50 (3.312)."
     },
     {
       "type": "bear",
-      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.715) < EMA50 (2.760)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.705) < EMA50 (2.745)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.100)."
+      "text": "Cena je pod H1 EMA200 (3.077)."
     },
     {
       "type": "bear",
-      "text": "RSI (14) na H1 je 34.5 – převládá prodejní tlak."
+      "text": "RSI (14) na H1 je 45.2 – převládá prodejní tlak."
     },
     {
-      "type": "neutral",
-      "text": "MACD na H1 nedává jasné zrychlení."
+      "type": "bull",
+      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
     },
     {
       "type": "bear",
       "text": "Zásoby EIA: +260 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [
-    "POZOR ČTVRTEK: Report zásob EIA v 16:30 SEČ – vysoké riziko prudkých výkyvů (whipsaw)."
-  ],
+  "warnings": [],
   "news": [
     {
-      "title": "U.S. Natural Gas Futures Fall Ahead of Storage Data - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI3b05SRkFrVzFfSWlMdVNCUFpBdWdVdFRST0hnS1ptYUw2eXlNdU5oS0pfZVBxcWZUaWs0bmZrcnUzX0RKNElrM3FHMmdyc0s2bnhvTkF2RWVxYjNLSFFUWngtZFAtN3QyZjVSczBuWmduN0RiN0FwME5xNFgtUGZGdzNRSnRtbWQ3ZFExN25LYU1CSFgxRFc2UHJGRDFNcV9IYnF5QjlNSHM?oc=5",
-      "date": "Thu, 31 Dec 2026 14:39:00 GMT",
+      "title": "Natural Gas Storage Glut Deepens, Sub-$2 Spring Prices in Sight - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkk4U1MzT3EzT3hIaEZTZ2lZaTY0T0lhSjVsUjV4bGNybzByTzdpdVJsU0JMdndEbm9XVzdPQ1RHc2dSQ1hCRFFyZnp4TExUSHhWVWZUUVpCNmgzSU5rYU8yT0ZLUVVXczEtSW51UXV6MEQ0LUdKdC1mWlFIVFpQcXhKalBZOFJadG54RnVhYmN6N1RxeU5sZkRiTQ?oc=5",
+      "date": "Thu, 31 Dec 2026 16:56:27 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "Wide-Ranging Natural Gas Storage Estimates Set Up New Year’s Eve Showdown - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVIZXVSN0dtVGQ5eVA0cEl4eWF3VWJ4M3NWTDhtclJ6aEJXc0VidGFOWHhFWDZuNEVSNVdlTVRBMnFsc3JJRUhTZEpPc0RFOEJXcVNRV3l0aG1hMG9tMHFScEx0eGF2ekZ2bDJtT2FjeUhaSEN4bHJqYVJSTnFaRk5TZEV3M0haRUJsRzN3cnh4ZGVXVkx3QTZOVlltdy1yZzNpXzhZT01hZw?oc=5",
-      "date": "Thu, 31 Dec 2026 13:49:33 GMT",
+      "title": "Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEhFSGVSYnI0dWRQYVluYTBjU3gtMVhwQld6WFhsNU9lX0V2TzhaUFZZZngzSnZCbUZ4dU44NEtHSzkwX0ZzbE9vV01JWGhmVW0tOHpiZUtIendFTHRNemtaZlR1RmV5X2JZWEJ2TGJQTnI5X05tUzRMM1J2ZmRSbmNkZw?oc=5",
+      "date": "Thu, 31 Dec 2026 20:16:00 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas News: Warm Weather Sends Futures to Two-Month Low Ahead of EIA - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUs3YlNwb0doVVNfRC1fZTNmN2wxaXJDZTdJT0ZmcWVPQlJGSklDTGJOVUY0dUhscENmQXZ2MHQyU3BVYnhBeDRieTVQM19xb20zckxrUTc0LXdZZTUtUFNqNTVFc09jUmlLV2tlbVBOS1lLUld2Y2ZILTR6VWFjQzhkalU3NFhWWFBxaFZGSS05Y2wtQk5rdU1NYkpiOVRqajl0OF8wN0hDdVEzUGxxY211SjlsRjN3WkZnTktHYUV0Zw?oc=5",
-      "date": "Thu, 31 Dec 2026 14:35:04 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE1tbkpjeVU3OUo5Tk5qLWZEaU5KV09IWE5YNENLdlI2NHBUVmdDNDE3eFcwRmFMRDEyUUpLWnl5dEJwQUVHdnVEak94UUlIOFZpMnIxbkFVV3QyZllIMF9UZmtyX1d3MzJ6MjduZ0NiZHBRc0Q0UjJRU1RLNUx5OUdlZ3hiajhsQ0NWYWI1Vkc4bnZKX0s5Ui10MVo0d0laR1NtRHV0QlBTbmI1eWpWTGVzejJIOUVObGRB?oc=5",
+      "date": "Thu, 31 Dec 2026 22:02:01 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026 - U.S. Energy Information Administration (EIA) (.gov)",
@@ -118,9 +116,9 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Person County Residents Prevail in Zoning Lawsuit Over $400 Million Plant - The Assembly NC",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHVuX1FVQmp1amdOekpiRS1uVlBjWmE0WkR0YjBvR3l4anJQV1FYWHlCUk42aG5SbWk1eVVXMEVXQWYybmZzLVF6Q1ZWaFdmSkFTT2F5azBBbk1abEV3bzVtZ1o0dTlWVkE5TUVsLWVVQkNDa3VjQk8yeUQ0VEhvVVk2WmlaUkdOb25wOVEtaXJ6Sm1pMFlsWUVUYzRsMnNtcmZqSQ?oc=5",
-      "date": "Thu, 31 Dec 2026 15:53:29 GMT",
+      "title": "U.S. natural gas inventory net change of -79 Bcf for week ended December 25 – EIA - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbjRRUlY0UzVkaXZjWlZFTGdnYk1mYTkxSC1EMXozd0pmYnlld3padUdZNXRkRVVaM0hNUE9zRWJMYm5VckpBcjY3UGdINk1qd0lXb091U0diX0U2WlFTbWw0M3JtNkd5Sy10ZGpjXzBHVGxFYzgydTZYS3Q1QzE1UG1hQTNzbkJ2UTRHblhGSW9xSzZmTDZoZGNGUW5ocDk4OE5HV3ZYSmtoeXlieWZRYklzY3NoeG1VT2tfNlhyeWNTOEtTYUdERWN0T3dSQUlBeWxveTBBSQ?oc=5",
+      "date": "Thu, 31 Dec 2026 17:29:43 GMT",
       "sentiment": "NEUTRAL"
     },
     {
