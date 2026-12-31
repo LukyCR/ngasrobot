@@ -1,33 +1,33 @@
 {
-  "updated_at": "31.12.2026 01:54 SEČ",
+  "updated_at": "31.12.2026 08:44 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
-  "price": 2.765,
-  "change_pct": -10.23,
-  "signal": "NEUTRAL",
-  "action_cz": "ČEKAT (NEOTEVÍRAT POZICI)",
-  "score": -27,
+  "price": 2.727,
+  "change_pct": -0.76,
+  "signal": "SHORT",
+  "action_cz": "OTEVŘÍT SHORT (PRODAT)",
+  "score": -75,
   "plan": {
-    "entry": 2.765,
-    "sl": 2.932,
-    "tp1": 3.19,
-    "tp2": 3.3,
-    "rrr": 0,
-    "note": "Trh nemá jasnou převahu. Čekej na průraz R1 (3.190) pro Long nebo S1 (2.932) pro Short."
+    "entry": 2.727,
+    "sl": 2.762,
+    "tp1": 2.68,
+    "tp2": 2.645,
+    "rrr": 1.33,
+    "note": "Hledej vstup poblíž aktuální ceny nebo při odrazu od EMA20 (2.753)."
   },
   "indicators": {
-    "ema20": 2.757,
-    "ema50": 2.798,
-    "ema200": 3.162,
-    "rsi": 51.4,
-    "macd": -0.0038,
-    "atr": 0.025
+    "ema20": 2.753,
+    "ema50": 2.787,
+    "ema200": 3.135,
+    "rsi": 40.8,
+    "macd": -0.0062,
+    "atr": 0.023
   },
   "levels": {
-    "r2": 3.3,
-    "r1": 3.19,
-    "pivot": 3.042,
-    "s1": 2.932,
-    "s2": 2.784
+    "r2": 2.867,
+    "r1": 2.807,
+    "pivot": 2.749,
+    "s1": 2.689,
+    "s2": 2.631
   },
   "weather": {
     "natgasweather_title": "Aktuální RSS nebylo dostupné – sleduj mapy NOAA níže.",
@@ -54,23 +54,23 @@
   "reasons": [
     {
       "type": "bear",
-      "text": "Denní trend (D1) je medvědí: cena (2.765) je pod D1 EMA50 (3.338)."
-    },
-    {
-      "type": "neutral",
-      "text": "H1 klouzavé průměry EMA20/EMA50 jsou v konsolidaci."
+      "text": "Denní trend (D1) je medvědí: cena (2.727) je pod D1 EMA50 (3.313)."
     },
     {
       "type": "bear",
-      "text": "Cena je pod H1 EMA200 (3.162)."
+      "text": "Medvědí intradenní struktura H1: cena < EMA20 (2.753) < EMA50 (2.787)."
     },
     {
-      "type": "neutral",
-      "text": "RSI (14) na H1 je neutrální (51.4)."
+      "type": "bear",
+      "text": "Cena je pod H1 EMA200 (3.135)."
     },
     {
-      "type": "bull",
-      "text": "MACD na H1 roste nad signální linií (nákupní momentum)."
+      "type": "bear",
+      "text": "RSI (14) na H1 je 40.8 – převládá prodejní tlak."
+    },
+    {
+      "type": "bear",
+      "text": "MACD na H1 klesá pod signální linií (prodejní momentum)."
     },
     {
       "type": "bear",
@@ -80,10 +80,16 @@
   "warnings": [],
   "news": [
     {
-      "title": "Can Natural Gas Erase Its Storage Surplus Before Spring? - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPandlaHFhbGl3ajhnMVRiWEY4UUlSY0h2LTlKR2k4UkxlTzVBZHNYSjlzQW9QeURkTmFia3hQdkJHYVNhNnpsQ1B3RjR6TEE5eWpkNG5nN3VkZXFWR1hwMjVWb2R3dVRHR1VVOVdOZ3dUelVtc0FrQjUwd0tyM2pZSmM3SmlEVEU4QjJySHY3S01iMTQ?oc=5",
-      "date": "Wed, 30 Dec 2026 19:16:00 GMT",
-      "sentiment": "BEARISH"
+      "title": "Natural Gas Services Raises Dividend to $0.16 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjNGVG9EYVp3X3VkeFprR0w1T1lBbFdGWGlMR2lELTQxaU5feFhNSnZrRHRqajQzdlVSXzVrSHZ6MGs1MTFzc1B1NGN1b0o0RlcxSVcyMi1JMmhCME9ZTm1VR21KU2dHb2QwbDd1MjlOMnJSUjVfWEtzTzFpUGZqNG9XY0NmVTdsN1hjZ1VIVTREYVpTNGNDVzdpOS1Pd05Qc1lsMnFrOXYtNk1RaEhpRGln?oc=5",
+      "date": "Thu, 31 Dec 2026 03:54:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "New England, Southeast Natural Gas Cash Retreats Despite Eastern Cold - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkVwWUEwWDhmNWcwNVU3aGtybnNWVDZVWVc4S0xVVHNteHpHdl9Ea0Q5eHd3dnV1TllhZnVXaW5IemVLSDdhVDhpSGV4Vk1UUUJhYkRmQU5OMjBWdGF4cUdUSDNPMnRVZFR1QlUzS1lJTXk4eG90cWNsbXF2Q1pSTlVNYS1RbDVjVUZQMldBRjljaGFueWNRLW5EVlZWbmx1RTVsQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 22:09:13 GMT",
+      "sentiment": "BULLISH"
     },
     {
       "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026 - U.S. Energy Information Administration (EIA) (.gov)",
@@ -94,20 +100,20 @@
     {
       "title": "Natural Gas Price Forecast: Bearish Pressure Tests Key Support - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0hWeHBvQ1lTMEpndDJFZG5ZWHo2TE5ZN3lHX2htSlp0ai1ZZGFienVSa1U5cHFSa1hnSFRtbVE2Z28wQ2R3dTYzTDNIa3hZRDlFbXlTSzhXbHlTZHBlN2JmU0tqdHN2SThlRVlJRllscnJ1VUF6VkVUczc5VEFwd0tMamxiZEYzVHFrS1lVdGwxeG0zWUM3cWkzUFFyRWg1SkEwU3lqejRLcERfeFdZUFFR?oc=5",
-      "date": "Wed, 30 Dec 2026 22:15:17 GMT",
+      "date": "Thu, 31 Dec 2026 05:24:31 GMT",
       "sentiment": "BEARISH"
     },
     {
-      "title": "National Grid proposes electricity and natural gas rate increases - WWNY",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFEtamg4Njg3dnF5Qjd3TS1sazF2UWNEWnkxelNvLXM0N3JUYlY4QmYzelRmbm03OG9oNENvSWQybnFtQm5tLWxtVk9qS200UE9NSFJHRmpHNmg2THFYcFNhSm5tTFhoV0pTd2MzdzRzdEJSeW92R3lqVE0yMHlycGtiUTBvMTFmeEo1c0hHaDhGTExZM2VzWEhSLXDSAbABQVVfeXFMT2cxbmJtQjRESldBWXhKWU9uaGpOQTM4WjNrMVRMN0lPdGlXdkF5eVhFQkZZNy1vZkNqTTRBcGpJNXhjcng0TU1YMkg3R0NlZjdGQjF0ZG1EUkdoUktSM1B0Z1M2aDc1MjMweXZ3aVVkbUlKblFuSWl6WjNQdjAzSUpmSkMxNGVNZ3gzODdXSmtUenVrT2UzMVJ3QUxYTU4zX3pTaUJfeUZSSWUtMGtsLU0?oc=5",
-      "date": "Wed, 30 Dec 2026 11:44:00 GMT",
+      "title": "North Alabama debates future of natural gas pipelines amid energy transition concerns - rocketcitynow.com",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTkJzOTJjT0otYnVPeXRmQWJGZ0NZampYNldjZ3F0eWVNNGc2cVZxbVZDNEdrNk11NDdwellicnZ5aXJLYXJlcE9QRERXbzdHU0g4Y29zZjVZQ3I4M18zaHJoV1kxVVVtZ1hvZENSbDNVbk85QWVYTElLM01OdGx3VG9KbVpBUEhzMW1qcnNDQzRKT0tkX01KZV9TSlhkLXhFZlVHQ2I4Sy1XZEc5VWdmYWZheGFQSWxkQndWM1pVRkljQ3g3bjJHUVFYRHhUaXRBcmJPWHJscmU4a2c5Mlhpbk0yYy0xSndTY3JMQkpGTFRYQWZ0anZ4RUJVTExwTWNhNU5PSFNCQjB1NUFZQ0xRUEJnM0JwR0Nj?oc=5",
+      "date": "Thu, 31 Dec 2026 04:47:06 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Columbia Gas to replace natural gas pipelines in Chesapeake, potentially disrupting traffic - 13newsnow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRXBzeEQtNEUza2dYX0g3YzZTSXZzTjZOdk5HNmotV21iUWFuZF81ZzU3UlFPMzZab0QwZEQ0QzY5SFJmcFpjY0pDT180UmM2cXZSZmRyRE9NT09HRTZPWExSZnVtRDJhQkN5OUpiS2JuRDFZNVA1YjhQX0lkRlZieHR3blV0Rm1GT2hWY1JuRVBZQlF4Z1YwcDZGaFVkcVJkallVWVd4d0owZ0ZfbThYdElWN2FBbDk2ZkROOFFySjBOYVdkekxzZzJKTnJLUXZGR0JDU2lmVFo5V1JSaXFad29UcGhvTUxjM0F5RDJ3NGdDOTZMOWQwcTNVVE5rQkRVU0xINGFTcm9jMGJIUGdwX1NxVUVmLTl5cEdNdFRROA?oc=5",
-      "date": "Wed, 30 Dec 2026 14:28:00 GMT",
-      "sentiment": "BULLISH"
+      "title": "Mexico’s natural gas imports from the US reached a record high in Q3 - Mexico News Daily",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1RLc3Fvd05ualpvWEdHWVdVYTFhM1E3bFhJVkF2V3M5dWJQeGtlTTRtNlBQdUc3RGFNakdHbnJTdWFqTUxsaGVoSnVuYWVrSGVUcXhkcEdKRnpnWGQ5QkxRbElKQjNiVV95OVJQUkRLcGNFR0hIRndtZUJXcDJweTRlQ19LZEZFdHk0Y252WHNFa2RtTkE?oc=5",
+      "date": "Wed, 30 Dec 2026 21:10:36 GMT",
+      "sentiment": "NEUTRAL"
     },
     {
       "title": "Executives Predict Future Henry Hub NatGas Prices - Rigzone",
@@ -116,16 +122,10 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "North Alabama debates future of natural gas pipelines amid energy transition concerns - rocketcitynow.com",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTkJzOTJjT0otYnVPeXRmQWJGZ0NZampYNldjZ3F0eWVNNGc2cVZxbVZDNEdrNk11NDdwellicnZ5aXJLYXJlcE9QRERXbzdHU0g4Y29zZjVZQ3I4M18zaHJoV1kxVVVtZ1hvZENSbDNVbk85QWVYTElLM01OdGx3VG9KbVpBUEhzMW1qcnNDQzRKT0tkX01KZV9TSlhkLXhFZlVHQ2I4Sy1XZEc5VWdmYWZheGFQSWxkQndWM1pVRkljQ3g3bjJHUVFYRHhUaXRBcmJPWHJscmU4a2c5Mlhpbk0yYy0xSndTY3JMQkpGTFRYQWZ0anZ4RUJVTExwTWNhNU5PSFNCQjB1NUFZQ0xRUEJnM0JwR0Nj?oc=5",
-      "date": "Thu, 31 Dec 2026 00:16:11 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Mexico’s natural gas imports from the US reached a record high in Q3 - Mexico News Daily",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1RLc3Fvd05ualpvWEdHWVdVYTFhM1E3bFhJVkF2V3M5dWJQeGtlTTRtNlBQdUc3RGFNakdHbnJTdWFqTUxsaGVoSnVuYWVrSGVUcXhkcEdKRnpnWGQ5QkxRbElKQjNiVV95OVJQUkRLcGNFR0hIRndtZUJXcDJweTRlQ19LZEZFdHk0Y252WHNFa2RtTkE?oc=5",
-      "date": "Wed, 30 Dec 2026 21:10:36 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Columbia Gas to replace natural gas pipelines in Chesapeake, potentially disrupting traffic - 13newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRXBzeEQtNEUza2dYX0g3YzZTSXZzTjZOdk5HNmotV21iUWFuZF81ZzU3UlFPMzZab0QwZEQ0QzY5SFJmcFpjY0pDT180UmM2cXZSZmRyRE9NT09HRTZPWExSZnVtRDJhQkN5OUpiS2JuRDFZNVA1YjhQX0lkRlZieHR3blV0Rm1GT2hWY1JuRVBZQlF4Z1YwcDZGaFVkcVJkallVWVd4d0owZ0ZfbThYdElWN2FBbDk2ZkROOFFySjBOYVdkekxzZzJKTnJLUXZGR0JDU2lmVFo5V1JSaXFad29UcGhvTUxjM0F5RDJ3NGdDOTZMOWQwcTNVVE5rQkRVU0xINGFTcm9jMGJIUGdwX1NxVUVmLTl5cEdNdFRROA?oc=5",
+      "date": "Wed, 30 Dec 2026 14:28:00 GMT",
+      "sentiment": "BULLISH"
     }
   ]
 }
