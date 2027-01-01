@@ -1,11 +1,11 @@
 {
-  "updated_at": "01.01.2027 13:15 SEČ",
+  "updated_at": "01.01.2027 21:41 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 2.697,
   "change_pct": -1.86,
   "signal": "SHORT",
   "action_cz": "OTEVŘÍT SHORT (PRODAT)",
-  "score": -54,
+  "score": -57,
   "plan": {
     "entry": 2.697,
     "sl": 2.738,
@@ -77,30 +77,20 @@
       "text": "Zásoby EIA: +260 Bcf nad 5Y průměrem (Přebytek) (-8 b.)."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+  ],
   "news": [
+    {
+      "title": "Henry Hub Natural Gas Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T1NNT21ieU5BOHZSVWs3Vm9NQW43ZWJMLUJKTGdrYVhuNUQ0ckZCZmxZdFZ1a3Joa0w2VmxPbnhnRi0tZVFNWDlab2pPZVZUaWRyTDhneHVTRjBXYTRYb3JGVElJNnIwRjFUR0ctVzI?oc=5",
+      "date": "Wed, 30 Dec 2026 10:05:56 GMT",
+      "sentiment": "NEUTRAL"
+    },
     {
       "title": "Natural gas price on Jan 4, 2027 at 5:00 PM EST - Robinhood",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFBLMzhXQXJLWUF3X2lSbXV3eTN1NVZweHBiU3JhTDRRNlVSbC1oN0RxN1lhaGk4SG13Y0EzNG5TeDJZcThZT2pveTc4cmpVZ2ZNWXh5WFVGd3g5NUVVaGM2TjU3bTVMT1ZlaVFCOVFKR1Z4TzdMQWw0X3I0cjZ3LTBiT3p3NXE0SnRfV21YbW14Rm5zcm9ubzFvNndSMEd1ak9Jelg0cEVNYVB0RzJKRnNOMWFSejlvRUJHQ2xNTzczeU0?oc=5",
       "date": "Fri, 01 Jan 2027 11:50:37 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE1tbkpjeVU3OUo5Tk5qLWZEaU5KV09IWE5YNENLdlI2NHBUVmdDNDE3eFcwRmFMRDEyUUpLWnl5dEJwQUVHdnVEak94UUlIOFZpMnIxbkFVV3QyZllIMF9UZmtyX1d3MzJ6MjduZ0NiZHBRc0Q0UjJRU1RLNUx5OUdlZ3hiajhsQ0NWYWI1Vkc4bnZKX0s5Ui10MVo0d0laR1NtRHV0QlBTbmI1eWpWTGVzejJIOUVObGRB?oc=5",
-      "date": "Fri, 01 Jan 2027 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Storage Miss Sparks No New Year’s Eve Fireworks for Natural Gas Futures - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYlR6WTFJMEJPLVdrNDdqQUVBWWFsaHZDWF9FSFNWWjVEWFA4STFtNGlMSVZMMDN6VzRaRG8yWEdxSDZLUDFfZWUySTE0RE1lcE45MjlORW1jeEJuMXAtSUdVb0QzSUFETF9XejlmN05BbDFQRW5MbVZ2U2hKWXZ2STNuYzFJQzVmcGtpUVhhdnl5YmF0eFJtMVpDcTdxZE43NmRaLVlLYw?oc=5",
-      "date": "Thu, 31 Dec 2026 20:19:25 GMT",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Mexico Fuels A Cross-Border Natural Gas Boom - Gas Compression Magazine",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhkZm4wSVhFekg4SHdJOGE5VkF2c2dmdndSZEV5bHZkU1V2alVXdkVxQWtwanRIWlFWTmdjb1ZRVlVZeWQ1VWktc2RkVXFuM3pwV08xc0psREdZSHJzaHlUcTVDOHA3NEJadGxLVTNMWFJkZ09jWXFZYzA4dUR6VEZtYXJZbHpSU0g5X1hyOG5lUFlBMWc?oc=5",
-      "date": "Fri, 01 Jan 2027 07:05:12 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -110,22 +100,34 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "MCX Natural Gas (1D): Head & Shoulders Breakdown — Measured Move for MCX:NATURALGAS2! by nileshtated - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSjZubGhBd01uUlZqaW1JNklNbFJuNUhPYVVXRmxsUGxTbXBFMFNoN19iYWhWT0pmRmt6QWZhaEZ2bWJSWVNLM0pFeDBxQ2hiRV9MbW50emw5TkgxVmc3TTVMWWhPdTl3VjFVRGFMZDdXT1poTHVjMWNiOTA1Q0F6aEFlNVhKZ1hyZVVYVkduZXZWdlIxMVZGbnE4X1dkVl80S2E1bmRUanBuaTFCUlFiTHZQMnA?oc=5",
-      "date": "Fri, 01 Jan 2027 05:14:02 GMT",
+      "title": "Lawsuit challenges DC exemption allowing natural gas at new RFK Stadium - WTOP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTJOMUhrVTdwYTNsYjVKVjRBN0ZfSkp6TGtBWmlsNTNlZDZLYUxpTkg0Y0FkNy1DdjBDbjBxel9RdWNQcmZhN0h4S0p1ZDh5VHhnZDlqbmNKWUpsM00wMTdXMW43akxGc0tGQTVEUzVleFVWSjZVX1NvTWxNaE9Zby1IRU91YVhiTjhraDc3b1hSZUxxVDdqVEdxUGpUbXRMUU1YM3dCOA?oc=5",
+      "date": "Fri, 01 Jan 2027 18:44:28 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "US natural gas pipeline exports to Mexico reach record high in third quarter - Oil & Gas Journal",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ2tPTmVKcTRXcW5VcUJ0THhTWGIxM0szTk50UXJYdGZrSy02eDNTVV8xREpUQUxscDd5Y1ZhZ0ZqZGV6bzBOUEVtNDJNMTc1UXA2Yl9Gci02R08xVmZRQnRKN19kbXMzUTZESTEtd18wR0JGQTdEWmtlak5LVEdPSjBBTUxONjN2eFVJUEMyQl85V3g1WGpnY05jTGY4YkZ6b2pqNFFLYk1KSERfQWxIVURJdnFTSnExX3Z0WENqQWhLdjZHeFh3NFNZVWJVYVN1RHFhLWEtbU5FdWFCRFE?oc=5",
-      "date": "Tue, 29 Dec 2026 19:37:26 GMT",
+      "title": "Europe enacts ban on Russia’s liquefied natural gas in major blow to Putin’s war effort - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT19WZHkzN2xpQ2JUVWhwb1B6UEdra2cxS2dTbUN1SEhXZkQtc0hSWkN3NmpTenlVOWpSX29jVF9MNUZQX1hXR25rYUtaa2c0czktbFNYUnZrUWlraDQ1WjNfa2N4UnEzQ0ExV2lwZkdfU1RLcjF4T3ZqckhsOHh3YTMxR0xSMF9JT2NWcE9aYm1TRURVM0R5b3FkU0RvQjdmSGczOVVfOUtxY21mZURaOUNYUzAwSVNORXdtVlczam1EcTh3Y2R3?oc=5",
+      "date": "Fri, 01 Jan 2027 15:13:34 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEhFSGVSYnI0dWRQYVluYTBjU3gtMVhwQld6WFhsNU9lX0V2TzhaUFZZZngzSnZCbUZ4dU44NEtHSzkwX0ZzbE9vV01JWGhmVW0tOHpiZUtIendFTHRNemtaZlR1RmV5X2JZWEJ2TGJQTnI5X05tUzRMM1J2ZmRSbmNkZw?oc=5",
-      "date": "Thu, 31 Dec 2026 20:16:00 GMT",
+      "title": "Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE1tbkpjeVU3OUo5Tk5qLWZEaU5KV09IWE5YNENLdlI2NHBUVmdDNDE3eFcwRmFMRDEyUUpLWnl5dEJwQUVHdnVEak94UUlIOFZpMnIxbkFVV3QyZllIMF9UZmtyX1d3MzJ6MjduZ0NiZHBRc0Q0UjJRU1RLNUx5OUdlZ3hiajhsQ0NWYWI1Vkc4bnZKX0s5Ui10MVo0d0laR1NtRHV0QlBTbmI1eWpWTGVzejJIOUVObGRB?oc=5",
+      "date": "Fri, 01 Jan 2027 06:00:00 GMT",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Mexico Fuels A Cross-Border Natural Gas Boom - Gas Compression Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhkZm4wSVhFekg4SHdJOGE5VkF2c2dmdndSZEV5bHZkU1V2alVXdkVxQWtwanRIWlFWTmdjb1ZRVlVZeWQ1VWktc2RkVXFuM3pwV08xc0psREdZSHJzaHlUcTVDOHA3NEJadGxLVTNMWFJkZ09jWXFZYzA4dUR6VEZtYXJZbHpSU0g5X1hyOG5lUFlBMWc?oc=5",
+      "date": "Fri, 01 Jan 2027 07:05:12 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Texas Natural Gas Cash Prices Sink Below $1 as Holiday Surplus Looms - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDJOdnB2UXB1UENabGV4LWxfTTVWYk5fQ2c4UUtDNnluRU9qc0xMWk56WkxxUlQ5RjZBeC1xOHdOV3hRbkl6YUIyRDJHV0ZONmd4M2xDM2FUZkdqbHJROG4tbmFaam81VnBWYXRQeE9BNm10aUExeUVqaXJFRV9kSmZXV3RQcHh2RWFBcUlFZVltVmp0TTRYQzJFc09BWHczQU4w?oc=5",
+      "date": "Thu, 31 Dec 2026 22:26:00 GMT",
+      "sentiment": "BEARISH"
     }
   ]
 }
