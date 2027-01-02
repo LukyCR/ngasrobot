@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 21:41 SEČ",
+  "updated_at": "02.01.2027 02:50 SEČ",
   "symbol": "NG=F (Henry Hub Futures)",
   "price": 2.697,
   "change_pct": -1.86,
@@ -78,7 +78,7 @@
     }
   ],
   "warnings": [
-    "Páteční večer: Zvýšené riziko víkendového gapu kvůli novým běhům modelů počasí (GFS/ECMWF)."
+    "Trh je o víkendu zavřený – zobrazují se poslední páteční data."
   ],
   "news": [
     {
@@ -88,9 +88,15 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural gas price on Jan 4, 2027 at 5:00 PM EST - Robinhood",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFBLMzhXQXJLWUF3X2lSbXV3eTN1NVZweHBiU3JhTDRRNlVSbC1oN0RxN1lhaGk4SG13Y0EzNG5TeDJZcThZT2pveTc4cmpVZ2ZNWXh5WFVGd3g5NUVVaGM2TjU3bTVMT1ZlaVFCOVFKR1Z4TzdMQWw0X3I0cjZ3LTBiT3p3NXE0SnRfV21YbW14Rm5zcm9ubzFvNndSMEd1ak9Jelg0cEVNYVB0RzJKRnNOMWFSejlvRUJHQ2xNTzczeU0?oc=5",
-      "date": "Fri, 01 Jan 2027 11:50:37 GMT",
+      "title": "Questions about natural gas regulations in DC and Montgomery County - WUSA9",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZFhONy1vNnd5RTFjaVBIWDJhdDdpbkowMGk1QkFMWTc1emctb1ZLSnZUbXVSMW5KLTM2OUFOZVJNSXVoQWpXLVZzVG1YNXp0aTVHVFhhbFA1ZTFJSkNoNmYxQkdRSkVMaXFHVE9ZVUlRNVdmUzhsc09SU0drUHlyNHQzU3ZsS0xiNkZfRGxpU0N3TnRPckhyb3BDZEt6UjdYaDhUZWdxRi1XOXB1V29EMTRaS0J1X1dydk4ycWE4WE1EcnBsUlFKZGt1REttSG8tbncxbzF5QlFUZmZuLVJfRXNVUXRaLXpjSXBubVBEaw?oc=5",
+      "date": "Fri, 01 Jan 2027 23:27:00 GMT",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "title": "Natural gas price on Jan 8, 2027 at 5:00 PM EST - Robinhood",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlg1UloxTHphT1NHamM0MkpYbXVnQXlZaDBUTXlfaGhleWR1LTVmQVhCbWt3enY0dGs1YlRGRm4zVjZSX3hZaW9TQW80MmZCTWxxaXdXWjBkRzVJWm1uSDRfOFU2UGJZS0tpVHNKbXA5MWdsTWVxMkt2S2pkMGlTQ053UVVGVWFvYlZzekJWWlhiZThTODByX3l4Q2JJMmJUTlpBTE9VOUtaZ0NSMnVyeUVZUllFV1JDVEJ6bzgxc2VEbDQ?oc=5",
+      "date": "Fri, 01 Jan 2027 23:00:05 GMT",
       "sentiment": "NEUTRAL"
     },
     {
@@ -106,28 +112,22 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Europe enacts ban on Russia’s liquefied natural gas in major blow to Putin’s war effort - Washington Examiner",
+      "title": "Europe enacts total ban on Russian liquefied natural gas - Washington Examiner",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT19WZHkzN2xpQ2JUVWhwb1B6UEdra2cxS2dTbUN1SEhXZkQtc0hSWkN3NmpTenlVOWpSX29jVF9MNUZQX1hXR25rYUtaa2c0czktbFNYUnZrUWlraDQ1WjNfa2N4UnEzQ0ExV2lwZkdfU1RLcjF4T3ZqckhsOHh3YTMxR0xSMF9JT2NWcE9aYm1TRURVM0R5b3FkU0RvQjdmSGczOVVfOUtxY21mZURaOUNYUzAwSVNORXdtVlczam1EcTh3Y2R3?oc=5",
       "date": "Fri, 01 Jan 2027 15:13:34 GMT",
       "sentiment": "NEUTRAL"
     },
     {
-      "title": "Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE1tbkpjeVU3OUo5Tk5qLWZEaU5KV09IWE5YNENLdlI2NHBUVmdDNDE3eFcwRmFMRDEyUUpLWnl5dEJwQUVHdnVEak94UUlIOFZpMnIxbkFVV3QyZllIMF9UZmtyX1d3MzJ6MjduZ0NiZHBRc0Q0UjJRU1RLNUx5OUdlZ3hiajhsQ0NWYWI1Vkc4bnZKX0s5Ui10MVo0d0laR1NtRHV0QlBTbmI1eWpWTGVzejJIOUVObGRB?oc=5",
-      "date": "Fri, 01 Jan 2027 06:00:00 GMT",
-      "sentiment": "NEUTRAL"
+      "title": "Natural Gas Storage Glut Deepens, Sub-$2 Spring Prices in Sight - Natural Gas Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkk4U1MzT3EzT3hIaEZTZ2lZaTY0T0lhSjVsUjV4bGNybzByTzdpdVJsU0JMdndEbm9XVzdPQ1RHc2dSQ1hCRFFyZnp4TExUSHhWVWZUUVpCNmgzSU5rYU8yT0ZLUVVXczEtSW51UXV6MEQ0LUdKdC1mWlFIVFpQcXhKalBZOFJadG54RnVhYmN6N1RxeU5sZkRiTQ?oc=5",
+      "date": "Thu, 31 Dec 2026 16:56:27 GMT",
+      "sentiment": "BEARISH"
     },
     {
       "title": "Mexico Fuels A Cross-Border Natural Gas Boom - Gas Compression Magazine",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlhkZm4wSVhFekg4SHdJOGE5VkF2c2dmdndSZEV5bHZkU1V2alVXdkVxQWtwanRIWlFWTmdjb1ZRVlVZeWQ1VWktc2RkVXFuM3pwV08xc0psREdZSHJzaHlUcTVDOHA3NEJadGxLVTNMWFJkZ09jWXFZYzA4dUR6VEZtYXJZbHpSU0g5X1hyOG5lUFlBMWc?oc=5",
       "date": "Fri, 01 Jan 2027 07:05:12 GMT",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "title": "Texas Natural Gas Cash Prices Sink Below $1 as Holiday Surplus Looms - Natural Gas Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDJOdnB2UXB1UENabGV4LWxfTTVWYk5fQ2c4UUtDNnluRU9qc0xMWk56WkxxUlQ5RjZBeC1xOHdOV3hRbkl6YUIyRDJHV0ZONmd4M2xDM2FUZkdqbHJROG4tbmFaam81VnBWYXRQeE9BNm10aUExeUVqaXJFRV9kSmZXV3RQcHh2RWFBcUlFZVltVmp0TTRYQzJFc09BWHczQU4w?oc=5",
-      "date": "Thu, 31 Dec 2026 22:26:00 GMT",
-      "sentiment": "BEARISH"
     }
   ]
 }
